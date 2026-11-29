@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T05:30:49Z",
+  "generated": "2026-11-29T05:31:49Z",
   "window_days": 42,
   "items": [
     {
@@ -26,10 +26,10 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 66.58,
+      "score": 66.19,
       "signals": {
         "hn_points": 494,
-        "hn_comments": 146,
+        "hn_comments": 147,
         "hn_url": "https://news.ycombinator.com/item?id=50577265",
         "hf_upvotes": 24
       },
@@ -63,7 +63,7 @@
         "tabular-timeseries",
         "bandits-rl"
       ],
-      "score": 59.15,
+      "score": 58.77,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -103,7 +103,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 57.7,
+      "score": 57.5,
       "signals": {
         "hn_points": 49,
         "hn_comments": 8,
@@ -177,12 +177,12 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 48.95,
+      "score": 48.57,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 29
+        "hf_upvotes": 30
       },
       "why": null,
       "difficulty": 2,
@@ -209,7 +209,7 @@
         "genai-llm",
         "agents"
       ],
-      "score": 48.01,
+      "score": 47.41,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -221,6 +221,43 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.32884",
       "pdf": "https://arxiv.org/pdf/2611.32884"
+    },
+    {
+      "id": "2611.23236",
+      "title": "PGPO: Prototype-Guided Progressive Obfuscation for Privacy-Preserving LLM-Enhanced Recommendation",
+      "authors": [
+        "Shengxiang Lin",
+        "Jiajie Su",
+        "Pengyang Zhou",
+        "Xiang Chen",
+        "Xiaolin Zheng",
+        "Feng Tian",
+        "Chaochao Chen"
+      ],
+      "abstract": "LLM-enhanced recommender systems encode item side information into semantic embeddings, but these embeddings may leak sensitive textual attributes through inversion attacks. Existing input-side defenses rely on trusted collection or local token perturbation, often disrupting the inter-item semantic topology needed for recommendation. To address it, we introduce relational fidelity as the key objective, requiring semantic shift for privacy while preserving relative item relations for utility. Based on this principle, we propose prototype-guided progressive obfuscation (PGPO), which learns topology-aware obfuscation anchors for high-influence prototype words and propagates them through a static semantic graph. PGPO is optimized with GRPO using individual dissimilarity, structural consistency, and semantic constraint rewards. Experiments on two benchmarks show strong inversion defense with near-upper-bound recommendation performance. The code is available at https://github.com/Shengxiang-Lin/PGPO.",
+      "published": "2026-08-26",
+      "categories": [
+        "cs.IR",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "eval-safety",
+        "genai-llm"
+      ],
+      "score": 46.6,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 4
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.23236",
+      "pdf": "https://arxiv.org/pdf/2611.23236"
     },
     {
       "id": "2611.25403",
@@ -261,7 +298,7 @@
         "genai-llm",
         "applied-finance"
       ],
-      "score": 46.98,
+      "score": 46.51,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -290,55 +327,18 @@
       "tags": [
         "tabular-timeseries"
       ],
-      "score": 46.78,
+      "score": 46.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 58
+        "hf_upvotes": 59
       },
       "why": null,
       "difficulty": 2,
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2611.31619",
       "pdf": "https://arxiv.org/pdf/2611.31619"
-    },
-    {
-      "id": "2611.23236",
-      "title": "PGPO: Prototype-Guided Progressive Obfuscation for Privacy-Preserving LLM-Enhanced Recommendation",
-      "authors": [
-        "Shengxiang Lin",
-        "Jiajie Su",
-        "Pengyang Zhou",
-        "Xiang Chen",
-        "Xiaolin Zheng",
-        "Feng Tian",
-        "Chaochao Chen"
-      ],
-      "abstract": "LLM-enhanced recommender systems encode item side information into semantic embeddings, but these embeddings may leak sensitive textual attributes through inversion attacks. Existing input-side defenses rely on trusted collection or local token perturbation, often disrupting the inter-item semantic topology needed for recommendation. To address it, we introduce relational fidelity as the key objective, requiring semantic shift for privacy while preserving relative item relations for utility. Based on this principle, we propose prototype-guided progressive obfuscation (PGPO), which learns topology-aware obfuscation anchors for high-influence prototype words and propagates them through a static semantic graph. PGPO is optimized with GRPO using individual dissimilarity, structural consistency, and semantic constraint rewards. Experiments on two benchmarks show strong inversion defense with near-upper-bound recommendation performance. The code is available at https://github.com/Shengxiang-Lin/PGPO.",
-      "published": "2026-08-26",
-      "categories": [
-        "cs.IR",
-        "cs.CL",
-        "cs.CR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "eval-safety",
-        "genai-llm"
-      ],
-      "score": 46.6,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 4
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.23236",
-      "pdf": "https://arxiv.org/pdf/2611.23236"
     },
     {
       "id": "2611.23808",
@@ -360,7 +360,7 @@
         "eval-safety",
         "genai-llm"
       ],
-      "score": 46.57,
+      "score": 46.13,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -498,12 +498,12 @@
         "bandits-rl",
         "ml-methods"
       ],
-      "score": 45.58,
+      "score": 44.57,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 89
+        "hf_upvotes": 83
       },
       "why": null,
       "difficulty": 2,
@@ -532,7 +532,7 @@
         "genai-llm",
         "applied-finance"
       ],
-      "score": 45.03,
+      "score": 44.46,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -563,7 +563,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 43.98,
+      "score": 43.54,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -620,12 +620,12 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 43.42,
+      "score": 43.11,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 170
+        "hf_upvotes": 171
       },
       "why": null,
       "difficulty": 2,
@@ -634,21 +634,26 @@
       "pdf": "https://arxiv.org/pdf/2611.18397"
     },
     {
-      "id": "2611.34330",
-      "title": "RecField: Embedding Recommendations into Spatial Movie Organization as Affordances for Serendipitous Encounters",
+      "id": "2611.34407",
+      "title": "Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy",
       "authors": [
-        "Kenta Oku"
+        "Yige Luo",
+        "Shining Zhang",
+        "Jikun Liu",
+        "Hongjiao Qiang",
+        "Ran Guan"
       ],
-      "abstract": "Research on serendipity-oriented recommender systems has focused on algorithms that recommend unexpected yet useful items. However, serendipity is increasingly viewed as a user experience shaped by both algorithmic outputs and system features. This study positions recommendations not as the primary goal users pursue but as an environmental affordance that creates opportunities for discovery during other activities. We propose RecField, a spatial movie organization interface where users freely arrange movies into collection zones. For each collection, RecField provides attribute-based recommendation lists labeled according to their recommendation perspectives. A between-subjects experiment ($N$ = 57) examined the effects of recommendations on discoveries made during a foreground task of creating and organizing personal movie profiles. Although recommendations did not significantly affect environment-level perceived serendipity, ratings of encounter-related aspects tended to be higher, with small effect sizes. At the individual-movie level, favorites in the recommendation condition received significantly higher ratings for stimulating the desire to watch and broadening preferences, but not for novelty or unexpectedness. Notably, only 14\\% of evaluated favorites in the recommendation condition were added directly from recommendation lists. Differences in ratings showed similar effect sizes even when the analysis was restricted to favorites added through other routes. These findings suggest that embedded recommendations can contribute to serendipitous experiences both directly through item acceptance and indirectly by prompting users' own exploration and re-evaluation. They also highlight the value of evaluating serendipity at both the environment and item levels and the limitations of relying solely on direct recommendation acceptance rates.",
+      "abstract": "We formalize Agentic Waterfall Feed, a new problem of personalized information discovery in which users actively direct recommendations and the system adapts to evolving needs inferred from both explicit requests and browsing behavior. We address this problem with the Agentic Waterfall framework, whose language-model controller maintains persistent user state and coordinates content retrieval, ranking, and state updates. To evaluate systems on this task, we contribute the Agentic Waterfall Dataset and a replay-based evaluation protocol. The dataset combines real content metadata with simulated interaction histories. The protocol compares systems under shared histories using relevance scores and blind judgments of how well recommendations satisfy current user goals and constraints. Agentic Waterfall remains competitive with strong baselines on conventional recommendation tasks across five public benchmarks. On the Agentic Waterfall Dataset, it outperforms the strongest baseline in both evaluations, with relative improvements of up to 16.1%.",
       "published": "2026-11-25",
       "categories": [
-        "cs.IR",
-        "cs.HC"
+        "cs.AI",
+        "cs.IR"
       ],
       "tags": [
-        "recsys-nba"
+        "recsys-nba",
+        "agents"
       ],
-      "score": 42.93,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -656,10 +661,10 @@
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 2,
+      "difficulty": 1,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.34330",
-      "pdf": "https://arxiv.org/pdf/2611.34330"
+      "url": "https://arxiv.org/abs/2611.34407",
+      "pdf": "https://arxiv.org/pdf/2611.34407"
     },
     {
       "id": "2611.33628",
@@ -685,7 +690,7 @@
         "recsys-nba",
         "causal-uplift"
       ],
-      "score": 42.93,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -697,39 +702,6 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2611.33628",
       "pdf": "https://arxiv.org/pdf/2611.33628"
-    },
-    {
-      "id": "2611.34407",
-      "title": "Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy",
-      "authors": [
-        "Yige Luo",
-        "Shining Zhang",
-        "Jikun Liu",
-        "Hongjiao Qiang",
-        "Ran Guan"
-      ],
-      "abstract": "We formalize Agentic Waterfall Feed, a new problem of personalized information discovery in which users actively direct recommendations and the system adapts to evolving needs inferred from both explicit requests and browsing behavior. We address this problem with the Agentic Waterfall framework, whose language-model controller maintains persistent user state and coordinates content retrieval, ranking, and state updates. To evaluate systems on this task, we contribute the Agentic Waterfall Dataset and a replay-based evaluation protocol. The dataset combines real content metadata with simulated interaction histories. The protocol compares systems under shared histories using relevance scores and blind judgments of how well recommendations satisfy current user goals and constraints. Agentic Waterfall remains competitive with strong baselines on conventional recommendation tasks across five public benchmarks. On the Agentic Waterfall Dataset, it outperforms the strongest baseline in both evaluations, with relative improvements of up to 16.1%.",
-      "published": "2026-11-25",
-      "categories": [
-        "cs.AI",
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "agents"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.34407",
-      "pdf": "https://arxiv.org/pdf/2611.34407"
     },
     {
       "id": "2611.34436",
@@ -753,7 +725,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 42.93,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -765,6 +737,34 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.34436",
       "pdf": "https://arxiv.org/pdf/2611.34436"
+    },
+    {
+      "id": "2611.34330",
+      "title": "RecField: Embedding Recommendations into Spatial Movie Organization as Affordances for Serendipitous Encounters",
+      "authors": [
+        "Kenta Oku"
+      ],
+      "abstract": "Research on serendipity-oriented recommender systems has focused on algorithms that recommend unexpected yet useful items. However, serendipity is increasingly viewed as a user experience shaped by both algorithmic outputs and system features. This study positions recommendations not as the primary goal users pursue but as an environmental affordance that creates opportunities for discovery during other activities. We propose RecField, a spatial movie organization interface where users freely arrange movies into collection zones. For each collection, RecField provides attribute-based recommendation lists labeled according to their recommendation perspectives. A between-subjects experiment ($N$ = 57) examined the effects of recommendations on discoveries made during a foreground task of creating and organizing personal movie profiles. Although recommendations did not significantly affect environment-level perceived serendipity, ratings of encounter-related aspects tended to be higher, with small effect sizes. At the individual-movie level, favorites in the recommendation condition received significantly higher ratings for stimulating the desire to watch and broadening preferences, but not for novelty or unexpectedness. Notably, only 14\\% of evaluated favorites in the recommendation condition were added directly from recommendation lists. Differences in ratings showed similar effect sizes even when the analysis was restricted to favorites added through other routes. These findings suggest that embedded recommendations can contribute to serendipitous experiences both directly through item acceptance and indirectly by prompting users' own exploration and re-evaluation. They also highlight the value of evaluating serendipity at both the environment and item levels and the limitations of relying solely on direct recommendation acceptance rates.",
+      "published": "2026-11-25",
+      "categories": [
+        "cs.IR",
+        "cs.HC"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.34330",
+      "pdf": "https://arxiv.org/pdf/2611.34330"
     },
     {
       "id": "2611.29897",
@@ -786,49 +786,18 @@
         "cs.CV"
       ],
       "tags": [],
-      "score": 42.45,
+      "score": 41.91,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 228
+        "hf_upvotes": 229
       },
       "why": null,
       "difficulty": 3,
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.29897",
       "pdf": "https://arxiv.org/pdf/2611.29897"
-    },
-    {
-      "id": "2611.31951",
-      "title": "User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems",
-      "authors": [
-        "Sunwoo Kim",
-        "Hyunjin Hwang",
-        "Geon Lee",
-        "Kyungho Kim",
-        "Kijung Shin"
-      ],
-      "abstract": "Can recommender systems benefit from combining a collection of foundation models within and across modalities? While different foundation models may capture complementary aspects of item metadata, we find that naively combining their representations yields only marginal gains over using a single foundation model. We make a key observation: the users who benefit vary across foundation models. Motivated by this observation, we introduce UF2O, a user-adaptive approach for fusing multiple foundation models for recommendation. In a nutshell, UF2O models the contribution of each foundation model as user-specific by maintaining separate recommendation views and adaptively combining their scores for each user. By performing fusion at the score level, UF2O can also fuse heterogeneous foundation models without directly aligning their representation spaces. Extensive experiments that jointly combine four foundation models on four datasets show that UF2O outperforms existing fusion approaches in both static and sequential recommendation settings, with improvements of up to 7% over the strongest fusion baseline. The code, datasets, and supplementary materials for our work are available at https://github.com/kswoo97/UFFO.",
-      "published": "2026-11-24",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2611.31951",
-      "pdf": "https://arxiv.org/pdf/2611.31951"
     },
     {
       "id": "2611.32855",
@@ -844,7 +813,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -856,6 +825,35 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2611.32855",
       "pdf": "https://arxiv.org/pdf/2611.32855"
+    },
+    {
+      "id": "2611.33240",
+      "title": "Learning the Platform, Not the Learner: Sequencing Shortcuts in the Offline Evaluation of Educational Recommender Systems and LLM Rankers",
+      "authors": [
+        "Youssef Jdidou"
+      ],
+      "abstract": "Educational recommenders are usually compared offline, by how well they predict the next activity in logs of tutoring systems, learning applications and MOOCs, where the next activity is largely decided by the platform: teachers assign problem sets, tutors draw problems until mastery, engines select questions. On eight public datasets from five platforms, we compare four structural predictors, which use nothing about the learner beyond the last activity, with ten personalised recommenders and with open-weight LLM rankers from 0.5 to 7 billion parameters, under two protocols. The structural predictors reach between 0.81 and 1.00 of the best accuracy of any method (median 0.95), mostly through population transitions rather than the course order; the best personalised recommender is significantly better on five datasets, by 0.007 to 0.102 NDCG@10, and on Eedi in three of four training runs. Every method is far less accurate on steps along transitions never seen in training and on steps chosen by learners. LLM rankers look competent with random negatives but are never much better than a word-matching baseline, and with negatives that are plausible under the course structure they stay close to random or well behind the transition heuristic, whatever their size. In a simulation with known learner needs, the structural share tracks the share of steps decided by the platform, and offline accuracy ranks an oracle of the learners' needs below imitators of the platform. Weighting test steps by how unlikely the structure makes them restores much of the link with usefulness and, on the real data, reveals a significant personalisation signal on seven of the eight datasets. We propose a syllabus-aware evaluation checklist and release a Python package that reports the lift of any recommender over the structure.",
+      "published": "2026-11-24",
+      "categories": [
+        "cs.IR",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 41.71,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2611.33240",
+      "pdf": "https://arxiv.org/pdf/2611.33240"
     },
     {
       "id": "2611.34779",
@@ -874,7 +872,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 39.93,
+      "score": 39.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -902,7 +900,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 39.93,
+      "score": 39.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -916,44 +914,106 @@
       "pdf": "https://arxiv.org/pdf/2611.34057"
     },
     {
-      "id": "2611.34849",
-      "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
+      "id": "2611.34232",
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
       "authors": [
-        "Yongchang Zhang",
-        "Jie Huang",
-        "Yunhe Ni",
-        "Ningyu Zhou",
-        "Guangyu Zhao",
-        "Ruixun Liu",
-        "Rui Huang",
-        "Yidi Wu",
-        "TianZe Zhang",
-        "Zixiang Jiang",
-        "Xiang Li",
-        "Kevin Shen",
-        "Yiwu Zhong"
+        "Hui Shen",
+        "Yunta Hsieh",
+        "Jianing Ma",
+        "Zhuoran Yin",
+        "Zhuhan Bao",
+        "Ziyuan Liu",
+        "Qi Han",
+        "Xiuqi Xu",
+        "Xianbang Wang",
+        "Wenhao Chai",
+        "Sihan Xu",
+        "Chenyang Zhao",
+        "Yanheng Shang",
+        "Dongfu Jiang",
+        "Rui Sun",
+        "Xingzhi Li",
+        "Chenqi Yin",
+        "Zesen Zhao",
+        "Boyuan Zheng",
+        "Jisen Li",
+        "Xiaoxia Wu",
+        "Ruoyan Zhang",
+        "Ruiyao Liu",
+        "Jing Xiong",
+        "He Xiao",
+        "Nan Zheng",
+        "Hangxiang Chen",
+        "Shengyang Tao",
+        "Deyang Luorong",
+        "Yifeng Liu",
+        "Jingxuan Zhang",
+        "Chaofan Tao",
+        "Yuren Wang",
+        "Jiaqi Mo",
+        "Rui Hu",
+        "Xing Wei",
+        "Xiaofeng Liu",
+        "Xin Xu",
+        "Han Wu",
+        "Mengyao Wen",
+        "Guobin Zhang",
+        "Shatong Zhu",
+        "Hei Ting Una Chan",
+        "Sicheng Chen",
+        "Kai Zhang",
+        "Mengkang Hu",
+        "Zhongwei Wan",
+        "Xin Wang",
+        "Chuanyang Zheng",
+        "Ziheng Zhang",
+        "Hengyuan Zhang",
+        "Zunhai Su",
+        "Kanzhi Cheng",
+        "Dehan Kong",
+        "Yian Wang",
+        "Hanrong Zhang",
+        "Jiawei Lu",
+        "Yifan Zhang",
+        "Junnan Li",
+        "Changyi Yang",
+        "Jintao Qu",
+        "Wenyao Gao",
+        "Jiaxuan Luo",
+        "Jiaxin Deng",
+        "Yuhao Chen",
+        "Xuesong Ye",
+        "Jingwen Gu",
+        "Yichi Zhang",
+        "Qun Lou",
+        "Shen Yan",
+        "Ben Athiwaratkun",
+        "Qiushi Sun",
+        "Mi Zhang",
+        "Ping Luo",
+        "Wenhu Chen",
+        "Ngai Wong"
       ],
-      "abstract": "Real-to-simulation transfer, which builds simulations from real-world observations, has long been studied in research and industry. Recently, coding agents have become capable of generating simulation programs from video recordings, and several benchmarks have been proposed to evaluate them. However, each individual benchmark defines its own inputs, deliverables, and scoring pipeline. This leads to $N \\times M$ integrations when evaluating $N$ methods on $M$ benchmarks. To this end, we present Real2SimLab, a unified platform for real-to-simulation transfer. It evaluates a method by running its written program and scoring the output simulation with the original scorer of each benchmark. Moreover, Real2SimLab provides a pipeline to create training data and reward annotations for real-to-simulation methods. Our pipeline carefully avoids data contamination by filtering out the video recordings that exist in benchmarks. For each video recording, a program is first produced, and then our pipeline computes its reward with the same code that Real2SimLab uses for evaluation. So far, it supports 47 coding agents and 5 non-agent methods on 6 benchmarks. Both the platform and Awesome-Real2Sim, our research map of nearly 300 real-to-simulation papers, are open source, and we invite the Real2SimHub community to build them together.",
+      "abstract": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
       "published": "2026-11-25",
       "categories": [
-        "cs.RO",
         "cs.CV"
       ],
       "tags": [
         "agents"
       ],
-      "score": 39.42,
+      "score": 39.15,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 107
+        "hf_upvotes": 114
       },
       "why": null,
-      "difficulty": 1,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2611.34849",
-      "pdf": "https://arxiv.org/pdf/2611.34849"
+      "difficulty": 2,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2611.34232",
+      "pdf": "https://arxiv.org/pdf/2611.34232"
     },
     {
       "id": "2611.30986",
@@ -971,7 +1031,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 39.39,
+      "score": 38.83,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
