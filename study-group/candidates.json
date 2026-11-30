@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T05:31:49Z",
+  "generated": "2026-11-30T05:30:49Z",
   "window_days": 42,
   "items": [
     {
@@ -26,7 +26,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 66.19,
+      "score": 65.81,
       "signals": {
         "hn_points": 494,
         "hn_comments": 147,
@@ -63,7 +63,7 @@
         "tabular-timeseries",
         "bandits-rl"
       ],
-      "score": 58.77,
+      "score": 58.41,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -103,7 +103,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 57.5,
+      "score": 57.31,
       "signals": {
         "hn_points": 49,
         "hn_comments": 8,
@@ -177,7 +177,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 48.57,
+      "score": 48.03,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -209,7 +209,7 @@
         "genai-llm",
         "agents"
       ],
-      "score": 47.41,
+      "score": 46.85,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -298,7 +298,7 @@
         "genai-llm",
         "applied-finance"
       ],
-      "score": 46.51,
+      "score": 46.07,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -327,7 +327,7 @@
       "tags": [
         "tabular-timeseries"
       ],
-      "score": 46.31,
+      "score": 45.77,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -360,7 +360,7 @@
         "eval-safety",
         "genai-llm"
       ],
-      "score": 46.13,
+      "score": 45.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -498,7 +498,7 @@
         "bandits-rl",
         "ml-methods"
       ],
-      "score": 44.57,
+      "score": 43.98,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -532,7 +532,7 @@
         "genai-llm",
         "applied-finance"
       ],
-      "score": 44.46,
+      "score": 43.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -544,6 +544,39 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.31015",
       "pdf": "https://arxiv.org/pdf/2611.31015"
+    },
+    {
+      "id": "2611.27425",
+      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+      "authors": [
+        "Ahaan Dabholkar",
+        "Harshvardhan Patel",
+        "Michalis Polychronakis",
+        "Saurabh Bagchi"
+      ],
+      "abstract": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\".",
+      "published": "2026-11-20",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "tags": [
+        "genai-llm",
+        "agents"
+      ],
+      "score": 43.69,
+      "signals": {
+        "hn_points": 212,
+        "hn_comments": 70,
+        "hn_url": "https://news.ycombinator.com/item?id=50689903",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "pdf": "https://arxiv.org/pdf/2611.27425"
     },
     {
       "id": "2611.25200",
@@ -563,7 +596,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 43.54,
+      "score": 43.12,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -620,7 +653,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 43.11,
+      "score": 42.78,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -653,7 +686,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -665,6 +698,34 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.34407",
       "pdf": "https://arxiv.org/pdf/2611.34407"
+    },
+    {
+      "id": "2611.34330",
+      "title": "RecField: Embedding Recommendations into Spatial Movie Organization as Affordances for Serendipitous Encounters",
+      "authors": [
+        "Kenta Oku"
+      ],
+      "abstract": "Research on serendipity-oriented recommender systems has focused on algorithms that recommend unexpected yet useful items. However, serendipity is increasingly viewed as a user experience shaped by both algorithmic outputs and system features. This study positions recommendations not as the primary goal users pursue but as an environmental affordance that creates opportunities for discovery during other activities. We propose RecField, a spatial movie organization interface where users freely arrange movies into collection zones. For each collection, RecField provides attribute-based recommendation lists labeled according to their recommendation perspectives. A between-subjects experiment ($N$ = 57) examined the effects of recommendations on discoveries made during a foreground task of creating and organizing personal movie profiles. Although recommendations did not significantly affect environment-level perceived serendipity, ratings of encounter-related aspects tended to be higher, with small effect sizes. At the individual-movie level, favorites in the recommendation condition received significantly higher ratings for stimulating the desire to watch and broadening preferences, but not for novelty or unexpectedness. Notably, only 14\\% of evaluated favorites in the recommendation condition were added directly from recommendation lists. Differences in ratings showed similar effect sizes even when the analysis was restricted to favorites added through other routes. These findings suggest that embedded recommendations can contribute to serendipitous experiences both directly through item acceptance and indirectly by prompting users' own exploration and re-evaluation. They also highlight the value of evaluating serendipity at both the environment and item levels and the limitations of relying solely on direct recommendation acceptance rates.",
+      "published": "2026-11-25",
+      "categories": [
+        "cs.IR",
+        "cs.HC"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 41.71,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.34330",
+      "pdf": "https://arxiv.org/pdf/2611.34330"
     },
     {
       "id": "2611.33628",
@@ -690,7 +751,7 @@
         "recsys-nba",
         "causal-uplift"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -702,69 +763,6 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2611.33628",
       "pdf": "https://arxiv.org/pdf/2611.33628"
-    },
-    {
-      "id": "2611.34436",
-      "title": "Grounding User Preferences in Shared Multimodal Concepts for Recommendation",
-      "authors": [
-        "Ao Xu",
-        "Jinhui Huang",
-        "Wenqiang Tang",
-        "Tiehua Mei",
-        "Hongru Hou",
-        "Hengrui Chen",
-        "Jiaqing Liang",
-        "Deqing Yang"
-      ],
-      "abstract": "Multimodal recommendation has substantially advanced item understanding by incorporating rich visual and textual content. Yet user preferences are still commonly encoded as implicit signals tied to individual items, leaving recurring semantic factors without persistent identities that can be shared across items. We introduce MKGE, a multimodal knowledge graph framework that represents these factors as canonical, addressable concepts. MKGE induces a domain-adaptive concept vocabulary from item images and titles, grounds each user's interaction history in supported concepts, and jointly models direct user-item evidence and concept-mediated preference signals. By turning recurring semantics into shared coordinates, MKGE enables evidence from different items to accumulate around the same preference factors. Extensive experiments on three public benchmarks demonstrate that MKGE consistently outperforms collaborative, knowledge-graph, multimodal, and recent LLM/MLLM-based recommenders across all six reported metrics. Controlled studies further demonstrate the importance of canonical concept identities and personalized user-concept correspondence, with especially pronounced gains over removing or rewiring the user graph for low-activity users. These results establish canonical multimodal concepts as effective units for preference modeling and transfer. Code, constructed knowledge graphs, and prompts are available at https://github.com/Garden1a-X/MKGE.",
-      "published": "2026-11-25",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "genai-llm"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.34436",
-      "pdf": "https://arxiv.org/pdf/2611.34436"
-    },
-    {
-      "id": "2611.34330",
-      "title": "RecField: Embedding Recommendations into Spatial Movie Organization as Affordances for Serendipitous Encounters",
-      "authors": [
-        "Kenta Oku"
-      ],
-      "abstract": "Research on serendipity-oriented recommender systems has focused on algorithms that recommend unexpected yet useful items. However, serendipity is increasingly viewed as a user experience shaped by both algorithmic outputs and system features. This study positions recommendations not as the primary goal users pursue but as an environmental affordance that creates opportunities for discovery during other activities. We propose RecField, a spatial movie organization interface where users freely arrange movies into collection zones. For each collection, RecField provides attribute-based recommendation lists labeled according to their recommendation perspectives. A between-subjects experiment ($N$ = 57) examined the effects of recommendations on discoveries made during a foreground task of creating and organizing personal movie profiles. Although recommendations did not significantly affect environment-level perceived serendipity, ratings of encounter-related aspects tended to be higher, with small effect sizes. At the individual-movie level, favorites in the recommendation condition received significantly higher ratings for stimulating the desire to watch and broadening preferences, but not for novelty or unexpectedness. Notably, only 14\\% of evaluated favorites in the recommendation condition were added directly from recommendation lists. Differences in ratings showed similar effect sizes even when the analysis was restricted to favorites added through other routes. These findings suggest that embedded recommendations can contribute to serendipitous experiences both directly through item acceptance and indirectly by prompting users' own exploration and re-evaluation. They also highlight the value of evaluating serendipity at both the environment and item levels and the limitations of relying solely on direct recommendation acceptance rates.",
-      "published": "2026-11-25",
-      "categories": [
-        "cs.IR",
-        "cs.HC"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.34330",
-      "pdf": "https://arxiv.org/pdf/2611.34330"
     },
     {
       "id": "2611.29897",
@@ -786,7 +784,7 @@
         "cs.CV"
       ],
       "tags": [],
-      "score": 41.91,
+      "score": 41.37,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -798,33 +796,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.29897",
       "pdf": "https://arxiv.org/pdf/2611.29897"
-    },
-    {
-      "id": "2611.32855",
-      "title": "Speculative Decoding for Semantic-ID-Based Generative Recommendations",
-      "authors": [
-        "Harshal A. Chaudhari"
-      ],
-      "abstract": "Generative recommender systems with Semantic IDs (SIDs) represent each item as a short sequence of $L$ discrete tokens and use a sequence model to predict the next item's tokens from a user's history. Industry-scale deployments typically use these models to retrieve multiple candidates per request with constrained beam search. However, this incurs a fixed cost of $L$ sequential model calls per request, and accuracy degrades as the SID generator becomes less sharp, without a guarantee on how close the output is to the exact top-$K$. Production systems therefore cannot detect degraded retrieval for individual requests. We propose SIDECAR, which uses approximate draft candidates and a tree-attention pass to score the entire draft in a single model call, memory permitting. This pass bounds the probability of every unexplored SID prefix and certifies the exact top-$K$ if the draft contains them. Otherwise, a branch-and-bound fallback expands only the parts of the trie that can still change the output, reaching certification within at most $L$ calls for any draft. Moreover, under a budget of $M$ tokens per call and $Y$ calls, which for $Y = L$ matches the resources of a beam search of width $M$, SIDECAR announces a factor $1 + δ$ within which its list will be exact at every rank. Depending on model sharpness, SIDECAR returns the exact top-$K$ using a fraction of beam search's calls or memory. Even when the budget is too small to recover the exact top-$K$, SIDECAR, unlike beam search, reports the announced factor, allowing the serving system to stop early once a quality target or latency limit is reached.",
-      "published": "2026-11-24",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 41.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2611.32855",
-      "pdf": "https://arxiv.org/pdf/2611.32855"
     },
     {
       "id": "2611.33240",
@@ -842,7 +813,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 41.71,
+      "score": 41.14,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -854,6 +825,73 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2611.33240",
       "pdf": "https://arxiv.org/pdf/2611.33240"
+    },
+    {
+      "id": "2611.32590",
+      "title": "LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation",
+      "authors": [
+        "Xiaodong Li",
+        "Junfeng Zhang",
+        "Shichao Nie",
+        "Ziyue Guo",
+        "Yiming Liu",
+        "Xinxin Xu",
+        "Xurong Li",
+        "Jinyuan Dang",
+        "Zhanming Ou",
+        "Jianan Yan",
+        "Tao Luo",
+        "Xiaoyi Zeng"
+      ],
+      "abstract": "Modern industrial recommendation systems typically divide retrieval and ranking into two separate cascaded stages, leading to inconsistent optimization objectives, redundant encoding of user sequences, and a waste of computational resources. Previous efforts have investigated using Transformers to model both retrieval and ranking simultaneously. However, these studies still face two major limitations: (1) Since retrieval and ranking share a single Transformer backbone, the gradient conflict arises when the gradient directions of the two tasks are inconsistent. (2) When gradient conflict occurs, the model cannot determine a reliable direction for gradient updates. To this end, we propose a Unified Retrieval and Ranking approach for Multi-scenario Industrial Recommendation, termed as LazUnirec. Specifically, we construct task-shared and task-private parameters on the Transformer backbone to mitigate the gradient conflict. Wherein, for the attention components, we propose LoRA-modulated attention, enabling retrieval and ranking to share attention parameters while preserving task-private parameters. For the feed-forward networks (FFN), we present task-adaptive sparse mixture-of-experts (MoE) to mitigate gradient conflict by constructing task-shared and task-private experts. Moreover, we propose an uncertainty estimation that evaluates the gradient reliability of the retrieval and ranking, thereby guiding the model toward a more reliable gradient update direction when gradient conflict occurs. In addition, knowledge distillation from ranking to retrieval further enables cross-task knowledge transfer. Extensive offline experiments and online A/B testing demonstrate the effectiveness and superiority of LazUnirec. LazUnirec has been deployed in online multi-scenario industrial recommendation system and currently delivers significant gains for the platform.",
+      "published": "2026-11-24",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "ml-methods",
+        "causal-uplift"
+      ],
+      "score": 41.14,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2611.32590",
+      "pdf": "https://arxiv.org/pdf/2611.32590"
+    },
+    {
+      "id": "2611.32855",
+      "title": "Speculative Decoding for Semantic-ID-Based Generative Recommendations",
+      "authors": [
+        "Harshal A. Chaudhari"
+      ],
+      "abstract": "Generative recommender systems with Semantic IDs (SIDs) represent each item as a short sequence of $L$ discrete tokens and use a sequence model to predict the next item's tokens from a user's history. Industry-scale deployments typically use these models to retrieve multiple candidates per request with constrained beam search. However, this incurs a fixed cost of $L$ sequential model calls per request, and accuracy degrades as the SID generator becomes less sharp, without a guarantee on how close the output is to the exact top-$K$. Production systems therefore cannot detect degraded retrieval for individual requests. We propose SIDECAR, which uses approximate draft candidates and a tree-attention pass to score the entire draft in a single model call, memory permitting. This pass bounds the probability of every unexplored SID prefix and certifies the exact top-$K$ if the draft contains them. Otherwise, a branch-and-bound fallback expands only the parts of the trie that can still change the output, reaching certification within at most $L$ calls for any draft. Moreover, under a budget of $M$ tokens per call and $Y$ calls, which for $Y = L$ matches the resources of a beam search of width $M$, SIDECAR announces a factor $1 + δ$ within which its list will be exact at every rank. Depending on model sharpness, SIDECAR returns the exact top-$K$ using a fraction of beam search's calls or memory. Even when the budget is too small to recover the exact top-$K$, SIDECAR, unlike beam search, reports the announced factor, allowing the serving system to stop early once a quality target or latency limit is reached.",
+      "published": "2026-11-24",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 41.14,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2611.32855",
+      "pdf": "https://arxiv.org/pdf/2611.32855"
     },
     {
       "id": "2611.34779",
@@ -872,7 +910,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 39.31,
+      "score": 38.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -900,7 +938,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 39.31,
+      "score": 38.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1002,7 +1040,7 @@
       "tags": [
         "agents"
       ],
-      "score": 39.15,
+      "score": 38.55,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1014,35 +1052,6 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2611.34232",
       "pdf": "https://arxiv.org/pdf/2611.34232"
-    },
-    {
-      "id": "2611.30986",
-      "title": "Reinforcing Diffusion Models by Instantaneous Trajectory Distribution Matching",
-      "authors": [
-        "Yihong Luo"
-      ],
-      "abstract": "Forward diffusion reinforcement learning (RL)---enabling deterministic ODE sampling without trajectory backpropagation---has grown increasingly popular for efficiently aligning diffusion models. However, we reveal that existing methods essentially rely on signed reward-weighted regression (RWR), regressing the trainable policy velocity onto rollouts from a behavior distribution. Unbiased baseline subtraction implicitly assumes that the policy velocity equals the behavior marginal velocity---an idealized assumption violated under classifier-free guidance (CFG) rollouts, offline/off-policy updates, and imperfect online self-consistency. This behavior--policy mismatch breaks baseline invariance and injects baseline-induced gradient drift, destabilizing training. To resolve this issue, we propose Instantaneous Trajectory Distribution Matching (iTDM), taking the infinitesimal limit of Trajectory Distribution Matching toward a time-local reward-guided target via the posterior-score identity to yield a sample-level gradient anchored at the behavior velocity without learning an additional reward-tilted target score. Tracking this velocity with an online auxiliary denoiser guarantees exact baseline invariance at the auxiliary optimum, effectively suppressing baseline drift across both online and offline RL. Extensive experiments across compositional generation, text rendering, and preference alignment show that iTDM achieves state-of-the-art in-domain and out-of-domain performance across group-wise online/offline RL and pairwise offline RL. Notably, on the challenging GenEval2 benchmark, iTDM converges nearly 3\\times faster than competing methods while scaling smoothly to 0.87 without collapse. Furthermore, iTDM scales effectively to the 5.6B FLUX.3 model, achieving better performance across both in-domain and unseen metrics. Code is available at https://github.com/Luo-Yihong/iTDM",
-      "published": "2026-11-23",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "tags": [
-        "bandits-rl"
-      ],
-      "score": 38.83,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 15
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.30986",
-      "pdf": "https://arxiv.org/pdf/2611.30986"
     }
   ]
 }
