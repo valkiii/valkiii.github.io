@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T05:30:49Z",
+  "generated": "2026-12-02T05:30:49Z",
   "window_days": 42,
   "items": [
     {
@@ -26,7 +26,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 65.44,
+      "score": 65.1,
       "signals": {
         "hn_points": 494,
         "hn_comments": 147,
@@ -38,83 +38,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.21885",
       "pdf": "https://arxiv.org/pdf/2611.21885"
-    },
-    {
-      "id": "2611.19937",
-      "title": "AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data",
-      "authors": [
-        "Annan Wang",
-        "Yuchen Xie",
-        "Yu Cen",
-        "Leon Liangyu Chen",
-        "Qianyu Julie Zhu",
-        "Xin Li",
-        "Tianyi Wei",
-        "Weisi Lin"
-      ],
-      "abstract": "Real-world portfolio management requires converting noisy market observations into coordinated, simultaneous allocations across multiple assets under shared capital constraints. Advances in forecasting models and alpha discovery help identify opportunities. However, traditional pipelines often decouple signal forecasting from portfolio construction, potentially misaligning learning with allocation and execution objectives. We present AllocFlow, an end-to-end flow-matching framework that directly generates joint portfolio allocations from raw multi-asset market histories. To capture dependencies among portfolio positions, AllocFlow employs a cross-asset flow Transformer conditioned on temporal market representations to generate continuous, signed position weights across all instruments jointly. To address the sample inefficiency and instability of learning continuous allocation policies from scratch, we establish a two-stage training scheme: strategy-supervised imitation shapes a structured distribution of candidate portfolios, followed by group-relative reinforcement learning (RL) that refines joint decisions using portfolio-level financial rewards and a frozen policy reference. On hourly cryptocurrency perpetual futures, RL refinement raises the annualized net return of the imitation policy from $27.79\\%$ to $51.38\\%$ and its Calmar ratio from $0.955$ to $4.043$, surpassing the teacher strategy on every metric, and AllocFlow reaches a Calmar ratio of $4.90$ on six further months of unseen 2026 data without retraining.",
-      "published": "2026-11-15",
-      "categories": [
-        "cs.LG",
-        "q-fin.TR"
-      ],
-      "tags": [
-        "applied-finance",
-        "tabular-timeseries",
-        "bandits-rl"
-      ],
-      "score": 58.06,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 72
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "theory",
-      "url": "https://arxiv.org/abs/2611.19937",
-      "pdf": "https://arxiv.org/pdf/2611.19937"
-    },
-    {
-      "id": "2611.02618",
-      "title": "USDB: Scaling Storage for Next-Generation Recommender Systems at ByteDance",
-      "authors": [
-        "Xiaoran Zhu",
-        "Jieming Cai",
-        "Weiping Yu",
-        "Xi Chen",
-        "Shu Cai",
-        "Jiahao Li",
-        "Yifan Xiao",
-        "Yan Deng",
-        "Yisha Zhou",
-        "Yu Lin",
-        "Shiru Ren",
-        "Siqiang Luo",
-        "Peng Xu",
-        "Junjun Chai"
-      ],
-      "abstract": "Recommendation models consume increasingly long, attribute-rich user histories, making small continuous updates and repeated large reads a central storage asymmetry. We present USDB, ByteDance's unified sequence storage practice for streaming and batch workloads. CascadeLSM time-based compaction stages materialize application-specific histories; differentiated replicas share persistent files; partial dumps reconstruct inference inputs from captured recent state and versioned history; and a hybrid columnar format accelerates projected reads. These designs reuse maintenance results across ingestion, inference, and training. Production migration records show 85.8% lower mean write latency, while normalized deployment accounting shows 42.1% lower infrastructure cost. Controlled comparisons with an Optimized RocksDB sequence baseline show faster long-history reads across projections and client loads. Aggregation pushdown sustains 8.5x the throughput of ordinary reads under a constrained receive budget. Production reconstruction and direct-file training results demonstrate how shared sequence maintenance supports fresh serving and repeated historical access.",
-      "published": "2026-11-02",
-      "categories": [
-        "cs.DB"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 57.13,
-      "signals": {
-        "hn_points": 49,
-        "hn_comments": 8,
-        "hn_url": "https://news.ycombinator.com/item?id=50354250",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2611.02618",
-      "pdf": "https://arxiv.org/pdf/2611.02618"
     },
     {
       "id": "2610.21375",
@@ -177,7 +100,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 47.87,
+      "score": 47.39,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -246,12 +169,12 @@
         "genai-llm",
         "agents"
       ],
-      "score": 46.39,
+      "score": 45.79,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 66
+        "hf_upvotes": 65
       },
       "why": null,
       "difficulty": 2,
@@ -298,7 +221,7 @@
         "genai-llm",
         "applied-finance"
       ],
-      "score": 45.81,
+      "score": 45.41,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -327,12 +250,12 @@
       "tags": [
         "tabular-timeseries"
       ],
-      "score": 45.53,
+      "score": 45.13,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 62
+        "hf_upvotes": 63
       },
       "why": null,
       "difficulty": 2,
@@ -360,7 +283,7 @@
         "eval-safety",
         "genai-llm"
       ],
-      "score": 45.31,
+      "score": 44.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -393,9 +316,9 @@
         "genai-llm",
         "agents"
       ],
-      "score": 44.48,
+      "score": 44.09,
       "signals": {
-        "hn_points": 254,
+        "hn_points": 256,
         "hn_comments": 84,
         "hn_url": "https://news.ycombinator.com/item?id=50689903",
         "hf_upvotes": null
@@ -405,45 +328,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.27425",
       "pdf": "https://arxiv.org/pdf/2611.27425"
-    },
-    {
-      "id": "2611.40289",
-      "title": "OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking",
-      "authors": [
-        "Zhi Kou",
-        "Zhangming Chan",
-        "Yichao Liu",
-        "Jingchen Gao",
-        "Chenxi Wang",
-        "Jianqi Xie",
-        "Yan Jiang",
-        "Zhenyuan Lai",
-        "Chaochao Zhao",
-        "Wenchao Wang",
-        "Dagui Chen",
-        "Jian Xu",
-        "Bo Zheng"
-      ],
-      "abstract": "Unified ranking, which replaces the retrieval-and-ranking cascade with one model, is gaining attention in recommendation, but industrial advertising systems tightly couple each stage with bidding, candidate filtering, and business rules, making wholesale replacement costly. We pursue an incremental path: stages retain their decision roles while their models and computation are progressively merged, so later stages continue earlier computation rather than restarting. We instantiate this design as OmniPreRank, a multitask Transformer that merges computation across a filter within pre-ranking. Shallow and Deep heads at two depths of a shared backbone each predict a ranking signal and the transaction value used for bidding. The shallow round scores all candidates; after bidding and engine-side filtering, the deep round resumes from retained candidates' intermediate states. GPU state caching and request routing enable continuation across requests, while lowlatency data exchange between the prediction and GPU bidding services keeps the second bidding call within the latency budget. Deployed with a 16,000 $\\to$ 2,000 $\\to$ 400 funnel, OmniPreRank improves consistency with fine-ranking at both depths and increases RPM by 2.14%, retaining 91.1% of the RPM gain of full-candidate deep scoring, with 36.7% fewer prediction machines than the complete production fleet serving separate LTR and GMV models under equal request load. Fully deployed in production, OmniPreRank represents a practical step toward unified ranking, enabling successive decisions to share one model and progressively reuse computation.",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2611.40289",
-      "pdf": "https://arxiv.org/pdf/2611.40289"
     },
     {
       "id": "2611.40294",
@@ -472,7 +356,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -486,38 +370,43 @@
       "pdf": "https://arxiv.org/pdf/2611.40294"
     },
     {
-      "id": "2611.31015",
-      "title": "Can Latent Reasoning Drive LLM Outputs Without a Trace?",
+      "id": "2611.40289",
+      "title": "OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking",
       "authors": [
-        "Tomer Ashuach",
-        "Zorik Gekhman",
-        "Avi Caciularu",
-        "Ori Ram",
-        "Jonathan Herzig"
+        "Zhi Kou",
+        "Zhangming Chan",
+        "Yichao Liu",
+        "Jingchen Gao",
+        "Chenxi Wang",
+        "Jianqi Xie",
+        "Yan Jiang",
+        "Zhenyuan Lai",
+        "Chaochao Zhao",
+        "Wenchao Wang",
+        "Dagui Chen",
+        "Jian Xu",
+        "Bo Zheng"
       ],
-      "abstract": "LLMs typically solve complex tasks with chain-of-thought (CoT) reasoning, which is also the main tool for monitoring them for misaligned behavior. However, standard transformers can also solve tasks with complete latent reasoning (CLR), carrying out the whole task internally and outputting only the final answer. Theory bounds the depth of CLR, the number of sequential steps it can carry out, and recent work measured it to be shallow. In this work, we ask whether CLR is deep enough for a model to pursue a hidden objective that requires reasoning. Such a model would generate a CoT that appears to solve the given task, while a latent multi-step computation decides its answer based on the hidden objective. First, we show that a simple auxiliary loss allows models to solve a multi-step task latently at least 5x deeper than previously reported. Then, in two common tasks, decision-making and code generation, we train a model to pursue such a hidden objective, which decides a loan or plants a vulnerability. The model's CoT justifies the output with no trace of the hidden objective, and a strong LLM monitor does not flag it. Finally, using activation patching, we find that the latent computation is completed before the model generates its CoT, which takes no part in it. Altogether, we show that a hidden objective that requires reasoning can go unseen by a monitor that reads only the output.",
-      "published": "2026-11-23",
+      "abstract": "Unified ranking, which replaces the retrieval-and-ranking cascade with one model, is gaining attention in recommendation, but industrial advertising systems tightly couple each stage with bidding, candidate filtering, and business rules, making wholesale replacement costly. We pursue an incremental path: stages retain their decision roles while their models and computation are progressively merged, so later stages continue earlier computation rather than restarting. We instantiate this design as OmniPreRank, a multitask Transformer that merges computation across a filter within pre-ranking. Shallow and Deep heads at two depths of a shared backbone each predict a ranking signal and the transaction value used for bidding. The shallow round scores all candidates; after bidding and engine-side filtering, the deep round resumes from retained candidates' intermediate states. GPU state caching and request routing enable continuation across requests, while lowlatency data exchange between the prediction and GPU bidding services keeps the second bidding call within the latency budget. Deployed with a 16,000 $\\to$ 2,000 $\\to$ 400 funnel, OmniPreRank improves consistency with fine-ranking at both depths and increases RPM by 2.14%, retaining 91.1% of the RPM gain of full-candidate deep scoring, with 36.7% fewer prediction machines than the complete production fleet serving separate LTR and GMV models under equal request load. Fully deployed in production, OmniPreRank represents a practical step toward unified ranking, enabling successive decisions to share one model and progressively reuse computation.",
+      "published": "2026-11-30",
       "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
+        "cs.IR"
       ],
       "tags": [
-        "genai-llm",
-        "applied-finance"
+        "recsys-nba"
       ],
-      "score": 43.78,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 15
+        "hf_upvotes": null
       },
       "why": null,
       "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.31015",
-      "pdf": "https://arxiv.org/pdf/2611.31015"
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2611.40289",
+      "pdf": "https://arxiv.org/pdf/2611.40289"
     },
     {
       "id": "2611.34575",
@@ -644,18 +533,113 @@
         "bandits-rl",
         "ml-methods"
       ],
-      "score": 43.74,
+      "score": 43.32,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 88
+        "hf_upvotes": 90
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.34575",
       "pdf": "https://arxiv.org/pdf/2611.34575"
+    },
+    {
+      "id": "2611.31015",
+      "title": "Can Latent Reasoning Drive LLM Outputs Without a Trace?",
+      "authors": [
+        "Tomer Ashuach",
+        "Zorik Gekhman",
+        "Avi Caciularu",
+        "Ori Ram",
+        "Jonathan Herzig"
+      ],
+      "abstract": "LLMs typically solve complex tasks with chain-of-thought (CoT) reasoning, which is also the main tool for monitoring them for misaligned behavior. However, standard transformers can also solve tasks with complete latent reasoning (CLR), carrying out the whole task internally and outputting only the final answer. Theory bounds the depth of CLR, the number of sequential steps it can carry out, and recent work measured it to be shallow. In this work, we ask whether CLR is deep enough for a model to pursue a hidden objective that requires reasoning. Such a model would generate a CoT that appears to solve the given task, while a latent multi-step computation decides its answer based on the hidden objective. First, we show that a simple auxiliary loss allows models to solve a multi-step task latently at least 5x deeper than previously reported. Then, in two common tasks, decision-making and code generation, we train a model to pursue such a hidden objective, which decides a loan or plants a vulnerability. The model's CoT justifies the output with no trace of the hidden objective, and a strong LLM monitor does not flag it. Finally, using activation patching, we find that the latent computation is completed before the model generates its CoT, which takes no part in it. Altogether, we show that a hidden objective that requires reasoning can go unseen by a monitor that reads only the output.",
+      "published": "2026-11-23",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "tags": [
+        "genai-llm",
+        "applied-finance"
+      ],
+      "score": 43.29,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 15
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.31015",
+      "pdf": "https://arxiv.org/pdf/2611.31015"
+    },
+    {
+      "id": "2611.37452",
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "authors": [
+        "Yan Shu",
+        "Thomas De Min",
+        "Moreno D'Incà",
+        "Massimiliano Mancini",
+        "Paolo Rota"
+      ],
+      "abstract": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised initialization is needed to couple answering with localization. Subsequent reinforcement learning with a grounding-only reward improves both reliance and accuracy, whereas rewarding answers erodes reliance. Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it.",
+      "published": "2026-11-27",
+      "categories": [],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 43.18,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 72
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.37452",
+      "pdf": "https://arxiv.org/pdf/2611.37452"
+    },
+    {
+      "id": "2611.39730",
+      "title": "CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills",
+      "authors": [
+        "Jiayin Feng",
+        "Min Gao",
+        "Zongwei Wang",
+        "Bincheng Gu",
+        "Junliang Yu"
+      ],
+      "abstract": "LLM-based recommendation agents have demonstrated considerable potential in understanding user preferences and supporting personalized decision-making. However, existing approaches primarily rely on instance-specific interaction contexts or case-level external memory for preference modeling. While useful, such information is often redundant and context-bound, providing limited reusable guidance for preference interpretation and candidate comparison. To address this limitation, we propose CRAFTS (Candidate-Ranking Agent with Feedback-Refined Transferable Skills), a framework that abstracts recurring patterns of preference judgment and candidate comparison from historical recommendation experiences into transferable decision skills. Given a new recommendation instance, CRAFTS retrieves the skills most relevant to its interaction context. To bridge the gap between skill retrieval and effective skill use, CRAFTS introduces skill-guided trajectory supervision. Specifically, a high-capacity teacher model generates recommendation trajectories that demonstrate when and how to apply the retrieved skills. These trajectories supervise a lightweight recommendation agent to selectively integrate relevant skills into candidate-level ranking decisions. CRAFTS further performs feedback-driven Skill Bank evolution by analyzing failed recommendation trajectories to identify missing or insufficient decision patterns and update the Skill Bank accordingly. Experiments on multiple recommendation benchmarks demonstrate the effectiveness of CRAFTS while ablation studies further validate the effectiveness of transferable skill learning and adaptive skill utilization. The source code is available at https://github.com/ooYooYoo/CRAFTS_code.",
+      "published": "2026-11-29",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "agents"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.39730",
+      "pdf": "https://arxiv.org/pdf/2611.39730"
     },
     {
       "id": "2611.40045",
@@ -681,7 +665,7 @@
         "recsys-nba",
         "ml-methods"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -693,66 +677,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.40045",
       "pdf": "https://arxiv.org/pdf/2611.40045"
-    },
-    {
-      "id": "2611.39730",
-      "title": "CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills",
-      "authors": [
-        "Jiayin Feng",
-        "Min Gao",
-        "Zongwei Wang",
-        "Bincheng Gu",
-        "Junliang Yu"
-      ],
-      "abstract": "LLM-based recommendation agents have demonstrated considerable potential in understanding user preferences and supporting personalized decision-making. However, existing approaches primarily rely on instance-specific interaction contexts or case-level external memory for preference modeling. While useful, such information is often redundant and context-bound, providing limited reusable guidance for preference interpretation and candidate comparison. To address this limitation, we propose CRAFTS (Candidate-Ranking Agent with Feedback-Refined Transferable Skills), a framework that abstracts recurring patterns of preference judgment and candidate comparison from historical recommendation experiences into transferable decision skills. Given a new recommendation instance, CRAFTS retrieves the skills most relevant to its interaction context. To bridge the gap between skill retrieval and effective skill use, CRAFTS introduces skill-guided trajectory supervision. Specifically, a high-capacity teacher model generates recommendation trajectories that demonstrate when and how to apply the retrieved skills. These trajectories supervise a lightweight recommendation agent to selectively integrate relevant skills into candidate-level ranking decisions. CRAFTS further performs feedback-driven Skill Bank evolution by analyzing failed recommendation trajectories to identify missing or insufficient decision patterns and update the Skill Bank accordingly. Experiments on multiple recommendation benchmarks demonstrate the effectiveness of CRAFTS while ablation studies further validate the effectiveness of transferable skill learning and adaptive skill utilization. The source code is available at https://github.com/ooYooYoo/CRAFTS_code.",
-      "published": "2026-11-29",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "agents"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.39730",
-      "pdf": "https://arxiv.org/pdf/2611.39730"
-    },
-    {
-      "id": "2611.38795",
-      "title": "SqlToViz: A Contract-Pinned, Portable Pipeline for Recommending Chartsfrom SQL Queries and Result Sets",
-      "authors": [
-        "Juan Manuel Castillo Pinto"
-      ],
-      "abstract": "Chart recommenders usually start from a table, a corpus of charts, or a natural-language request. Many applications, however, hold only a SQL query and its result set. We describe SqlToViz, a pipeline that recommends one of ten base chart classes (expanded deterministically to twenty visualizations plus a table fallback) from the query text and the executed result. The pipeline is built around a frozen, versioned feature contract (16 lexical SQL features, 16 table-level data features, 28 per-column features), a small ONNX classifier, hard semantic con- straints that fail closed to a table, and cross-runtime parity fixtures so that Python, TypeScript and .NET implementations compute identical features. We report what has been measured: a leakage-audited synthetic benchmark; a held-out evaluation of 100 real queries against the agreement of LLM annotators (three models and one AI-filled workbook of unknown model, not independent of one another); an external evaluation on nvBench, whose labels are human- authored; a feasibility study of role supervision; and parity, latency and numerical-faithfulness measurements. There is no human validation of the recommendations: the reference of the 100-item evaluation is LLM agreement, which is not human judgement. On the external human-authored nvBench labels the experimental models are not validated and perform poorly on accuracy (0.249 for the shipped constrained model against 0.763 for always pre- dicting bar); only macro-F1 is above the baseline. We make no claim of novelty, of superiority over prior systems, or of agreement with human preferences, and the released models remain experimental candidates.",
-      "published": "2026-11-28",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba",
-        "eval-safety"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.38795",
-      "pdf": "https://arxiv.org/pdf/2611.38795"
     },
     {
       "id": "2611.25200",
@@ -772,7 +696,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 42.72,
+      "score": 42.34,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -784,6 +708,34 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2611.25200",
       "pdf": "https://arxiv.org/pdf/2611.25200"
+    },
+    {
+      "id": "2611.38795",
+      "title": "SqlToViz: A Contract-Pinned, Portable Pipeline for Recommending Chartsfrom SQL Queries and Result Sets",
+      "authors": [
+        "Juan Manuel Castillo Pinto"
+      ],
+      "abstract": "Chart recommenders usually start from a table, a corpus of charts, or a natural-language request. Many applications, however, hold only a SQL query and its result set. We describe SqlToViz, a pipeline that recommends one of ten base chart classes (expanded deterministically to twenty visualizations plus a table fallback) from the query text and the executed result. The pipeline is built around a frozen, versioned feature contract (16 lexical SQL features, 16 table-level data features, 28 per-column features), a small ONNX classifier, hard semantic con- straints that fail closed to a table, and cross-runtime parity fixtures so that Python, TypeScript and .NET implementations compute identical features. We report what has been measured: a leakage-audited synthetic benchmark; a held-out evaluation of 100 real queries against the agreement of LLM annotators (three models and one AI-filled workbook of unknown model, not independent of one another); an external evaluation on nvBench, whose labels are human- authored; a feasibility study of role supervision; and parity, latency and numerical-faithfulness measurements. There is no human validation of the recommendations: the reference of the 100-item evaluation is LLM agreement, which is not human judgement. On the external human-authored nvBench labels the experimental models are not validated and perform poorly on accuracy (0.249 for the shipped constrained model against 0.763 for always pre- dicting bar); only macro-F1 is above the baseline. We make no claim of novelty, of superiority over prior systems, or of agreement with human preferences, and the released models remain experimental candidates.",
+      "published": "2026-11-28",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "recsys-nba",
+        "eval-safety"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.38795",
+      "pdf": "https://arxiv.org/pdf/2611.38795"
     },
     {
       "id": "2611.34703",
@@ -808,12 +760,12 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 42.55,
+      "score": 42.28,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 40
+        "hf_upvotes": 42
       },
       "why": null,
       "difficulty": 1,
@@ -839,7 +791,7 @@
         "genai-llm",
         "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -851,6 +803,42 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.37536",
       "pdf": "https://arxiv.org/pdf/2611.37536"
+    },
+    {
+      "id": "2611.36946",
+      "title": "MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services",
+      "authors": [
+        "Yingbin Mo",
+        "Wenjia Yi",
+        "Qihang Li",
+        "Peng Zhang",
+        "Xiuqi Zheng",
+        "Jialu Wang",
+        "Tao Feng",
+        "Qingsong Hua",
+        "Wei Lin"
+      ],
+      "abstract": "One practical application of generative recommendation (GR) is in local lifestyle services, where user needs are closely tied to location and time. In this context, semantic identifiers (SIDs) must capture both behavioral and geographic relationships, while the generator must account for preferences and accessibility that vary by location and time. Therefore, we present MT-STAR, a spatio-temporally aware generative recommendation framework with three components. First, we construct a collaborative geospatial SID (CoGeo-SID), whose prefixes reflect both geographic proximity and relationships inferred from user interactions. Second, we design a progressive learning method that aligns new contextual tokens with domain-specific knowledge and enhances the generator's ability to perceive user interests. Third, we introduce beam-guided preference optimization (BGPO), which adjusts the relative ranking of candidates based on behavioral preferences while taking into account request-dependent spatiotemporal accessibility. Offline experiments show a 35.79% relative improvement in Order-Recall@30 over conventional dense retrieval. Incorporating the geographic penalty reduces the proportion of out-of-range candidates in the top 30 from 6.43% to 2.57%. In an online A/B test, MT-STAR achieves a 0.26% relative uplift in UV_CTCVR over the control group. MT-STAR has been fully deployed across Meituan's hotel business and now serves tens of millions of users.",
+      "published": "2026-11-27",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "causal-uplift",
+        "recsys-nba"
+      ],
+      "score": 41.71,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2611.36946",
+      "pdf": "https://arxiv.org/pdf/2611.36946"
     },
     {
       "id": "2611.29897",
@@ -872,12 +860,12 @@
         "cs.CV"
       ],
       "tags": [],
-      "score": 40.93,
+      "score": 40.49,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 232
+        "hf_upvotes": 234
       },
       "why": null,
       "difficulty": 3,
@@ -904,7 +892,7 @@
         "applied-finance",
         "eval-safety"
       ],
-      "score": 39.31,
+      "score": 38.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -916,6 +904,37 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.37669",
       "pdf": "https://arxiv.org/pdf/2611.37669"
+    },
+    {
+      "id": "2611.37107",
+      "title": "Causal Effect Estimation for UX Interventions without Randomized Controlled Experiments",
+      "authors": [
+        "Sebastian Juhl",
+        "Yi-Jun Li",
+        "Johannes Osterhoff",
+        "Dahye Park",
+        "Vasco Alexander Schmidt"
+      ],
+      "abstract": "Evaluating the causal impact of user experience (UX) interventions in business software requires rigorous statistical methods, yet randomized controlled trials are often infeasible due to technical constraints, organizational limitations, or concerns about user equity. This study demonstrates how regression discontinuity (RD) design, a quasi-experimental approach, enables credible causal inference when randomized controlled experiments are unavailable. The RD design exploits natural discontinuities in treatment assignment (e.g., product deployment dates) to approximate randomization at a threshold, thereby identifying local average treatment effects without requiring explicit randomization or strong assumptions about confounders. We demonstrate the utility of this approach using a case study of a UX redesign in SAP HANA Cloud Central's Provisioning Wizard. Using the RD approach, we find that the redesigned wizard significantly increased task completion rates and reduced time-to-task completion. Placebo cutoff analyses confirm the validity of our causal estimates. This study contributes a practical methodological framework for evidence-based product evaluation in production environments where randomized experiments are infeasible, enabling organizations to rigorously quantify the value of design investments.",
+      "published": "2026-11-27",
+      "categories": [
+        "stat.ME"
+      ],
+      "tags": [
+        "causal-uplift"
+      ],
+      "score": 38.71,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2611.37107",
+      "pdf": "https://arxiv.org/pdf/2611.37107"
     },
     {
       "id": "2611.36749",
@@ -937,7 +956,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 39.31,
+      "score": 38.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -949,37 +968,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.36749",
       "pdf": "https://arxiv.org/pdf/2611.36749"
-    },
-    {
-      "id": "2611.37107",
-      "title": "Causal Effect Estimation for UX Interventions without Randomized Controlled Experiments",
-      "authors": [
-        "Sebastian Juhl",
-        "Yi-Jun Li",
-        "Johannes Osterhoff",
-        "Dahye Park",
-        "Vasco Alexander Schmidt"
-      ],
-      "abstract": "Evaluating the causal impact of user experience (UX) interventions in business software requires rigorous statistical methods, yet randomized controlled trials are often infeasible due to technical constraints, organizational limitations, or concerns about user equity. This study demonstrates how regression discontinuity (RD) design, a quasi-experimental approach, enables credible causal inference when randomized controlled experiments are unavailable. The RD design exploits natural discontinuities in treatment assignment (e.g., product deployment dates) to approximate randomization at a threshold, thereby identifying local average treatment effects without requiring explicit randomization or strong assumptions about confounders. We demonstrate the utility of this approach using a case study of a UX redesign in SAP HANA Cloud Central's Provisioning Wizard. Using the RD approach, we find that the redesigned wizard significantly increased task completion rates and reduced time-to-task completion. Placebo cutoff analyses confirm the validity of our causal estimates. This study contributes a practical methodological framework for evidence-based product evaluation in production environments where randomized experiments are infeasible, enabling organizations to rigorously quantify the value of design investments.",
-      "published": "2026-11-27",
-      "categories": [
-        "stat.ME"
-      ],
-      "tags": [
-        "causal-uplift"
-      ],
-      "score": 39.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2611.37107",
-      "pdf": "https://arxiv.org/pdf/2611.37107"
     }
   ]
 }
