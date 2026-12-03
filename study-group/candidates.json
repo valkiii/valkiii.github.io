@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T05:30:49Z",
+  "generated": "2026-12-03T05:30:49Z",
   "window_days": 42,
   "items": [
     {
@@ -26,7 +26,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 65.1,
+      "score": 64.77,
       "signals": {
         "hn_points": 494,
         "hn_comments": 147,
@@ -76,6 +76,37 @@
       "pdf": "https://arxiv.org/pdf/2610.21375"
     },
     {
+      "id": "2611.41722",
+      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+      "authors": [
+        "Jincheng Xiong",
+        "Jiarong Han",
+        "Hang Zhang",
+        "Mu Xu",
+        "Ming Qian"
+      ],
+      "abstract": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias in early frames. This limitation stems from two coupled factors: (1) the existing KV-cache-based causal architecture strictly prohibits access to future information, resulting in information-poor early caches; and (2) current methods typically anchor the pose constraints to the initial frame, amplifying the early bias throughout the sequence. To address these challenges, we propose Stable3R, a holistic framework that establishes stable geometric references by refining historical caches and anchoring poses to prefixes rather than a single initial frame. Specifically, we first introduce a lookahead-augmented attention mechanism, integrating future observations into past caches. Second, we build on a frame-equivariant architecture and adapt relative-pose supervision to causal prefixes, alleviating the reliance on the biased initial frame. Extensive experiments across multiple benchmarks show that our method consistently boosts reconstruction quality within a strictly causal inference schedule.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CV"
+      ],
+      "tags": [
+        "causal-uplift"
+      ],
+      "score": 50.07,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 5
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.41722",
+      "pdf": "https://arxiv.org/pdf/2611.41722"
+    },
+    {
       "id": "2611.30898",
       "title": "World Models as Native Latent Action Models",
       "authors": [
@@ -100,7 +131,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 47.39,
+      "score": 46.92,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -169,7 +200,7 @@
         "genai-llm",
         "agents"
       ],
-      "score": 45.79,
+      "score": 45.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -221,7 +252,7 @@
         "genai-llm",
         "applied-finance"
       ],
-      "score": 45.41,
+      "score": 45.03,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -250,7 +281,7 @@
       "tags": [
         "tabular-timeseries"
       ],
-      "score": 45.13,
+      "score": 44.67,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -283,7 +314,7 @@
         "eval-safety",
         "genai-llm"
       ],
-      "score": 44.93,
+      "score": 44.57,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -295,6 +326,116 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.23808",
       "pdf": "https://arxiv.org/pdf/2611.23808"
+    },
+    {
+      "id": "2612.03208",
+      "title": "Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation",
+      "authors": [
+        "Hye-young Kim",
+        "Seongmin Park",
+        "Jongwuk Lee"
+      ],
+      "abstract": "Large Language Model (LLM)-enhanced Sequential Recommendation (SR) leverages rich item semantics to alleviate the long-tail problem. A prominent paradigm, LLM-as-Extractor, initializes item embeddings in SR models with LLM-generated representations, offering both efficiency and performance gains. However, existing methods have two limitations: (i) LLM semantics gradually deteriorate during behavior-driven training, and (ii) item-level representations fail to capture higher-level user intents shared across items and users, which can provide robust guidance under sparse interactions. To address these limitations, we propose Intent-guided semantic Regularization (IntReg), which leverages natural-language user intents as semantic guidance in training SR models. Specifically, IntReg first constructs a domain-specific intent pool. Each user sequence is then represented as a context-dependent mixture of intents, yielding a semantic distribution over candidate items. This distribution is kept frozen and used to regularize the collaborative prediction with sequence-adaptive strength, thereby preserving LLM semantics throughout behavior-driven SR training. Extensive experiments on four real-world datasets show that IntReg consistently outperforms existing LLM-as-Extractor models, achieving gains of up to 14.5% in N@10 overall and up to 22.4% in H@10 for tail items. The code is available at https://github.com/HyeYoung1218/IntReg.",
+      "published": "2026-12-02",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "genai-llm"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.03208",
+      "pdf": "https://arxiv.org/pdf/2612.03208"
+    },
+    {
+      "id": "2612.03849",
+      "title": "Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs",
+      "authors": [
+        "Hongxi Cui",
+        "Yijia Sun",
+        "Xuri Ge",
+        "Jiyuan Yang",
+        "Shiguang Wu",
+        "Zhumin Chen",
+        "Qiang Luo",
+        "Yiyu Wang",
+        "Ruiming Tang",
+        "Han Li",
+        "Xin Xin"
+      ],
+      "abstract": "Serendipity recommendation aims to introduce unexpected yet interesting items to broaden user interests, mitigating filter bubbles and improving long-term system profits. While recent studies have explored Large Language Models (LLMs) for serendipitous recommendation, existing methods still fail to: (1) achieve low-latency exploration over a large scale of items due to the high cost of LLMs; and (2) effectively integrate serendipitous exploration with the exploitation of collaborative signals. To address the above limitations, we propose RESELL, a novel framework to improve sequential recommendation via reinforced serendipitous guidance from LLMs. Specifically, RESELL first utilizes a teacher LLM to perform serendipitous intent reasoning from historical interactions. Then, a student LLM is trained upon the reasoning trajectories and reinforcement learning (RL) based on the recall of serendipitous items. The student LLM then serves as the model to infer serendipitous user intents. Finally, a lightweight sequential recommender (e.g., SASRec) is fine-tuned through RL to align with the serendipitous intent guidance from the student LLM, successfully integrating serendipitous exploration with sequential collaborative signals. For serving, only the fine-tuned lightweight sequential recommender is utilized to generate recommendation,without any heavy LLM computation. Experiments on four real-world datasets show that RESELL effectively improves the sequential recommender, significantly boosting recommendation serendipity while maintaining superior overall accuracy. Codes are publicly accessible via https://github.com/hongxicui111-eng/RESELL.",
+      "published": "2026-12-02",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "genai-llm",
+        "bandits-rl"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.03849",
+      "pdf": "https://arxiv.org/pdf/2612.03849"
+    },
+    {
+      "id": "2612.02452",
+      "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+      "authors": [
+        "Junyuan Xiao",
+        "Yawen Shao",
+        "Siyu Ren",
+        "Xin Zhou",
+        "Jingqi Tian",
+        "Cheng Chen",
+        "Kepan Nan",
+        "Chen Zhao",
+        "Zhennan Chen",
+        "Zhehan Kan",
+        "Yanlin Liu",
+        "FengJiao Chen",
+        "Xuezhi Cao",
+        "Wenming Yang",
+        "Dingkang Liang"
+      ],
+      "abstract": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched action branches from a shared history, while the Long-Horizon Loop Consistency Reward evaluates scene recovery at pose-matched revisits along closed camera trajectories. Both rewards combine semantic and geometric feedback, with cross-action supervision additionally anchoring information preservation to the last history observation. Together with action-following and visual-quality feedback, they form a three-level reward framework. Stagewise reward training progresses from action-and-quality warm-up to cross-action training and then loop training, with no reward evaluation or optimization at inference. We further introduce CohereBench and the accompanying CohereData to support consistency training and evaluate cross-action scene preservation and single- and repeated-loop consistency over short, medium, and long horizons. Experiments demonstrate leading cross-action and loop consistency on CohereBench and improved subject and background consistency on VBench. Systematic ablations validate the benefits of our consistency rewards and stagewise training.",
+      "published": "2026-12-01",
+      "categories": [
+        "cs.CV"
+      ],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 44.26,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 35
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.02452",
+      "pdf": "https://arxiv.org/pdf/2612.02452"
     },
     {
       "id": "2611.27425",
@@ -316,10 +457,10 @@
         "genai-llm",
         "agents"
       ],
-      "score": 44.09,
+      "score": 43.67,
       "signals": {
         "hn_points": 256,
-        "hn_comments": 84,
+        "hn_comments": 83,
         "hn_url": "https://news.ycombinator.com/item?id=50689903",
         "hf_upvotes": null
       },
@@ -330,31 +471,19 @@
       "pdf": "https://arxiv.org/pdf/2611.27425"
     },
     {
-      "id": "2611.40294",
-      "title": "ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems",
+      "id": "2612.01939",
+      "title": "Constraint-Gated Recommendation for Patient-Oriented Health Recommender Systems: A Unified Formal Framework and a Simulation Study",
       "authors": [
-        "Hongru Hou",
-        "Denghui Geng",
-        "Jinhui Huang",
-        "Zixi Liu",
-        "Zhitao Yin",
-        "Tiehua Mei",
-        "Weiyuan Li",
-        "Ao Xu",
-        "Hengrui Chen",
-        "Ganlin Xu",
-        "Jiaqing Liang",
-        "Deqing Yang"
+        "T. V. Afanasieva"
       ],
-      "abstract": "Agentic recommender systems operate as proxies to bridge users with platforms. They receive requests and construct recommendations by actively querying external tools to retrieve candidates and gather evidence for reranking. However, reliance on externally retrieved candidates and review evidence introduces two distinct failure modes in the retrieve-then-rerank pipeline: limited candidate exposure at retrieval and susceptibility to review-text manipulation during reranking. To systematically investigate these issues, we construct an Agentic Recommender Systems Benchmark, ARSBench, demonstrating that retrieval-stage diversity deficits constrain downstream brand and feature coverage, while injected attribute-free subjective text can manipulate product rankings. To address these issues, we propose Antidote, a defense harness designed for agentic recommender systems. It employs a Forage module to probe locally underrepresented features and broaden candidate exposure, alongside a Sieve module that consolidates attribute-grounded claims to limit evidence-volume amplification during reranking. Extensive experiments across a vanilla LLM and four agentic recommenders show that Antidote improves retrieval diversity and recommendation quality while mitigating ranking manipulation under review-text injection attacks.",
-      "published": "2026-11-30",
+      "abstract": "Health recommender systems (HRS) that address patients and lay users directly must produce recommendations that are not only relevant but clinically safe and explainable, often for users with little or no interaction history. The recommender-systems literature offers three formulations of the recommendation task - rating prediction, learning to rank, and semantic search in a knowledge model - but they are usually described with incompatible notation and evaluated with different criteria, which makes it hard to decide how to combine them in a patient-oriented system. This paper makes three contributions. First, we restate the three formulations in a single notation and compare their inputs, objectives, quality criteria, cold-start behaviour and safety guarantees. Second, we propose a constraint-gated hybrid (CG-Hybrid) in which hard clinical constraints from a knowledge base define the admissible candidate set, and a fuzzy knowledge utility and a pairwise learning-to-rank model are fused only inside that set. Third, we evaluate the framework in a fully synthetic simulation of 2,000 patients and 120 lifestyle-recommendation items with five contraindication rules. Across five seeds, CG-Hybrid reached NDCG@5 = 0.884 0.005 with no contraindicated items in the top five, against 0.674 0.009 and 6.5 % unsafe items for an unconstrained pairwise ranker and 0.603 0.021 for a knowledge-only recommender. Using the same knowledge utility as a soft score without the gate still left 7.0 % contraindicated items, so safety came from the gate rather than from the knowledge utility itself. The guarantee held only as far as the knowledge base was complete: removing one rule raised the share of contraindicated items to 1.5 %. The gated hybrid concentrated recommendations in fewer categories than the unconstrained ranker; a simple category quota restored diversity at a cost in NDCG.",
+      "published": "2026-12-01",
       "categories": [
-        "cs.IR",
-        "cs.AI"
+        "cs.IR"
       ],
       "tags": [
         "recsys-nba",
-        "agents"
+        "eval-safety"
       ],
       "score": 43.59,
       "signals": {
@@ -364,31 +493,27 @@
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 1,
+      "difficulty": 2,
       "kind": "system",
-      "url": "https://arxiv.org/abs/2611.40294",
-      "pdf": "https://arxiv.org/pdf/2611.40294"
+      "url": "https://arxiv.org/abs/2612.01939",
+      "pdf": "https://arxiv.org/pdf/2612.01939"
     },
     {
-      "id": "2611.40289",
-      "title": "OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking",
+      "id": "2612.01572",
+      "title": "Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation",
       "authors": [
-        "Zhi Kou",
-        "Zhangming Chan",
-        "Yichao Liu",
-        "Jingchen Gao",
-        "Chenxi Wang",
-        "Jianqi Xie",
-        "Yan Jiang",
-        "Zhenyuan Lai",
-        "Chaochao Zhao",
-        "Wenchao Wang",
-        "Dagui Chen",
-        "Jian Xu",
-        "Bo Zheng"
+        "Jinfeng Xu",
+        "Zheyu Chen",
+        "Ziyue Peng",
+        "Shuo Yang",
+        "Jinze Li",
+        "Jian Chen",
+        "Wenhao Yuan",
+        "Shujie Li",
+        "Victor Leung"
       ],
-      "abstract": "Unified ranking, which replaces the retrieval-and-ranking cascade with one model, is gaining attention in recommendation, but industrial advertising systems tightly couple each stage with bidding, candidate filtering, and business rules, making wholesale replacement costly. We pursue an incremental path: stages retain their decision roles while their models and computation are progressively merged, so later stages continue earlier computation rather than restarting. We instantiate this design as OmniPreRank, a multitask Transformer that merges computation across a filter within pre-ranking. Shallow and Deep heads at two depths of a shared backbone each predict a ranking signal and the transaction value used for bidding. The shallow round scores all candidates; after bidding and engine-side filtering, the deep round resumes from retained candidates' intermediate states. GPU state caching and request routing enable continuation across requests, while lowlatency data exchange between the prediction and GPU bidding services keeps the second bidding call within the latency budget. Deployed with a 16,000 $\\to$ 2,000 $\\to$ 400 funnel, OmniPreRank improves consistency with fine-ranking at both depths and increases RPM by 2.14%, retaining 91.1% of the RPM gain of full-candidate deep scoring, with 36.7% fewer prediction machines than the complete production fleet serving separate LTR and GMV models under equal request load. Fully deployed in production, OmniPreRank represents a practical step toward unified ranking, enabling successive decisions to share one model and progressively reuse computation.",
-      "published": "2026-11-30",
+      "abstract": "Generative recommender models represent items as discrete semantic IDs and generate recommendation lists as token sequences. This design makes item identifiers more than bookkeeping devices: they become the model-facing interface between a dynamic catalog and an autoregressive recommender. In continual environments, refreshing semantic IDs can improve adaptation to newly observed interactions, but it can also migrate the token targets of old and frequent items. Such migration perturbs historical sequences, weakens previously learned token-embedding alignment, and can waste substantial computation without proportional ranking gains. This paper studies \\emph{stability-constrained semantic ID evolution}, a continual recommendation problem that jointly optimizes ranking utility and interface migration cost. We first show that unconstrained semantic-ID evolution can create high support-weighted and head-item code churn, revealing a mismatch between code adaptivity and serving stability. We then propose SCOPE, a deployment-layer method that treats updated codes as candidates and selects only the migrations expected to improve recommendation while satisfying explicit stability constraints. SCOPE supports lightweight drift-based utilities and teacher-rank-aligned utilities, and admits budgeted selection with interpretable migration controls. On continual Amazon recommendation benchmarks, SCOPE improves H@10 and N@10 over full migration across the evaluated dataset-period comparisons, while reducing support-weighted churn by up to 82.7\\%, test-sequence position perturbation by 57.2\\%, and consistently suppressing migrations among high-support head items. These results suggest that continual generative recommendation should evaluate not only how well semantic IDs adapt, but also how reliably their token interface evolves.",
+      "published": "2026-12-01",
       "categories": [
         "cs.IR"
       ],
@@ -404,181 +529,119 @@
       },
       "why": null,
       "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2611.40289",
-      "pdf": "https://arxiv.org/pdf/2611.40289"
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.01572",
+      "pdf": "https://arxiv.org/pdf/2612.01572"
     },
     {
-      "id": "2611.34575",
-      "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+      "id": "2612.01134",
+      "title": "Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation",
       "authors": [
-        "Sage-Med Team",
-        ":",
-        "Ming Hu",
-        "Cheng Tang",
-        "Wei Li",
-        "Rongbin Li",
-        "Feilong Tang",
-        "Junru Hu",
-        "Hongze Zhu",
-        "Qiujuan Yan",
-        "Huanze Tang",
-        "Shaocong Wei",
-        "Siyuan Yan",
-        "Min Cen",
-        "Zhongxing Xu",
-        "Zhonghua Wang",
-        "Lie Ju",
-        "Zhen Yu",
-        "Wenjie Li",
-        "Shiyan Su",
-        "Jing Hao",
-        "Jingyong Liang",
-        "Diping Song",
-        "Fang Yan",
-        "Chenglong Ma",
-        "Junzhi Ning",
-        "Haochen Xue",
-        "Zanting Ye",
-        "Chenrun Wang",
-        "Jinjie Wei",
-        "Yi Xin",
-        "Jianghan Shen",
-        "Siqi Luo",
-        "Jiyao Liu",
-        "Huidong Xie",
-        "Jun Zhao",
-        "Rulin Zhou",
-        "Longquan Jiang",
-        "Ziyan Huang",
-        "Ying Chen",
-        "Hanxiao Zhang",
-        "Junyang Wu",
-        "Mouxiao Bian",
-        "Jiashi Lin",
-        "Chenyu Wang",
-        "Qi Qin",
-        "Jie Huang",
-        "Yiling Zhou",
-        "Jiawei Chen",
-        "Kefan Wang",
-        "Jingjing Hua",
-        "Yaoyu Liu",
-        "Huihui Xu",
-        "Tianbin Li",
-        "Jin Ye",
-        "Ziyang Chen",
-        "Shujian Gao",
-        "Zilin Lu",
-        "Jiangtao Yan",
-        "Changkai Ji",
-        "Wenhao Tang",
-        "Xinyi Zeng",
-        "Yuxing Chen",
-        "Hongwei Yang",
-        "Rongzhao Zhang",
-        "Jinru Ding",
-        "Yingcheng Wu",
-        "Zhenfei Yin",
-        "Jinzhe Li",
-        "Lu Lu",
-        "Yun Zhong",
-        "Zhishan Lin",
-        "Bingli Wang",
-        "Xiaohan Ren",
-        "Jianmin Qian",
-        "Penghao Zhao",
-        "Zhongbo Tian",
-        "Zhenbang Zhou",
-        "Peiling Dai",
-        "Mengjing Zhao",
-        "Jingyu Zheng",
-        "Pinan Liu",
-        "Shiwei Li",
-        "Victoria Mar",
-        "Cristina Vico-Alonso",
-        "Qiang Wu",
-        "Xianming Liu",
-        "Lingtong Huang",
-        "Dili Song",
-        "Minghui Zhang",
-        "Wenlong Zhang",
-        "Qipeng Guo",
-        "Yuqiang Li",
-        "Nanqing Dong",
-        "Yun Gu",
-        "Qi Duan",
-        "Hongliang Ren",
-        "Hongming Shan",
-        "Yin Xie",
-        "Xiang An",
-        "Benyou Wang",
-        "Yueming Su",
-        "Yefeng Zheng",
-        "Zongyuan Ge",
-        "Chun-Mei Feng",
-        "Jie Xu",
-        "Yu Qiao",
-        "Junjun He",
-        "Yirong Chen"
+        "Wei Yang",
+        "Zihan Lin",
+        "Zhishan Jiang",
+        "Yiqun Chen",
+        "Yu Xia",
+        "Rui Zhong",
+        "Jiaxin Mao",
+        "Cheng Chen",
+        "Huan Ren"
       ],
-      "abstract": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling model size primarily improves text capabilities rather than multimodal perception, and enabling reasoning modes fails to close this visual gap. To investigate how medical multimodal intelligence scales in practice, we introduce Sage-Med-Preview, a 35B-parameter medical multimodal model with 3B activated parameters, built by combining stage-specific curation over 322.7 million candidate records with a progressive training curriculum spanning medical pretraining, staged supervised fine-tuning, and adaptive reinforcement learning. Across this curriculum, progressive supervised refinement and adaptive reinforcement learning yield consistent stage-wise gains, substantially advancing both specialized visual understanding and medical language capabilities. Evaluated against 77 competing models across 238 clinical tasks spanning 61 public and 13 private multi-center benchmarks in more than 40 modalities, Sage-Med-Preview achieves an average score of 58.26% on the 31 public multimodal benchmarks. It outperforms the state-of-the-art open-source medical model Hulu-Med-235B-A22B at 50.99% and the general scientific model Intern-S2-Preview at 52.24%, and approaches the advanced proprietary model GPT-6.2-Sol across multiple tasks such as comprehensive multimodal understanding, report generation, and visual grounding. Although substantial challenges remain in complex medical reasoning and multi-step clinical workflows, this report provides empirical evidence, actionable data and training recipes, and a rigorous benchmark toward scalable clinical multimodal intelligence.",
-      "published": "2026-11-25",
+      "abstract": "Modern recommender systems leverage heterogeneous recommendation pathways to capture different aspects of user preferences, while large language models (LLMs) offer new opportunities for contextual understanding and personalized decision-making. However, richer recommendation evidence does not necessarily translate into better recommendations: relevant items may be overlooked during candidate selection, while retrieved items may remain under-ranked due to insufficient contextual preference modeling. This raises a central challenge for agentic multi-path recommendation: how to effectively coordinate heterogeneous recommendation evidence and translate it into personalized decisions. To address this challenge, we propose Agent-R, a multi-agent recommendation framework that connects two complementary processes: candidate consideration and contextual preference refinement. Specifically, a Planning Agent coordinates heterogeneous recommendation pathways to adapt candidate selection under a fixed budget, while a Ranking Agent leverages user memory, contextual information, and existing recommendation signals to refine personalized rankings. Extensive experiments across diverse recommendation domains demonstrate that Agent-R improves candidate coverage and ranking quality, achieving an average relative improvement of 17.8% in Recall@10 over the strongest multi-route fusion baselines. Further analyses reveal how candidate adaptation and contextual ranking contribute to final recommendations by discovering relevant items and refining personalized preferences.",
+      "published": "2026-12-01",
       "categories": [
-        "cs.CV",
+        "cs.IR",
         "cs.AI"
       ],
       "tags": [
+        "recsys-nba",
         "genai-llm",
-        "bandits-rl",
-        "ml-methods"
+        "agents"
       ],
-      "score": 43.32,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 90
+        "hf_upvotes": null
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.34575",
-      "pdf": "https://arxiv.org/pdf/2611.34575"
+      "url": "https://arxiv.org/abs/2612.01134",
+      "pdf": "https://arxiv.org/pdf/2612.01134"
     },
     {
-      "id": "2611.31015",
-      "title": "Can Latent Reasoning Drive LLM Outputs Without a Trace?",
+      "id": "2612.01942",
+      "title": "KuaFu-Credit: Reward-Penalty Decoupling and Turn-Level Differencing for Credit Assignment in Long-Horizon RL with Lifelong User Memory",
       "authors": [
-        "Tomer Ashuach",
-        "Zorik Gekhman",
-        "Avi Caciularu",
-        "Ori Ram",
-        "Jonathan Herzig"
+        "Lin Zhu",
+        "Jiahao Hui",
+        "Junxiu Chen",
+        "Xining Ran",
+        "Qiujia Ji",
+        "Yishen Hu",
+        "Siyuan Zhang",
+        "Jingdong Shu",
+        "Zetai Jiang",
+        "Yiyi Chen",
+        "Tian Tian",
+        "Yeshou Cai",
+        "Gong Chen",
+        "Haijie Gu",
+        "Jie Jiang"
       ],
-      "abstract": "LLMs typically solve complex tasks with chain-of-thought (CoT) reasoning, which is also the main tool for monitoring them for misaligned behavior. However, standard transformers can also solve tasks with complete latent reasoning (CLR), carrying out the whole task internally and outputting only the final answer. Theory bounds the depth of CLR, the number of sequential steps it can carry out, and recent work measured it to be shallow. In this work, we ask whether CLR is deep enough for a model to pursue a hidden objective that requires reasoning. Such a model would generate a CoT that appears to solve the given task, while a latent multi-step computation decides its answer based on the hidden objective. First, we show that a simple auxiliary loss allows models to solve a multi-step task latently at least 5x deeper than previously reported. Then, in two common tasks, decision-making and code generation, we train a model to pursue such a hidden objective, which decides a loan or plants a vulnerability. The model's CoT justifies the output with no trace of the hidden objective, and a strong LLM monitor does not flag it. Finally, using activation patching, we find that the latent computation is completed before the model generates its CoT, which takes no part in it. Altogether, we show that a hidden objective that requires reasoning can go unseen by a monitor that reads only the output.",
-      "published": "2026-11-23",
+      "abstract": "Advertising, recommendation, and commercial agents require reusable user understanding, yet implicit user behavior is noisy and fragmented. Lifelong user memory distills this behavior into traceable facts and incrementally aggregates them into structured memory objects. This is a long-horizon, multi-turn decision-making task. Conventional GRPO assigns a shared trajectory-level reward, obscuring individual turns' contributions, carrying over scores from inherited memory, and entangling quality with penalties. We propose KuaFu-Credit, a reward-penalty-decoupled framework for turn-level credit assignment through differencing. Each turn's advantage combines a trajectory-level baseline with separately normalized quality and penalty differences. Counterfactual differencing re-evaluates the previous turn's memory objects using the current turn's input, holding the evaluation input fixed to reduce contamination from inherited memory and noise from changing inputs. A penalty-weight curriculum counteracts collapse to empty memory output, while span credit further refines advantages at the memory-object level. Experiments on an SFT-tuned Qwen3.5-4B model ablate turn-level differencing, dual-axis decoupling, and the curriculum, and compare against ProxMO. The benefits depend strongly on task difficulty: KuaFu-Credit leads on moderately difficult tasks, while its curriculum variant overtakes it on longer tasks. Removing differencing or axis decoupling harms key-information retention on long trajectories. In downstream incremental evaluation, KuaFu-Credit improves over the SFT base model by 1.8 percentage points, rising to 3.0 points with the curriculum; removing axis decoupling instead reduces performance by 0.7 points. These results support structured credit assignment for long-horizon memory construction with dense rewards and no natural stage boundaries.",
+      "published": "2026-12-01",
       "categories": [
         "cs.LG",
-        "cs.AI",
-        "cs.CL"
+        "cs.CL",
+        "cs.IR"
       ],
       "tags": [
-        "genai-llm",
-        "applied-finance"
+        "recsys-nba",
+        "agents"
       ],
-      "score": 43.29,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 15
+        "hf_upvotes": null
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.31015",
-      "pdf": "https://arxiv.org/pdf/2611.31015"
+      "url": "https://arxiv.org/abs/2612.01942",
+      "pdf": "https://arxiv.org/pdf/2612.01942"
+    },
+    {
+      "id": "2612.01761",
+      "title": "BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation",
+      "authors": [
+        "Yang Cao",
+        "Wei Zhang"
+      ],
+      "abstract": "Knowledge graphs (KGs) enrich recommender systems with explicit item semantics, but their effectiveness depends on the coverage and distribution of item-side relational evidence. In real-world KGs, some items have rich semantic neighborhoods, whereas others receive few or no informative relations. Existing knowledge-aware recommenders improve the encoding of observed graph structures, but remain constrained by the relations available in the original KG. Content-based Semantic IDs (SIDs) provide catalog-wide discrete representations, yet content-only quantization is not guaranteed to preserve KG-induced item relations. BASIS is a KG-guided hierarchical SID framework that treats the observed KG as a relational teacher and transfers the learned semantics to graph-based recommendation through a frozen--adaptive dual interface. BASIS first learns residual semantic codes from item content, while shared-entity consistency and graph-level alignment organize the discrete space according to KG evidence. It then converts selected hard codes into typed item-to-code edges and initializes the corresponding code entities with pretrained codebook vectors, which remain frozen as stable semantic anchors. In parallel, a differentiable SoftSID pathway adapts a separate codebook copy to recommendation supervision and injects the resulting semantic representation as a residual item feature. Experiments on MIND-F, Alibaba-iFashion-small, and KGRec-Sound with multiple knowledge-aware recommendation backbones show that BASIS consistently improves all three native backbones. The gains are most pronounced on MIND-F, where item-side KG coverage is sparse, and remain significant on Alibaba and KGRec-Sound under denser KG regimes.",
+      "published": "2026-12-01",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.01761",
+      "pdf": "https://arxiv.org/pdf/2612.01761"
     },
     {
       "id": "2611.37452",
@@ -592,11 +655,14 @@
       ],
       "abstract": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised initialization is needed to couple answering with localization. Subsequent reinforcement learning with a grounding-only reward improves both reliance and accuracy, whereas rewarding answers erodes reliance. Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it.",
       "published": "2026-11-27",
-      "categories": [],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
       "tags": [
         "bandits-rl"
       ],
-      "score": 43.18,
+      "score": 42.62,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -610,73 +676,53 @@
       "pdf": "https://arxiv.org/pdf/2611.37452"
     },
     {
-      "id": "2611.39730",
-      "title": "CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills",
+      "id": "2612.00565",
+      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
       "authors": [
-        "Jiayin Feng",
-        "Min Gao",
-        "Zongwei Wang",
-        "Bincheng Gu",
-        "Junliang Yu"
+        "Vikash Singh",
+        "Debargha Ganguly",
+        "Weicong Chen",
+        "Aman Goel",
+        "Yanyan Zhang",
+        "Mohsen Hariri",
+        "Sreehari Sankar",
+        "Chaoda Song",
+        "Yuting Shao",
+        "Alexander Nemecek",
+        "Osama Zafar",
+        "Kai Ye",
+        "Biyao Zhang",
+        "Xinpeng Li",
+        "Shouren Wang",
+        "Wang Yang",
+        "Erman Ayday",
+        "Jing Ma",
+        "Vipin Chaudhary"
       ],
-      "abstract": "LLM-based recommendation agents have demonstrated considerable potential in understanding user preferences and supporting personalized decision-making. However, existing approaches primarily rely on instance-specific interaction contexts or case-level external memory for preference modeling. While useful, such information is often redundant and context-bound, providing limited reusable guidance for preference interpretation and candidate comparison. To address this limitation, we propose CRAFTS (Candidate-Ranking Agent with Feedback-Refined Transferable Skills), a framework that abstracts recurring patterns of preference judgment and candidate comparison from historical recommendation experiences into transferable decision skills. Given a new recommendation instance, CRAFTS retrieves the skills most relevant to its interaction context. To bridge the gap between skill retrieval and effective skill use, CRAFTS introduces skill-guided trajectory supervision. Specifically, a high-capacity teacher model generates recommendation trajectories that demonstrate when and how to apply the retrieved skills. These trajectories supervise a lightweight recommendation agent to selectively integrate relevant skills into candidate-level ranking decisions. CRAFTS further performs feedback-driven Skill Bank evolution by analyzing failed recommendation trajectories to identify missing or insufficient decision patterns and update the Skill Bank accordingly. Experiments on multiple recommendation benchmarks demonstrate the effectiveness of CRAFTS while ablation studies further validate the effectiveness of transferable skill learning and adaptive skill utilization. The source code is available at https://github.com/ooYooYoo/CRAFTS_code.",
-      "published": "2026-11-29",
+      "abstract": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any branch, uses randomized logs to bound all candidate risks simultaneously so guarantees survive selection, and enforces the closest certified plan across subsequent turns. Across exact environments, our certificates achieve a 0% false-certification rate, while plan enforcement prevents the $3.7\\times$-$7\\times$ risk violations of single-call approvals. On 600 paired held-out telecom episodes with ambiguous timeouts across five agents, our certified plans eliminate all 56 duplicate-write harms of the nearest compliant repair and raise safe completion from 72.8% to 80.7%.",
+      "published": "2026-11-30",
       "categories": [
-        "cs.IR"
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
       ],
       "tags": [
-        "recsys-nba",
+        "applied-finance",
+        "eval-safety",
         "agents"
       ],
-      "score": 42.93,
+      "score": 42.46,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": null
+        "hf_upvotes": 8
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.39730",
-      "pdf": "https://arxiv.org/pdf/2611.39730"
-    },
-    {
-      "id": "2611.40045",
-      "title": "Explainability-Guided History Distillation for Efficient Sequential Recommendation",
-      "authors": [
-        "Akash Pandey",
-        "Addrish Roy",
-        "Kanisha Shah",
-        "Akshat Shreemali",
-        "Dwipam Katariya",
-        "Swapnil Shinde",
-        "Amanda Ding",
-        "Kalanand Mishra",
-        "Pranab Mohanty"
-      ],
-      "abstract": "Sequential recommendation models, spanning self-attention based Transformer architectures to state-space models, rely on processing complete interaction histories, incurring inference costs that scale with sequence length. While efficient attention variants and heuristic truncation mitigate this computational footprint, they overlook internal model attribution signals and neglect the efficiency gains achievable by distilling the raw interaction sequence itself. To bridge this gap, we propose explainability-driven sequence distillation, a retraining-free framework that leverages post-hoc attribution methods to score each interaction's predictive contribution. By retaining only the highest-scoring positions, our framework compresses user histories offline, enabling shorter sequences to accelerate online inference without altering underlying model parameters. Across four dataset configurations and four architectural paradigms, including autoregressive, bidirectional, state-space, and long-sequence backbones, Integrated Gradient-based sequence distillation preserves or improves ranking quality while substantially reducing inference GFLOPs, outperforming recency-based truncation by an average of 11.5% across all evaluated settings. Crucially, even on benchmarks with extreme temporal recency bias, our approach matches or exceeds recency truncation in the performance-efficiency trade-off, an advantage that widens under noisy input sequences. These findings demonstrate that post-hoc explainability, traditionally restricted to model interpretation, serves as a general, retraining-free principle for distilling raw input contexts and reducing online serving costs in sequential recommendation.",
-      "published": "2026-11-29",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba",
-        "ml-methods"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.40045",
-      "pdf": "https://arxiv.org/pdf/2611.40045"
+      "url": "https://arxiv.org/abs/2612.00565",
+      "pdf": "https://arxiv.org/pdf/2612.00565"
     },
     {
       "id": "2611.25200",
@@ -696,7 +742,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 42.34,
+      "score": 41.98,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -708,34 +754,6 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2611.25200",
       "pdf": "https://arxiv.org/pdf/2611.25200"
-    },
-    {
-      "id": "2611.38795",
-      "title": "SqlToViz: A Contract-Pinned, Portable Pipeline for Recommending Chartsfrom SQL Queries and Result Sets",
-      "authors": [
-        "Juan Manuel Castillo Pinto"
-      ],
-      "abstract": "Chart recommenders usually start from a table, a corpus of charts, or a natural-language request. Many applications, however, hold only a SQL query and its result set. We describe SqlToViz, a pipeline that recommends one of ten base chart classes (expanded deterministically to twenty visualizations plus a table fallback) from the query text and the executed result. The pipeline is built around a frozen, versioned feature contract (16 lexical SQL features, 16 table-level data features, 28 per-column features), a small ONNX classifier, hard semantic con- straints that fail closed to a table, and cross-runtime parity fixtures so that Python, TypeScript and .NET implementations compute identical features. We report what has been measured: a leakage-audited synthetic benchmark; a held-out evaluation of 100 real queries against the agreement of LLM annotators (three models and one AI-filled workbook of unknown model, not independent of one another); an external evaluation on nvBench, whose labels are human- authored; a feasibility study of role supervision; and parity, latency and numerical-faithfulness measurements. There is no human validation of the recommendations: the reference of the 100-item evaluation is LLM agreement, which is not human judgement. On the external human-authored nvBench labels the experimental models are not validated and perform poorly on accuracy (0.249 for the shipped constrained model against 0.763 for always pre- dicting bar); only macro-F1 is above the baseline. We make no claim of novelty, of superiority over prior systems, or of agreement with human preferences, and the released models remain experimental candidates.",
-      "published": "2026-11-28",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba",
-        "eval-safety"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.38795",
-      "pdf": "https://arxiv.org/pdf/2611.38795"
     },
     {
       "id": "2611.34703",
@@ -760,7 +778,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 42.28,
+      "score": 41.77,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -774,125 +792,30 @@
       "pdf": "https://arxiv.org/pdf/2611.34703"
     },
     {
-      "id": "2611.37536",
-      "title": "The Value of Personalization in Large Language Model Responses",
+      "id": "2612.04137",
+      "title": "Reinforcement Learning of Active Weights for Portfolio Optimization",
       "authors": [
-        "Andrey Fradkin",
-        "Yan Si",
-        "Georgios Zervas"
+        "Joshua Rosaler",
+        "Keiko Kimura",
+        "Hanyi Chen",
+        "Guanchao Feng",
+        "Dan Mbanga"
       ],
-      "abstract": "We measure the benefits of matching large language model (LLM) responses to users and prompts. To do so, we estimate user preferences and use them to evaluate routing strategies. Against always serving the single model with the highest average utility, a router using both the prompt and the user's preferences attains a 65% predicted win rate, versus 54% for a router using the prompt alone, so most of the gain comes from knowing the user. These routers choose among already-generated responses; picking a model before generation performs worse, since it requires predicting each model's response. Steering the baseline model by stating a user's preferences in its prompt performs about as well as personalized routing, and combining routing with steering performs even better. The router that knows the user achieves these gains while selecting models with lower average benchmark scores. Because users have heterogeneous preferences over responses, routing across diverse models creates value that benchmark rankings miss.",
-      "published": "2026-11-27",
+      "abstract": "While most work on reinforcement learning for portfolio optimization assumes an action space of next-timestep portfolio weights, this study explores a novel approach in which the action space consists of recommended active weights with respect to a given benchmark. By asking the RL agent to learn only tilts with respect to a given set of benchmark weights rather than full portfolio weights, this approach reduces the burden placed on the RL agent in its goal to surpass the benchmark. Focusing on information ratio as the central measure of out-of-sample performance, we introduce the differential information ratio - a straightforward generalization to the context of active management of (Moody & Saffell, 1998)'s differential Sharpe ratio - as our reward function. Like (Sood et al, 2026), who use the differential Sharpe ratio for their RL reward, we compare our RL approach to strategies based on traditional mean-variance-optimization (MVO) methods, but within the context of an active management approach, where the RL agent learns active weights with respect to a given benchmark and the reward is defined specifically with respect to the benchmark. As a proof of concept, we implement our study on a universe of 11 SPY GICs sector ETFs for both a cap-weighted benchmark (SPY), and an equal-weighted benchmark, showing that our active RL-based methodology surpasses both benchmarks and the corresponding active MVO-based strategies.",
+      "published": "2026-12-02",
       "categories": [
-        "cs.AI",
-        "econ.GN"
-      ],
-      "tags": [
-        "genai-llm",
-        "recsys-nba"
-      ],
-      "score": 41.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.37536",
-      "pdf": "https://arxiv.org/pdf/2611.37536"
-    },
-    {
-      "id": "2611.36946",
-      "title": "MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services",
-      "authors": [
-        "Yingbin Mo",
-        "Wenjia Yi",
-        "Qihang Li",
-        "Peng Zhang",
-        "Xiuqi Zheng",
-        "Jialu Wang",
-        "Tao Feng",
-        "Qingsong Hua",
-        "Wei Lin"
-      ],
-      "abstract": "One practical application of generative recommendation (GR) is in local lifestyle services, where user needs are closely tied to location and time. In this context, semantic identifiers (SIDs) must capture both behavioral and geographic relationships, while the generator must account for preferences and accessibility that vary by location and time. Therefore, we present MT-STAR, a spatio-temporally aware generative recommendation framework with three components. First, we construct a collaborative geospatial SID (CoGeo-SID), whose prefixes reflect both geographic proximity and relationships inferred from user interactions. Second, we design a progressive learning method that aligns new contextual tokens with domain-specific knowledge and enhances the generator's ability to perceive user interests. Third, we introduce beam-guided preference optimization (BGPO), which adjusts the relative ranking of candidates based on behavioral preferences while taking into account request-dependent spatiotemporal accessibility. Offline experiments show a 35.79% relative improvement in Order-Recall@30 over conventional dense retrieval. Incorporating the geographic penalty reduces the proportion of out-of-range candidates in the top 30 from 6.43% to 2.57%. In an online A/B test, MT-STAR achieves a 0.26% relative uplift in UV_CTCVR over the control group. MT-STAR has been fully deployed across Meituan's hotel business and now serves tens of millions of users.",
-      "published": "2026-11-27",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "causal-uplift",
-        "recsys-nba"
-      ],
-      "score": 41.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2611.36946",
-      "pdf": "https://arxiv.org/pdf/2611.36946"
-    },
-    {
-      "id": "2611.29897",
-      "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
-      "authors": [
-        "Yue Huang",
-        "Tianshan Zhang",
-        "Zeyu Zhang",
-        "Jayeon Kang",
-        "Akide Liu",
-        "Sungjoon Choi",
-        "Dacheng Tao",
-        "Hao Tang"
-      ],
-      "abstract": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion incrementally, but bounded attention caches limit access to distant history, while repeated denoising introduces substantial inference overhead. We present Motion Mamba 2.0, a Mamba-based root-body diffusion architecture that integrates local attention, resumable recurrent states, and persistent content memory (PCM) for long-horizon controllable motion generation. PCM transforms compressed motion history from Mamba recurrent states, together with state changes and text-conditioned features, into dynamically updated content slots accessible to local attention. To enable efficient inference, we further develop an execution scheme tailored to this architecture, combining CUDA Graph replay, fused kernels, and execution-flow simplification while preserving the canonical history update. Evaluations on retargeted HiPHI demonstrate accurate terminal control over rollouts of up to 39.52 s, while short-horizon comparisons on BONES Seed and retargeted HumanML3D show that the model also retains strong spatial control and text-motion matching. On an RTX 4090, the optimized execution reduces median complete-window latency from 1685.35 to 276.14 ms, achieving a median paired speedup of 6.138$\\times$ while preserving identical outputs and committed states in the tested rollouts. Moreover, we conduct extensive real-world evaluation on the Unitree G1, demonstrating sequential text-guided action composition, expressive motion, and interactive locomotion through keyboard and mouse control.",
-      "published": "2026-11-23",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "tags": [],
-      "score": 40.49,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 234
-      },
-      "why": null,
-      "difficulty": 3,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.29897",
-      "pdf": "https://arxiv.org/pdf/2611.29897"
-    },
-    {
-      "id": "2611.37669",
-      "title": "BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection",
-      "authors": [
-        "Zihe Wei",
-        "Zilong Yang",
-        "Sheng Xiang"
-      ],
-      "abstract": "Risk assessment on networked entities is essential for credit rating and graph anomaly detection. Traditional tabular approaches focus on isolated node features, overlooking historical transitions and relational context. Graph-based techniques, particularly Graph Neural Networks (GNNs), advance node-level modeling using relational information. However, in real-world benchmarks, topologies span reconstructed bank exposures and heterophilous, disconnected anomaly graphs under shifting priors. Existing GNN and graph-flattening methods, though effective in some scenarios, struggle to separate informative edges from noise. To address these challenges, we propose a novel framework, Bank Rating with Calibrated Ensembles (BRACE), decoupling views from calibrated decisions. Specifically, our approach pairs tabular foundation priors with convex log-score pooling under uncertain graph quality. Banking panels are first converted into ego and historical-transition views, whereas static anomaly graphs form ego, relational, and deflated Beta wavelet views in \\emph{BRACE-Ultra}. Then we cross-fit tabular foundation models, plus cutoff-realigned historical heads on panels, gating views via KKT-certified log-score pooling. Furthermore, bias-corrected temperature scaling, panel MAP-EM, and F1-aligned decoding calibrate imbalanced decisions. Experiments on interbank rating and four anomaly graphs demonstrate that our approach outperforms state-of-the-art models. Additionally, U.S.\\ Call Report transfer and controlled edge-rewiring tests validate BRACE's robustness and practical applicability. Code: https://github.com/AI4DataSynth/BRACE.",
-      "published": "2026-11-27",
-      "categories": [
+        "q-fin.CP",
         "cs.LG",
-        "cs.SI"
+        "q-fin.PM",
+        "q-fin.RM",
+        "stat.AP"
       ],
       "tags": [
-        "tabular-timeseries",
         "applied-finance",
-        "eval-safety"
+        "bandits-rl",
+        "ml-methods"
       ],
-      "score": 38.71,
+      "score": 41.28,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -902,28 +825,55 @@
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.37669",
-      "pdf": "https://arxiv.org/pdf/2611.37669"
+      "url": "https://arxiv.org/abs/2612.04137",
+      "pdf": "https://arxiv.org/pdf/2612.04137"
     },
     {
-      "id": "2611.37107",
-      "title": "Causal Effect Estimation for UX Interventions without Randomized Controlled Experiments",
+      "id": "2612.04306",
+      "title": "Targeted/Double Machine Learning for Bounds on the Conditional Probability of Benefit",
       "authors": [
-        "Sebastian Juhl",
-        "Yi-Jun Li",
-        "Johannes Osterhoff",
-        "Dahye Park",
-        "Vasco Alexander Schmidt"
+        "Jiacheng Ge",
+        "Iván Díaz"
       ],
-      "abstract": "Evaluating the causal impact of user experience (UX) interventions in business software requires rigorous statistical methods, yet randomized controlled trials are often infeasible due to technical constraints, organizational limitations, or concerns about user equity. This study demonstrates how regression discontinuity (RD) design, a quasi-experimental approach, enables credible causal inference when randomized controlled experiments are unavailable. The RD design exploits natural discontinuities in treatment assignment (e.g., product deployment dates) to approximate randomization at a threshold, thereby identifying local average treatment effects without requiring explicit randomization or strong assumptions about confounders. We demonstrate the utility of this approach using a case study of a UX redesign in SAP HANA Cloud Central's Provisioning Wizard. Using the RD approach, we find that the redesigned wizard significantly increased task completion rates and reduced time-to-task completion. Placebo cutoff analyses confirm the validity of our causal estimates. This study contributes a practical methodological framework for evidence-based product evaluation in production environments where randomized experiments are infeasible, enabling organizations to rigorously quantify the value of design investments.",
-      "published": "2026-11-27",
+      "abstract": "Personalized decision making requires knowing more than whether individuals within particular covariate strata benefit on average. Other features of the individual treatment effect distribution can also be informative, for instance the proportions of individuals who benefit and who are harmed within covariate strata. While these probabilities are not point identified because the individual treatment effect is fundamentally unobservable, partial identification bounds have been recently derived. We leverage recent developments in targeted/double machine learning to propose two cross-fitted estimators for these bounds: a plug-in estimator where the identified components are first estimated and then plugged into the maxima and minima, and a direct estimator that targets smooth approximations to the maxima and minima. We derive error bounds for both strategies and characterize the effect of smoothing. We study their finite-sample behavior in a simulation with latent confounding in the observational arm. In the primary simulation, plug-in estimation attains a smaller integrated mean-squared error at every sample size. We illustrate the use of the estimators in an application to the Women's Health Initiative (WHI) study, where the plug-in estimator produces narrower estimated probability-of-benefit intervals on average than those from the smoothed and trial-only estimators for a harmonized five-year global-index outcome.",
+      "published": "2026-12-02",
       "categories": [
         "stat.ME"
       ],
       "tags": [
         "causal-uplift"
       ],
-      "score": 38.71,
+      "score": 41.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 3,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.04306",
+      "pdf": "https://arxiv.org/pdf/2612.04306"
+    },
+    {
+      "id": "2612.03601",
+      "title": "Causal collapse in autoregressive AI emulators of the coupled Earth system",
+      "authors": [
+        "Elizabeth A. Barnes",
+        "Lucas Howard",
+        "Karen A. McKinnon"
+      ],
+      "abstract": "While physics-based weather and climate models are composed of coupled Earth system components, AI emulators are trained on data from the coupled record, splitting out specific fields to train specific components and then potentially coupling them again. Crucially, an emulator of one component (e.g., the atmosphere) is trained on data already imprinted by the others (e.g., land, ocean, ice, etc.). We explore this in the two-component Lorenz-96 system, a system that is simple enough to compute the correct causal relationships exactly, but complex enough to exhibit coupling and chaotic behaviour. We show that the emulators trained on the coupled Lorenz-96 system are unable to learn the correct causal sensitivity between the different components, and that this causal collapse is expected and well-supported by the causal inference and machine learning literature. We identify two routes to this collapse. The first operates whenever one component can be largely recovered from the emulator's other inputs, and the second when a hidden part of one component covaries with another. We show that using a training record built with a purposefully non-physical forcing sequence removes the imprinting and restores the ability of the emulator to learn the true sensitivity. While we do not believe that causal collapse explains all of the problems encountered when building AI emulators of the Earth system, we do believe it is lurking in every emulator trained on Earth system data. It remains to be seen to what extent it outweighs the many other challenges that arise during model development and use.",
+      "published": "2026-12-02",
+      "categories": [
+        "physics.ao-ph",
+        "cs.LG"
+      ],
+      "tags": [
+        "causal-uplift"
+      ],
+      "score": 41.28,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -933,41 +883,8 @@
       "why": null,
       "difficulty": 2,
       "kind": "system",
-      "url": "https://arxiv.org/abs/2611.37107",
-      "pdf": "https://arxiv.org/pdf/2611.37107"
-    },
-    {
-      "id": "2611.36749",
-      "title": "Learning to Bound Spill-over Effect under Structural Uncertainty",
-      "authors": [
-        "Yaochen Zhu",
-        "Yinhan He",
-        "Xingbo Fu",
-        "Liang Wu",
-        "Qi Guo",
-        "Liangjie Hong",
-        "Jundong Li"
-      ],
-      "abstract": "Causal inference on graphs has attracted increasing attention due to possible interactions among units. One main challenge is the spill-over effects, i.e., the influence of treatments on neighboring nodes on the target outcome. However, the observed graphs may suffer from inconsistency between local network structure and the interference mechanism, which invalidates the identifiability guarantee of existing spill-over estimators. To address the challenge, we propose learning to bound spill-over effects under local structural uncertainty, which aims to obtain optimization-based bounds for uncertain nodes over a learned feasible set of probably consistent ego-graphs. Specifically, we start by introducing a structure proposal network that maps the ego-graph of uncertain nodes to probably consistent candidate graphs, where a spill-over effect estimator is introduced to explore the upper and lower limits of the spill-over effect by traversing the feasible ego-graph space defined by the generator. The generated ego-graphs are constrained to preserve the incomplete information (closeness) and be indistinguishable from the consistent ego-graphs sampled from stable nodes (consistency), whereas the spill-over estimator is constrained to be compatible with the observed outcomes on the network (faithfulness). We formulate the above objectives as a constrained, bi-level adversarial learning framework, where an efficient and stable EM-based objective is proposed to solve the optimization problem. Experiments on both simulated and semi-simulated datasets show the effectiveness of the proposed method.",
-      "published": "2026-11-27",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "causal-uplift"
-      ],
-      "score": 38.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.36749",
-      "pdf": "https://arxiv.org/pdf/2611.36749"
+      "url": "https://arxiv.org/abs/2612.03601",
+      "pdf": "https://arxiv.org/pdf/2612.03601"
     }
   ]
 }
