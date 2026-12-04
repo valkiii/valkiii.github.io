@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T05:30:49Z",
+  "generated": "2026-12-04T05:30:49Z",
   "window_days": 42,
   "items": [
     {
@@ -26,12 +26,12 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 64.77,
+      "score": 64.68,
       "signals": {
         "hn_points": 494,
         "hn_comments": 147,
         "hn_url": "https://news.ycombinator.com/item?id=50577265",
-        "hf_upvotes": 24
+        "hf_upvotes": 25
       },
       "why": null,
       "difficulty": 2,
@@ -93,7 +93,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 50.07,
+      "score": 49.44,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -105,6 +105,40 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.41722",
       "pdf": "https://arxiv.org/pdf/2611.41722"
+    },
+    {
+      "id": "2611.30134",
+      "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+      "authors": [
+        "Linxi Xie",
+        "Chonghua Liao",
+        "Mengxuan Wu",
+        "Guandao Yang",
+        "Zhangyang Wang",
+        "Kai Wang"
+      ],
+      "abstract": "Personalized large language models (LLMs) should continually adapt to users' evolving preferences. Yet extracting preference changes from noisy interaction histories while supporting inexpensive updates remains challenging. We introduce WASP (Weight Adaptation for Streaming Personalization), a recurrent framework that captures fine-grained preferences directly from raw user interactions and generates personalized LoRA adapters without expensive per-user optimization. Specifically, WASP achieves this by training a shared hypernetwork that maintains a compact user representation and outputs adapter weights in a single forward pass. As new interactions arrive, WASP updates this representation without reprocessing full interaction history, enabling continual adaptation with per-update costs independent of history length. Experiments on personalization benchmarks and chronological interaction streams show that WASP sustains high-quality personalization over long horizons under fixed compute and storage budgets. Together, these results support efficient streaming personalization and facilitate privacy-preserving on-device deployment.",
+      "published": "2026-11-23",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm",
+        "recsys-nba",
+        "eval-safety"
+      ],
+      "score": 48.21,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 12
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.30134",
+      "pdf": "https://arxiv.org/pdf/2611.30134"
     },
     {
       "id": "2611.30898",
@@ -131,7 +165,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 46.92,
+      "score": 46.48,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -145,41 +179,47 @@
       "pdf": "https://arxiv.org/pdf/2611.30898"
     },
     {
-      "id": "2611.23236",
-      "title": "PGPO: Prototype-Guided Progressive Obfuscation for Privacy-Preserving LLM-Enhanced Recommendation",
+      "id": "2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
       "authors": [
-        "Shengxiang Lin",
-        "Jiajie Su",
-        "Pengyang Zhou",
-        "Xiang Chen",
-        "Xiaolin Zheng",
-        "Feng Tian",
-        "Chaochao Chen"
+        "Kehan Li",
+        "Kun Xiang",
+        "Zesen Cheng",
+        "Pengchong Qiao",
+        "Minghao Zhu",
+        "Bohan Hou",
+        "Xin Li",
+        "Minghua Zeng",
+        "Siteng Huang",
+        "Yaxi Zhao",
+        "Xu Wang",
+        "Siheng Li",
+        "Chengju Liu",
+        "Jianfei Yang",
+        "Deli Zhao",
+        "Mingxiu Chen"
       ],
-      "abstract": "LLM-enhanced recommender systems encode item side information into semantic embeddings, but these embeddings may leak sensitive textual attributes through inversion attacks. Existing input-side defenses rely on trusted collection or local token perturbation, often disrupting the inter-item semantic topology needed for recommendation. To address it, we introduce relational fidelity as the key objective, requiring semantic shift for privacy while preserving relative item relations for utility. Based on this principle, we propose prototype-guided progressive obfuscation (PGPO), which learns topology-aware obfuscation anchors for high-influence prototype words and propagates them through a static semantic graph. PGPO is optimized with GRPO using individual dissimilarity, structural consistency, and semantic constraint rewards. Experiments on two benchmarks show strong inversion defense with near-upper-bound recommendation performance. The code is available at https://github.com/Shengxiang-Lin/PGPO.",
-      "published": "2026-08-26",
+      "abstract": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks",
+      "published": "2026-12-01",
       "categories": [
-        "cs.IR",
-        "cs.CL",
-        "cs.CR"
+        "cs.RO"
       ],
       "tags": [
-        "recsys-nba",
-        "eval-safety",
+        "bandits-rl",
         "genai-llm"
       ],
-      "score": 46.6,
+      "score": 44.99,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 4
+        "hf_upvotes": 45
       },
       "why": null,
-      "difficulty": 1,
+      "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.23236",
-      "pdf": "https://arxiv.org/pdf/2611.23236"
+      "url": "https://arxiv.org/abs/2612.02557",
+      "pdf": "https://arxiv.org/pdf/2612.02557"
     },
     {
       "id": "2611.32884",
@@ -200,7 +240,7 @@
         "genai-llm",
         "agents"
       ],
-      "score": 45.31,
+      "score": 44.84,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -252,7 +292,7 @@
         "genai-llm",
         "applied-finance"
       ],
-      "score": 45.03,
+      "score": 44.67,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -264,6 +304,41 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.25403",
       "pdf": "https://arxiv.org/pdf/2611.25403"
+    },
+    {
+      "id": "2612.03900",
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jun Xie",
+        "Jiacheng Liu",
+        "Jiaming Liu",
+        "Jiaqi Wang",
+        "Tao Lin"
+      ],
+      "abstract": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B to improve Gemini-judged test-set video quality by 20.1% over the four-step initialization and 10.9% over the 50-step base model. Scaling further to 33B MiniMax-H3 for joint audio-video RL at NFE = 6, DiffusionPOND effectively reinforces the Pika initialization and achieves competitive performance among open-source few-step H3 models. Beyond bidirectional generators, DiffusionPOND also directly reinforces autoregressive video models, providing a simple and scalable RL framework across few-step generative paradigms. Project page: https://zhenglin-cheng.com/diffusion_pond",
+      "published": "2026-12-02",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 44.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 63
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "theory",
+      "url": "https://arxiv.org/abs/2612.03900",
+      "pdf": "https://arxiv.org/pdf/2612.03900"
     },
     {
       "id": "2611.31619",
@@ -281,7 +356,7 @@
       "tags": [
         "tabular-timeseries"
       ],
-      "score": 44.67,
+      "score": 44.23,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -295,106 +370,83 @@
       "pdf": "https://arxiv.org/pdf/2611.31619"
     },
     {
-      "id": "2611.23808",
-      "title": "PReMind: When Personal Memory Meets Visual Hazards",
+      "id": "2612.04362",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
       "authors": [
-        "Yeongtak Oh",
-        "Donghyeok Lee",
-        "Joonhee Oh",
-        "Jaewon Jeong",
-        "Sungroh Yoon"
+        "Chengyang Li",
+        "Bai Xu",
+        "Chi Su",
+        "Anqi Li",
+        "Haowen Sun",
+        "Kui Wu",
+        "Li Lin",
+        "Yiming Shi",
+        "Jinshan Ren",
+        "Fengrui Tian",
+        "Chenhao Li",
+        "Maximilian Schmitz",
+        "Zhiyang Dou",
+        "Zhen Wu",
+        "Zihan Wang",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Yuxin Chen",
+        "Thomas Tian",
+        "Boris Ivanovic",
+        "Yi Ru Wang",
+        "Kolento Hou",
+        "Yuxuan Kuang",
+        "Xiangtong Yao",
+        "Yi Xie",
+        "Jiahui Lei",
+        "Wentao Zhu",
+        "Yizhou Wang",
+        "Yueqi Duan",
+        "Mingsheng Long",
+        "Mingyu Ding",
+        "Alois Knoll",
+        "Jan Peters",
+        "Danica Kragic",
+        "Aude Billard",
+        "Robert Katzschmann",
+        "Dhruv Shah",
+        "Wojciech Matusik",
+        "Marco Pavone",
+        "Abhishek Gupta",
+        "Dieter Fox",
+        "Masayoshi Tomizuka",
+        "Ken Goldberg",
+        "Jitendra Malik",
+        "Zhaoshuo Li",
+        "C. Karen Liu",
+        "Jiajun Wu",
+        "Jianfei Yang",
+        "Shuran Song",
+        "Linxi \"Jim\" Fan",
+        "Ming-Yu Liu",
+        "Pieter Abbeel",
+        "Jialong Wu",
+        "Fangfu Liu",
+        "Jiangran Lyu"
       ],
-      "abstract": "Personalized vision-language assistants use visual observations and personal memories to provide advice tailored to the user. When the observed scene contains a physical hazard, personal context, such as allergies, medical conditions, or mobility constraints, can change what help is appropriate. Responding appropriately therefore requires recognizing the visible hazard and applying the relevant person's information. We introduce PReMind-Bench, a diagnostic benchmark that evaluates this combination across diverse hazards and personal-memory conditions. It separately measures memory access, grounding, abstention, and hazard response, and assesses joint success on interdependency cases. Existing models often satisfy one requirement while failing the other, and training only for safety or personalization leaves a gap in joint success. We therefore propose PReMind, a two-phase reinforcement learning framework that combines on-demand and forced-call interactions (memory always retrieved) to jointly train grounded memory use and hazard response. At 4B, PReMind raises joint success from 12.9% to 28.6% over its base on the interdependency set and improves hazard adequacy and correct abstention on the main test. Joint-success gains persist under forced-call evaluation and under a second LLM judge across three Phase II seeds; averaged over these seeds, joint success also improves on unseen hazard groups. These findings highlight the need to evaluate and train personal assistants to connect visual evidence with the relevant person's context.",
-      "published": "2026-11-18",
-      "categories": [
-        "cs.CV"
-      ],
-      "tags": [
-        "recsys-nba",
-        "eval-safety",
-        "genai-llm"
-      ],
-      "score": 44.57,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 8
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.23808",
-      "pdf": "https://arxiv.org/pdf/2611.23808"
-    },
-    {
-      "id": "2612.03208",
-      "title": "Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation",
-      "authors": [
-        "Hye-young Kim",
-        "Seongmin Park",
-        "Jongwuk Lee"
-      ],
-      "abstract": "Large Language Model (LLM)-enhanced Sequential Recommendation (SR) leverages rich item semantics to alleviate the long-tail problem. A prominent paradigm, LLM-as-Extractor, initializes item embeddings in SR models with LLM-generated representations, offering both efficiency and performance gains. However, existing methods have two limitations: (i) LLM semantics gradually deteriorate during behavior-driven training, and (ii) item-level representations fail to capture higher-level user intents shared across items and users, which can provide robust guidance under sparse interactions. To address these limitations, we propose Intent-guided semantic Regularization (IntReg), which leverages natural-language user intents as semantic guidance in training SR models. Specifically, IntReg first constructs a domain-specific intent pool. Each user sequence is then represented as a context-dependent mixture of intents, yielding a semantic distribution over candidate items. This distribution is kept frozen and used to regularize the collaborative prediction with sequence-adaptive strength, thereby preserving LLM semantics throughout behavior-driven SR training. Extensive experiments on four real-world datasets show that IntReg consistently outperforms existing LLM-as-Extractor models, achieving gains of up to 14.5% in N@10 overall and up to 22.4% in H@10 for tail items. The code is available at https://github.com/HyeYoung1218/IntReg.",
+      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
       "published": "2026-12-02",
       "categories": [
-        "cs.IR"
+        "cs.RO"
       ],
-      "tags": [
-        "recsys-nba",
-        "genai-llm"
-      ],
-      "score": 44.28,
+      "tags": [],
+      "score": 44.07,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": null
+        "hf_upvotes": 218
       },
       "why": null,
       "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.03208",
-      "pdf": "https://arxiv.org/pdf/2612.03208"
-    },
-    {
-      "id": "2612.03849",
-      "title": "Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs",
-      "authors": [
-        "Hongxi Cui",
-        "Yijia Sun",
-        "Xuri Ge",
-        "Jiyuan Yang",
-        "Shiguang Wu",
-        "Zhumin Chen",
-        "Qiang Luo",
-        "Yiyu Wang",
-        "Ruiming Tang",
-        "Han Li",
-        "Xin Xin"
-      ],
-      "abstract": "Serendipity recommendation aims to introduce unexpected yet interesting items to broaden user interests, mitigating filter bubbles and improving long-term system profits. While recent studies have explored Large Language Models (LLMs) for serendipitous recommendation, existing methods still fail to: (1) achieve low-latency exploration over a large scale of items due to the high cost of LLMs; and (2) effectively integrate serendipitous exploration with the exploitation of collaborative signals. To address the above limitations, we propose RESELL, a novel framework to improve sequential recommendation via reinforced serendipitous guidance from LLMs. Specifically, RESELL first utilizes a teacher LLM to perform serendipitous intent reasoning from historical interactions. Then, a student LLM is trained upon the reasoning trajectories and reinforcement learning (RL) based on the recall of serendipitous items. The student LLM then serves as the model to infer serendipitous user intents. Finally, a lightweight sequential recommender (e.g., SASRec) is fine-tuned through RL to align with the serendipitous intent guidance from the student LLM, successfully integrating serendipitous exploration with sequential collaborative signals. For serving, only the fine-tuned lightweight sequential recommender is utilized to generate recommendation,without any heavy LLM computation. Experiments on four real-world datasets show that RESELL effectively improves the sequential recommender, significantly boosting recommendation serendipity while maintaining superior overall accuracy. Codes are publicly accessible via https://github.com/hongxicui111-eng/RESELL.",
-      "published": "2026-12-02",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "genai-llm",
-        "bandits-rl"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.03849",
-      "pdf": "https://arxiv.org/pdf/2612.03849"
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.04362",
+      "pdf": "https://arxiv.org/pdf/2612.04362"
     },
     {
       "id": "2612.02452",
@@ -424,7 +476,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 44.26,
+      "score": 43.6,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -436,6 +488,75 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.02452",
       "pdf": "https://arxiv.org/pdf/2612.02452"
+    },
+    {
+      "id": "2612.03849",
+      "title": "Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs",
+      "authors": [
+        "Hongxi Cui",
+        "Yijia Sun",
+        "Xuri Ge",
+        "Jiyuan Yang",
+        "Shiguang Wu",
+        "Zhumin Chen",
+        "Qiang Luo",
+        "Yiyu Wang",
+        "Ruiming Tang",
+        "Han Li",
+        "Xin Xin"
+      ],
+      "abstract": "Serendipity recommendation aims to introduce unexpected yet interesting items to broaden user interests, mitigating filter bubbles and improving long-term system profits. While recent studies have explored Large Language Models (LLMs) for serendipitous recommendation, existing methods still fail to: (1) achieve low-latency exploration over a large scale of items due to the high cost of LLMs; and (2) effectively integrate serendipitous exploration with the exploitation of collaborative signals. To address the above limitations, we propose RESELL, a novel framework to improve sequential recommendation via reinforced serendipitous guidance from LLMs. Specifically, RESELL first utilizes a teacher LLM to perform serendipitous intent reasoning from historical interactions. Then, a student LLM is trained upon the reasoning trajectories and reinforcement learning (RL) based on the recall of serendipitous items. The student LLM then serves as the model to infer serendipitous user intents. Finally, a lightweight sequential recommender (e.g., SASRec) is fine-tuned through RL to align with the serendipitous intent guidance from the student LLM, successfully integrating serendipitous exploration with sequential collaborative signals. For serving, only the fine-tuned lightweight sequential recommender is utilized to generate recommendation,without any heavy LLM computation. Experiments on four real-world datasets show that RESELL effectively improves the sequential recommender, significantly boosting recommendation serendipity while maintaining superior overall accuracy. Codes are publicly accessible via https://github.com/hongxicui111-eng/RESELL.",
+      "published": "2026-12-02",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "genai-llm",
+        "bandits-rl"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.03849",
+      "pdf": "https://arxiv.org/pdf/2612.03849"
+    },
+    {
+      "id": "2612.03208",
+      "title": "Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation",
+      "authors": [
+        "Hye-young Kim",
+        "Seongmin Park",
+        "Jongwuk Lee"
+      ],
+      "abstract": "Large Language Model (LLM)-enhanced Sequential Recommendation (SR) leverages rich item semantics to alleviate the long-tail problem. A prominent paradigm, LLM-as-Extractor, initializes item embeddings in SR models with LLM-generated representations, offering both efficiency and performance gains. However, existing methods have two limitations: (i) LLM semantics gradually deteriorate during behavior-driven training, and (ii) item-level representations fail to capture higher-level user intents shared across items and users, which can provide robust guidance under sparse interactions. To address these limitations, we propose Intent-guided semantic Regularization (IntReg), which leverages natural-language user intents as semantic guidance in training SR models. Specifically, IntReg first constructs a domain-specific intent pool. Each user sequence is then represented as a context-dependent mixture of intents, yielding a semantic distribution over candidate items. This distribution is kept frozen and used to regularize the collaborative prediction with sequence-adaptive strength, thereby preserving LLM semantics throughout behavior-driven SR training. Extensive experiments on four real-world datasets show that IntReg consistently outperforms existing LLM-as-Extractor models, achieving gains of up to 14.5% in N@10 overall and up to 22.4% in H@10 for tail items. The code is available at https://github.com/HyeYoung1218/IntReg.",
+      "published": "2026-12-02",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "genai-llm"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.03208",
+      "pdf": "https://arxiv.org/pdf/2612.03208"
     },
     {
       "id": "2611.27425",
@@ -457,10 +578,10 @@
         "genai-llm",
         "agents"
       ],
-      "score": 43.67,
+      "score": 43.27,
       "signals": {
         "hn_points": 256,
-        "hn_comments": 83,
+        "hn_comments": 82,
         "hn_url": "https://news.ycombinator.com/item?id=50689903",
         "hf_upvotes": null
       },
@@ -469,34 +590,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.27425",
       "pdf": "https://arxiv.org/pdf/2611.27425"
-    },
-    {
-      "id": "2612.01939",
-      "title": "Constraint-Gated Recommendation for Patient-Oriented Health Recommender Systems: A Unified Formal Framework and a Simulation Study",
-      "authors": [
-        "T. V. Afanasieva"
-      ],
-      "abstract": "Health recommender systems (HRS) that address patients and lay users directly must produce recommendations that are not only relevant but clinically safe and explainable, often for users with little or no interaction history. The recommender-systems literature offers three formulations of the recommendation task - rating prediction, learning to rank, and semantic search in a knowledge model - but they are usually described with incompatible notation and evaluated with different criteria, which makes it hard to decide how to combine them in a patient-oriented system. This paper makes three contributions. First, we restate the three formulations in a single notation and compare their inputs, objectives, quality criteria, cold-start behaviour and safety guarantees. Second, we propose a constraint-gated hybrid (CG-Hybrid) in which hard clinical constraints from a knowledge base define the admissible candidate set, and a fuzzy knowledge utility and a pairwise learning-to-rank model are fused only inside that set. Third, we evaluate the framework in a fully synthetic simulation of 2,000 patients and 120 lifestyle-recommendation items with five contraindication rules. Across five seeds, CG-Hybrid reached NDCG@5 = 0.884 0.005 with no contraindicated items in the top five, against 0.674 0.009 and 6.5 % unsafe items for an unconstrained pairwise ranker and 0.603 0.021 for a knowledge-only recommender. Using the same knowledge utility as a soft score without the gate still left 7.0 % contraindicated items, so safety came from the gate rather than from the knowledge utility itself. The guarantee held only as far as the knowledge base was complete: removing one rule raised the share of contraindicated items to 1.5 %. The gated hybrid concentrated recommendations in fewer categories than the unconstrained ranker; a simple category quota restored diversity at a cost in NDCG.",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "eval-safety"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.01939",
-      "pdf": "https://arxiv.org/pdf/2612.01939"
     },
     {
       "id": "2612.01572",
@@ -520,7 +613,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -532,6 +625,34 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.01572",
       "pdf": "https://arxiv.org/pdf/2612.01572"
+    },
+    {
+      "id": "2612.01761",
+      "title": "BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation",
+      "authors": [
+        "Yang Cao",
+        "Wei Zhang"
+      ],
+      "abstract": "Knowledge graphs (KGs) enrich recommender systems with explicit item semantics, but their effectiveness depends on the coverage and distribution of item-side relational evidence. In real-world KGs, some items have rich semantic neighborhoods, whereas others receive few or no informative relations. Existing knowledge-aware recommenders improve the encoding of observed graph structures, but remain constrained by the relations available in the original KG. Content-based Semantic IDs (SIDs) provide catalog-wide discrete representations, yet content-only quantization is not guaranteed to preserve KG-induced item relations. BASIS is a KG-guided hierarchical SID framework that treats the observed KG as a relational teacher and transfers the learned semantics to graph-based recommendation through a frozen--adaptive dual interface. BASIS first learns residual semantic codes from item content, while shared-entity consistency and graph-level alignment organize the discrete space according to KG evidence. It then converts selected hard codes into typed item-to-code edges and initializes the corresponding code entities with pretrained codebook vectors, which remain frozen as stable semantic anchors. In parallel, a differentiable SoftSID pathway adapts a separate codebook copy to recommendation supervision and injects the resulting semantic representation as a residual item feature. Experiments on MIND-F, Alibaba-iFashion-small, and KGRec-Sound with multiple knowledge-aware recommendation backbones show that BASIS consistently improves all three native backbones. The gains are most pronounced on MIND-F, where item-side KG coverage is sparse, and remain significant on Alibaba and KGRec-Sound under denser KG regimes.",
+      "published": "2026-12-01",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.01761",
+      "pdf": "https://arxiv.org/pdf/2612.01761"
     },
     {
       "id": "2612.01134",
@@ -558,7 +679,7 @@
         "genai-llm",
         "agents"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -570,6 +691,34 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.01134",
       "pdf": "https://arxiv.org/pdf/2612.01134"
+    },
+    {
+      "id": "2612.01939",
+      "title": "Constraint-Gated Recommendation for Patient-Oriented Health Recommender Systems: A Unified Formal Framework and a Simulation Study",
+      "authors": [
+        "T. V. Afanasieva"
+      ],
+      "abstract": "Health recommender systems (HRS) that address patients and lay users directly must produce recommendations that are not only relevant but clinically safe and explainable, often for users with little or no interaction history. The recommender-systems literature offers three formulations of the recommendation task - rating prediction, learning to rank, and semantic search in a knowledge model - but they are usually described with incompatible notation and evaluated with different criteria, which makes it hard to decide how to combine them in a patient-oriented system. This paper makes three contributions. First, we restate the three formulations in a single notation and compare their inputs, objectives, quality criteria, cold-start behaviour and safety guarantees. Second, we propose a constraint-gated hybrid (CG-Hybrid) in which hard clinical constraints from a knowledge base define the admissible candidate set, and a fuzzy knowledge utility and a pairwise learning-to-rank model are fused only inside that set. Third, we evaluate the framework in a fully synthetic simulation of 2,000 patients and 120 lifestyle-recommendation items with five contraindication rules. Across five seeds, CG-Hybrid reached NDCG@5 = 0.884 0.005 with no contraindicated items in the top five, against 0.674 0.009 and 6.5 % unsafe items for an unconstrained pairwise ranker and 0.603 0.021 for a knowledge-only recommender. Using the same knowledge utility as a soft score without the gate still left 7.0 % contraindicated items, so safety came from the gate rather than from the knowledge utility itself. The guarantee held only as far as the knowledge base was complete: removing one rule raised the share of contraindicated items to 1.5 %. The gated hybrid concentrated recommendations in fewer categories than the unconstrained ranker; a simple category quota restored diversity at a cost in NDCG.",
+      "published": "2026-12-01",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "eval-safety"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.01939",
+      "pdf": "https://arxiv.org/pdf/2612.01939"
     },
     {
       "id": "2612.01942",
@@ -602,7 +751,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -616,21 +765,24 @@
       "pdf": "https://arxiv.org/pdf/2612.01942"
     },
     {
-      "id": "2612.01761",
-      "title": "BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation",
+      "id": "2611.40811",
+      "title": "CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation",
       "authors": [
-        "Yang Cao",
-        "Wei Zhang"
+        "Daewon Gwak",
+        "Jaehyun Park",
+        "Hanvit Lee",
+        "Gyuwon Je",
+        "Jinhong Jung"
       ],
-      "abstract": "Knowledge graphs (KGs) enrich recommender systems with explicit item semantics, but their effectiveness depends on the coverage and distribution of item-side relational evidence. In real-world KGs, some items have rich semantic neighborhoods, whereas others receive few or no informative relations. Existing knowledge-aware recommenders improve the encoding of observed graph structures, but remain constrained by the relations available in the original KG. Content-based Semantic IDs (SIDs) provide catalog-wide discrete representations, yet content-only quantization is not guaranteed to preserve KG-induced item relations. BASIS is a KG-guided hierarchical SID framework that treats the observed KG as a relational teacher and transfers the learned semantics to graph-based recommendation through a frozen--adaptive dual interface. BASIS first learns residual semantic codes from item content, while shared-entity consistency and graph-level alignment organize the discrete space according to KG evidence. It then converts selected hard codes into typed item-to-code edges and initializes the corresponding code entities with pretrained codebook vectors, which remain frozen as stable semantic anchors. In parallel, a differentiable SoftSID pathway adapts a separate codebook copy to recommendation supervision and injects the resulting semantic representation as a residual item feature. Experiments on MIND-F, Alibaba-iFashion-small, and KGRec-Sound with multiple knowledge-aware recommendation backbones show that BASIS consistently improves all three native backbones. The gains are most pronounced on MIND-F, where item-side KG coverage is sparse, and remain significant on Alibaba and KGRec-Sound under denser KG regimes.",
-      "published": "2026-12-01",
+      "abstract": "Federated recommendation aims to build personalized recommendation models across distributed clients without collecting their raw interaction data on a central server. Effective federated collaboration requires sharing useful knowledge across heterogeneous clients. However, existing methods combine collaborative knowledge across clients without explicitly separating distinct behavioral patterns, potentially transferring irrelevant information while overlooking useful signals for a target client. Moreover, most learn such knowledge through iterative federated optimization, requiring repeated client-server rounds to update shared states. In this work, we propose CollabBank (Collaborative Memory Bank), a novel memory-based method that casts federated collaboration as retrieval over compact server-side memories. On the server, CollabBank first uses semantically rich item embeddings from a pretrained language model to construct a small shared basis of semantic item groups and distills collaborative evidence from client groups sharing similar semantic patterns into separate memories stored in a memory bank. Afterwards, when a target client sends a compact query, the server retrieves and combines query-relevant memories from the bank and returns a client-specific memory that complements local recommendation. Once the memory bank is constructed, each client retrieves its memory through a single round. Through extensive experiments, we show that CollabBank achieves strong accuracy against its competitors and validate the effectiveness of our collaborative memory design.",
+      "published": "2026-11-30",
       "categories": [
         "cs.IR"
       ],
       "tags": [
         "recsys-nba"
       ],
-      "score": 43.59,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -640,8 +792,8 @@
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.01761",
-      "pdf": "https://arxiv.org/pdf/2612.01761"
+      "url": "https://arxiv.org/abs/2611.40811",
+      "pdf": "https://arxiv.org/pdf/2611.40811"
     },
     {
       "id": "2611.37452",
@@ -662,12 +814,12 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 42.62,
+      "score": 42.3,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 72
+        "hf_upvotes": 75
       },
       "why": null,
       "difficulty": 1,
@@ -711,7 +863,7 @@
         "eval-safety",
         "agents"
       ],
-      "score": 42.46,
+      "score": 41.83,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -742,7 +894,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 41.98,
+      "score": 41.63,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -778,113 +930,18 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 41.77,
+      "score": 41.41,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 42
+        "hf_upvotes": 43
       },
       "why": null,
       "difficulty": 1,
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.34703",
       "pdf": "https://arxiv.org/pdf/2611.34703"
-    },
-    {
-      "id": "2612.04137",
-      "title": "Reinforcement Learning of Active Weights for Portfolio Optimization",
-      "authors": [
-        "Joshua Rosaler",
-        "Keiko Kimura",
-        "Hanyi Chen",
-        "Guanchao Feng",
-        "Dan Mbanga"
-      ],
-      "abstract": "While most work on reinforcement learning for portfolio optimization assumes an action space of next-timestep portfolio weights, this study explores a novel approach in which the action space consists of recommended active weights with respect to a given benchmark. By asking the RL agent to learn only tilts with respect to a given set of benchmark weights rather than full portfolio weights, this approach reduces the burden placed on the RL agent in its goal to surpass the benchmark. Focusing on information ratio as the central measure of out-of-sample performance, we introduce the differential information ratio - a straightforward generalization to the context of active management of (Moody & Saffell, 1998)'s differential Sharpe ratio - as our reward function. Like (Sood et al, 2026), who use the differential Sharpe ratio for their RL reward, we compare our RL approach to strategies based on traditional mean-variance-optimization (MVO) methods, but within the context of an active management approach, where the RL agent learns active weights with respect to a given benchmark and the reward is defined specifically with respect to the benchmark. As a proof of concept, we implement our study on a universe of 11 SPY GICs sector ETFs for both a cap-weighted benchmark (SPY), and an equal-weighted benchmark, showing that our active RL-based methodology surpasses both benchmarks and the corresponding active MVO-based strategies.",
-      "published": "2026-12-02",
-      "categories": [
-        "q-fin.CP",
-        "cs.LG",
-        "q-fin.PM",
-        "q-fin.RM",
-        "stat.AP"
-      ],
-      "tags": [
-        "applied-finance",
-        "bandits-rl",
-        "ml-methods"
-      ],
-      "score": 41.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.04137",
-      "pdf": "https://arxiv.org/pdf/2612.04137"
-    },
-    {
-      "id": "2612.04306",
-      "title": "Targeted/Double Machine Learning for Bounds on the Conditional Probability of Benefit",
-      "authors": [
-        "Jiacheng Ge",
-        "Iván Díaz"
-      ],
-      "abstract": "Personalized decision making requires knowing more than whether individuals within particular covariate strata benefit on average. Other features of the individual treatment effect distribution can also be informative, for instance the proportions of individuals who benefit and who are harmed within covariate strata. While these probabilities are not point identified because the individual treatment effect is fundamentally unobservable, partial identification bounds have been recently derived. We leverage recent developments in targeted/double machine learning to propose two cross-fitted estimators for these bounds: a plug-in estimator where the identified components are first estimated and then plugged into the maxima and minima, and a direct estimator that targets smooth approximations to the maxima and minima. We derive error bounds for both strategies and characterize the effect of smoothing. We study their finite-sample behavior in a simulation with latent confounding in the observational arm. In the primary simulation, plug-in estimation attains a smaller integrated mean-squared error at every sample size. We illustrate the use of the estimators in an application to the Women's Health Initiative (WHI) study, where the plug-in estimator produces narrower estimated probability-of-benefit intervals on average than those from the smoothed and trial-only estimators for a harmonized five-year global-index outcome.",
-      "published": "2026-12-02",
-      "categories": [
-        "stat.ME"
-      ],
-      "tags": [
-        "causal-uplift"
-      ],
-      "score": 41.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 3,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.04306",
-      "pdf": "https://arxiv.org/pdf/2612.04306"
-    },
-    {
-      "id": "2612.03601",
-      "title": "Causal collapse in autoregressive AI emulators of the coupled Earth system",
-      "authors": [
-        "Elizabeth A. Barnes",
-        "Lucas Howard",
-        "Karen A. McKinnon"
-      ],
-      "abstract": "While physics-based weather and climate models are composed of coupled Earth system components, AI emulators are trained on data from the coupled record, splitting out specific fields to train specific components and then potentially coupling them again. Crucially, an emulator of one component (e.g., the atmosphere) is trained on data already imprinted by the others (e.g., land, ocean, ice, etc.). We explore this in the two-component Lorenz-96 system, a system that is simple enough to compute the correct causal relationships exactly, but complex enough to exhibit coupling and chaotic behaviour. We show that the emulators trained on the coupled Lorenz-96 system are unable to learn the correct causal sensitivity between the different components, and that this causal collapse is expected and well-supported by the causal inference and machine learning literature. We identify two routes to this collapse. The first operates whenever one component can be largely recovered from the emulator's other inputs, and the second when a hidden part of one component covaries with another. We show that using a training record built with a purposefully non-physical forcing sequence removes the imprinting and restores the ability of the emulator to learn the true sensitivity. While we do not believe that causal collapse explains all of the problems encountered when building AI emulators of the Earth system, we do believe it is lurking in every emulator trained on Earth system data. It remains to be seen to what extent it outweighs the many other challenges that arise during model development and use.",
-      "published": "2026-12-02",
-      "categories": [
-        "physics.ao-ph",
-        "cs.LG"
-      ],
-      "tags": [
-        "causal-uplift"
-      ],
-      "score": 41.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.03601",
-      "pdf": "https://arxiv.org/pdf/2612.03601"
     }
   ]
 }
