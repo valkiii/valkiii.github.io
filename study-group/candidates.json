@@ -1,7 +1,76 @@
 {
-  "generated": "2026-12-06T05:30:49Z",
+  "generated": "2026-12-07T05:31:49Z",
   "window_days": 42,
   "items": [
+    {
+      "id": "2612.00568",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "authors": [
+        "Tianyi Chen",
+        "Sihan Chen",
+        "Xiaoyi Qu",
+        "Dan Zhao",
+        "Ruomei Yan",
+        "Can Goksen",
+        "Zhou Fang",
+        "Jean-Pascal Billaud",
+        "Maziar Sanjabi",
+        "Jason Li",
+        "Philippe Lacaille",
+        "Zejun Huang",
+        "Kunyu Cai",
+        "Christina Huang",
+        "Anil Ramakrishna",
+        "Daqi Sun",
+        "Mingfu Liang",
+        "Chongyang Bai",
+        "Henry Ma",
+        "Zaiwei Zhang",
+        "Yanhui Guo",
+        "Dian Yu",
+        "Feng Qi",
+        "Ankit Peshin",
+        "Yufei Li",
+        "Zhou Wang",
+        "Zhe Xu",
+        "Kevin Huang",
+        "Brooke Bian",
+        "Luming Liang",
+        "Yuzhen Huang",
+        "Shike Mei",
+        "Yavuz Yetim",
+        "Liyuan Li",
+        "Chao Li",
+        "Gaoxiang Liu",
+        "Sandeep Pandey",
+        "Xi Liu",
+        "Frank Shyu",
+        "Luke Simon"
+      ],
+      "abstract": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure of quantization while remaining stable and computationally efficient. We further provide rigorous theoretical guarantees for RFS, demonstrating well-conditioned gradients and favorable optimization properties. Moreover, RFS is plug-and-play and incurs negligible computational overhead with our optimized kernel. We extensively evaluate RFS across diverse quantization paradigms, spanning integer and floating-point quantization, weight and activation quantization, as well as quantization-aware training, quantization-aware distillation, and post-training quantization. Our experiments cover a broad spectrum of architectures, including large language models, diffusion language models, vision transformers, and convolutional neural networks, as well as diverse applications including generative recommendation, image classification, pre-training, and reasoning post-training. Across these diverse settings, RFS consistently improves upon strong state-of-the-art quantization baselines, demonstrating its broad applicability across quantization paradigms, model architectures, and applications.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm",
+        "ml-methods",
+        "recsys-nba"
+      ],
+      "score": 50.18,
+      "signals": {
+        "hn_points": 70,
+        "hn_comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50736518",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 4,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.00568",
+      "pdf": "https://arxiv.org/pdf/2612.00568"
+    },
     {
       "id": "2611.41722",
       "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
@@ -20,7 +89,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 50.57,
+      "score": 50.04,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -32,6 +101,41 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.41722",
       "pdf": "https://arxiv.org/pdf/2611.41722"
+    },
+    {
+      "id": "2612.04936",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "authors": [
+        "Xiaohe Bo",
+        "Ruifeng Hu",
+        "Jianxun Lian",
+        "Haotian Li",
+        "Ji Zhu",
+        "Hao Liao",
+        "Xu Chen"
+      ],
+      "abstract": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+      "published": "2026-12-03",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "tags": [
+        "eval-safety",
+        "recsys-nba"
+      ],
+      "score": 49.79,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 21
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.04936",
+      "pdf": "https://arxiv.org/pdf/2612.04936"
     },
     {
       "id": "2611.30134",
@@ -54,7 +158,7 @@
         "recsys-nba",
         "eval-safety"
       ],
-      "score": 47.81,
+      "score": 47.43,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -91,7 +195,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 45.68,
+      "score": 45.41,
       "signals": {
         "hn_points": 495,
         "hn_comments": 147,
@@ -129,7 +233,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 45.66,
+      "score": 45.28,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -172,50 +276,18 @@
         "bandits-rl",
         "genai-llm"
       ],
-      "score": 44.24,
+      "score": 43.79,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 49
+        "hf_upvotes": 50
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.02557",
       "pdf": "https://arxiv.org/pdf/2612.02557"
-    },
-    {
-      "id": "2611.32884",
-      "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
-      "authors": [
-        "Richmond Sin Jing Xuan",
-        "Peilin Feng",
-        "Wenbin Wang",
-        "Soujanya Poria"
-      ],
-      "abstract": "AI agents working on long tasks often commit to an answer before they have enough evidence, a behavior called laziness. In our evaluations, they frequently commit even while their stated belief still names several possible answers. An outcome reward at the end of the episode scores only the final answer, so it cannot teach the agent when to commit, because a lucky guess receives the same reward as an answer backed by evidence. During training, however, the simulator can compute the exact posterior over the answer at every step and tell whether the evidence is already enough. We propose Reinforcement Learning with Verifiable Beliefs (RLVB), which rewards the agent for taking further steps while this posterior still allows several answers and for committing once the evidence is sufficient. The reward needs no judge, critic or reward model, and it never reads the belief line the agent writes before each action. We also introduce Pro Worlds, a benchmark of visual puzzles where the agent views a large world through a small window. We evaluate three vision-language models on three benchmarks, two of which are never seen in training. RLVB improves the base model in all nine settings, by 17.1% on average. Under the outcome reward, GRPO and PPO fall below the base model on average. RLVB also outperforms PPO with a process reward from an LLM judge by 9.3% on average while using 1.6 times fewer GPU-hours. The trained agent answers with sufficient evidence in 51%, 12% and 74% of the episodes on the three benchmarks, against 8%, 0.4% and 36% for the base model. Its accuracy gain therefore comes from answering more often at high levels of evidence. The belief line shows how the agent reaches this evidence: it acts on its own belief. It commits at only 0.1 to 2.2% of the turns at which the evidence is insufficient and its line still names several answers, against 3 to 68% for the base model.",
-      "published": "2026-11-24",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "bandits-rl",
-        "genai-llm",
-        "agents"
-      ],
-      "score": 44.07,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 66
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.32884",
-      "pdf": "https://arxiv.org/pdf/2611.32884"
     },
     {
       "id": "2611.25403",
@@ -256,7 +328,7 @@
         "genai-llm",
         "applied-finance"
       ],
-      "score": 44.0,
+      "score": 43.69,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -268,6 +340,38 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.25403",
       "pdf": "https://arxiv.org/pdf/2611.25403"
+    },
+    {
+      "id": "2611.32884",
+      "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
+      "authors": [
+        "Richmond Sin Jing Xuan",
+        "Peilin Feng",
+        "Wenbin Wang",
+        "Soujanya Poria"
+      ],
+      "abstract": "AI agents working on long tasks often commit to an answer before they have enough evidence, a behavior called laziness. In our evaluations, they frequently commit even while their stated belief still names several possible answers. An outcome reward at the end of the episode scores only the final answer, so it cannot teach the agent when to commit, because a lucky guess receives the same reward as an answer backed by evidence. During training, however, the simulator can compute the exact posterior over the answer at every step and tell whether the evidence is already enough. We propose Reinforcement Learning with Verifiable Beliefs (RLVB), which rewards the agent for taking further steps while this posterior still allows several answers and for committing once the evidence is sufficient. The reward needs no judge, critic or reward model, and it never reads the belief line the agent writes before each action. We also introduce Pro Worlds, a benchmark of visual puzzles where the agent views a large world through a small window. We evaluate three vision-language models on three benchmarks, two of which are never seen in training. RLVB improves the base model in all nine settings, by 17.1% on average. Under the outcome reward, GRPO and PPO fall below the base model on average. RLVB also outperforms PPO with a process reward from an LLM judge by 9.3% on average while using 1.6 times fewer GPU-hours. The trained agent answers with sufficient evidence in 51%, 12% and 74% of the episodes on the three benchmarks, against 8%, 0.4% and 36% for the base model. Its accuracy gain therefore comes from answering more often at high levels of evidence. The belief line shows how the agent reaches this evidence: it acts on its own belief. It commits at only 0.1 to 2.2% of the turns at which the evidence is insufficient and its line still names several answers, against 3 to 68% for the base model.",
+      "published": "2026-11-24",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "bandits-rl",
+        "genai-llm",
+        "agents"
+      ],
+      "score": 43.67,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 66
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.32884",
+      "pdf": "https://arxiv.org/pdf/2611.32884"
     },
     {
       "id": "2611.31619",
@@ -285,7 +389,7 @@
       "tags": [
         "tabular-timeseries"
       ],
-      "score": 43.41,
+      "score": 43.03,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -297,6 +401,130 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2611.31619",
       "pdf": "https://arxiv.org/pdf/2611.31619"
+    },
+    {
+      "id": "2612.07250",
+      "title": "Interpretable Exercise Recommendation through Stochastic Control",
+      "authors": [
+        "Liam Cregg",
+        "John Lygeros"
+      ],
+      "abstract": "We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response theory to develop an interpretable model which achieves competitive performance on knowledge tracing benchmarks. A recommender based on a Monte Carlo tree search algorithm is presented. We also demonstrate that our model can be used to identify problematic questions within the question set, providing further utility to instructors.",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CY",
+        "cs.HC",
+        "cs.IR",
+        "cs.LG",
+        "math.OC"
+      ],
+      "tags": [
+        "recsys-nba",
+        "bandits-rl"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.07250",
+      "pdf": "https://arxiv.org/pdf/2612.07250"
+    },
+    {
+      "id": "2612.07840",
+      "title": "LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation",
+      "authors": [
+        "Haobing Liu",
+        "Haishuo Han",
+        "Yanmin Zhu",
+        "Yanwei Yu",
+        "Ruobing Jiang",
+        "Nannan Xu"
+      ],
+      "abstract": "Web API recommendation aims to identify APIs that satisfy mashup requirements, thereby improving service discovery and composition efficiency. However, achieving accurate API recommendation still faces three main limitations: a semantic gap exists between the outputs of LLMs and the inputs of recommenders; substitutable and complementary relationships are generally not jointly modeled; and repeated message passing may accumulate noisy information (e.g., from description errors and inconsistent terminology) and reduce representation quality. To address these limitations, we propose LeadRec, an LLM-enhanced multi-hypergraph diffusion network. Specifically, an LLM-enhanced vector-quantized representation generation module transforms the representations output by the LLM into recommendation-oriented representations. A multi-view contrastive hypergraph convolution module jointly models high-order substitutable and complementary relationships and aligns different views through contrastive learning. A diffusion refinement module further improves the robustness of API representations to noise perturbations before recommendation. Extensive experiments on the real-world ProgrammableWeb dataset demonstrate that our method outperforms all compared methods.",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "genai-llm"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.07840",
+      "pdf": "https://arxiv.org/pdf/2612.07840"
+    },
+    {
+      "id": "2612.07549",
+      "title": "Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks",
+      "authors": [
+        "Liang Chen"
+      ],
+      "abstract": "Sequential recommenders already learn from interaction histories. We study how much their rankings improve when candidates familiar to a user and candidates new to that user receive an explicit score adjustment, and when each group benefits from its own scorer. We compare the same baseline architecture with and without one validation-selected adjustment on KuaiLive, Twitch, Yambda, VTuber, and KuaiRec. Each KuaiRec scoring rule also selects its training epoch. Across the five tasks, mean relative gains in test normalized discounted cumulative gain (NDCG) range from 0.9% to 30.7%, with gains at all three seeds on every task. The value of separate scorers depends on the task and the model. On KuaiLive, a shared encoder with a history-aware output layer achieves nearly the same NDCG@20 as two separate scorers with about one quarter of their trainable parameters. On Twitch a different scorer for new streamers improves their ranks, while splitting LiveRec into two models lowers overall NDCG. These comparisons identify a low-cost baseline and show where modeling one group separately pays off.",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.07549",
+      "pdf": "https://arxiv.org/pdf/2612.07549"
+    },
+    {
+      "id": "2612.06652",
+      "title": "E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking",
+      "authors": [
+        "Hsiao-Ying Lu",
+        "Zeyu Wang",
+        "Zhejun Shen",
+        "Petar Ristoski"
+      ],
+      "abstract": "Entity linking is a critical component of query understanding in e-commerce search. For a given user query, entity linking approaches ground mentions to catalog or Knowledge Graph entities, which are used in downstream systems for retrieval, recommendation, and relevance ranking. Prior approaches typically follow two paradigms in general. First, two-stage systems, which employ a bi-encoder to retrieve candidate entities followed by a cross-encoder for disambiguation. While these systems can perform zero-shot entity linking, their reliance on transformer backbones introduce non-trivial inference cost at e-commerce scale. Second, end-to-end generative models, which jointly detect mentions and generate corresponding entity names, but they cannot handle zero-shot entity linking for new inventory items whose names or IDs were unseen during training. To address these challenges, we present a lightweight alternative optimized for real-time e-commerce search. The framework combines a high-recall, low-latency mention and entity candidate detector with a multilayer perceptron trained using a conditional random field as the loss function for candidate disambiguation. The conditional random field refines detector predictions by modeling both mention-level and entity-level coherence, enabling context-aware resolution. Additionally, a graph neural network is trained to produce compact entity embeddings that capture the topological features of the Knowledge Graph, yielding manageable vector representations that encode coherence information. Using eBay's inventory-centric knowledge graphs, we evaluate the method against our current production baseline and show that it achieves higher F1 while maintaining low-latency inference. These results demonstrate that the proposed design enables both accurate and fast performance, making it well-suited for industrial-scale deployment in e-commerce search systems.",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.IR",
+        "cs.SI"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "case-study",
+      "url": "https://arxiv.org/abs/2612.06652",
+      "pdf": "https://arxiv.org/pdf/2612.06652"
     },
     {
       "id": "2612.03900",
@@ -320,7 +548,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 43.12,
+      "score": 42.52,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -332,6 +560,44 @@
       "kind": "theory",
       "url": "https://arxiv.org/abs/2612.03900",
       "pdf": "https://arxiv.org/pdf/2612.03900"
+    },
+    {
+      "id": "2611.41659",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "authors": [
+        "Chenhao Dang",
+        "Jiahe Song",
+        "Tonghan Wang",
+        "Xiaoce Wang",
+        "Li Meng",
+        "Chuang Wang",
+        "Hengrui Kang",
+        "Zhutao Lv",
+        "Junyan Ye",
+        "Conghui He",
+        "Weijia Li"
+      ],
+      "abstract": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "score": 42.42,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 276
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.41659",
+      "pdf": "https://arxiv.org/pdf/2611.41659"
     },
     {
       "id": "2612.02452",
@@ -361,7 +627,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 42.98,
+      "score": 42.41,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -375,42 +641,140 @@
       "pdf": "https://arxiv.org/pdf/2612.02452"
     },
     {
-      "id": "2611.41659",
-      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "id": "2612.05422",
+      "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents",
       "authors": [
-        "Chenhao Dang",
-        "Jiahe Song",
-        "Tonghan Wang",
-        "Xiaoce Wang",
-        "Li Meng",
-        "Chuang Wang",
-        "Hengrui Kang",
-        "Zhutao Lv",
-        "Junyan Ye",
-        "Conghui He",
-        "Weijia Li"
+        "Tao Yu",
+        "Deliang Wen",
+        "Ke Sun",
+        "Yu Wang"
       ],
-      "abstract": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
-      "published": "2026-11-30",
+      "abstract": "Personalized large language model (LLM) agents must decide which user preferences to retain and when those preferences apply. GAPMem is a boundary-first, graph-constrained framework for preference memory formation and retrieval. It distinguishes explicit preferences extracted from dialogue from implicit preferences consolidated from existing memories, links preferences to source evidence and observed context, and encodes applicability, exclusions, conflicts, and updates through typed graph relations. Boundary constraints filter preferences before activation and ranking. We report an exploratory retrieval study on three CUPID cases, comparing a full-history LLM with raw-memory, raw-plus-scenario, evidence-based preference, and scenario-aware preference retrieval. Scenario-aware preference retrieval achieved an F1 of 0.8235. Evidence-based retrieval achieved strict checklist coverage of 1.0000 across three cases and an F1 of 0.6667 on two scored cases. Adding scenario-aware retrieval to raw memory increased F1 from 0.3333 to 0.4667. These descriptive results are limited to a small case set with model-based judgments and incomplete reproducibility records. They do not independently validate graph constraints, boundary-first admission, or end-to-end personalization.",
+      "published": "2026-12-03",
       "categories": [
-        "cs.CV",
         "cs.AI"
       ],
       "tags": [
+        "genai-llm",
+        "recsys-nba",
         "agents"
       ],
-      "score": 42.77,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 267
+        "hf_upvotes": null
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.41659",
-      "pdf": "https://arxiv.org/pdf/2611.41659"
+      "url": "https://arxiv.org/abs/2612.05422",
+      "pdf": "https://arxiv.org/pdf/2612.05422"
+    },
+    {
+      "id": "2612.04785",
+      "title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
+      "authors": [
+        "Hyeongjun Yun",
+        "Taesan Kim",
+        "Dongjoon Hong",
+        "Junui Hong",
+        "Jihoon Oh",
+        "Kijung Park",
+        "MinCheol Cho",
+        "Kihyuk Song",
+        "Jaegul Choo",
+        "Chung Park"
+      ],
+      "abstract": "Cross-Domain Recommendation is essential for enabling cross-sell in multi-service platforms; however, limited user overlap and strict cross-service data-sharing constraints often result in little to no ground-truth supervision for cross-domain learning. To bridge this gap, we propose an LLM-based framework for cross-domain recommendation in the non-overlapping user scenario. First, we propose an agentic pipeline that constructs cross-domain pseudo supervision, which is unavailable in the non-overlapping user scenario, by leveraging a user's source-domain history to generate a target-domain item recommendation. Using this dataset, we further propose Coupled User-GRouped REinforcement Learning (CURE), which induces coupling between in- and cross-domain gradient updates via user-level joint normalization, thereby calibrating synthetic cross-domain updates against reliable in-domain signals. We provide a theoretical analysis showing that user-level coupling stabilizes policy updates under imperfect pseudo supervision and improves cross-domain generalization. Experiments on Amazon Reviews and MovieLens show consistent gains over baselines in cross-domain recommendation, while also improving in-domain performance. An online A/B test demonstrates a statistically significant 56% lift in click-through rate over existing ML methods. We released our data and code to support reproducibility: https://github.com/cpark88/CURE.",
+      "published": "2026-12-03",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "tags": [
+        "recsys-nba",
+        "causal-uplift",
+        "bandits-rl"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.04785",
+      "pdf": "https://arxiv.org/pdf/2612.04785"
+    },
+    {
+      "id": "2612.04884",
+      "title": "Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation",
+      "authors": [
+        "Ji Dai",
+        "Zhuang Zhuang",
+        "Rongfeng Guo",
+        "Jie Chen",
+        "Quan Fang",
+        "Fei Pan"
+      ],
+      "abstract": "Several multimodal generative recommenders are trained with cross-conditioned objectives for textual and visual semantic identifier (SID) prediction, yet standard inference generates modality-specific candidates and fuses completed lists without critiquing individual decisions. On SynGR, nearly half of native Top-10 misses lie outside the union of four width-20 direct and reciprocal beams, beyond fixed-set reranking. We introduce RECAP (Reciprocal Evidence Critique with Actionable Prefix Repair), a 6.1M-parameter supervised correction plug-in for frozen backbones with compatible reciprocal interfaces. It localizes the first likely divergence, abstains without a credible legal alternative, and otherwise revokes and repairs the dependent suffix under refreshed evidence. Repaired proposals are rescored by the native model and compete for inclusion in the original fixed-width beam before unchanged fusion. Across MQL4GRec, MACRec, and SynGR on three Amazon categories, reciprocal critique improves localization over self critique in all nine settings. RECAP yields 4.4%-5.7% relative NDCG@10 gains while retaining over 98.9% of native Top-10 hits. On SynGR, measured-cost comparisons favor it over wider native search within its latency budget, process-guided search, and a more expensive train-matched reranker.",
+      "published": "2026-12-03",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.04884",
+      "pdf": "https://arxiv.org/pdf/2612.04884"
+    },
+    {
+      "id": "2611.27425",
+      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+      "authors": [
+        "Ahaan Dabholkar",
+        "Harshvardhan Patel",
+        "Michalis Polychronakis",
+        "Saurabh Bagchi"
+      ],
+      "abstract": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\".",
+      "published": "2026-11-20",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "tags": [
+        "genai-llm",
+        "agents"
+      ],
+      "score": 42.24,
+      "signals": {
+        "hn_points": 256,
+        "hn_comments": 82,
+        "hn_url": "https://news.ycombinator.com/item?id=50689903",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "pdf": "https://arxiv.org/pdf/2611.27425"
     },
     {
       "id": "2612.04362",
@@ -478,12 +842,12 @@
         "cs.RO"
       ],
       "tags": [],
-      "score": 42.71,
+      "score": 42.17,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 215
+        "hf_upvotes": 217
       },
       "why": null,
       "difficulty": 1,
@@ -508,51 +872,18 @@
         "genai-llm",
         "agents"
       ],
-      "score": 42.57,
+      "score": 42.12,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 233
+        "hf_upvotes": 238
       },
       "why": null,
       "difficulty": 1,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.00725",
       "pdf": "https://arxiv.org/pdf/2612.00725"
-    },
-    {
-      "id": "2611.27425",
-      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
-      "authors": [
-        "Ahaan Dabholkar",
-        "Harshvardhan Patel",
-        "Michalis Polychronakis",
-        "Saurabh Bagchi"
-      ],
-      "abstract": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\".",
-      "published": "2026-11-20",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "tags": [
-        "genai-llm",
-        "agents"
-      ],
-      "score": 42.56,
-      "signals": {
-        "hn_points": 256,
-        "hn_comments": 82,
-        "hn_url": "https://news.ycombinator.com/item?id=50689903",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "pdf": "https://arxiv.org/pdf/2611.27425"
     },
     {
       "id": "2612.00565",
@@ -590,7 +921,7 @@
         "eval-safety",
         "agents"
       ],
-      "score": 42.3,
+      "score": 41.76,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -602,229 +933,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.00565",
       "pdf": "https://arxiv.org/pdf/2612.00565"
-    },
-    {
-      "id": "2611.36706",
-      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-      "authors": [
-        "Litong Liu",
-        "Tianxin Wei",
-        "Yuanchen Bei",
-        "Sikai Cheng",
-        "Xuying Ning",
-        "Zihao Li",
-        "Zhining Liu",
-        "Jiaru Zou",
-        "Haonan Wang",
-        "Zhenrui Yue",
-        "Dongqi Fu",
-        "Jianhui Sun",
-        "Haixu Ma",
-        "Yao Zhang",
-        "Qifei Wang",
-        "Ruiyi Li",
-        "Serena Li",
-        "Xiangjun Fan",
-        "Bo Peng",
-        "Weiwei Li",
-        "Lizhu Zhang"
-      ],
-      "abstract": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy improves, its remaining failure modes and learning needs change, while a fixed harness continues to organize interaction, feedback, and optimization according to its original design, which can limit further improvement. To address this challenge, this paper introduces MemRSI, a framework for learning self-improving personal memory agents through recursive policy-harness evolution. MemRSI builds a multimodal Memory Environment with a structured Memory Bank, validated operations, source evidence, and outcome feedback; initializes the manager through Memory Policy Learning with SFT and State-Conditioned GRPO (SC-GRPO); and applies Recursive Policy-Harness Evolution, in which the manager diagnoses its own failures, revises the harness, and keeps a revision only when further learning improves memory utility. On three main multimodal long-term conversational memory benchmarks, MemRSI raises the average judge score by 8.6 points over the strongest controlled baseline. A policy trained only on Mem-Gallery also improves over its untrained manager in all seven unseen evaluation settings without adaptation, by up to 11.3 points. The benefits hold across 4B, 9B, and 27B memory managers and extend to diverse answer models, including proprietary LLMs such as GPT and Claude.",
-      "published": "2026-11-26",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "tags": [
-        "genai-llm",
-        "bandits-rl",
-        "agents"
-      ],
-      "score": 41.72,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 37
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.36706",
-      "pdf": "https://arxiv.org/pdf/2611.36706"
-    },
-    {
-      "id": "2611.31015",
-      "title": "Can Latent Reasoning Drive LLM Outputs Without a Trace?",
-      "authors": [
-        "Tomer Ashuach",
-        "Zorik Gekhman",
-        "Avi Caciularu",
-        "Ori Ram",
-        "Jonathan Herzig"
-      ],
-      "abstract": "LLMs typically solve complex tasks with chain-of-thought (CoT) reasoning, which is also the main tool for monitoring them for misaligned behavior. However, standard transformers can also solve tasks with complete latent reasoning (CLR), carrying out the whole task internally and outputting only the final answer. Theory bounds the depth of CLR, the number of sequential steps it can carry out, and recent work measured it to be shallow. In this work, we ask whether CLR is deep enough for a model to pursue a hidden objective that requires reasoning. Such a model would generate a CoT that appears to solve the given task, while a latent multi-step computation decides its answer based on the hidden objective. First, we show that a simple auxiliary loss allows models to solve a multi-step task latently at least 5x deeper than previously reported. Then, in two common tasks, decision-making and code generation, we train a model to pursue such a hidden objective, which decides a loan or plants a vulnerability. The model's CoT justifies the output with no trace of the hidden objective, and a strong LLM monitor does not flag it. Finally, using activation patching, we find that the latent computation is completed before the model generates its CoT, which takes no part in it. Altogether, we show that a hidden objective that requires reasoning can go unseen by a monitor that reads only the output.",
-      "published": "2026-11-23",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "tags": [
-        "genai-llm",
-        "applied-finance"
-      ],
-      "score": 41.56,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 15
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.31015",
-      "pdf": "https://arxiv.org/pdf/2611.31015"
-    },
-    {
-      "id": "2611.34575",
-      "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
-      "authors": [
-        "Sage-Med Team",
-        ":",
-        "Ming Hu",
-        "Cheng Tang",
-        "Wei Li",
-        "Rongbin Li",
-        "Feilong Tang",
-        "Junru Hu",
-        "Hongze Zhu",
-        "Qiujuan Yan",
-        "Huanze Tang",
-        "Shaocong Wei",
-        "Siyuan Yan",
-        "Min Cen",
-        "Zhongxing Xu",
-        "Zhonghua Wang",
-        "Lie Ju",
-        "Zhen Yu",
-        "Wenjie Li",
-        "Shiyan Su",
-        "Jing Hao",
-        "Jingyong Liang",
-        "Diping Song",
-        "Fang Yan",
-        "Chenglong Ma",
-        "Junzhi Ning",
-        "Haochen Xue",
-        "Zanting Ye",
-        "Chenrun Wang",
-        "Jinjie Wei",
-        "Yi Xin",
-        "Jianghan Shen",
-        "Siqi Luo",
-        "Jiyao Liu",
-        "Huidong Xie",
-        "Jun Zhao",
-        "Rulin Zhou",
-        "Longquan Jiang",
-        "Ziyan Huang",
-        "Ying Chen",
-        "Hanxiao Zhang",
-        "Junyang Wu",
-        "Mouxiao Bian",
-        "Jiashi Lin",
-        "Chenyu Wang",
-        "Qi Qin",
-        "Jie Huang",
-        "Yiling Zhou",
-        "Jiawei Chen",
-        "Kefan Wang",
-        "Jingjing Hua",
-        "Yaoyu Liu",
-        "Huihui Xu",
-        "Tianbin Li",
-        "Jin Ye",
-        "Ziyang Chen",
-        "Shujian Gao",
-        "Zilin Lu",
-        "Jiangtao Yan",
-        "Changkai Ji",
-        "Wenhao Tang",
-        "Xinyi Zeng",
-        "Yuxing Chen",
-        "Hongwei Yang",
-        "Rongzhao Zhang",
-        "Jinru Ding",
-        "Yingcheng Wu",
-        "Zhenfei Yin",
-        "Jinzhe Li",
-        "Lu Lu",
-        "Yun Zhong",
-        "Zhishan Lin",
-        "Bingli Wang",
-        "Xiaohan Ren",
-        "Jianmin Qian",
-        "Penghao Zhao",
-        "Zhongbo Tian",
-        "Zhenbang Zhou",
-        "Peiling Dai",
-        "Mengjing Zhao",
-        "Jingyu Zheng",
-        "Pinan Liu",
-        "Shiwei Li",
-        "Victoria Mar",
-        "Cristina Vico-Alonso",
-        "Qiang Wu",
-        "Xianming Liu",
-        "Lingtong Huang",
-        "Dili Song",
-        "Minghui Zhang",
-        "Wenlong Zhang",
-        "Qipeng Guo",
-        "Yuqiang Li",
-        "Nanqing Dong",
-        "Yun Gu",
-        "Qi Duan",
-        "Hongliang Ren",
-        "Hongming Shan",
-        "Yin Xie",
-        "Xiang An",
-        "Benyou Wang",
-        "Yueming Su",
-        "Yefeng Zheng",
-        "Zongyuan Ge",
-        "Chun-Mei Feng",
-        "Jie Xu",
-        "Yu Qiao",
-        "Junjun He",
-        "Yirong Chen"
-      ],
-      "abstract": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling model size primarily improves text capabilities rather than multimodal perception, and enabling reasoning modes fails to close this visual gap. To investigate how medical multimodal intelligence scales in practice, we introduce Sage-Med-Preview, a 35B-parameter medical multimodal model with 3B activated parameters, built by combining stage-specific curation over 322.7 million candidate records with a progressive training curriculum spanning medical pretraining, staged supervised fine-tuning, and adaptive reinforcement learning. Across this curriculum, progressive supervised refinement and adaptive reinforcement learning yield consistent stage-wise gains, substantially advancing both specialized visual understanding and medical language capabilities. Evaluated against 77 competing models across 238 clinical tasks spanning 61 public and 13 private multi-center benchmarks in more than 40 modalities, Sage-Med-Preview achieves an average score of 58.26% on the 31 public multimodal benchmarks. It outperforms the state-of-the-art open-source medical model Hulu-Med-235B-A22B at 50.99% and the general scientific model Intern-S2-Preview at 52.24%, and approaches the advanced proprietary model GPT-6.2-Sol across multiple tasks such as comprehensive multimodal understanding, report generation, and visual grounding. Although substantial challenges remain in complex medical reasoning and multi-step clinical workflows, this report provides empirical evidence, actionable data and training recipes, and a rigorous benchmark toward scalable clinical multimodal intelligence.",
-      "published": "2026-11-25",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "tags": [
-        "genai-llm",
-        "bandits-rl",
-        "ml-methods"
-      ],
-      "score": 41.54,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 92
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.34575",
-      "pdf": "https://arxiv.org/pdf/2611.34575"
     },
     {
       "id": "2611.37452",
@@ -845,239 +953,18 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 41.45,
+      "score": 41.06,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 77
+        "hf_upvotes": 78
       },
       "why": null,
       "difficulty": 1,
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.37452",
       "pdf": "https://arxiv.org/pdf/2611.37452"
-    },
-    {
-      "id": "2612.05163",
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "authors": [
-        "Zhe Hu",
-        "Rui Jiang",
-        "Ying Chen",
-        "Zhifeng Gu",
-        "Chunyu Sun",
-        "Weizhen Li",
-        "Lei Yi",
-        "Wenwei Zhang",
-        "Jing Li",
-        "Yixiao Ge"
-      ],
-      "abstract": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution.",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "tags": [
-        "agents",
-        "bandits-rl"
-      ],
-      "score": 40.85,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 38
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.05163",
-      "pdf": "https://arxiv.org/pdf/2612.05163"
-    },
-    {
-      "id": "2611.34703",
-      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-      "authors": [
-        "Jiacheng Zhang",
-        "Qixing Zhou",
-        "Haiyang Wang",
-        "Qipeng Gu",
-        "Shuzhe Wu",
-        "Feiyang Pan",
-        "Lue Fan",
-        "Dandan Tu",
-        "Zhaoxiang Zhang"
-      ],
-      "abstract": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.",
-      "published": "2026-11-25",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "tags": [
-        "bandits-rl"
-      ],
-      "score": 40.51,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 43
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.34703",
-      "pdf": "https://arxiv.org/pdf/2611.34703"
-    },
-    {
-      "id": "2612.00750",
-      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
-      "authors": [
-        "Sixue Xing",
-        "Kerui Wu",
-        "Haoyu He",
-        "Yipin Guo",
-        "Yiyu Shi"
-      ],
-      "abstract": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result. Beyond benchmarks, Group Evolution designed an algorithm for adversarial bandits with polylogarithmic memory with an optimal (up to a polylogarithmic factor) expected regret of $\\tilde{\\mathcal{O}}(\\sqrt{nT})$ and passed the Lean kernel check. This directly resolves a frontier learning theory open problem listed by from SODA 2026, demonstrating the potential of advancing the frontier of real-world scientific discovery. Compared with baselines, our system resolves this open problem in one 15.6-hour run, while no baseline, including frontier agents like GPT-6 Astra with Codex, reaches this bound within 24 hours. The code of this paper is available at https://github.com/xingsixue123/Group-Evolution",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "agents",
-        "bandits-rl"
-      ],
-      "score": 40.06,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 17
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.00750",
-      "pdf": "https://arxiv.org/pdf/2612.00750"
-    },
-    {
-      "id": "2611.29897",
-      "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
-      "authors": [
-        "Yue Huang",
-        "Tianshan Zhang",
-        "Zeyu Zhang",
-        "Jayeon Kang",
-        "Akide Liu",
-        "Sungjoon Choi",
-        "Dacheng Tao",
-        "Hao Tang"
-      ],
-      "abstract": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion incrementally, but bounded attention caches limit access to distant history, while repeated denoising introduces substantial inference overhead. We present Motion Mamba 2.0, a Mamba-based root-body diffusion architecture that integrates local attention, resumable recurrent states, and persistent content memory (PCM) for long-horizon controllable motion generation. PCM transforms compressed motion history from Mamba recurrent states, together with state changes and text-conditioned features, into dynamically updated content slots accessible to local attention. To enable efficient inference, we further develop an execution scheme tailored to this architecture, combining CUDA Graph replay, fused kernels, and execution-flow simplification while preserving the canonical history update. Evaluations on retargeted HiPHI demonstrate accurate terminal control over rollouts of up to 39.52 s, while short-horizon comparisons on BONES Seed and retargeted HumanML3D show that the model also retains strong spatial control and text-motion matching. On an RTX 4090, the optimized execution reduces median complete-window latency from 1685.35 to 276.14 ms, achieving a median paired speedup of 6.138$\\times$ while preserving identical outputs and committed states in the tested rollouts. Moreover, we conduct extensive real-world evaluation on the Unitree G1, demonstrating sequential text-guided action composition, expressive motion, and interactive locomotion through keyboard and mouse control.",
-      "published": "2026-11-23",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "tags": [],
-      "score": 38.76,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 234
-      },
-      "why": null,
-      "difficulty": 3,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.29897",
-      "pdf": "https://arxiv.org/pdf/2611.29897"
-    },
-    {
-      "id": "2612.05086",
-      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-      "authors": [
-        "Geon Yeong Park",
-        "Gayoung Lee",
-        "Jungho Lee",
-        "Minhyeok Heo",
-        "Minkyung Kwon",
-        "Hyunwook Choi",
-        "Junho Kim",
-        "Jong Chul Ye",
-        "Sujung Kim",
-        "Jin-Hwa Kim"
-      ],
-      "abstract": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "score": 38.26,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 87
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.05086",
-      "pdf": "https://arxiv.org/pdf/2612.05086"
-    },
-    {
-      "id": "2612.06322",
-      "title": "Agentic Geometric Perception",
-      "authors": [
-        "Seokju Cho",
-        "Chan Hee Song",
-        "Abhishek Badki",
-        "Hang Su",
-        "Bowen Wen",
-        "Ryo Hachiuma",
-        "Byung-Kwan Lee",
-        "Siyi Chen",
-        "Valts Blukis",
-        "Chiao-An Yang",
-        "Sifei Liu",
-        "Stan Birchfield",
-        "Jan Kautz",
-        "Seungryong Kim",
-        "Yu-Chiang Frank Wang",
-        "Min-Hung Chen"
-      ],
-      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "score": 37.2,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 72
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.06322",
-      "pdf": "https://arxiv.org/pdf/2612.06322"
     }
   ]
 }
