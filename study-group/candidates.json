@@ -1,39 +1,7 @@
 {
-  "generated": "2026-12-09T05:31:49Z",
+  "generated": "2026-12-10T05:31:49Z",
   "window_days": 42,
   "items": [
-    {
-      "id": "2612.07426",
-      "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
-      "authors": [
-        "Etienne Khan",
-        "Martijn Heitkönig",
-        "Jeroen van der Ham-de Vos",
-        "Anna Sperotto",
-        "Roland van Rijswijk-Deij"
-      ],
-      "abstract": "Demand for inconspicuous IP addresses has fueled the growth of residential proxy (RESIP) providers, which relay customer traffic through end-user devices (exits). Their addresses enable ad fraud, credential stuffing, large-scale scraping, and other abuse. Prior work studied these providers from the customer side or from the exit side. The backhaul infrastructure, the servers through which exits receive and return customer traffic, has received little attention. This leaves network operators who carry this traffic without practical signals to detect exits. We reverse engineer the user-installed exit software of 17 RESIP providers and identify how exits connect to backhaul infrastructure. We observe different strategies: ten providers assign backhaul servers on request, five of them only to authenticated clients, and ten split their backhaul by region. We mimic the behavior of RESIP clients to enumerate backhaul servers and analyze provider-specific X.509 certificates. Over eight months, we identify 3,900 unique backhaul IP addresses, from which we construct a rolling, provider-specific list for detecting exits from network flow data. Applying this list to flow data from a large National Research and Education Network (NREN) reveals exits at about 80% of connected institutional customers. Moreover, flows follow weekly and term-time rhythms, suggesting exits reside mostly on personal devices on campuses. Together with the NREN, we perform a notification campaign towards educational institutions. Responses from 47 of 72 notified institutions show that a user-installed exit does not imply a knowing user: some exits came bundled with third-party software or spread through synchronized browser profiles. This finding raises serious questions about the \"user-installed\" aspect of RESIP software and casts doubt on claims from providers that they ethically source exits.",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.NI",
-        "cs.CR"
-      ],
-      "tags": [
-        "applied-finance"
-      ],
-      "score": 68.25,
-      "signals": {
-        "hn_points": 190,
-        "hn_comments": 118,
-        "hn_url": "https://news.ycombinator.com/item?id=50797112",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.07426",
-      "pdf": "https://arxiv.org/pdf/2612.07426"
-    },
     {
       "id": "2612.00568",
       "title": "Quantization Everywhere with Rotated Fourier Surrogate",
@@ -90,18 +58,50 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 50.83,
+      "score": 70.85,
       "signals": {
-        "hn_points": 81,
+        "hn_points": 82,
         "hn_comments": 9,
         "hn_url": "https://news.ycombinator.com/item?id=50736518",
-        "hf_upvotes": null
+        "hf_upvotes": 36
       },
       "why": null,
       "difficulty": 4,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.00568",
       "pdf": "https://arxiv.org/pdf/2612.00568"
+    },
+    {
+      "id": "2612.07426",
+      "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
+      "authors": [
+        "Etienne Khan",
+        "Martijn Heitkönig",
+        "Jeroen van der Ham-de Vos",
+        "Anna Sperotto",
+        "Roland van Rijswijk-Deij"
+      ],
+      "abstract": "Demand for inconspicuous IP addresses has fueled the growth of residential proxy (RESIP) providers, which relay customer traffic through end-user devices (exits). Their addresses enable ad fraud, credential stuffing, large-scale scraping, and other abuse. Prior work studied these providers from the customer side or from the exit side. The backhaul infrastructure, the servers through which exits receive and return customer traffic, has received little attention. This leaves network operators who carry this traffic without practical signals to detect exits. We reverse engineer the user-installed exit software of 17 RESIP providers and identify how exits connect to backhaul infrastructure. We observe different strategies: ten providers assign backhaul servers on request, five of them only to authenticated clients, and ten split their backhaul by region. We mimic the behavior of RESIP clients to enumerate backhaul servers and analyze provider-specific X.509 certificates. Over eight months, we identify 3,900 unique backhaul IP addresses, from which we construct a rolling, provider-specific list for detecting exits from network flow data. Applying this list to flow data from a large National Research and Education Network (NREN) reveals exits at about 80% of connected institutional customers. Moreover, flows follow weekly and term-time rhythms, suggesting exits reside mostly on personal devices on campuses. Together with the NREN, we perform a notification campaign towards educational institutions. Responses from 47 of 72 notified institutions show that a user-installed exit does not imply a knowing user: some exits came bundled with third-party software or spread through synchronized browser profiles. This finding raises serious questions about the \"user-installed\" aspect of RESIP software and casts doubt on claims from providers that they ethically source exits.",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.NI",
+        "cs.CR"
+      ],
+      "tags": [
+        "applied-finance"
+      ],
+      "score": 67.84,
+      "signals": {
+        "hn_points": 195,
+        "hn_comments": 120,
+        "hn_url": "https://news.ycombinator.com/item?id=50797112",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "pdf": "https://arxiv.org/pdf/2612.07426"
     },
     {
       "id": "2612.04936",
@@ -125,7 +125,7 @@
         "eval-safety",
         "recsys-nba"
       ],
-      "score": 49.79,
+      "score": 49.25,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -156,7 +156,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 49.04,
+      "score": 48.57,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -190,7 +190,7 @@
         "recsys-nba",
         "eval-safety"
       ],
-      "score": 47.11,
+      "score": 46.78,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -247,7 +247,7 @@
         "applied-finance",
         "agents"
       ],
-      "score": 46.8,
+      "score": 46.14,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -284,7 +284,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 44.91,
+      "score": 44.68,
       "signals": {
         "hn_points": 495,
         "hn_comments": 147,
@@ -296,6 +296,37 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.21885",
       "pdf": "https://arxiv.org/pdf/2611.21885"
+    },
+    {
+      "id": "2612.13427",
+      "title": "When the Best Items Disappear First: Availability Bias in Recommender Systems",
+      "authors": [
+        "Wenjun Zhou",
+        "Pan Li",
+        "D. J. Wu"
+      ],
+      "abstract": "Many digital platforms, such as crowdfunding, job, and housing marketplaces, are demand-depleted, in that the most attractive items draw the most demand and close first. Recommender systems learn by contrasting each chosen item with items sampled from the catalog (i.e., negative sampling), which treats the closed items as if they were rejected by later users. We argue that, when demand decides which items close, this practice penalizes the best items and misguides model training and selection. We term this phenomenon availability bias. We prove that, even with unlimited data, the naive estimator does not recover the true utility of each item. Its limit is offset by an item-specific shift determined by how often the item was open and by its competition. This shift varies across items and can distort the learned ranking. To remove this bias, we propose the active-set estimator, which contrasts each chosen item only with other items open at the interaction time, and we prove that it recovers the true utilities. To provide empirical evidence, we train and evaluate recommenders with and without the active set on the full log of an education-crowdfunding platform. Evaluation over the whole catalog would lead the platform to drop features such as funding progress from its most accurate model, so that the deployed model is 14% less accurate and captures 9% fewer donation dollars. On two further platforms, the direction and size of the bias largely follow how demand affects availability, consistent with our theory. A platform should first check whether demand decides when its items close and, if so, train, evaluate, and select its recommenders over the active set. State features raise accuracy substantially, and models with them depend most on the active set. Which items a recommender contrasts is therefore a design decision that can change the deployed model.",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.IR",
+        "cs.LG",
+        "econ.EM"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 4,
+      "kind": "position",
+      "url": "https://arxiv.org/abs/2612.13427",
+      "pdf": "https://arxiv.org/pdf/2612.13427"
     },
     {
       "id": "2612.12929",
@@ -318,7 +349,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -330,37 +361,6 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2612.12929",
       "pdf": "https://arxiv.org/pdf/2612.12929"
-    },
-    {
-      "id": "2612.13269",
-      "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
-      "authors": [
-        "Chenghao Yang",
-        "Junyi Bian",
-        "Haipang Wu",
-        "Qiang Wang",
-        "Jitao Sang"
-      ],
-      "abstract": "Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled choices are scarce, a small simulator trained on them alone gets little supervision. A generic LLM can label more scenarios but passes on its behavioral bias, and filtering its labels against real choices needs one real label per checked example. We introduce EvoUSR, which instead spends limited behavior feedback on reusable decision rules for a frozen teacher LLM, whose labels on unlabeled scenarios then train a lightweight student. EvoUSR rewrites whole rule sets from the full prediction context and screens each rewrite by executing it and counting the errors it repairs and introduces. On UserMirrorer-eval, a public benchmark of 6,400 scenarios in 11 domains, the resulting expert teacher reaches 49.41% macro accuracy with 100 fit and 100 validation labels per domain, compared with 47.54% for the matched teacher without rules. A Qwen3.5-2B student trained on the expert teacher's labels for 10,000 unlabeled inputs, whose target choices the teacher never reads, reaches $42.13 \\pm 0.49$% macro accuracy, against $41.36 \\pm 0.09$% with labels from the matched teacher and $39.24 \\pm 1.30$% for SFT on the same real labels.",
-      "published": "2026-12-08",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.13269",
-      "pdf": "https://arxiv.org/pdf/2612.13269"
     },
     {
       "id": "2612.12286",
@@ -383,7 +383,7 @@
         "recsys-nba",
         "ml-methods"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -397,69 +397,22 @@
       "pdf": "https://arxiv.org/pdf/2612.12286"
     },
     {
-      "id": "2612.13427",
-      "title": "When the Best Items Disappear First: Availability Bias in Recommender Systems",
+      "id": "2612.13269",
+      "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
       "authors": [
-        "Wenjun Zhou",
-        "Pan Li",
-        "D. J. Wu"
+        "Chenghao Yang",
+        "Junyi Bian",
+        "Haipang Wu",
+        "Qiang Wang",
+        "Jitao Sang"
       ],
-      "abstract": "Many digital platforms, such as crowdfunding, job, and housing marketplaces, are demand-depleted, in that the most attractive items draw the most demand and close first. Recommender systems learn by contrasting each chosen item with items sampled from the catalog (i.e., negative sampling), which treats the closed items as if they were rejected by later users. We argue that, when demand decides which items close, this practice penalizes the best items and misguides model training and selection. We term this phenomenon availability bias. We prove that, even with unlimited data, the naive estimator does not recover the true utility of each item. Its limit is offset by an item-specific shift determined by how often the item was open and by its competition. This shift varies across items and can distort the learned ranking. To remove this bias, we propose the active-set estimator, which contrasts each chosen item only with other items open at the interaction time, and we prove that it recovers the true utilities. To provide empirical evidence, we train and evaluate recommenders with and without the active set on the full log of an education-crowdfunding platform. Evaluation over the whole catalog would lead the platform to drop features such as funding progress from its most accurate model, so that the deployed model is 14% less accurate and captures 9% fewer donation dollars. On two further platforms, the direction and size of the bias largely follow how demand affects availability, consistent with our theory. A platform should first check whether demand decides when its items close and, if so, train, evaluate, and select its recommenders over the active set. State features raise accuracy substantially, and models with them depend most on the active set. Which items a recommender contrasts is therefore a design decision that can change the deployed model.",
+      "abstract": "Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled choices are scarce, a small simulator trained on them alone gets little supervision. A generic LLM can label more scenarios but passes on its behavioral bias, and filtering its labels against real choices needs one real label per checked example. We introduce EvoUSR, which instead spends limited behavior feedback on reusable decision rules for a frozen teacher LLM, whose labels on unlabeled scenarios then train a lightweight student. EvoUSR rewrites whole rule sets from the full prediction context and screens each rewrite by executing it and counting the errors it repairs and introduces. On UserMirrorer-eval, a public benchmark of 6,400 scenarios in 11 domains, the resulting expert teacher reaches 49.41% macro accuracy with 100 fit and 100 validation labels per domain, compared with 47.54% for the matched teacher without rules. A Qwen3.5-2B student trained on the expert teacher's labels for 10,000 unlabeled inputs, whose target choices the teacher never reads, reaches $42.13 \\pm 0.49$% macro accuracy, against $41.36 \\pm 0.09$% with labels from the matched teacher and $39.24 \\pm 1.30$% for SFT on the same real labels.",
       "published": "2026-12-08",
-      "categories": [
-        "cs.IR",
-        "cs.LG",
-        "econ.EM"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 4,
-      "kind": "position",
-      "url": "https://arxiv.org/abs/2612.13427",
-      "pdf": "https://arxiv.org/pdf/2612.13427"
-    },
-    {
-      "id": "2612.10396",
-      "title": "Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation",
-      "authors": [
-        "Jingbing Wang",
-        "Zihan Liu",
-        "Yan Yan",
-        "Hongwei Wang",
-        "Guangtao Wang",
-        "Xia Zhang",
-        "Rui Luo",
-        "Yang Gao",
-        "Jiayi He",
-        "Jianyu Wang",
-        "Qi Guo",
-        "Xiangjun Fan",
-        "Yuanfeng Li",
-        "Luning Pan",
-        "Zhenheng Yang",
-        "Xuan Zou",
-        "Mingze Gao",
-        "Hongyu Xiong",
-        "Zhengyu Su"
-      ],
-      "abstract": "Item-to-item (I2I) recommendation retrieves and recommends items related to those a user has previously engaged with. Its effectiveness depends on item embeddings. Beyond capturing the semantic content of an item, a high-quality embedding should also encode the collaborative signals reflected in user behavior. Specifically, it should place two items close when they are likely to attract similar engagement, even if their content is not similar. To this end, we propose an I2I embedding model built on a multimodal large language model (MLLM) and trained under a multi-task learning framework with two complementary objectives. The primary task is an in-batch contrastive learning module that learns item representations from carefully curated positive item pairs. The auxiliary task asks the model to reason over a pair of items, jointly considering their semantic relationship and other signals, and to predict whether the pair is likely to exhibit strong co-engagement. This reasoning task encourages the base MLLM to internalize both item semantics and user engagement structure, yielding more generalizable item embeddings. We further study two implementations of the auxiliary task. The first distills behavioral reasoning from a larger teacher MLLM, while the second uses reinforcement learning to align the base MLLM with real co-engagement patterns. Extensive offline and online experiments on our short video platform show that our model substantially outperforms strong multimodal baselines, especially on cold-start content. The live A/B test increases watch time by 31.5% on the I2I retrieval traffic and 3.6% overall.",
-      "published": "2026-12-07",
       "categories": [
         "cs.IR"
       ],
       "tags": [
-        "recsys-nba",
-        "genai-llm",
-        "causal-uplift"
+        "recsys-nba"
       ],
       "score": 43.59,
       "signals": {
@@ -469,21 +422,22 @@
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.10396",
-      "pdf": "https://arxiv.org/pdf/2612.10396"
+      "difficulty": 1,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.13269",
+      "pdf": "https://arxiv.org/pdf/2612.13269"
     },
     {
-      "id": "2612.11029",
-      "title": "DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing",
+      "id": "2612.12107",
+      "title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
       "authors": [
-        "Yunje Kang",
-        "Zae Myung Kim",
-        "Hyunji Jeong",
-        "Kwanghee Lee"
+        "Yuqing Liu",
+        "Huiyuan Chen",
+        "Jingru Cheng",
+        "Geo Zhang",
+        "Philip S. Yu"
       ],
-      "abstract": "Sequential recommenders can improve recursively by generating synthetic sequences and retraining on them. To prevent errors from accumulating, Recursive Self-Improving Recommendation (RSIR) checks whether each generated sequence still predicts the user's real interactions. Even when individual sequences pass this test, popular items can account for a growing share of the synthetic data over successive iterations, eventually reducing recommendation accuracy. We introduce DRAFT (Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing), which curbs this concentration by penalizing items generated more frequently than their share in the current training data. To reduce generation cost, DRAFT tests sequences in batches and estimates item ranks from a uniform sample of items, using a Rademacher error bound to determine the sample size. We also evaluate DRAFT-exact, which computes ranks over the full item catalog. Neither variant requires an additional model. Across three datasets and three backbone models, DRAFT-exact outperforms RSIR in all 18 comparisons, improving NDCG@20 by up to 4.3%. DRAFT also improves NDCG@20 over RSIR while achieving up to a 7.8x speedup in generation.",
+      "abstract": "Scaling sequential recommenders through deeper stacks increases computational depth and parameter count together, raising the question of how much independent parameterization is needed to preserve recommendation performance. We introduce RecScale, a framework that combines recursive parameter sharing with depth-specific low-rank specialization, decoupling computational depth from the number of independent encoder blocks. We instantiate RecScale on attention-based HSTU and state-space Mamba-2 encoders, jointly training shared weights and adapters from scratch. Experiments on four Amazon datasets show that, at a matched effective depth of 16, sharing two blocks across eight loop iterations reduces encoder parameters by approximately 87.5%, with average relative performance losses of approximately 3-4%. Adding depth-specific specialization narrows HSTU's average NDCG@10 loss to 0.94% and yields a 1.50% gain for Mamba-2, while retaining encoder parameter reductions of at least 57.7% and 59.0%, respectively. Further analyses characterize how shared block count, adapter rank, computational depth, and loop strategy shape this trade-off. These findings show that stacking less and looping more offers a parameter-efficient alternative to independent depth expansion. Our code is available at https://github.com/KevinC2015/RecScale",
       "published": "2026-12-07",
       "categories": [
         "cs.IR",
@@ -492,7 +446,38 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 43.59,
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.12107",
+      "pdf": "https://arxiv.org/pdf/2612.12107"
+    },
+    {
+      "id": "2612.10421",
+      "title": "A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems",
+      "authors": [
+        "Tonmoy Hasan",
+        "Wenyu Gao",
+        "Razvan Bunescu"
+      ],
+      "abstract": "A recommender system's performance depends crucially on accurate estimates of user preferences, which are often non-stationary. Correspondingly, the speed with which recommender systems adapt to changes in preferences becomes an important contributor to user satisfaction. However, evaluation benchmarks are dominated by performance measures that aggregate rating prediction accuracy across histories of recommended items. Due to the infrequent nature of user preference changes, such aggregate measures cannot characterize how quickly models can detect these changes. This paper introduces a benchmark suite for evaluating online learning models in terms of their capability to effectively track non-stationary user preferences while also maintaining a stable recommendation performance. The synthetic data portion contains a large set of user profiles, with time-varying preferences that reflect a diverse set of behaviors, such as preference shifting, preference broadening, or preference conservation. Time series of items are generated using topic distributions that differ in terms of how they match either ground truth or estimated user preferences. The real dataset portion of the benchmark is compiled from a large book recommendation dataset, where a set of heuristic procedures are used to determine time steps where user preferences are either stable or change substantially. We provide implementations and comparisons of 8 online learning algorithms, as well as metrics that quantify performance on rating prediction, preference estimation, and preference change detection. Experimental evaluations reveal an empirical dissociation between aggregate rating prediction accuracy and preference tracking capability: models that exhibit strong rating prediction do not necessarily provide effective preference tracking. Datasets and code: https://github.com/Ton-moy/nonstationary-user-preferences",
+      "published": "2026-12-07",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba",
+        "tabular-timeseries"
+      ],
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -501,9 +486,9 @@
       },
       "why": null,
       "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.11029",
-      "pdf": "https://arxiv.org/pdf/2612.11029"
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.10421",
+      "pdf": "https://arxiv.org/pdf/2612.10421"
     },
     {
       "id": "2612.11153",
@@ -527,7 +512,7 @@
         "recsys-nba",
         "bandits-rl"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -541,88 +526,75 @@
       "pdf": "https://arxiv.org/pdf/2612.11153"
     },
     {
-      "id": "2611.32884",
-      "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
+      "id": "2612.11712",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
       "authors": [
-        "Richmond Sin Jing Xuan",
-        "Peilin Feng",
-        "Wenbin Wang",
-        "Soujanya Poria"
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei",
+        "Jianwen Xie",
+        "Yaoyao Liu",
+        "Jieneng Chen",
+        "Alan Yuille"
       ],
-      "abstract": "AI agents working on long tasks often commit to an answer before they have enough evidence, a behavior called laziness. In our evaluations, they frequently commit even while their stated belief still names several possible answers. An outcome reward at the end of the episode scores only the final answer, so it cannot teach the agent when to commit, because a lucky guess receives the same reward as an answer backed by evidence. During training, however, the simulator can compute the exact posterior over the answer at every step and tell whether the evidence is already enough. We propose Reinforcement Learning with Verifiable Beliefs (RLVB), which rewards the agent for taking further steps while this posterior still allows several answers and for committing once the evidence is sufficient. The reward needs no judge, critic or reward model, and it never reads the belief line the agent writes before each action. We also introduce Pro Worlds, a benchmark of visual puzzles where the agent views a large world through a small window. We evaluate three vision-language models on three benchmarks, two of which are never seen in training. RLVB improves the base model in all nine settings, by 17.1% on average. Under the outcome reward, GRPO and PPO fall below the base model on average. RLVB also outperforms PPO with a process reward from an LLM judge by 9.3% on average while using 1.6 times fewer GPU-hours. The trained agent answers with sufficient evidence in 51%, 12% and 74% of the episodes on the three benchmarks, against 8%, 0.4% and 36% for the base model. Its accuracy gain therefore comes from answering more often at high levels of evidence. The belief line shows how the agent reaches this evidence: it acts on its own belief. It commits at only 0.1 to 2.2% of the turns at which the evidence is insufficient and its line still names several answers, against 3 to 68% for the base model.",
-      "published": "2026-11-24",
+      "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+      "published": "2026-12-07",
+      "categories": [
+        "cs.CV"
+      ],
+      "tags": [
+        "genai-llm",
+        "bandits-rl",
+        "agents"
+      ],
+      "score": 42.48,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 51
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.11712",
+      "pdf": "https://arxiv.org/pdf/2612.11712"
+    },
+    {
+      "id": "2612.13675",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "authors": [
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "Wei Cheng",
+        "Shuang Li",
+        "Difan Zou",
+        "Gang Yu"
+      ],
+      "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+      "published": "2026-12-08",
       "categories": [
         "cs.AI"
       ],
       "tags": [
         "bandits-rl",
-        "genai-llm",
         "agents"
       ],
-      "score": 42.92,
+      "score": 42.24,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 66
+        "hf_upvotes": 18
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.32884",
-      "pdf": "https://arxiv.org/pdf/2611.32884"
-    },
-    {
-      "id": "2611.25403",
-      "title": "Antom 3-in-1 Transformer: A Payment Foundation Model",
-      "authors": [
-        "Weiyu Han",
-        "Haoyu Jiang",
-        "Jie Sheng",
-        "Youxi Pan",
-        "Xianglong Liu",
-        "Zeqi Ren",
-        "Dongquan Yi",
-        "Yinhao Liu",
-        "Ruobing Zuo",
-        "Ze Zhao",
-        "Huilin He",
-        "Nairong Zhang",
-        "Xinyi He",
-        "Xiao Tan",
-        "Jun Wang",
-        "Pan Fang",
-        "Wei Zeng",
-        "Jianan Su",
-        "Kaixin Shen",
-        "Jingtong Wu",
-        "Hao Li",
-        "Shuai Chen",
-        "Jiangming Yang",
-        "Tianyi Zhang"
-      ],
-      "abstract": "We report the development of Antom 3-in-1 Transformer, a payment foundation model that integrates sequence, tabular, and graph representations for payment risk detection. The model contains approximately 7B parameters, with approximately 1.7B activated per task route. Antom 3-in-1 Transformer is pretrained to learn reusable behavioral and relational representations, primarily on Ant International's internal payment data. In a cross-business transfer experiment, pretraining improves the target business metric by 34.5% over the same architecture trained from scratch. With only 25% of the training labels, the pretrained model outperforms the full-label scratch baseline in Average Precision (AP) and Recall@0.5% on different merchant domains. In a four-month online experiment on Ant International's billion-scale payment platform, the model reduced the overall loss rate by 37.88% relative to XGB-Online.",
-      "published": "2026-11-19",
-      "categories": [
-        "cs.LG"
-      ],
-      "tags": [
-        "tabular-timeseries",
-        "genai-llm",
-        "applied-finance"
-      ],
-      "score": 42.77,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 65
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.25403",
-      "pdf": "https://arxiv.org/pdf/2611.25403"
+      "url": "https://arxiv.org/abs/2612.13675",
+      "pdf": "https://arxiv.org/pdf/2612.13675"
     },
     {
       "id": "2612.02557",
@@ -654,7 +626,7 @@
         "bandits-rl",
         "genai-llm"
       ],
-      "score": 42.62,
+      "score": 42.14,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -683,7 +655,7 @@
       "tags": [
         "tabular-timeseries"
       ],
-      "score": 42.41,
+      "score": 42.08,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -726,7 +698,7 @@
         "agents",
         "applied-finance"
       ],
-      "score": 42.16,
+      "score": 41.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -759,7 +731,7 @@
         "genai-llm",
         "agents"
       ],
-      "score": 41.63,
+      "score": 41.34,
       "signals": {
         "hn_points": 256,
         "hn_comments": 82,
@@ -794,7 +766,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 41.42,
+      "score": 40.91,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -835,7 +807,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 41.36,
+      "score": 40.87,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -872,7 +844,7 @@
         "applied-finance",
         "genai-llm"
       ],
-      "score": 41.28,
+      "score": 40.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -901,7 +873,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 41.28,
+      "score": 40.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -980,7 +952,7 @@
         "cs.RO"
       ],
       "tags": [],
-      "score": 40.88,
+      "score": 40.37,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
