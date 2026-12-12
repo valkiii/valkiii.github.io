@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T05:30:49Z",
+  "generated": "2026-12-12T05:30:49Z",
   "window_days": 42,
   "items": [
     {
@@ -58,12 +58,12 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 70.41,
+      "score": 70.29,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
         "hn_url": "https://news.ycombinator.com/item?id=50736518",
-        "hf_upvotes": 36
+        "hf_upvotes": 38
       },
       "why": null,
       "difficulty": 4,
@@ -90,10 +90,10 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 67.33,
+      "score": 66.84,
       "signals": {
         "hn_points": 195,
-        "hn_comments": 122,
+        "hn_comments": 123,
         "hn_url": "https://news.ycombinator.com/item?id=50797112",
         "hf_upvotes": null
       },
@@ -125,7 +125,7 @@
         "eval-safety",
         "recsys-nba"
       ],
-      "score": 48.94,
+      "score": 48.46,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -137,6 +137,196 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.04936",
       "pdf": "https://arxiv.org/pdf/2612.04936"
+    },
+    {
+      "id": "2611.40844",
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "authors": [
+        "Weizhi Zhang",
+        "Wei-Chieh Huang",
+        "Yueqing Liang",
+        "Liwei Jiang",
+        "Zhengxiang Wang",
+        "Liangwei Yang",
+        "Zechen Li",
+        "Yuchen Wu",
+        "Haozhen Zhang",
+        "Yu Wang",
+        "Yuanchen Bei",
+        "Yue Zhou",
+        "Siqi Zhu",
+        "Henry Peng Zou",
+        "Jiahong Liu",
+        "Xinni Zhang",
+        "Paul Martin",
+        "Joseph Marvin Imperial",
+        "Yuyang Luo",
+        "Xiongxiao Xu",
+        "Baixiang Huang",
+        "Shanglin Wu",
+        "Lucas Resck",
+        "Yibo Wang",
+        "Yuqing Liu",
+        "Langzhou He",
+        "Chengze Li",
+        "Yuxin Tian",
+        "Kening Zheng",
+        "Enze Ma",
+        "Boi Huynh",
+        "Zheng Hui",
+        "Rui Yang",
+        "Tao Feng",
+        "Jie Yang",
+        "Shanghao Li",
+        "Haoran Wang",
+        "Wooseong Yang",
+        "Hanrong Zhang",
+        "Huanhuan Ma",
+        "Daye Yoon",
+        "Yaozu Wu",
+        "Shikan Lian",
+        "Xiaoqian Ruan",
+        "Fangxin Wang",
+        "Hyeonjeong Park",
+        "Hins Hu",
+        "Wenzhe Fan",
+        "Chen Wang",
+        "Yifan Wang",
+        "Jintao Huang",
+        "Yijun Wang",
+        "Haixin Wang",
+        "Yating Wu",
+        "Cheng Qian",
+        "Yifan Gu",
+        "Dongyuan Li",
+        "Song Wang",
+        "Aylin Caliskan",
+        "Jindong Wang",
+        "Xiao Luo",
+        "Yankai Chen",
+        "Kai Shu",
+        "Xue Liu",
+        "Yuexing Hao",
+        "Xiaomin Li",
+        "Philip S. Yu"
+      ],
+      "abstract": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real user data spanning extended periods across various domains in real-world agentic settings, and typically reduce personalization to simplified tasks such as recommendation and fact retrieval. We introduce JARVIS-Bench, a new benchmark for evaluating personal intelligence agents, curated from real users' daily traces and augmented with synthetic trajectory expansions grounded in implicit-preference insights from surveys and structured personas. Specifically, JARVIS-Bench is built from participants who contributed 28 to 44 days of multimodal self-tracking logs, structured personas, and a 100-question implicit-preference survey spanning eight domains. JARVIS-Bench supports four downstream task surfaces: Implicit Preference Reasoning, Proactive Help Prediction, Emotion-Aware Modeling, and Cross-Domain Transfer, all consumed through a single uniform event iterator and evaluation pipeline with long-horizon user memory. We benchmark 54 LLMs from 11 model families (e.g., GPT, Claude, Gemini, Qwen, Grok) across a five-condition input ladder, ranging from no memory to lifelong memory. Results show that memory and model scaling improve personalization, yet current frontier models remain far from robust personal intelligence within the population covered by our dataset.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm",
+        "recsys-nba",
+        "agents"
+      ],
+      "score": 48.42,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 5
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2611.40844",
+      "pdf": "https://arxiv.org/pdf/2611.40844"
+    },
+    {
+      "id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "authors": [
+        "Junwei He",
+        "Hongbo Ma",
+        "Qinfeng Xiao",
+        "Jiakui Hu",
+        "Heyuan Li",
+        "Xiangchen Yin",
+        "Meng Luo",
+        "Runyi Yang",
+        "Liaoyuan Fan",
+        "Yapeng Mi",
+        "Song Wang",
+        "Yanjun Zhao",
+        "Yuanhao Su",
+        "Xiao Cui",
+        "Jie Huang",
+        "Zhe Cao",
+        "Dubing Chen",
+        "Sibo Wang",
+        "Shuangkang Fang",
+        "Guanting Dong",
+        "Guanyu Jiang",
+        "Rui Huang",
+        "Yiwu Zhong",
+        "Xiaoguang Han",
+        "Chenfanfu Jiang",
+        "Houqiang Li",
+        "Ping Luo",
+        "Marc Pollefeys",
+        "Luc Van Gool"
+      ],
+      "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.GR"
+      ],
+      "tags": [
+        "agents",
+        "bandits-rl"
+      ],
+      "score": 47.96,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 121
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.17181",
+      "pdf": "https://arxiv.org/pdf/2612.17181"
+    },
+    {
+      "id": "2509.24372",
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "authors": [
+        "Xin Qiu",
+        "Yulu Gan",
+        "Conor F. Hayes",
+        "Qiyao Liang",
+        "Yinggan Xu",
+        "Roberto Dailey",
+        "Elliot Meyerson",
+        "Babak Hodjat",
+        "Risto Miikkulainen"
+      ],
+      "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
+      "published": "2025-09-29",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "tags": [
+        "genai-llm",
+        "bandits-rl"
+      ],
+      "score": 47.74,
+      "signals": {
+        "hn_points": 193,
+        "hn_comments": 39,
+        "hn_url": "https://news.ycombinator.com/item?id=50855968",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "pdf": "https://arxiv.org/pdf/2509.24372"
     },
     {
       "id": "2611.41722",
@@ -156,7 +346,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 48.13,
+      "score": 47.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -190,7 +380,7 @@
         "recsys-nba",
         "eval-safety"
       ],
-      "score": 47.18,
+      "score": 46.88,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -247,7 +437,7 @@
         "applied-finance",
         "agents"
       ],
-      "score": 47.15,
+      "score": 46.55,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -284,7 +474,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 44.46,
+      "score": 44.25,
       "signals": {
         "hn_points": 495,
         "hn_comments": 147,
@@ -298,88 +488,21 @@
       "pdf": "https://arxiv.org/pdf/2611.21885"
     },
     {
-      "id": "2612.16576",
-      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "id": "2612.16568",
+      "title": "Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation",
       "authors": [
-        "Ziqi Chen",
-        "Mohamed Hammad"
+        "Ji-Yuan Lo",
+        "Chung-Chi Chen"
       ],
-      "abstract": "We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search signals that dictate whether search is progressing and what to explore next. Yet recommender-model trials are costly, and a score conflates the underlying idea with its implementation, training configuration, and evaluation noise: a low score can obscure a promising idea, while a high score need not indicate a genuine gain. RECTHRY is instead driven by explicit hypotheses, where trial scores serve as evidence to strengthen or weaken the hypotheses they test. It organizes search into three tiers: hypotheses about performance bottlenecks, ideas describing concrete interventions, and executable candidates pairing implementations with training configurations. To overcome the training-time bottleneck, RECTHRY runs in a batch-wise loop: each round applies explicit modeling operators to propose a coordinated batch of ideas and candidates, evaluates them in parallel, and synthesizes outcomes to update hypotheses. A shared lineage graph records these operator transitions and links trial outcomes across all three tiers, providing structured memory for cross-round reasoning while making the search interpretable and steerable for human researchers to add or revise hypotheses and ideas. Across three public benchmarks (250 trials each), RECTHRY outperforms all LLM-based agents on two sequential retrieval tasks and remains competitive on watch-time prediction. We also applied RECTHRY to a production recommendation model, where it discovered modeling changes that improved performance.",
+      "abstract": "An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this distinction in signed financial recommendation, where both buying and selling are relevant targets. In a five-day broker-branch cohort, 99.70% of targets are previously observed assets, yet 44.85% of those targets switch their last recorded side. Switching remains common under stricter and sign-based target definitions, although below an entity-preserving null. Across ten systems, rankings by all-target and switch-target signed recall differ substantially (Kendall's $τ=-.200$, entity-bootstrap 95% CI $[-.333,-.111]$); three of the four strongest all-target systems fall below Random on switches. A retrieval--direction decomposition shows that their deficit arises chiefly after retrieving a switch asset, when assigning its side. We argue that signed recommendation should report all-target, continuation, and switch recall together with switch-asset retrieval and conditional direction accuracy.",
       "published": "2026-12-10",
       "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "tags": [
-        "recsys-nba",
-        "agents"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.16576",
-      "pdf": "https://arxiv.org/pdf/2612.16576"
-    },
-    {
-      "id": "2612.16045",
-      "title": "How to Train Your Recommender: Ensuring Long-term Fairness",
-      "authors": [
-        "Tahsin Alamgir Kheya",
-        "Thommen George Karimpanal",
-        "Mohamed Reda Bouadjenek",
-        "Sunil Aryal"
-      ],
-      "abstract": "Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve over time, e.g., as users repeatedly engage with biased recommendations or as exposure patterns shift due to feedback loops. While most research on fair recommendation systems relies on static fairness solutions such as regularization or re-ranking, fairness in recommendations is inherently dynamic. Indeed, as interactions unfold, bias can accumulate and diverge within the training data, which the model may internalize, ultimately leading to recommendations that compound unfairness. Existing temporal fairness methods tend to address either consumer-side or provider-side fairness in the recommendations. Additionally, they can overlook bias in certain item categories, making their fairness schemes too shallow. In this work, we introduce a temporal, category-aware fairness constraint designed to mitigate bias as it emerges and evolves throughout the recommendation trajectory. Our method integrates fairness objectives into reinforcement-learning-based recommenders, enabling explicit long-term control over exposure patterns across both sensitive user groups and item categories. We evaluate our approach across multiple datasets, including ML100K, ML1M, and a curated genre-enhanced LastFM1K dataset, and across several recommendation models. Our results show that the proposed method effectively reduces stereotypical biases while maintaining high recommendation quality.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba",
-        "eval-safety"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.16045",
-      "pdf": "https://arxiv.org/pdf/2612.16045"
-    },
-    {
-      "id": "2612.16191",
-      "title": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
-      "authors": [
-        "Chenyu Lu",
-        "Zhihui Li",
-        "Song Zhang",
-        "Liqiang Dong",
-        "Yingbing Wu",
-        "Ningning Ding"
-      ],
-      "abstract": "Customer lifetime value (LTV) prediction over multiple time horizons is crucial for optimizing long-term user engagement and marketing strategies. However, existing LTV solutions typically rely on a limited number of static experts and treat different horizons as independent prediction tasks. Such approaches fall short in ride-hailing platforms due to two critical challenges: (i) diverse and heterogeneous user behaviors that exhibit a severe alignment mismatch with their LTVs (where similar behaviors can result in vastly different LTVs, and vice versa), and (ii) the difficulty of jointly modeling multiple horizons whose different value scales and distributions create optimization trade-offs. To address these challenges, we propose HydraLTV, a novel heterogeneous behavior-conditioned diffusion framework for multi-horizon LTV prediction. Specifically, we design a heterogeneous context encoder that aligns intra-user cross-grained behaviors with inter-user similarities to learn unified user representations. Furthermore, we develop a hurdle-gated increment diffusion head that models multi-horizon LTV as a monotonic trajectory of non-negative increments, accurately characterizing the LTV distribution at each horizon while capturing cross-horizon dependencies. Extensive evaluation on two real-world datasets demonstrates that HydraLTV overall outperforms state-of-the-art baselines across all horizons, achieving an average reduction of 4.1% in Normalized Mean Absolute Error (NMAE) over the strongest baseline.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
+        "cs.IR"
       ],
       "tags": [
         "recsys-nba"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -388,9 +511,9 @@
       },
       "why": null,
       "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.16191",
-      "pdf": "https://arxiv.org/pdf/2612.16191"
+      "kind": "position",
+      "url": "https://arxiv.org/abs/2612.16568",
+      "pdf": "https://arxiv.org/pdf/2612.16568"
     },
     {
       "id": "2612.15929",
@@ -414,7 +537,7 @@
         "recsys-nba",
         "ml-methods"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -428,21 +551,26 @@
       "pdf": "https://arxiv.org/pdf/2612.15929"
     },
     {
-      "id": "2612.16568",
-      "title": "Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation",
+      "id": "2612.16191",
+      "title": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
       "authors": [
-        "Ji-Yuan Lo",
-        "Chung-Chi Chen"
+        "Chenyu Lu",
+        "Zhihui Li",
+        "Song Zhang",
+        "Liqiang Dong",
+        "Yingbing Wu",
+        "Ningning Ding"
       ],
-      "abstract": "An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this distinction in signed financial recommendation, where both buying and selling are relevant targets. In a five-day broker-branch cohort, 99.70% of targets are previously observed assets, yet 44.85% of those targets switch their last recorded side. Switching remains common under stricter and sign-based target definitions, although below an entity-preserving null. Across ten systems, rankings by all-target and switch-target signed recall differ substantially (Kendall's $τ=-.200$, entity-bootstrap 95% CI $[-.333,-.111]$); three of the four strongest all-target systems fall below Random on switches. A retrieval--direction decomposition shows that their deficit arises chiefly after retrieving a switch asset, when assigning its side. We argue that signed recommendation should report all-target, continuation, and switch recall together with switch-asset retrieval and conditional direction accuracy.",
+      "abstract": "Customer lifetime value (LTV) prediction over multiple time horizons is crucial for optimizing long-term user engagement and marketing strategies. However, existing LTV solutions typically rely on a limited number of static experts and treat different horizons as independent prediction tasks. Such approaches fall short in ride-hailing platforms due to two critical challenges: (i) diverse and heterogeneous user behaviors that exhibit a severe alignment mismatch with their LTVs (where similar behaviors can result in vastly different LTVs, and vice versa), and (ii) the difficulty of jointly modeling multiple horizons whose different value scales and distributions create optimization trade-offs. To address these challenges, we propose HydraLTV, a novel heterogeneous behavior-conditioned diffusion framework for multi-horizon LTV prediction. Specifically, we design a heterogeneous context encoder that aligns intra-user cross-grained behaviors with inter-user similarities to learn unified user representations. Furthermore, we develop a hurdle-gated increment diffusion head that models multi-horizon LTV as a monotonic trajectory of non-negative increments, accurately characterizing the LTV distribution at each horizon while capturing cross-horizon dependencies. Extensive evaluation on two real-world datasets demonstrates that HydraLTV overall outperforms state-of-the-art baselines across all horizons, achieving an average reduction of 4.1% in Normalized Mean Absolute Error (NMAE) over the strongest baseline.",
       "published": "2026-12-10",
       "categories": [
-        "cs.IR"
+        "cs.AI",
+        "cs.LG"
       ],
       "tags": [
         "recsys-nba"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -451,9 +579,71 @@
       },
       "why": null,
       "difficulty": 2,
-      "kind": "position",
-      "url": "https://arxiv.org/abs/2612.16568",
-      "pdf": "https://arxiv.org/pdf/2612.16568"
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.16191",
+      "pdf": "https://arxiv.org/pdf/2612.16191"
+    },
+    {
+      "id": "2612.16045",
+      "title": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "authors": [
+        "Tahsin Alamgir Kheya",
+        "Thommen George Karimpanal",
+        "Mohamed Reda Bouadjenek",
+        "Sunil Aryal"
+      ],
+      "abstract": "Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve over time, e.g., as users repeatedly engage with biased recommendations or as exposure patterns shift due to feedback loops. While most research on fair recommendation systems relies on static fairness solutions such as regularization or re-ranking, fairness in recommendations is inherently dynamic. Indeed, as interactions unfold, bias can accumulate and diverge within the training data, which the model may internalize, ultimately leading to recommendations that compound unfairness. Existing temporal fairness methods tend to address either consumer-side or provider-side fairness in the recommendations. Additionally, they can overlook bias in certain item categories, making their fairness schemes too shallow. In this work, we introduce a temporal, category-aware fairness constraint designed to mitigate bias as it emerges and evolves throughout the recommendation trajectory. Our method integrates fairness objectives into reinforcement-learning-based recommenders, enabling explicit long-term control over exposure patterns across both sensitive user groups and item categories. We evaluate our approach across multiple datasets, including ML100K, ML1M, and a curated genre-enhanced LastFM1K dataset, and across several recommendation models. Our results show that the proposed method effectively reduces stereotypical biases while maintaining high recommendation quality.",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "tags": [
+        "recsys-nba",
+        "eval-safety"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.16045",
+      "pdf": "https://arxiv.org/pdf/2612.16045"
+    },
+    {
+      "id": "2612.16576",
+      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "authors": [
+        "Ziqi Chen",
+        "Mohamed Hammad"
+      ],
+      "abstract": "We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search signals that dictate whether search is progressing and what to explore next. Yet recommender-model trials are costly, and a score conflates the underlying idea with its implementation, training configuration, and evaluation noise: a low score can obscure a promising idea, while a high score need not indicate a genuine gain. RECTHRY is instead driven by explicit hypotheses, where trial scores serve as evidence to strengthen or weaken the hypotheses they test. It organizes search into three tiers: hypotheses about performance bottlenecks, ideas describing concrete interventions, and executable candidates pairing implementations with training configurations. To overcome the training-time bottleneck, RECTHRY runs in a batch-wise loop: each round applies explicit modeling operators to propose a coordinated batch of ideas and candidates, evaluates them in parallel, and synthesizes outcomes to update hypotheses. A shared lineage graph records these operator transitions and links trial outcomes across all three tiers, providing structured memory for cross-round reasoning while making the search interpretable and steerable for human researchers to add or revise hypotheses and ideas. Across three public benchmarks (250 trials each), RECTHRY outperforms all LLM-based agents on two sequential retrieval tasks and remains competitive on watch-time prediction. We also applied RECTHRY to a production recommendation model, where it discovered modeling changes that improved performance.",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba",
+        "agents"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.16576",
+      "pdf": "https://arxiv.org/pdf/2612.16576"
     },
     {
       "id": "2612.16498",
@@ -474,7 +664,7 @@
         "genai-llm",
         "bandits-rl"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -488,35 +678,52 @@
       "pdf": "https://arxiv.org/pdf/2612.16498"
     },
     {
-      "id": "2612.14249",
-      "title": "Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation",
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
       "authors": [
-        "Jie Zhao",
-        "Dengwei Feng",
-        "Ziyu Guan",
-        "Cai Xu"
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Yichen Liu",
+        "Xu Huang",
+        "Ye Huang",
+        "Yihao Zhang",
+        "Hao Chen",
+        "Shukai Gong",
+        "Duomin Wang",
+        "Haiwen Feng",
+        "Xiuyu Li",
+        "Zhen Dong",
+        "Daquan Zhou"
       ],
-      "abstract": "Title-generating LLM recommenders use item titles as textual identifiers, raising the question of whether title style is associated with item exposure. In this paper, we study title-style exposure shifts, the systematic amplification or suppression of title-style groups relative to user-history and item-pool reference distributions. We develop an empirical audit that (1) constructs title-style groups based on part-of-speech patterns, syntactic structures, and learned style embeddings; (2) measures distribution-level output divergence from convex mixtures of behavioral and availability-based references; and (3) quantifies group-level amplification and suppression relative to these references. We further examine the robustness of these shifts across grouping granularities and their variation across rank bands, and assess whether item popularity can explain the observed shifts. Experimental results across three Amazon product domains reveal persistent title-style exposure shifts under all three style representations. These shifts are often strongest at rank 1 but remain present at lower ranks without a consistent decay pattern. Ground-truth distributions are not markedly closer to the outputs than these two references, providing little evidence that the observed shifts mirror the style composition of the correct next items. Moreover, popularity-based distributions remain close to the item-pool distribution and show limited directional agreement with model outputs. Our findings highlight title-style exposure shifts as a measurable phenomenon in title-generating recommenders, motivating further investigation into the factors associated with these shifts and their implications for recommendation quality.",
-      "published": "2026-12-09",
+      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "published": "2026-12-10",
       "categories": [
-        "cs.IR"
+        "cs.RO"
       ],
       "tags": [
-        "recsys-nba",
-        "eval-safety"
+        "genai-llm",
+        "bandits-rl",
+        "agents"
       ],
-      "score": 43.59,
+      "score": 42.92,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": null
+        "hf_upvotes": 49
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.14249",
-      "pdf": "https://arxiv.org/pdf/2612.14249"
+      "url": "https://arxiv.org/abs/2612.17172",
+      "pdf": "https://arxiv.org/pdf/2612.17172"
     },
     {
       "id": "2612.11712",
@@ -542,12 +749,12 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 41.86,
+      "score": 41.98,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 51
+        "hf_upvotes": 58
       },
       "why": null,
       "difficulty": 1,
@@ -556,33 +763,38 @@
       "pdf": "https://arxiv.org/pdf/2612.11712"
     },
     {
-      "id": "2611.31619",
-      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+      "id": "2612.13675",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
       "authors": [
-        "Arya Sikder",
-        "Sriram Pillutla"
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "Wei Cheng",
+        "Shuang Li",
+        "Difan Zou",
+        "Gang Yu"
       ],
-      "abstract": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from the files a board already publishes. Vernier also reports which entries a board cannot separate from its leader and whether its order changes when unrelated parties submit. GIFT-Eval resolves 6.8 rank places, and its displayed neighbours sit 0.91 apart. The ten places of its top ten hold fewer than two resolvable steps. fev-bench, Chronos Benchmark II and TIME show the same pattern: their resolution is 3.6 to 19 times the gap between neighbours. With each of its 2,554 series as an independent source, BOOM is the one board that resolves its top ten. Below the resolution the order depends on who else submitted: across four boards, rules that rank against the pool reversed 43 top-ten pairs with neither entry rerun, in one update in seven. Boards also do not record how much history a model receives. On 70 configurations, shortening it raised the error of three of four open models, two of them by 15%. We release Vernier, which runs this report with one command on any leaderboard that publishes per-dataset scores: https://github.com/therealram18/vernier",
-      "published": "2026-11-23",
+      "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+      "published": "2026-12-08",
       "categories": [
-        "cs.LG",
-        "stat.ME"
+        "cs.AI"
       ],
       "tags": [
-        "tabular-timeseries"
+        "bandits-rl",
+        "agents"
       ],
-      "score": 41.77,
+      "score": 41.25,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 64
+        "hf_upvotes": 19
       },
       "why": null,
       "difficulty": 2,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2611.31619",
-      "pdf": "https://arxiv.org/pdf/2611.31619"
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.13675",
+      "pdf": "https://arxiv.org/pdf/2612.13675"
     },
     {
       "id": "2612.02557",
@@ -614,7 +826,7 @@
         "bandits-rl",
         "genai-llm"
       ],
-      "score": 41.67,
+      "score": 41.23,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -628,38 +840,77 @@
       "pdf": "https://arxiv.org/pdf/2612.02557"
     },
     {
-      "id": "2612.13675",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "id": "2612.13700",
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
       "authors": [
-        "Yaoyin Zhang",
-        "Chongjun Tu",
-        "Zhibo Wang",
-        "Wei Cheng",
-        "Shuang Li",
-        "Difan Zou",
-        "Gang Yu"
+        "Mengting Chen",
+        "Zuan Gao",
+        "Taihang Hu",
+        "Yefeng Shen",
+        "Xingjian Wang",
+        "Zhao Wang",
+        "Zhengtao Wu",
+        "Hao Yan",
+        "Ge Wu",
+        "Hao Sun",
+        "Tao Liu",
+        "Yaqi Cai",
+        "Wei Li",
+        "Bo Zheng"
       ],
-      "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+      "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
       "published": "2026-12-08",
       "categories": [
-        "cs.AI"
+        "cs.CV"
       ],
       "tags": [
-        "bandits-rl",
-        "agents"
+        "bandits-rl"
       ],
-      "score": 41.59,
+      "score": 41.16,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 18
+        "hf_upvotes": 45
       },
       "why": null,
-      "difficulty": 2,
+      "difficulty": 1,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.13675",
-      "pdf": "https://arxiv.org/pdf/2612.13675"
+      "url": "https://arxiv.org/abs/2612.13700",
+      "pdf": "https://arxiv.org/pdf/2612.13700"
+    },
+    {
+      "id": "2611.27425",
+      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+      "authors": [
+        "Ahaan Dabholkar",
+        "Harshvardhan Patel",
+        "Michalis Polychronakis",
+        "Saurabh Bagchi"
+      ],
+      "abstract": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\".",
+      "published": "2026-11-20",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "tags": [
+        "genai-llm",
+        "agents"
+      ],
+      "score": 40.82,
+      "signals": {
+        "hn_points": 256,
+        "hn_comments": 82,
+        "hn_url": "https://news.ycombinator.com/item?id=50689903",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "pdf": "https://arxiv.org/pdf/2611.27425"
     },
     {
       "id": "2612.11844",
@@ -700,49 +951,18 @@
       "tags": [
         "agents"
       ],
-      "score": 41.33,
+      "score": 40.8,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 187
+        "hf_upvotes": 188
       },
       "why": null,
       "difficulty": 1,
       "kind": "survey",
       "url": "https://arxiv.org/abs/2612.11844",
       "pdf": "https://arxiv.org/pdf/2612.11844"
-    },
-    {
-      "id": "2612.16502",
-      "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
-      "authors": [
-        "Kudakwashe Dube"
-      ],
-      "abstract": "As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty minimality, normative dominance, or self-model consistency. We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a Self-Model (SELF), partitioned across a Private ROS Compartment, a Public Epistemic Core, and a blind-to-ROS Shared Governance Spine. Using algebraic derivation, unclamped log-odds belief revision with temporal decay and 2-Wasserstein drift detection, and Kleene-Tarski fixed-point theory, we prove faculty minimality, generative sufficiency, and normative dominance. We formally verify twelve theorems and eleven lemmas in Lean 4 and evaluate a live engine across nine Digital Twin Query Language (DTQL) verbs on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs check completely; experiments achieve a 0.1200 Brier score and 0.7994 area under the ROC curve (AUROC), deterministic NRE overrides over optimistic BN predictions, causal intervention, and HTTP 403 peer refusal, demonstrating that strict governance coexists with calibrated inference. This paper contributes a provably minimal seven-faculty DT architecture, verified proofs, and a reproducible artifact.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.AI",
-        "cs.CR",
-        "cs.LO"
-      ],
-      "tags": [
-        "causal-uplift",
-        "eval-safety",
-        "ml-methods"
-      ],
-      "score": 41.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 4,
-      "kind": "theory",
-      "url": "https://arxiv.org/abs/2612.16502",
-      "pdf": "https://arxiv.org/pdf/2612.16502"
     },
     {
       "id": "2612.16509",
@@ -763,7 +983,7 @@
         "eval-safety",
         "ml-methods"
       ],
-      "score": 41.28,
+      "score": 40.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -777,174 +997,22 @@
       "pdf": "https://arxiv.org/pdf/2612.16509"
     },
     {
-      "id": "2611.27425",
-      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+      "id": "2612.16502",
+      "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
       "authors": [
-        "Ahaan Dabholkar",
-        "Harshvardhan Patel",
-        "Michalis Polychronakis",
-        "Saurabh Bagchi"
+        "Kudakwashe Dube"
       ],
-      "abstract": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\".",
-      "published": "2026-11-20",
+      "abstract": "As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty minimality, normative dominance, or self-model consistency. We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a Self-Model (SELF), partitioned across a Private ROS Compartment, a Public Epistemic Core, and a blind-to-ROS Shared Governance Spine. Using algebraic derivation, unclamped log-odds belief revision with temporal decay and 2-Wasserstein drift detection, and Kleene-Tarski fixed-point theory, we prove faculty minimality, generative sufficiency, and normative dominance. We formally verify twelve theorems and eleven lemmas in Lean 4 and evaluate a live engine across nine Digital Twin Query Language (DTQL) verbs on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs check completely; experiments achieve a 0.1200 Brier score and 0.7994 area under the ROC curve (AUROC), deterministic NRE overrides over optimistic BN predictions, causal intervention, and HTTP 403 peer refusal, demonstrating that strict governance coexists with calibrated inference. This paper contributes a provably minimal seven-faculty DT architecture, verified proofs, and a reproducible artifact.",
+      "published": "2026-12-10",
       "categories": [
-        "cs.CR",
         "cs.AI",
-        "cs.CV"
+        "cs.CR",
+        "cs.LO"
       ],
       "tags": [
-        "genai-llm",
-        "agents"
-      ],
-      "score": 41.07,
-      "signals": {
-        "hn_points": 256,
-        "hn_comments": 82,
-        "hn_url": "https://news.ycombinator.com/item?id=50689903",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "pdf": "https://arxiv.org/pdf/2611.27425"
-    },
-    {
-      "id": "2612.11463",
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-      "authors": [
-        "Muxi Diao",
-        "Lele Yang",
-        "Jiankang Chen",
-        "Bin Wen",
-        "Jiapeng Chen",
-        "Xiaohui Chen",
-        "Yulong Chen",
-        "Yuzhe Chen",
-        "Anran Ding",
-        "Haonan Fan",
-        "Yiyang Fan",
-        "Hongyi Fu",
-        "Xujie Han",
-        "Yufei Han",
-        "Wentao Hong",
-        "Kaiyu Jiang",
-        "Shixin Jiang",
-        "Bingyi Li",
-        "Chunyang Li",
-        "Xiaowei Li",
-        "Yingxin Li",
-        "Zihan Lin",
-        "Changyi Liu",
-        "Mingqiao Liu",
-        "Xikai Liu",
-        "Xinwei Long",
-        "Yancheng Long",
-        "Zeyi Lu",
-        "Na Nie",
-        "Yijie Nie",
-        "Qile Su",
-        "Jianxiong Wang",
-        "Xu Wang",
-        "Yunkun Wang",
-        "Zeyu Wang",
-        "Qingliu Wu",
-        "Yu Xia",
-        "Hanwei Xiao",
-        "Haoyang Xu",
-        "Wenbin Xu",
-        "Zhonghao Yan",
-        "Haoyu Zhang",
-        "Luoyuan Zhang",
-        "Qi Zhang",
-        "Tianke Zhang",
-        "Xuanyu Zheng",
-        "Lingzhi Zhou",
-        "Tingting Gao",
-        "Chengru Song"
-      ],
-      "abstract": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages---first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)---CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks, while PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context. These results establish CausalViT as a scalable, drop-in causal vision backbone for image understanding, hour-long video reasoning, live video streams, and multi-turn multimodal agents.",
-      "published": "2026-12-07",
-      "categories": [
-        "cs.CV"
-      ],
-      "tags": [
-        "ml-methods",
-        "agents",
-        "genai-llm"
-      ],
-      "score": 40.94,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 157
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.11463",
-      "pdf": "https://arxiv.org/pdf/2612.11463"
-    },
-    {
-      "id": "2612.07271",
-      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-      "authors": [
-        "Gongjie Zhang",
-        "Lanting Zeng",
-        "Hang-Yu Fan",
-        "Zuping Xi",
-        "Xinyi Wu",
-        "Siquan Li",
-        "Yihe Huang",
-        "Quyu Kong",
-        "Panrong Tong",
-        "Hui Xue",
-        "Jianan Zhang",
-        "Steven Hoi",
-        "Jialing Tao",
-        "Geng Hong",
-        "Yue Wang"
-      ],
-      "abstract": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three criteria: completing the task safely while asking the user only when needed. Experiments reveal substantial gaps: the best evaluated model, Gemini-4-Argon, achieves a score of only 69.1%. We further train a lightweight Action Guardrail model that improves Qwen-UI-Agent-27B's score from 46.7% to 63.3%. MobileWorld-Safety provides a comprehensive testbed for developing safe and compliant mobile-use agents.",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
+        "causal-uplift",
         "eval-safety",
-        "agents",
-        "applied-finance"
-      ],
-      "score": 40.76,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 18
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.07271",
-      "pdf": "https://arxiv.org/pdf/2612.07271"
-    },
-    {
-      "id": "2612.15411",
-      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
-      "authors": [
-        "Sourish Dey"
-      ],
-      "abstract": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was. We present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effect. An inference layer estimates how an intervention's effect varies across contexts and turns this into a confidence-qualified recommendation, while an agentic layer interprets the question, calls the right analysis, and audits its answers. On a large public retail dataset, two markdown levers each show a significant average effect, but neither survives further testing: one fails a fixed-effects check, and the other is not corroborated by an independent backdoor estimator. The estimated effect is therefore specification-dependent, compounding individual-level heterogeneity. The framework's checks behave largely as intended, separating a genuine effect from a spurious one only where the evidence supports it. Two further results extend beyond this system. First, an evaluation methodology pairing causal refutation with golden-set, ablation, and adversarial testing, reported with null results and bugs intact. Second, LLM-as-judge groundedness scores did not move when two real tool-level bugs were present, showing that a common automated evaluation practice can miss the correctness failures that matter most. This applied contribution offers a reproducible template for moving from descriptive dashboards toward responsible conversational decision support.",
-      "published": "2026-12-09",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "tags": [
-        "genai-llm",
-        "agents",
-        "causal-uplift"
+        "ml-methods"
       ],
       "score": 40.59,
       "signals": {
@@ -954,10 +1022,10 @@
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.15411",
-      "pdf": "https://arxiv.org/pdf/2612.15411"
+      "difficulty": 4,
+      "kind": "theory",
+      "url": "https://arxiv.org/abs/2612.16502",
+      "pdf": "https://arxiv.org/pdf/2612.16502"
     }
   ]
 }
