@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T05:32:49Z",
+  "generated": "2026-12-14T05:32:48Z",
   "window_days": 42,
   "items": [
     {
@@ -58,7 +58,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 69.89,
+      "score": 69.51,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -90,7 +90,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 66.35,
+      "score": 65.88,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -186,12 +186,12 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 48.89,
+      "score": 49.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 6
+        "hf_upvotes": 8
       },
       "why": null,
       "difficulty": 2,
@@ -224,10 +224,10 @@
         "genai-llm",
         "bandits-rl"
       ],
-      "score": 48.59,
+      "score": 48.68,
       "signals": {
-        "hn_points": 223,
-        "hn_comments": 42,
+        "hn_points": 225,
+        "hn_comments": 43,
         "hn_url": "https://news.ycombinator.com/item?id=50855968",
         "hf_upvotes": null
       },
@@ -259,7 +259,7 @@
         "eval-safety",
         "recsys-nba"
       ],
-      "score": 47.99,
+      "score": 47.55,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -315,12 +315,12 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 47.71,
+      "score": 47.42,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 130
+        "hf_upvotes": 138
       },
       "why": null,
       "difficulty": 2,
@@ -346,7 +346,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 47.31,
+      "score": 46.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -380,7 +380,7 @@
         "recsys-nba",
         "eval-safety"
       ],
-      "score": 46.6,
+      "score": 46.33,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -392,6 +392,54 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.30134",
       "pdf": "https://arxiv.org/pdf/2611.30134"
+    },
+    {
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Yichen Liu",
+        "Xu Huang",
+        "Ye Huang",
+        "Yihao Zhang",
+        "Hao Chen",
+        "Shukai Gong",
+        "Duomin Wang",
+        "Haiwen Feng",
+        "Xiuyu Li",
+        "Zhen Dong",
+        "Daquan Zhou"
+      ],
+      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.RO"
+      ],
+      "tags": [
+        "genai-llm",
+        "bandits-rl",
+        "agents"
+      ],
+      "score": 45.5,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 98
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "pdf": "https://arxiv.org/pdf/2612.17172"
     },
     {
       "id": "2612.10511",
@@ -437,7 +485,7 @@
         "applied-finance",
         "agents"
       ],
-      "score": 45.99,
+      "score": 45.45,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -474,7 +522,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 44.05,
+      "score": 43.86,
       "signals": {
         "hn_points": 495,
         "hn_comments": 147,
@@ -486,6 +534,68 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.21885",
       "pdf": "https://arxiv.org/pdf/2611.21885"
+    },
+    {
+      "id": "2612.17611",
+      "title": "Factorizing Sequences for Generative Recommendation",
+      "authors": [
+        "Ahmad Bin Rabiah",
+        "Xiangyi Chen",
+        "Julian McAuley"
+      ],
+      "abstract": "A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item's content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and cannot record which item comes next. We therefore introduce PAIR, which factorizes the sequence. Which items are used together shapes the SID, and which item comes next shapes the ranking. The tokenizer of PAIR, PairCode, gives items used together the same first token, learned from consecutive pairs counted in either order. PAIR then re-ranks the decoded candidates with the direction of those pairs. Because the first token pools evidence across the items that share it, older history items can be represented by their first token alone, which further improves accuracy. On three datasets, PAIR improves NDCG@10 by 5.0% to 15.1% over the strongest baseline, with the largest gains on rare items.",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.17611",
+      "pdf": "https://arxiv.org/pdf/2612.17611"
+    },
+    {
+      "id": "2612.16045",
+      "title": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "authors": [
+        "Tahsin Alamgir Kheya",
+        "Thommen George Karimpanal",
+        "Mohamed Reda Bouadjenek",
+        "Sunil Aryal"
+      ],
+      "abstract": "Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve over time, e.g., as users repeatedly engage with biased recommendations or as exposure patterns shift due to feedback loops. While most research on fair recommendation systems relies on static fairness solutions such as regularization or re-ranking, fairness in recommendations is inherently dynamic. Indeed, as interactions unfold, bias can accumulate and diverge within the training data, which the model may internalize, ultimately leading to recommendations that compound unfairness. Existing temporal fairness methods tend to address either consumer-side or provider-side fairness in the recommendations. Additionally, they can overlook bias in certain item categories, making their fairness schemes too shallow. In this work, we introduce a temporal, category-aware fairness constraint designed to mitigate bias as it emerges and evolves throughout the recommendation trajectory. Our method integrates fairness objectives into reinforcement-learning-based recommenders, enabling explicit long-term control over exposure patterns across both sensitive user groups and item categories. We evaluate our approach across multiple datasets, including ML100K, ML1M, and a curated genre-enhanced LastFM1K dataset, and across several recommendation models. Our results show that the proposed method effectively reduces stereotypical biases while maintaining high recommendation quality.",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "tags": [
+        "recsys-nba",
+        "eval-safety"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.16045",
+      "pdf": "https://arxiv.org/pdf/2612.16045"
     },
     {
       "id": "2612.16191",
@@ -507,7 +617,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 42.93,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -519,6 +629,34 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2612.16191",
       "pdf": "https://arxiv.org/pdf/2612.16191"
+    },
+    {
+      "id": "2612.16568",
+      "title": "Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation",
+      "authors": [
+        "Ji-Yuan Lo",
+        "Chung-Chi Chen"
+      ],
+      "abstract": "An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this distinction in signed financial recommendation, where both buying and selling are relevant targets. In a five-day broker-branch cohort, 99.70% of targets are previously observed assets, yet 44.85% of those targets switch their last recorded side. Switching remains common under stricter and sign-based target definitions, although below an entity-preserving null. Across ten systems, rankings by all-target and switch-target signed recall differ substantially (Kendall's $τ=-.200$, entity-bootstrap 95% CI $[-.333,-.111]$); three of the four strongest all-target systems fall below Random on switches. A retrieval--direction decomposition shows that their deficit arises chiefly after retrieving a switch asset, when assigning its side. We argue that signed recommendation should report all-target, continuation, and switch recall together with switch-asset retrieval and conditional direction accuracy.",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "position",
+      "url": "https://arxiv.org/abs/2612.16568",
+      "pdf": "https://arxiv.org/pdf/2612.16568"
     },
     {
       "id": "2612.15929",
@@ -542,7 +680,7 @@
         "recsys-nba",
         "ml-methods"
       ],
-      "score": 42.93,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -554,36 +692,6 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2612.15929",
       "pdf": "https://arxiv.org/pdf/2612.15929"
-    },
-    {
-      "id": "2612.16576",
-      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
-      "authors": [
-        "Ziqi Chen",
-        "Mohamed Hammad"
-      ],
-      "abstract": "We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search signals that dictate whether search is progressing and what to explore next. Yet recommender-model trials are costly, and a score conflates the underlying idea with its implementation, training configuration, and evaluation noise: a low score can obscure a promising idea, while a high score need not indicate a genuine gain. RECTHRY is instead driven by explicit hypotheses, where trial scores serve as evidence to strengthen or weaken the hypotheses they test. It organizes search into three tiers: hypotheses about performance bottlenecks, ideas describing concrete interventions, and executable candidates pairing implementations with training configurations. To overcome the training-time bottleneck, RECTHRY runs in a batch-wise loop: each round applies explicit modeling operators to propose a coordinated batch of ideas and candidates, evaluates them in parallel, and synthesizes outcomes to update hypotheses. A shared lineage graph records these operator transitions and links trial outcomes across all three tiers, providing structured memory for cross-round reasoning while making the search interpretable and steerable for human researchers to add or revise hypotheses and ideas. Across three public benchmarks (250 trials each), RECTHRY outperforms all LLM-based agents on two sequential retrieval tasks and remains competitive on watch-time prediction. We also applied RECTHRY to a production recommendation model, where it discovered modeling changes that improved performance.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "tags": [
-        "recsys-nba",
-        "agents"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.16576",
-      "pdf": "https://arxiv.org/pdf/2612.16576"
     },
     {
       "id": "2612.16498",
@@ -604,7 +712,7 @@
         "genai-llm",
         "bandits-rl"
       ],
-      "score": 42.93,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -616,114 +724,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.16498",
       "pdf": "https://arxiv.org/pdf/2612.16498"
-    },
-    {
-      "id": "2612.16045",
-      "title": "How to Train Your Recommender: Ensuring Long-term Fairness",
-      "authors": [
-        "Tahsin Alamgir Kheya",
-        "Thommen George Karimpanal",
-        "Mohamed Reda Bouadjenek",
-        "Sunil Aryal"
-      ],
-      "abstract": "Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve over time, e.g., as users repeatedly engage with biased recommendations or as exposure patterns shift due to feedback loops. While most research on fair recommendation systems relies on static fairness solutions such as regularization or re-ranking, fairness in recommendations is inherently dynamic. Indeed, as interactions unfold, bias can accumulate and diverge within the training data, which the model may internalize, ultimately leading to recommendations that compound unfairness. Existing temporal fairness methods tend to address either consumer-side or provider-side fairness in the recommendations. Additionally, they can overlook bias in certain item categories, making their fairness schemes too shallow. In this work, we introduce a temporal, category-aware fairness constraint designed to mitigate bias as it emerges and evolves throughout the recommendation trajectory. Our method integrates fairness objectives into reinforcement-learning-based recommenders, enabling explicit long-term control over exposure patterns across both sensitive user groups and item categories. We evaluate our approach across multiple datasets, including ML100K, ML1M, and a curated genre-enhanced LastFM1K dataset, and across several recommendation models. Our results show that the proposed method effectively reduces stereotypical biases while maintaining high recommendation quality.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba",
-        "eval-safety"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.16045",
-      "pdf": "https://arxiv.org/pdf/2612.16045"
-    },
-    {
-      "id": "2612.16568",
-      "title": "Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation",
-      "authors": [
-        "Ji-Yuan Lo",
-        "Chung-Chi Chen"
-      ],
-      "abstract": "An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this distinction in signed financial recommendation, where both buying and selling are relevant targets. In a five-day broker-branch cohort, 99.70% of targets are previously observed assets, yet 44.85% of those targets switch their last recorded side. Switching remains common under stricter and sign-based target definitions, although below an entity-preserving null. Across ten systems, rankings by all-target and switch-target signed recall differ substantially (Kendall's $τ=-.200$, entity-bootstrap 95% CI $[-.333,-.111]$); three of the four strongest all-target systems fall below Random on switches. A retrieval--direction decomposition shows that their deficit arises chiefly after retrieving a switch asset, when assigning its side. We argue that signed recommendation should report all-target, continuation, and switch recall together with switch-asset retrieval and conditional direction accuracy.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "position",
-      "url": "https://arxiv.org/abs/2612.16568",
-      "pdf": "https://arxiv.org/pdf/2612.16568"
-    },
-    {
-      "id": "2612.17172",
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "authors": [
-        "Ruiyang Si",
-        "Guodong Lv",
-        "Jiayu Huang",
-        "Haoqing Wang",
-        "Xiaoyi Zhang",
-        "Kewei Zhang",
-        "Feixiang Ruan",
-        "Yintianrun Zhang",
-        "Yufan Deng",
-        "Yichen Liu",
-        "Xu Huang",
-        "Ye Huang",
-        "Yihao Zhang",
-        "Hao Chen",
-        "Shukai Gong",
-        "Duomin Wang",
-        "Haiwen Feng",
-        "Xiuyu Li",
-        "Zhen Dong",
-        "Daquan Zhou"
-      ],
-      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.RO"
-      ],
-      "tags": [
-        "genai-llm",
-        "bandits-rl",
-        "agents"
-      ],
-      "score": 42.69,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 53
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.17172",
-      "pdf": "https://arxiv.org/pdf/2612.17172"
     },
     {
       "id": "2612.13700",
@@ -752,7 +752,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 42.07,
+      "score": 41.51,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -789,7 +789,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 41.51,
+      "score": 40.97,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -832,7 +832,7 @@
         "bandits-rl",
         "genai-llm"
       ],
-      "score": 40.81,
+      "score": 40.41,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -844,6 +844,39 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.02557",
       "pdf": "https://arxiv.org/pdf/2612.02557"
+    },
+    {
+      "id": "2611.27425",
+      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+      "authors": [
+        "Ahaan Dabholkar",
+        "Harshvardhan Patel",
+        "Michalis Polychronakis",
+        "Saurabh Bagchi"
+      ],
+      "abstract": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\".",
+      "published": "2026-11-20",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "tags": [
+        "genai-llm",
+        "agents"
+      ],
+      "score": 40.34,
+      "signals": {
+        "hn_points": 256,
+        "hn_comments": 82,
+        "hn_url": "https://news.ycombinator.com/item?id=50689903",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "pdf": "https://arxiv.org/pdf/2611.27425"
     },
     {
       "id": "2612.13675",
@@ -866,7 +899,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 40.66,
+      "score": 40.09,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -880,37 +913,73 @@
       "pdf": "https://arxiv.org/pdf/2612.13675"
     },
     {
-      "id": "2611.27425",
-      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+      "id": "2612.18119",
+      "title": "TANI: Tabular Foundation Model Adaptation for Causal Inference under Network Interference",
       "authors": [
-        "Ahaan Dabholkar",
-        "Harshvardhan Patel",
-        "Michalis Polychronakis",
-        "Saurabh Bagchi"
+        "Lei Shi",
+        "Pengfei Tian",
+        "David Arbour",
+        "Tung Mai",
+        "Anup Rao"
       ],
-      "abstract": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\".",
-      "published": "2026-11-20",
+      "abstract": "Tabular foundation models (TabFMs) are powerful in-context predictors and have shown strong performance on causal inference tasks. Under network interference, however, outcomes can depend on both a node's treatment and its neighbors' treatments. Estimating direct- and peer-treatment effects also requires accounting for graph-dependent confounding. Tabular foundation models may not directly capture these dependencies. We study how to use a frozen tabular foundation model as an outcome learner for heterogeneous treatment effect estimation under network interference. We first establish the causal estimands and identification conditions under network interference, which include both direct- and peer-treatment effects and the necessary adjustments for graph-dependent confounding. Then, for estimation, we train a graph encoding adapter that learns to represent the graph structure and neighbor covariates and treatments into features that can be used by the frozen TabFM outcome decoder. The training process is optimized through the frozen TabFM outcome decoder against the target population. At inference time, the adapter encodes graph structure into the input treatments and features, and then feeds them into the frozen TabFM to predict counterfactual outcomes. The whole framework is agnostic to how the graph is structured and how outcomes depend on the treatments and covariates. We evaluate the methods on semi-synthetic network-confounding and interference benchmarks as well as a real-world study, which show stronger performance than many classical estimators.",
+      "published": "2026-12-11",
       "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CV"
+        "stat.ME"
       ],
       "tags": [
-        "genai-llm",
-        "agents"
+        "causal-uplift",
+        "tabular-timeseries"
       ],
-      "score": 40.57,
+      "score": 39.93,
       "signals": {
-        "hn_points": 256,
-        "hn_comments": 82,
-        "hn_url": "https://news.ycombinator.com/item?id=50689903",
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 1,
+      "difficulty": 3,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "pdf": "https://arxiv.org/pdf/2611.27425"
+      "url": "https://arxiv.org/abs/2612.18119",
+      "pdf": "https://arxiv.org/pdf/2612.18119"
+    },
+    {
+      "id": "2612.17861",
+      "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
+      "authors": [
+        "Siddhesh Kulkarni",
+        "Carter Allen",
+        "Miles Xi",
+        "Leon Shi",
+        "Yushi Liu"
+      ],
+      "abstract": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tasks. Areas covered: This critical narrative review introduces causal inference concepts and examines deep learning, causal representations, single-cell perturbation experiments, dose-response modeling, and biological knowledge graphs. An illustrative purposive assessment of eight studies and methodological benchmarks informs an estimand-first framework linking scientific questions, experimental design, identification assumptions, model comparisons, and validation. The evidence sample is not a systematic literature search or a validated scoring instrument. Expert opinion: Deep learning can support nonlinear modeling and prediction across biological contexts, but predictive performance does not establish causal identification. Model choice should depend on the intended experimental decision, credible alternatives, and evidence appropriate to the claim. Independent biological validation, uncertainty assessment, and prospective comparisons of model-guided interventions are priorities for translating predictive advances into reliable preclinical decisions.",
+      "published": "2026-12-11",
+      "categories": [
+        "stat.ME",
+        "cs.AI",
+        "cs.LG",
+        "math.ST",
+        "stat.ML"
+      ],
+      "tags": [
+        "causal-uplift",
+        "ml-methods",
+        "tabular-timeseries"
+      ],
+      "score": 39.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.17861",
+      "pdf": "https://arxiv.org/pdf/2612.17861"
     },
     {
       "id": "2612.11844",
@@ -951,7 +1020,7 @@
       "tags": [
         "agents"
       ],
-      "score": 40.44,
+      "score": 39.92,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -963,69 +1032,6 @@
       "kind": "survey",
       "url": "https://arxiv.org/abs/2612.11844",
       "pdf": "https://arxiv.org/pdf/2612.11844"
-    },
-    {
-      "id": "2612.16509",
-      "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
-      "authors": [
-        "Kudakwashe Dube"
-      ],
-      "abstract": "As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty minimality, normative dominance, or self-model consistency. We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a Self-Model (SELF), partitioned across a Private ROS Compartment, a Public Epistemic Core, and a blind-to-ROS Shared Governance Spine. Using algebraic derivation, unclamped log-odds belief revision with temporal decay and 2-Wasserstein drift detection, and Kleene-Tarski fixed-point theory, we prove faculty minimality, generative sufficiency, and normative dominance. We formally verify twelve theorems and eleven lemmas in Lean 4 and evaluate a live engine across nine Digital Twin Query Language (DTQL) verbs on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs check completely; experiments achieve a 0.1200 Brier score and 0.7994 area under the ROC curve (AUROC), deterministic NRE overrides over optimistic BN predictions, causal intervention, and HTTP 403 peer refusal, demonstrating that strict governance coexists with calibrated inference. This paper contributes a provably minimal seven-faculty DT architecture, verified proofs, and a reproducible artifact.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.AI",
-        "cs.CR",
-        "cs.CY",
-        "cs.DB"
-      ],
-      "tags": [
-        "causal-uplift",
-        "eval-safety",
-        "ml-methods"
-      ],
-      "score": 39.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 4,
-      "kind": "theory",
-      "url": "https://arxiv.org/abs/2612.16509",
-      "pdf": "https://arxiv.org/pdf/2612.16509"
-    },
-    {
-      "id": "2612.16502",
-      "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
-      "authors": [
-        "Kudakwashe Dube"
-      ],
-      "abstract": "As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty minimality, normative dominance, or self-model consistency. We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a Self-Model (SELF), partitioned across a Private ROS Compartment, a Public Epistemic Core, and a blind-to-ROS Shared Governance Spine. Using algebraic derivation, unclamped log-odds belief revision with temporal decay and 2-Wasserstein drift detection, and Kleene-Tarski fixed-point theory, we prove faculty minimality, generative sufficiency, and normative dominance. We formally verify twelve theorems and eleven lemmas in Lean 4 and evaluate a live engine across nine Digital Twin Query Language (DTQL) verbs on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs check completely; experiments achieve a 0.1200 Brier score and 0.7994 area under the ROC curve (AUROC), deterministic NRE overrides over optimistic BN predictions, causal intervention, and HTTP 403 peer refusal, demonstrating that strict governance coexists with calibrated inference. This paper contributes a provably minimal seven-faculty DT architecture, verified proofs, and a reproducible artifact.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.AI",
-        "cs.CR",
-        "cs.LO"
-      ],
-      "tags": [
-        "causal-uplift",
-        "eval-safety",
-        "ml-methods"
-      ],
-      "score": 39.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 4,
-      "kind": "theory",
-      "url": "https://arxiv.org/abs/2612.16502",
-      "pdf": "https://arxiv.org/pdf/2612.16502"
     }
   ]
 }
