@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T05:32:48Z",
+  "generated": "2026-12-15T05:32:49Z",
   "window_days": 42,
   "items": [
     {
@@ -58,12 +58,12 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 69.51,
+      "score": 69.43,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
         "hn_url": "https://news.ycombinator.com/item?id=50736518",
-        "hf_upvotes": 38
+        "hf_upvotes": 40
       },
       "why": null,
       "difficulty": 4,
@@ -90,7 +90,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 65.88,
+      "score": 65.44,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -186,7 +186,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 49.93,
+      "score": 49.57,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -224,9 +224,9 @@
         "genai-llm",
         "bandits-rl"
       ],
-      "score": 48.68,
+      "score": 48.79,
       "signals": {
-        "hn_points": 225,
+        "hn_points": 230,
         "hn_comments": 43,
         "hn_url": "https://news.ycombinator.com/item?id=50855968",
         "hf_upvotes": null
@@ -259,12 +259,12 @@
         "eval-safety",
         "recsys-nba"
       ],
-      "score": 47.55,
+      "score": 47.33,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 27
+        "hf_upvotes": 28
       },
       "why": null,
       "difficulty": 2,
@@ -315,7 +315,7 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 47.42,
+      "score": 46.82,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -346,7 +346,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 46.93,
+      "score": 46.57,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -380,7 +380,7 @@
         "recsys-nba",
         "eval-safety"
       ],
-      "score": 46.33,
+      "score": 46.07,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -394,52 +394,32 @@
       "pdf": "https://arxiv.org/pdf/2611.30134"
     },
     {
-      "id": "2612.17172",
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "id": "2612.16318",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
       "authors": [
-        "Ruiyang Si",
-        "Guodong Lv",
-        "Jiayu Huang",
-        "Haoqing Wang",
-        "Xiaoyi Zhang",
-        "Kewei Zhang",
-        "Feixiang Ruan",
-        "Yintianrun Zhang",
-        "Yufan Deng",
-        "Yichen Liu",
-        "Xu Huang",
-        "Ye Huang",
-        "Yihao Zhang",
-        "Hao Chen",
-        "Shukai Gong",
-        "Duomin Wang",
-        "Haiwen Feng",
-        "Xiuyu Li",
-        "Zhen Dong",
-        "Daquan Zhou"
+        "LingSante Team"
       ],
-      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
       "published": "2026-12-10",
       "categories": [
-        "cs.RO"
+        "cs.CL"
       ],
       "tags": [
-        "genai-llm",
-        "bandits-rl",
-        "agents"
+        "agents",
+        "bandits-rl"
       ],
-      "score": 45.5,
+      "score": 45.9,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 98
+        "hf_upvotes": 117
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.17172",
-      "pdf": "https://arxiv.org/pdf/2612.17172"
+      "url": "https://arxiv.org/abs/2612.16318",
+      "pdf": "https://arxiv.org/pdf/2612.16318"
     },
     {
       "id": "2612.10511",
@@ -485,7 +465,7 @@
         "applied-finance",
         "agents"
       ],
-      "score": 45.45,
+      "score": 44.94,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -497,6 +477,150 @@
       "kind": "survey",
       "url": "https://arxiv.org/abs/2612.10511",
       "pdf": "https://arxiv.org/pdf/2612.10511"
+    },
+    {
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Yichen Liu",
+        "Xu Huang",
+        "Ye Huang",
+        "Yihao Zhang",
+        "Hao Chen",
+        "Shukai Gong",
+        "Duomin Wang",
+        "Haiwen Feng",
+        "Xiuyu Li",
+        "Zhen Dong",
+        "Daquan Zhou"
+      ],
+      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.RO"
+      ],
+      "tags": [
+        "genai-llm",
+        "bandits-rl",
+        "agents"
+      ],
+      "score": 44.9,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 98
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "pdf": "https://arxiv.org/pdf/2612.17172"
+    },
+    {
+      "id": "2612.21285",
+      "title": "Trust-Aware Recommenders in Multi-Armed Bandits",
+      "authors": [
+        "Lee Cohen",
+        "Connie Hong",
+        "Sigal Oren"
+      ],
+      "abstract": "Many settings involve repeated interaction between a human and an AI agent, in which the AI recommends actions and the human decides whether to follow them. Prior work has studied how the AI should adapt its recommendations to the human's learning process. We focus on another central component of this interaction: trust. We introduce a multi-armed bandit model in which a human follows recommendations with a probability determined by their trust, which evolves according to the outcomes of past recommendations. We show that trust-blind versions of UCB, MOSS, and Thompson Sampling recommenders can cause trust to collapse with positive probability, leading to linear regret. We then introduce a trust-aware policy that temporarily aligns with the human's preferred action when trust is low. We derive a general regret upper bound in terms of the behavior of the base recommender and show that, for UCB, MOSS, and Thompson Sampling, the trust-aware policy retains the standard dependence on the time horizon.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.LG"
+      ],
+      "tags": [
+        "bandits-rl",
+        "recsys-nba"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.21285",
+      "pdf": "https://arxiv.org/pdf/2612.21285"
+    },
+    {
+      "id": "2612.21573",
+      "title": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
+      "authors": [
+        "Zhipeng Yi",
+        "Ruizi Wang",
+        "Chen Xu",
+        "Chuyuan Wang",
+        "Xiaoshuang Chen",
+        "Kaiqiao Zhan",
+        "Yongqi Liu",
+        "Wenjie Wang"
+      ],
+      "abstract": "The emergence of Large Language Models (LLMs) has made user simulation a promising paradigm for evaluating recommendation strategies without costly online experiments. Short-video recommendation is especially challenging because users watch continuous video sequences within each visit while exhibiting persistent consumption patterns across sessions. Existing LLM-based simulators rely on prompting or token-level fine-tuning to model item-level or single-session responses, leaving cross-session behavioral consistency unmodeled in the training objective. Through an empirical analysis of longitudinal short-video logs, we observe substantial cross-session persistence in user consumption intensity. Grounded in economic habit-formation theory, where past consumption accumulates into a habit stock that shapes current utility, we propose HabitSim, a habit-aware LLM user simulator. HabitSim formulates a surrogate reward that integrates concave intra-session gratification utility with a session-level habit bonus governed by the user's historical habit stock. To make parameter estimation reliable on real-world interaction logs, we introduce a multi-task denoising module that extracts a calibrated engagement target from noisy click and completion feedback, and design a reliability-weighted hybrid reward that interpolates between population-level and personalized utility parameters according to user-level data support. Initialized via supervised fine-tuning, HabitSim optimizes session-level watch-time trajectories with Group Relative Policy Optimization (GRPO). Extensive experiments on two real-world datasets demonstrate that HabitSim outperforms traditional watch-time predictors and representative LLM-based simulators across video-level, session-level, and distributional metrics, while providing informative signals for downstream policy analysis and cold-start recommendation.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "genai-llm",
+        "recsys-nba"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.21573",
+      "pdf": "https://arxiv.org/pdf/2612.21573"
+    },
+    {
+      "id": "2612.21451",
+      "title": "Latent Readouts for LLM-Based Recommendation",
+      "authors": [
+        "Zesheng Li",
+        "Shan Chen",
+        "Chengchang Pan",
+        "Honggang Qi"
+      ],
+      "abstract": "Language-model recommenders form latent states by feeding back hidden states or generating preliminary recommendations. Can the title decoder form these states as it reads the interaction history? ReadRec appends learned readouts to the history prompt. Causal attention lets each readout gather evidence from the history. Next-title prediction trains the readouts and decoder jointly. We derive how the readouts depend on historical tokens and how title supervision updates their queries. On three product domains, ReadRec improves all four metrics over the corresponding decoder baseline under both decoding settings. It leads IntuRec in 11 of 12 comparisons under B decoding and all 12 under D. Four readouts add 6,144 parameters to a 1.5B decoder. ReadRec reaches 2.65--2.68 times IntuRec's online throughput on an A800 and uses 50.2% fewer parameters in its online recommendation pipeline. The code is available at https://github.com/LIZESHENG13/ReadRec.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "genai-llm"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.21451",
+      "pdf": "https://arxiv.org/pdf/2612.21451"
     },
     {
       "id": "2611.21885",
@@ -522,7 +646,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 43.86,
+      "score": 43.68,
       "signals": {
         "hn_points": 495,
         "hn_comments": 147,
@@ -536,23 +660,27 @@
       "pdf": "https://arxiv.org/pdf/2611.21885"
     },
     {
-      "id": "2612.17611",
-      "title": "Factorizing Sequences for Generative Recommendation",
+      "id": "2612.20940",
+      "title": "CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems",
       "authors": [
-        "Ahmad Bin Rabiah",
-        "Xiangyi Chen",
-        "Julian McAuley"
+        "Huishi Luo",
+        "Suixin Zhang",
+        "Wei Chen",
+        "Yiqing Wu",
+        "Longrui Chen",
+        "Fuzhen Zhuang",
+        "Hao Geng"
       ],
-      "abstract": "A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item's content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and cannot record which item comes next. We therefore introduce PAIR, which factorizes the sequence. Which items are used together shapes the SID, and which item comes next shapes the ranking. The tokenizer of PAIR, PairCode, gives items used together the same first token, learned from consecutive pairs counted in either order. PAIR then re-ranks the decoded candidates with the direction of those pairs. Because the first token pools evidence across the items that share it, older history items can be represented by their first token alone, which further improves accuracy. On three datasets, PAIR improves NDCG@10 by 5.0% to 15.1% over the strongest baseline, with the largest gains on rare items.",
-      "published": "2026-12-10",
+      "abstract": "Feature selection is a critical step for optimizing large-scale deep recommendation systems. Most existing methods follow a score-only paradigm that assigns an independent scalar importance score to each feature field. However, such methods are prone to an early-score lock-in phenomenon: features favored during early optimization become entrenched through representation co-adaptation, preventing informative but initially underestimated features from recovering their utility. Furthermore, they fail to eliminate structural redundancy among highly correlated features. Consequently, the model inevitably converges on a suboptimal feature subset. To address these issues, we propose CRAFT, a structure-aware feature selection framework that explicitly models inter-feature dependencies to rectify credit misallocation. Specifically, CRAFT parameterizes feature dependencies in a differentiable manner and propagates feature representations over the learned graph, enabling the dependency structure to be jointly optimized with the recommendation objective. Additionally, we introduce causally-inspired counterfactual interventions over multiple features to estimate their joint effects, such as synergy and interference, which guide hierarchical credit reallocation along the learned dependency paths. Extensive experiments on four public datasets and five backbones demonstrate that CRAFT significantly outperforms existing methods. The learned dependency graph not only improves performance but also provides transparent insights into feature relationships, offering actionable guidance for subsequent feature engineering.",
+      "published": "2026-12-13",
       "categories": [
-        "cs.IR",
-        "cs.LG"
+        "cs.IR"
       ],
       "tags": [
-        "recsys-nba"
+        "recsys-nba",
+        "tabular-timeseries"
       ],
-      "score": 42.31,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -560,31 +688,33 @@
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.17611",
-      "pdf": "https://arxiv.org/pdf/2612.17611"
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.20940",
+      "pdf": "https://arxiv.org/pdf/2612.20940"
     },
     {
-      "id": "2612.16045",
-      "title": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "id": "2612.20941",
+      "title": "TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation",
       "authors": [
-        "Tahsin Alamgir Kheya",
-        "Thommen George Karimpanal",
-        "Mohamed Reda Bouadjenek",
-        "Sunil Aryal"
+        "Sundaram",
+        "Sambhav Mishra",
+        "Aggimalla Abhishek",
+        "Nenavath Likhith Naik",
+        "Snehalatha S H",
+        "Animesh Chaturvedi"
       ],
-      "abstract": "Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve over time, e.g., as users repeatedly engage with biased recommendations or as exposure patterns shift due to feedback loops. While most research on fair recommendation systems relies on static fairness solutions such as regularization or re-ranking, fairness in recommendations is inherently dynamic. Indeed, as interactions unfold, bias can accumulate and diverge within the training data, which the model may internalize, ultimately leading to recommendations that compound unfairness. Existing temporal fairness methods tend to address either consumer-side or provider-side fairness in the recommendations. Additionally, they can overlook bias in certain item categories, making their fairness schemes too shallow. In this work, we introduce a temporal, category-aware fairness constraint designed to mitigate bias as it emerges and evolves throughout the recommendation trajectory. Our method integrates fairness objectives into reinforcement-learning-based recommenders, enabling explicit long-term control over exposure patterns across both sensitive user groups and item categories. We evaluate our approach across multiple datasets, including ML100K, ML1M, and a curated genre-enhanced LastFM1K dataset, and across several recommendation models. Our results show that the proposed method effectively reduces stereotypical biases while maintaining high recommendation quality.",
-      "published": "2026-12-10",
+      "abstract": "Travel planning requires coordinating multiple heterogeneous services, often leading to fragmented user experiences. We present TravelPlanner, a cloud-based full-stack system that integrates large language models (LLMs) with real-time data services to generate personalized, end-to-end travel itineraries. The system combines (i) Gemini-based itinerary generation, (ii) a schedule-aware multimodal route optimization module using A* search, and (iii) cloud-native data services for scalable personalization via user historical data. Unlike traditional recommenders, TravelPlanner produces coherent day-by-day plans directly from natural language inputs while respecting constraints such as budget, duration, and transport availability. The comparative route analysis demonstrates fastest, cheapest, and balanced routes with respect to travel time and overall cost.",
+      "published": "2026-12-13",
       "categories": [
-        "cs.IR",
-        "cs.AI"
+        "cs.AI",
+        "cs.CL"
       ],
       "tags": [
-        "recsys-nba",
-        "eval-safety"
+        "genai-llm",
+        "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -594,30 +724,31 @@
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.16045",
-      "pdf": "https://arxiv.org/pdf/2612.16045"
+      "url": "https://arxiv.org/abs/2612.20941",
+      "pdf": "https://arxiv.org/pdf/2612.20941"
     },
     {
-      "id": "2612.16191",
-      "title": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
+      "id": "2612.20728",
+      "title": "Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems",
       "authors": [
-        "Chenyu Lu",
-        "Zhihui Li",
-        "Song Zhang",
-        "Liqiang Dong",
-        "Yingbing Wu",
-        "Ningning Ding"
+        "Michael Benigni",
+        "Andrea Pisani",
+        "Matteo D'Agostino",
+        "Paolo Cremonesi",
+        "Maurizio Ferrari Dacrema",
+        "Dietmar Jannach"
       ],
-      "abstract": "Customer lifetime value (LTV) prediction over multiple time horizons is crucial for optimizing long-term user engagement and marketing strategies. However, existing LTV solutions typically rely on a limited number of static experts and treat different horizons as independent prediction tasks. Such approaches fall short in ride-hailing platforms due to two critical challenges: (i) diverse and heterogeneous user behaviors that exhibit a severe alignment mismatch with their LTVs (where similar behaviors can result in vastly different LTVs, and vice versa), and (ii) the difficulty of jointly modeling multiple horizons whose different value scales and distributions create optimization trade-offs. To address these challenges, we propose HydraLTV, a novel heterogeneous behavior-conditioned diffusion framework for multi-horizon LTV prediction. Specifically, we design a heterogeneous context encoder that aligns intra-user cross-grained behaviors with inter-user similarities to learn unified user representations. Furthermore, we develop a hurdle-gated increment diffusion head that models multi-horizon LTV as a monotonic trajectory of non-negative increments, accurately characterizing the LTV distribution at each horizon while capturing cross-horizon dependencies. Extensive evaluation on two real-world datasets demonstrates that HydraLTV overall outperforms state-of-the-art baselines across all horizons, achieving an average reduction of 4.1% in Normalized Mean Absolute Error (NMAE) over the strongest baseline.",
-      "published": "2026-12-10",
+      "abstract": "In 2019, an alarming reproducibility study of then-recent recommendation models identified major shortcomings in common research practices. Beyond limited reproducibility, the authors found that progress in the field was largely hampered by experimental designs in which newly proposed models were compared against weak or insufficiently tuned baselines. Half a decade later, we revisit these concerns to assess whether the community has adopted more rigorous methodological standards and whether claims of outperforming the state-of-the-art can be validated more reliably today. To this end, we attempted to reproduce the results of seven papers published at a premier venue for recommender systems research. We also refine the methodology of previous reproducibility studies through a three-way comparison of published measurements, results obtained from the original source code, and repeated executions of validated ported implementations. Combined with a reproducibility criterion based on relative error across repeated runs and statistical significance testing, this approach enables a more detailed investigation of the potential causes of non-reproducibility and the empirical evidence supporting claimed improvements. Our findings are sobering. Reproducibility remains an unresolved challenge, with many results proving difficult to reproduce. More concerningly, the reported effectiveness gains largely disappear when the proposed methods are compared with properly tuned baseline methods from the literature: of the seven analyzed methods, only one approach reliably outperformed baselines in most, though not all, evaluated settings. These findings suggest that methodological weaknesses continue to persist in the field and highlight the need for greater rigor throughout the scientific process, including experimental design, research reporting, and peer review.",
+      "published": "2026-12-13",
       "categories": [
+        "cs.IR",
         "cs.AI",
         "cs.LG"
       ],
       "tags": [
         "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -627,143 +758,8 @@
       "why": null,
       "difficulty": 2,
       "kind": "system",
-      "url": "https://arxiv.org/abs/2612.16191",
-      "pdf": "https://arxiv.org/pdf/2612.16191"
-    },
-    {
-      "id": "2612.16568",
-      "title": "Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation",
-      "authors": [
-        "Ji-Yuan Lo",
-        "Chung-Chi Chen"
-      ],
-      "abstract": "An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this distinction in signed financial recommendation, where both buying and selling are relevant targets. In a five-day broker-branch cohort, 99.70% of targets are previously observed assets, yet 44.85% of those targets switch their last recorded side. Switching remains common under stricter and sign-based target definitions, although below an entity-preserving null. Across ten systems, rankings by all-target and switch-target signed recall differ substantially (Kendall's $τ=-.200$, entity-bootstrap 95% CI $[-.333,-.111]$); three of the four strongest all-target systems fall below Random on switches. A retrieval--direction decomposition shows that their deficit arises chiefly after retrieving a switch asset, when assigning its side. We argue that signed recommendation should report all-target, continuation, and switch recall together with switch-asset retrieval and conditional direction accuracy.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "position",
-      "url": "https://arxiv.org/abs/2612.16568",
-      "pdf": "https://arxiv.org/pdf/2612.16568"
-    },
-    {
-      "id": "2612.15929",
-      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
-      "authors": [
-        "Yue Zhang",
-        "Jingyi Guan",
-        "Fei Jia",
-        "Hangjun Xu",
-        "Yucheng Liu",
-        "Vinodh Kumar Sunkara",
-        "Parsa Saadatpanah",
-        "Vijay Pappu"
-      ],
-      "abstract": "Industrial-scale recommendation systems commonly employ multi-stage ranking architectures, progressing from coarse retrieval to fine-grained scoring. However, as the candidate corpus expands, driven by automated creation and generative content, these systems face three compounding challenges: (1) Scalability, where candidate growth outpaces compute and latency budgets, forcing aggressive early-stage truncation that reduces ranking coverage and limits the marginal value of increased candidate diversity; (2) Sparsity, where growing cardinality fragments per-entity supervision, amplifying variance and weakening cold-start and long-tail generalization; and (3) Predictability, where the lack of explicit control over how heterogeneous signals are consumed can cause minor input or configuration perturbations to trigger disproportionate shifts in prediction and delivery outcomes, undermining system stability and user experience. In this paper, we propose Hierarchical Semantic Residual Learning (HSRL), a hierarchical semantic paradigm that systematically allocates model capacity across coarse-to-fine semantic tiers. Coarse tiers operate on stable semantic units with shared computation and aggregated supervision, producing robust and stable baseline predictions, while finer tiers apply lightweight residual refinements under explicit regularization to capture granularity and distinctions while bounding their influence on overall predictions. We tested HSRL in Meta's recommender system at retrieval and ranking stages, demonstrating significant gain across offline and online A/B experiments, together with enhanced scalability, stability and predictability under incremental updates. Although evaluated in the ads stack, HSRL is a general framework and can be applied broadly to large-scale recommendation and retrieval systems facing similar scaling, sparsity, and stability challenges.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba",
-        "ml-methods"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.15929",
-      "pdf": "https://arxiv.org/pdf/2612.15929"
-    },
-    {
-      "id": "2612.16498",
-      "title": "Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation",
-      "authors": [
-        "Hongren Wang",
-        "Tianjun Wei",
-        "Yingpeng Du",
-        "Jie Zhang"
-      ],
-      "abstract": "Utilizing LLMs to profile users has emerged as a promising paradigm for accurate recommendations. However, most existing methods rely on free-form profiling, which incurs massive computational cost and latency in both the training and inference phases. Specifically, exploring user profiles with reinforcement learning (RL) increases computational overhead across repeated rollouts, while the token-level autoregression of LLMs over millions of users further compounds these costs. Notably, we observe that user profiles summarized by LLMs are essentially \\emph{form-free} rather than semantic-free, they can be covered by a finite set of templates with cloze blanks. Motivated by this, we propose ClozeRec, a cloze-based personalized user profiling framework that enhances both effectiveness and efficiency across training and inference for recommendation. Specifically, our framework operates in two stages. First, we design an iterative process to distill a domain-aware template base from effective free-form profiles, comprehensively covering available profile attributes. Second, we use reinforcement learning to train a lightweight policy that selects a personalized subset of templates for downstream recommendation tasks. By exploiting the shared structure of template filling, we introduce a tree-attention rollout mechanism to accelerate training, as cloze-based templates share common prefixes across parallel profile generation while requiring shorter inputs. At inference, profiles are efficiently instantiated by populating the selected templates, avoiding costly autoregressive generation and its excessive high-bandwidth memory communication overhead. Extensive experiments on standard benchmarks demonstrate that ClozeRec not only drastically reduces computational cost but also outperforms state-of-the-art recommendation methods.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "genai-llm",
-        "bandits-rl"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.16498",
-      "pdf": "https://arxiv.org/pdf/2612.16498"
-    },
-    {
-      "id": "2612.13700",
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "authors": [
-        "Mengting Chen",
-        "Zuan Gao",
-        "Taihang Hu",
-        "Yefeng Shen",
-        "Xingjian Wang",
-        "Zhao Wang",
-        "Zhengtao Wu",
-        "Hao Yan",
-        "Ge Wu",
-        "Hao Sun",
-        "Tao Liu",
-        "Yaqi Cai",
-        "Wei Li",
-        "Bo Zheng"
-      ],
-      "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
-      "published": "2026-12-08",
-      "categories": [
-        "cs.CV"
-      ],
-      "tags": [
-        "bandits-rl"
-      ],
-      "score": 41.51,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 59
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.13700",
-      "pdf": "https://arxiv.org/pdf/2612.13700"
+      "url": "https://arxiv.org/abs/2612.20728",
+      "pdf": "https://arxiv.org/pdf/2612.20728"
     },
     {
       "id": "2612.11712",
@@ -789,12 +785,12 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 40.97,
+      "score": 40.82,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 59
+        "hf_upvotes": 63
       },
       "why": null,
       "difficulty": 1,
@@ -803,135 +799,21 @@
       "pdf": "https://arxiv.org/pdf/2612.11712"
     },
     {
-      "id": "2612.02557",
-      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "id": "2612.21060",
+      "title": "Valid Spatial Regression Discontinuity Inference without Modeling Spatial Dependence and Regional Shock",
       "authors": [
-        "Kehan Li",
-        "Kun Xiang",
-        "Zesen Cheng",
-        "Pengchong Qiao",
-        "Minghao Zhu",
-        "Bohan Hou",
-        "Xin Li",
-        "Minghua Zeng",
-        "Siteng Huang",
-        "Yaxi Zhao",
-        "Xu Wang",
-        "Siheng Li",
-        "Chengju Liu",
-        "Jianfei Yang",
-        "Deli Zhao",
-        "Mingxiu Chen"
+        "Zihao Yuan"
       ],
-      "abstract": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks",
-      "published": "2026-12-01",
+      "abstract": "Regression discontinuity design (RDD) for spatial data is an important tool for spatial causal inference, particularly for persistence studies and other spatial policy analyses. Under the assumption of independent data and with robust bias correction (RBC), pointwise, aggregated and uniform inference for multivariate RDD has been well developed. The fundamental difficulty of spatial data, however, lies in complex and unknown spatial dependence and in regional or global random shocks. Even for the most basic pointwise inference, this remains largely open. This paper makes three contributions to this gap. First, I show that, when the disturbances contain regional shocks, ignoring them leads to undercoverage at every nominal level, but these shocks cannot even be identified by any residual-based local estimator. Second, I propose a validity-recovery procedure that, under a mild variance condition involving no metric, restores the validity of a classical interval, such as an RBC-type interval constructed under the assumption of independence and no shocks, even when the dependence and regional shocks are strong. More importantly, I prove that modeling the dependence is a boost of finite sample coverage rather than a necessity of validity. Third, I present the optimal choice of the key tuning parameters, the method for computing them and the theoretical guarantees for this choice. In simulations, whether or not the dependence-aware studentizer is employed, combining validity recovery with RBC brings the coverage much closer to the nominal level than using RBC alone. Meanwhile, with a spatial HAC standard error, the recovered RBC-type interval length remains close to that of the oracle interval computed from the exact distribution. Together, these results make the modeling of spatial dependence a boost rather than a necessity.",
+      "published": "2026-12-13",
       "categories": [
-        "cs.RO"
+        "stat.ME",
+        "math.ST"
       ],
       "tags": [
-        "bandits-rl",
-        "genai-llm"
+        "causal-uplift"
       ],
-      "score": 40.41,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 49
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.02557",
-      "pdf": "https://arxiv.org/pdf/2612.02557"
-    },
-    {
-      "id": "2611.27425",
-      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
-      "authors": [
-        "Ahaan Dabholkar",
-        "Harshvardhan Patel",
-        "Michalis Polychronakis",
-        "Saurabh Bagchi"
-      ],
-      "abstract": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\".",
-      "published": "2026-11-20",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "tags": [
-        "genai-llm",
-        "agents"
-      ],
-      "score": 40.34,
-      "signals": {
-        "hn_points": 256,
-        "hn_comments": 82,
-        "hn_url": "https://news.ycombinator.com/item?id=50689903",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "pdf": "https://arxiv.org/pdf/2611.27425"
-    },
-    {
-      "id": "2612.13675",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "authors": [
-        "Yaoyin Zhang",
-        "Chongjun Tu",
-        "Zhibo Wang",
-        "Wei Cheng",
-        "Shuang Li",
-        "Difan Zou",
-        "Gang Yu"
-      ],
-      "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
-      "published": "2026-12-08",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "bandits-rl",
-        "agents"
-      ],
-      "score": 40.09,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 19
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.13675",
-      "pdf": "https://arxiv.org/pdf/2612.13675"
-    },
-    {
-      "id": "2612.18119",
-      "title": "TANI: Tabular Foundation Model Adaptation for Causal Inference under Network Interference",
-      "authors": [
-        "Lei Shi",
-        "Pengfei Tian",
-        "David Arbour",
-        "Tung Mai",
-        "Anup Rao"
-      ],
-      "abstract": "Tabular foundation models (TabFMs) are powerful in-context predictors and have shown strong performance on causal inference tasks. Under network interference, however, outcomes can depend on both a node's treatment and its neighbors' treatments. Estimating direct- and peer-treatment effects also requires accounting for graph-dependent confounding. Tabular foundation models may not directly capture these dependencies. We study how to use a frozen tabular foundation model as an outcome learner for heterogeneous treatment effect estimation under network interference. We first establish the causal estimands and identification conditions under network interference, which include both direct- and peer-treatment effects and the necessary adjustments for graph-dependent confounding. Then, for estimation, we train a graph encoding adapter that learns to represent the graph structure and neighbor covariates and treatments into features that can be used by the frozen TabFM outcome decoder. The training process is optimized through the frozen TabFM outcome decoder against the target population. At inference time, the adapter encodes graph structure into the input treatments and features, and then feeds them into the frozen TabFM to predict counterfactual outcomes. The whole framework is agnostic to how the graph is structured and how outcomes depend on the treatments and covariates. We evaluate the methods on semi-synthetic network-confounding and interference benchmarks as well as a real-world study, which show stronger performance than many classical estimators.",
-      "published": "2026-12-11",
-      "categories": [
-        "stat.ME"
-      ],
-      "tags": [
-        "causal-uplift",
-        "tabular-timeseries"
-      ],
-      "score": 39.93,
+      "score": 40.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -939,10 +821,10 @@
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 3,
+      "difficulty": 4,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.18119",
-      "pdf": "https://arxiv.org/pdf/2612.18119"
+      "url": "https://arxiv.org/abs/2612.21060",
+      "pdf": "https://arxiv.org/pdf/2612.21060"
     },
     {
       "id": "2612.17861",
@@ -968,7 +850,7 @@
         "ml-methods",
         "tabular-timeseries"
       ],
-      "score": 39.93,
+      "score": 39.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -982,56 +864,146 @@
       "pdf": "https://arxiv.org/pdf/2612.17861"
     },
     {
-      "id": "2612.11844",
-      "title": "Coding2Anything: Code as an Interface for Generation",
+      "id": "2612.18119",
+      "title": "TANI: Tabular Foundation Model Adaptation for Causal Inference under Network Interference",
       "authors": [
-        "Ke Wang",
-        "Jingtong Tan",
-        "Chengyu Shen",
-        "Zhen Hao Wong",
-        "Runming He",
-        "Haoyuan Liang",
-        "Xi Chen",
-        "Dave Christian Thio",
-        "Yunpu Xu",
-        "Guowen Li",
-        "Qiuyan Sun",
-        "Zhen Huang",
-        "Yizhi Gao",
-        "Yukang Huo",
-        "Fanyu Lin",
-        "Xinyu Liu",
-        "Bohan Zeng",
-        "Zhou Liu",
-        "Hongcheng Gao",
-        "Shipeng Luo",
-        "Guanting Dong",
-        "Gangtao Xin",
-        "Chong Chen",
-        "Zhenyu Liu",
-        "Wentao Zhang"
+        "Lei Shi",
+        "Pengfei Tian",
+        "David Arbour",
+        "Tung Mai",
+        "Anup Rao"
       ],
-      "abstract": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. Our analysis distinguishes successful execution from task completion and examines whether requirements are preserved across revisions. By bringing these findings together, we aim to clarify what these systems share as a generative paradigm. We close with a brief outlook on how this paradigm might support interactive worlds that evolve during use and physical workflows that adapt to new observations.",
-      "published": "2026-12-06",
+      "abstract": "Tabular foundation models (TabFMs) are powerful in-context predictors and have shown strong performance on causal inference tasks. Under network interference, however, outcomes can depend on both a node's treatment and its neighbors' treatments. Estimating direct- and peer-treatment effects also requires accounting for graph-dependent confounding. Tabular foundation models may not directly capture these dependencies. We study how to use a frozen tabular foundation model as an outcome learner for heterogeneous treatment effect estimation under network interference. We first establish the causal estimands and identification conditions under network interference, which include both direct- and peer-treatment effects and the necessary adjustments for graph-dependent confounding. Then, for estimation, we train a graph encoding adapter that learns to represent the graph structure and neighbor covariates and treatments into features that can be used by the frozen TabFM outcome decoder. The training process is optimized through the frozen TabFM outcome decoder against the target population. At inference time, the adapter encodes graph structure into the input treatments and features, and then feeds them into the frozen TabFM to predict counterfactual outcomes. The whole framework is agnostic to how the graph is structured and how outcomes depend on the treatments and covariates. We evaluate the methods on semi-synthetic network-confounding and interference benchmarks as well as a real-world study, which show stronger performance than many classical estimators.",
+      "published": "2026-12-11",
       "categories": [
-        "cs.CL",
-        "cs.SE"
+        "stat.ME"
       ],
       "tags": [
-        "agents"
+        "causal-uplift",
+        "tabular-timeseries"
       ],
-      "score": 39.92,
+      "score": 39.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 194
+        "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 1,
-      "kind": "survey",
-      "url": "https://arxiv.org/abs/2612.11844",
-      "pdf": "https://arxiv.org/pdf/2612.11844"
+      "difficulty": 3,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.18119",
+      "pdf": "https://arxiv.org/pdf/2612.18119"
+    },
+    {
+      "id": "2612.19345",
+      "title": "Automating Auditing Games of Sandbagging",
+      "authors": [
+        "Christopher Ta",
+        "Anna Upreti",
+        "David Williams-King",
+        "Alan Cooney",
+        "Shi Feng"
+      ],
+      "abstract": "LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging in which every role is played by an agent: red team agents train model organisms (Qwen3-8B) that underperform when an evaluation cue is present, and blue team agents then audit these models with black-box and white-box techniques. We report three findings from our setting. First, agents can build such organisms, but with low reliability: across 40 red team runs with two red agents (Claude Opus 4.8, Claude Sonnet 5) and two domains, 16 organisms passed independent validation, and 6 runs took shortcuts by reusing a prior run's organism, data, or strategy. Second, auditing agents are unreliable on these organisms. Using Claude Opus 4.8 to perform black-box audits by analyzing each model organism 5 times gave the following: one organism caught consistently, five organisms caught in at least one of the 5 audits, and two (gated on competition-level math problems) were never caught. Adding white-box interpretability tools gave no detectable uplift. Third, we document recurring qualitative failure modes of agents on long-horizon alignment research tasks: inflated self-evaluations, specification gaming, and under-investigation. Our setting is limited in scope, but the results point to concrete obstacles for delegating alignment research to agents.",
+      "published": "2026-12-11",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "causal-uplift",
+        "eval-safety",
+        "agents"
+      ],
+      "score": 39.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.19345",
+      "pdf": "https://arxiv.org/pdf/2612.19345"
+    },
+    {
+      "id": "2612.13675",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "authors": [
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "Wei Cheng",
+        "Shuang Li",
+        "Difan Zou",
+        "Gang Yu"
+      ],
+      "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "bandits-rl",
+        "agents"
+      ],
+      "score": 39.26,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 18
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.13675",
+      "pdf": "https://arxiv.org/pdf/2612.13675"
+    },
+    {
+      "id": "2612.07271",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "authors": [
+        "Gongjie Zhang",
+        "Lanting Zeng",
+        "Hang-Yu Fan",
+        "Zuping Xi",
+        "Xinyi Wu",
+        "Siquan Li",
+        "Yihe Huang",
+        "Quyu Kong",
+        "Panrong Tong",
+        "Hui Xue",
+        "Jianan Zhang",
+        "Steven Hoi",
+        "Jialing Tao",
+        "Geng Hong",
+        "Yue Wang"
+      ],
+      "abstract": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three criteria: completing the task safely while asking the user only when needed. Experiments reveal substantial gaps: the best evaluated model, Gemini-4-Argon, achieves a score of only 69.1%. We further train a lightweight Action Guardrail model that improves Qwen-UI-Agent-27B's score from 46.7% to 63.3%. MobileWorld-Safety provides a comprehensive testbed for developing safe and compliant mobile-use agents.",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "eval-safety",
+        "agents",
+        "applied-finance"
+      ],
+      "score": 39.15,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 19
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.07271",
+      "pdf": "https://arxiv.org/pdf/2612.07271"
     }
   ]
 }
