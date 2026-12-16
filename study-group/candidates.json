@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T05:32:49Z",
+  "generated": "2026-12-16T05:31:49Z",
   "window_days": 42,
   "items": [
     {
@@ -58,7 +58,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 69.43,
+      "score": 69.08,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -90,7 +90,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 65.44,
+      "score": 65.02,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -102,6 +102,88 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2612.07426",
       "pdf": "https://arxiv.org/pdf/2612.07426"
+    },
+    {
+      "id": "2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "authors": [
+        "Hao Ai",
+        "Qi Cai",
+        "Jingwen Chen",
+        "Yang Chen",
+        "Chengmin Gao",
+        "Zijian Gong",
+        "Dong Li",
+        "Yehao Li",
+        "Chang Liu",
+        "Tao Mei",
+        "Yingwei Pan",
+        "Yi Peng",
+        "Zhaofan Qiu",
+        "Zhen Shen",
+        "Leilei Shi",
+        "Liwu Xu",
+        "Jing Wang",
+        "Shipeng Wang",
+        "Yimeng Wang",
+        "Ting Yao",
+        "Kai Yu",
+        "Yiheng Zhang",
+        "Rui Zheng"
+      ],
+      "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely \\textbf{HiDream-O1-Video} and \\textbf{HiDream-A1}, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new \\textbf{API World Bench} to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CV",
+        "cs.MM"
+      ],
+      "tags": [
+        "agents",
+        "causal-uplift",
+        "bandits-rl"
+      ],
+      "score": 52.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 40
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.22396",
+      "pdf": "https://arxiv.org/pdf/2612.22396"
+    },
+    {
+      "id": "2612.20313",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "authors": [
+        "Zhengqing Yuan",
+        "Jiahao Li",
+        "Qin Zhang"
+      ],
+      "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6$\\times$ the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4$\\times$ that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44$\\times$ the throughput of ROCm + Megatron, and 1.22--1.67$\\times$ its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3$\\times$ the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
+      "published": "2026-12-12",
+      "categories": [
+        "cs.CL",
+        "cs.DC"
+      ],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 49.57,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 86
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.20313",
+      "pdf": "https://arxiv.org/pdf/2612.20313"
     },
     {
       "id": "2611.40844",
@@ -186,7 +268,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 49.57,
+      "score": 49.22,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -259,7 +341,7 @@
         "eval-safety",
         "recsys-nba"
       ],
-      "score": 47.33,
+      "score": 46.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -271,6 +353,71 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.04936",
       "pdf": "https://arxiv.org/pdf/2612.04936"
+    },
+    {
+      "id": "2611.41722",
+      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+      "authors": [
+        "Jincheng Xiong",
+        "Jiarong Han",
+        "Hang Zhang",
+        "Mu Xu",
+        "Ming Qian"
+      ],
+      "abstract": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias in early frames. This limitation stems from two coupled factors: (1) the existing KV-cache-based causal architecture strictly prohibits access to future information, resulting in information-poor early caches; and (2) current methods typically anchor the pose constraints to the initial frame, amplifying the early bias throughout the sequence. To address these challenges, we propose Stable3R, a holistic framework that establishes stable geometric references by refining historical caches and anchoring poses to prefixes rather than a single initial frame. Specifically, we first introduce a lookahead-augmented attention mechanism, integrating future observations into past caches. Second, we build on a frame-equivariant architecture and adapt relative-pose supervision to causal prefixes, alleviating the reliance on the biased initial frame. Extensive experiments across multiple benchmarks show that our method consistently boosts reconstruction quality within a strictly causal inference schedule.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CV"
+      ],
+      "tags": [
+        "causal-uplift"
+      ],
+      "score": 46.22,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 8
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.41722",
+      "pdf": "https://arxiv.org/pdf/2611.41722"
+    },
+    {
+      "id": "2611.30134",
+      "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+      "authors": [
+        "Linxi Xie",
+        "Chonghua Liao",
+        "Mengxuan Wu",
+        "Guandao Yang",
+        "Zhangyang Wang",
+        "Kai Wang"
+      ],
+      "abstract": "Personalized large language models (LLMs) should continually adapt to users' evolving preferences. Yet extracting preference changes from noisy interaction histories while supporting inexpensive updates remains challenging. We introduce WASP (Weight Adaptation for Streaming Personalization), a recurrent framework that captures fine-grained preferences directly from raw user interactions and generates personalized LoRA adapters without expensive per-user optimization. Specifically, WASP achieves this by training a shared hypernetwork that maintains a compact user representation and outputs adapter weights in a single forward pass. As new interactions arrive, WASP updates this representation without reprocessing full interaction history, enabling continual adaptation with per-update costs independent of history length. Experiments on personalization benchmarks and chronological interaction streams show that WASP sustains high-quality personalization over long horizons under fixed compute and storage budgets. Together, these results support efficient streaming personalization and facilitate privacy-preserving on-device deployment.",
+      "published": "2026-11-23",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm",
+        "recsys-nba",
+        "eval-safety"
+      ],
+      "score": 45.83,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 16
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.30134",
+      "pdf": "https://arxiv.org/pdf/2611.30134"
     },
     {
       "id": "2612.17181",
@@ -315,83 +462,18 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 46.82,
+      "score": 45.52,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 138
+        "hf_upvotes": 121
       },
       "why": null,
       "difficulty": 2,
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.17181",
       "pdf": "https://arxiv.org/pdf/2612.17181"
-    },
-    {
-      "id": "2611.41722",
-      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
-      "authors": [
-        "Jincheng Xiong",
-        "Jiarong Han",
-        "Hang Zhang",
-        "Mu Xu",
-        "Ming Qian"
-      ],
-      "abstract": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias in early frames. This limitation stems from two coupled factors: (1) the existing KV-cache-based causal architecture strictly prohibits access to future information, resulting in information-poor early caches; and (2) current methods typically anchor the pose constraints to the initial frame, amplifying the early bias throughout the sequence. To address these challenges, we propose Stable3R, a holistic framework that establishes stable geometric references by refining historical caches and anchoring poses to prefixes rather than a single initial frame. Specifically, we first introduce a lookahead-augmented attention mechanism, integrating future observations into past caches. Second, we build on a frame-equivariant architecture and adapt relative-pose supervision to causal prefixes, alleviating the reliance on the biased initial frame. Extensive experiments across multiple benchmarks show that our method consistently boosts reconstruction quality within a strictly causal inference schedule.",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.CV"
-      ],
-      "tags": [
-        "causal-uplift"
-      ],
-      "score": 46.57,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 8
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.41722",
-      "pdf": "https://arxiv.org/pdf/2611.41722"
-    },
-    {
-      "id": "2611.30134",
-      "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
-      "authors": [
-        "Linxi Xie",
-        "Chonghua Liao",
-        "Mengxuan Wu",
-        "Guandao Yang",
-        "Zhangyang Wang",
-        "Kai Wang"
-      ],
-      "abstract": "Personalized large language models (LLMs) should continually adapt to users' evolving preferences. Yet extracting preference changes from noisy interaction histories while supporting inexpensive updates remains challenging. We introduce WASP (Weight Adaptation for Streaming Personalization), a recurrent framework that captures fine-grained preferences directly from raw user interactions and generates personalized LoRA adapters without expensive per-user optimization. Specifically, WASP achieves this by training a shared hypernetwork that maintains a compact user representation and outputs adapter weights in a single forward pass. As new interactions arrive, WASP updates this representation without reprocessing full interaction history, enabling continual adaptation with per-update costs independent of history length. Experiments on personalization benchmarks and chronological interaction streams show that WASP sustains high-quality personalization over long horizons under fixed compute and storage budgets. Together, these results support efficient streaming personalization and facilitate privacy-preserving on-device deployment.",
-      "published": "2026-11-23",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "genai-llm",
-        "recsys-nba",
-        "eval-safety"
-      ],
-      "score": 46.07,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 16
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.30134",
-      "pdf": "https://arxiv.org/pdf/2611.30134"
     },
     {
       "id": "2612.16318",
@@ -408,7 +490,7 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 45.9,
+      "score": 45.33,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -465,7 +547,7 @@
         "applied-finance",
         "agents"
       ],
-      "score": 44.94,
+      "score": 44.45,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -477,6 +559,37 @@
       "kind": "survey",
       "url": "https://arxiv.org/abs/2612.10511",
       "pdf": "https://arxiv.org/pdf/2612.10511"
+    },
+    {
+      "id": "2612.16507",
+      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+      "authors": [
+        "Tao Han",
+        "Haiyan Yin",
+        "Jie-Jing Shao"
+      ],
+      "abstract": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared spatial sensitivities and aligned perturbation directions. We then propose alignment-based fusion rules on a bank of public models to improve transfer across scales. Across six held-out targets and three seeds, fusion raises the mean ASR over a single D3-9B source from 12.9\\% to 27.3\\% on Hateful Memes, 20.1\\% to 48.7\\% on FinMME, 13.6\\% to 39.6\\% on KIE, and 21.0\\% to 52.1\\% on DecisionRobust. We also evaluate the model-bank attack on two commercial APIs, including Jev. Adversarial training mitigates model-bank attacks within the training domain, whereas its effects on other domains are smaller and less consistent, underscoring the need for lineage-aware defenses for private decision models. Keywords: AI Safety, Jev, System One Models, Adversarial Attacks, Red Teaming",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "tags": [
+        "eval-safety",
+        "applied-finance"
+      ],
+      "score": 44.42,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 23
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.16507",
+      "pdf": "https://arxiv.org/pdf/2612.16507"
     },
     {
       "id": "2612.17172",
@@ -513,7 +626,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 44.9,
+      "score": 44.34,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -525,6 +638,41 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.17172",
       "pdf": "https://arxiv.org/pdf/2612.17172"
+    },
+    {
+      "id": "2612.20551",
+      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+      "authors": [
+        "Yanfei Zhang",
+        "Xu Lin",
+        "Gengsheng Li",
+        "Guanting Dong",
+        "Size Wu",
+        "Chengpeng Li",
+        "Xiaohui Wu",
+        "Shuwei Sun",
+        "Jiayi Zhang"
+      ],
+      "abstract": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose capability gaps via token-level KL divergence, synthesizes targeted problems within a fixed pipeline, and iterates self-evolution via on-policy distillation (OPD) and reinforcement learning (RL). Starting from a base model forked into student and teacher copies, SENS performs one cold-start RL update on 1,024 external math problems and then operates entirely without external problem banks under a fixed finite-integer interpreter. Each round trains a synthesizer to amplify teacher-student conditional divergence, transfers preferences via OPD, re-selects RL problems by combining divergence with verifiable accuracy advantage, and runs GRPO from a student copy to form the next teacher. Over nine self-generated rounds on Qwen3-4B, SENS raises the six-benchmark math average by 24.28 percentage points above the cold-start teacher to 68.05% (AIME2024: 28.96% to 60.42%), transferring across mathematical structures to geometry and continuous math (45.33% of AIME net gain) and zero-shot to coding. Mechanistic analysis explains why this loop works: same-architecture teachers allow small-budget synthetic OPD to reliably absorb policy preferences, outcome-advantage re-selection isolates residual gaps even when average token distributions are close, and each RL round introduces new update directions rather than repeating prior extrapolation.",
+      "published": "2026-12-13",
+      "categories": [
+        "cs.LG"
+      ],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 43.98,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 28
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.20551",
+      "pdf": "https://arxiv.org/pdf/2612.20551"
     },
     {
       "id": "2612.21285",
@@ -543,7 +691,7 @@
         "bandits-rl",
         "recsys-nba"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -555,6 +703,37 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.21285",
       "pdf": "https://arxiv.org/pdf/2612.21285"
+    },
+    {
+      "id": "2612.21451",
+      "title": "Latent Readouts for LLM-Based Recommendation",
+      "authors": [
+        "Zesheng Li",
+        "Shan Chen",
+        "Chengchang Pan",
+        "Honggang Qi"
+      ],
+      "abstract": "Language-model recommenders form latent states by feeding back hidden states or generating preliminary recommendations. Can the title decoder form these states as it reads the interaction history? ReadRec appends learned readouts to the history prompt. Causal attention lets each readout gather evidence from the history. Next-title prediction trains the readouts and decoder jointly. We derive how the readouts depend on historical tokens and how title supervision updates their queries. On three product domains, ReadRec improves all four metrics over the corresponding decoder baseline under both decoding settings. It leads IntuRec in 11 of 12 comparisons under B decoding and all 12 under D. Four readouts add 6,144 parameters to a 1.5B decoder. ReadRec reaches 2.65--2.68 times IntuRec's online throughput on an A800 and uses 50.2% fewer parameters in its online recommendation pipeline. The code is available at https://github.com/LIZESHENG13/ReadRec.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "genai-llm"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.21451",
+      "pdf": "https://arxiv.org/pdf/2612.21451"
     },
     {
       "id": "2612.21573",
@@ -578,7 +757,7 @@
         "genai-llm",
         "recsys-nba"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -590,37 +769,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.21573",
       "pdf": "https://arxiv.org/pdf/2612.21573"
-    },
-    {
-      "id": "2612.21451",
-      "title": "Latent Readouts for LLM-Based Recommendation",
-      "authors": [
-        "Zesheng Li",
-        "Shan Chen",
-        "Chengchang Pan",
-        "Honggang Qi"
-      ],
-      "abstract": "Language-model recommenders form latent states by feeding back hidden states or generating preliminary recommendations. Can the title decoder form these states as it reads the interaction history? ReadRec appends learned readouts to the history prompt. Causal attention lets each readout gather evidence from the history. Next-title prediction trains the readouts and decoder jointly. We derive how the readouts depend on historical tokens and how title supervision updates their queries. On three product domains, ReadRec improves all four metrics over the corresponding decoder baseline under both decoding settings. It leads IntuRec in 11 of 12 comparisons under B decoding and all 12 under D. Four readouts add 6,144 parameters to a 1.5B decoder. ReadRec reaches 2.65--2.68 times IntuRec's online throughput on an A800 and uses 50.2% fewer parameters in its online recommendation pipeline. The code is available at https://github.com/LIZESHENG13/ReadRec.",
-      "published": "2026-12-14",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "genai-llm"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.21451",
-      "pdf": "https://arxiv.org/pdf/2612.21451"
     },
     {
       "id": "2611.21885",
@@ -646,7 +794,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 43.68,
+      "score": 43.5,
       "signals": {
         "hn_points": 495,
         "hn_comments": 147,
@@ -658,74 +806,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2611.21885",
       "pdf": "https://arxiv.org/pdf/2611.21885"
-    },
-    {
-      "id": "2612.20940",
-      "title": "CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems",
-      "authors": [
-        "Huishi Luo",
-        "Suixin Zhang",
-        "Wei Chen",
-        "Yiqing Wu",
-        "Longrui Chen",
-        "Fuzhen Zhuang",
-        "Hao Geng"
-      ],
-      "abstract": "Feature selection is a critical step for optimizing large-scale deep recommendation systems. Most existing methods follow a score-only paradigm that assigns an independent scalar importance score to each feature field. However, such methods are prone to an early-score lock-in phenomenon: features favored during early optimization become entrenched through representation co-adaptation, preventing informative but initially underestimated features from recovering their utility. Furthermore, they fail to eliminate structural redundancy among highly correlated features. Consequently, the model inevitably converges on a suboptimal feature subset. To address these issues, we propose CRAFT, a structure-aware feature selection framework that explicitly models inter-feature dependencies to rectify credit misallocation. Specifically, CRAFT parameterizes feature dependencies in a differentiable manner and propagates feature representations over the learned graph, enabling the dependency structure to be jointly optimized with the recommendation objective. Additionally, we introduce causally-inspired counterfactual interventions over multiple features to estimate their joint effects, such as synergy and interference, which guide hierarchical credit reallocation along the learned dependency paths. Extensive experiments on four public datasets and five backbones demonstrate that CRAFT significantly outperforms existing methods. The learned dependency graph not only improves performance but also provides transparent insights into feature relationships, offering actionable guidance for subsequent feature engineering.",
-      "published": "2026-12-13",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "tabular-timeseries"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.20940",
-      "pdf": "https://arxiv.org/pdf/2612.20940"
-    },
-    {
-      "id": "2612.20941",
-      "title": "TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation",
-      "authors": [
-        "Sundaram",
-        "Sambhav Mishra",
-        "Aggimalla Abhishek",
-        "Nenavath Likhith Naik",
-        "Snehalatha S H",
-        "Animesh Chaturvedi"
-      ],
-      "abstract": "Travel planning requires coordinating multiple heterogeneous services, often leading to fragmented user experiences. We present TravelPlanner, a cloud-based full-stack system that integrates large language models (LLMs) with real-time data services to generate personalized, end-to-end travel itineraries. The system combines (i) Gemini-based itinerary generation, (ii) a schedule-aware multimodal route optimization module using A* search, and (iii) cloud-native data services for scalable personalization via user historical data. Unlike traditional recommenders, TravelPlanner produces coherent day-by-day plans directly from natural language inputs while respecting constraints such as budget, duration, and transport availability. The comparative route analysis demonstrates fastest, cheapest, and balanced routes with respect to travel time and overall cost.",
-      "published": "2026-12-13",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "tags": [
-        "genai-llm",
-        "recsys-nba"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.20941",
-      "pdf": "https://arxiv.org/pdf/2612.20941"
     },
     {
       "id": "2612.20728",
@@ -748,7 +828,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -762,248 +842,180 @@
       "pdf": "https://arxiv.org/pdf/2612.20728"
     },
     {
-      "id": "2612.11712",
-      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "id": "2612.20941",
+      "title": "TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation",
       "authors": [
-        "Zehan Zheng",
-        "Wei Cao",
-        "Chenlong Wang",
-        "Xingrui Wang",
-        "Esther Xu Fei",
-        "Jianwen Xie",
-        "Yaoyao Liu",
-        "Jieneng Chen",
-        "Alan Yuille"
+        "Sundaram",
+        "Sambhav Mishra",
+        "Aggimalla Abhishek",
+        "Nenavath Likhith Naik",
+        "Snehalatha S H",
+        "Animesh Chaturvedi"
       ],
-      "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
-      "published": "2026-12-07",
+      "abstract": "Travel planning requires coordinating multiple heterogeneous services, often leading to fragmented user experiences. We present TravelPlanner, a cloud-based full-stack system that integrates large language models (LLMs) with real-time data services to generate personalized, end-to-end travel itineraries. The system combines (i) Gemini-based itinerary generation, (ii) a schedule-aware multimodal route optimization module using A* search, and (iii) cloud-native data services for scalable personalization via user historical data. Unlike traditional recommenders, TravelPlanner produces coherent day-by-day plans directly from natural language inputs while respecting constraints such as budget, duration, and transport availability. The comparative route analysis demonstrates fastest, cheapest, and balanced routes with respect to travel time and overall cost.",
+      "published": "2026-12-13",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "tags": [
+        "genai-llm",
+        "recsys-nba"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.20941",
+      "pdf": "https://arxiv.org/pdf/2612.20941"
+    },
+    {
+      "id": "2612.20940",
+      "title": "CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems",
+      "authors": [
+        "Huishi Luo",
+        "Suixin Zhang",
+        "Wei Chen",
+        "Yiqing Wu",
+        "Longrui Chen",
+        "Fuzhen Zhuang",
+        "Hao Geng"
+      ],
+      "abstract": "Feature selection is a critical step for optimizing large-scale deep recommendation systems. Most existing methods follow a score-only paradigm that assigns an independent scalar importance score to each feature field. However, such methods are prone to an early-score lock-in phenomenon: features favored during early optimization become entrenched through representation co-adaptation, preventing informative but initially underestimated features from recovering their utility. Furthermore, they fail to eliminate structural redundancy among highly correlated features. Consequently, the model inevitably converges on a suboptimal feature subset. To address these issues, we propose CRAFT, a structure-aware feature selection framework that explicitly models inter-feature dependencies to rectify credit misallocation. Specifically, CRAFT parameterizes feature dependencies in a differentiable manner and propagates feature representations over the learned graph, enabling the dependency structure to be jointly optimized with the recommendation objective. Additionally, we introduce causally-inspired counterfactual interventions over multiple features to estimate their joint effects, such as synergy and interference, which guide hierarchical credit reallocation along the learned dependency paths. Extensive experiments on four public datasets and five backbones demonstrate that CRAFT significantly outperforms existing methods. The learned dependency graph not only improves performance but also provides transparent insights into feature relationships, offering actionable guidance for subsequent feature engineering.",
+      "published": "2026-12-13",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "tabular-timeseries"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.20940",
+      "pdf": "https://arxiv.org/pdf/2612.20940"
+    },
+    {
+      "id": "2612.21487",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "authors": [
+        "Zirui Wang",
+        "Shishir G. Patil",
+        "Han Zhang",
+        "Wen Ye",
+        "Shixing Yu",
+        "Yichuan Wang",
+        "Qiuyang Mang",
+        "Tianyi Jin",
+        "Junwei Yu",
+        "Jiaxin Ge",
+        "Qi Qi",
+        "Vishrav Chaudhary",
+        "Trevor Darrell",
+        "Joseph E. Gonzalez",
+        "Ankit Ramchandani"
+      ],
+      "abstract": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "tags": [
+        "bandits-rl",
+        "genai-llm"
+      ],
+      "score": 42.68,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 47
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.21487",
+      "pdf": "https://arxiv.org/pdf/2612.21487"
+    },
+    {
+      "id": "2612.22942",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "authors": [
+        "Jini Yang",
+        "Chenglin Cui",
+        "Seungryong Kim",
+        "Changjae Oh"
+      ],
+      "abstract": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.",
+      "published": "2026-12-14",
       "categories": [
         "cs.CV"
       ],
       "tags": [
-        "genai-llm",
-        "bandits-rl",
-        "agents"
+        "tabular-timeseries"
       ],
-      "score": 40.82,
+      "score": 41.19,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 63
+        "hf_upvotes": 31
       },
       "why": null,
-      "difficulty": 1,
+      "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.11712",
-      "pdf": "https://arxiv.org/pdf/2612.11712"
+      "url": "https://arxiv.org/abs/2612.22942",
+      "pdf": "https://arxiv.org/pdf/2612.22942"
     },
     {
-      "id": "2612.21060",
-      "title": "Valid Spatial Regression Discontinuity Inference without Modeling Spatial Dependence and Regional Shock",
+      "id": "2612.21946",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
       "authors": [
-        "Zihao Yuan"
+        "Yifei Li",
+        "Zhehao Yin",
+        "Jie Yan",
+        "Zhensu Sun"
       ],
-      "abstract": "Regression discontinuity design (RDD) for spatial data is an important tool for spatial causal inference, particularly for persistence studies and other spatial policy analyses. Under the assumption of independent data and with robust bias correction (RBC), pointwise, aggregated and uniform inference for multivariate RDD has been well developed. The fundamental difficulty of spatial data, however, lies in complex and unknown spatial dependence and in regional or global random shocks. Even for the most basic pointwise inference, this remains largely open. This paper makes three contributions to this gap. First, I show that, when the disturbances contain regional shocks, ignoring them leads to undercoverage at every nominal level, but these shocks cannot even be identified by any residual-based local estimator. Second, I propose a validity-recovery procedure that, under a mild variance condition involving no metric, restores the validity of a classical interval, such as an RBC-type interval constructed under the assumption of independence and no shocks, even when the dependence and regional shocks are strong. More importantly, I prove that modeling the dependence is a boost of finite sample coverage rather than a necessity of validity. Third, I present the optimal choice of the key tuning parameters, the method for computing them and the theoretical guarantees for this choice. In simulations, whether or not the dependence-aware studentizer is employed, combining validity recovery with RBC brings the coverage much closer to the nominal level than using RBC alone. Meanwhile, with a spatial HAC standard error, the recovered RBC-type interval length remains close to that of the oracle interval computed from the exact distribution. Together, these results make the modeling of spatial dependence a boost rather than a necessity.",
-      "published": "2026-12-13",
+      "abstract": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining research validity and capital safety. Yet existing repository-level benchmarks focus on general-purpose software infrastructure, leaving quantitative engineering reliability unmeasured. To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading with audited contracts. Across 19 models from 8 families, even the strongest frontier models resolve under 60% of tasks, with 72.0% of failures arising from silent quantitative or regression violations versus 9.7% general SE errors, confirming a persistent reliability gap in quantitative software engineering. The SWE-Quant dataset will be publicly released upon acceptance.",
+      "published": "2026-12-14",
       "categories": [
-        "stat.ME",
-        "math.ST"
-      ],
-      "tags": [
-        "causal-uplift"
-      ],
-      "score": 40.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 4,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.21060",
-      "pdf": "https://arxiv.org/pdf/2612.21060"
-    },
-    {
-      "id": "2612.17861",
-      "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
-      "authors": [
-        "Siddhesh Kulkarni",
-        "Carter Allen",
-        "Miles Xi",
-        "Leon Shi",
-        "Yushi Liu"
-      ],
-      "abstract": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tasks. Areas covered: This critical narrative review introduces causal inference concepts and examines deep learning, causal representations, single-cell perturbation experiments, dose-response modeling, and biological knowledge graphs. An illustrative purposive assessment of eight studies and methodological benchmarks informs an estimand-first framework linking scientific questions, experimental design, identification assumptions, model comparisons, and validation. The evidence sample is not a systematic literature search or a validated scoring instrument. Expert opinion: Deep learning can support nonlinear modeling and prediction across biological contexts, but predictive performance does not establish causal identification. Model choice should depend on the intended experimental decision, credible alternatives, and evidence appropriate to the claim. Independent biological validation, uncertainty assessment, and prospective comparisons of model-guided interventions are priorities for translating predictive advances into reliable preclinical decisions.",
-      "published": "2026-12-11",
-      "categories": [
-        "stat.ME",
+        "cs.CL",
         "cs.AI",
-        "cs.LG",
-        "math.ST",
-        "stat.ML"
-      ],
-      "tags": [
-        "causal-uplift",
-        "ml-methods",
-        "tabular-timeseries"
-      ],
-      "score": 39.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.17861",
-      "pdf": "https://arxiv.org/pdf/2612.17861"
-    },
-    {
-      "id": "2612.18119",
-      "title": "TANI: Tabular Foundation Model Adaptation for Causal Inference under Network Interference",
-      "authors": [
-        "Lei Shi",
-        "Pengfei Tian",
-        "David Arbour",
-        "Tung Mai",
-        "Anup Rao"
-      ],
-      "abstract": "Tabular foundation models (TabFMs) are powerful in-context predictors and have shown strong performance on causal inference tasks. Under network interference, however, outcomes can depend on both a node's treatment and its neighbors' treatments. Estimating direct- and peer-treatment effects also requires accounting for graph-dependent confounding. Tabular foundation models may not directly capture these dependencies. We study how to use a frozen tabular foundation model as an outcome learner for heterogeneous treatment effect estimation under network interference. We first establish the causal estimands and identification conditions under network interference, which include both direct- and peer-treatment effects and the necessary adjustments for graph-dependent confounding. Then, for estimation, we train a graph encoding adapter that learns to represent the graph structure and neighbor covariates and treatments into features that can be used by the frozen TabFM outcome decoder. The training process is optimized through the frozen TabFM outcome decoder against the target population. At inference time, the adapter encodes graph structure into the input treatments and features, and then feeds them into the frozen TabFM to predict counterfactual outcomes. The whole framework is agnostic to how the graph is structured and how outcomes depend on the treatments and covariates. We evaluate the methods on semi-synthetic network-confounding and interference benchmarks as well as a real-world study, which show stronger performance than many classical estimators.",
-      "published": "2026-12-11",
-      "categories": [
-        "stat.ME"
-      ],
-      "tags": [
-        "causal-uplift",
-        "tabular-timeseries"
-      ],
-      "score": 39.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 3,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.18119",
-      "pdf": "https://arxiv.org/pdf/2612.18119"
-    },
-    {
-      "id": "2612.19345",
-      "title": "Automating Auditing Games of Sandbagging",
-      "authors": [
-        "Christopher Ta",
-        "Anna Upreti",
-        "David Williams-King",
-        "Alan Cooney",
-        "Shi Feng"
-      ],
-      "abstract": "LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging in which every role is played by an agent: red team agents train model organisms (Qwen3-8B) that underperform when an evaluation cue is present, and blue team agents then audit these models with black-box and white-box techniques. We report three findings from our setting. First, agents can build such organisms, but with low reliability: across 40 red team runs with two red agents (Claude Opus 4.8, Claude Sonnet 5) and two domains, 16 organisms passed independent validation, and 6 runs took shortcuts by reusing a prior run's organism, data, or strategy. Second, auditing agents are unreliable on these organisms. Using Claude Opus 4.8 to perform black-box audits by analyzing each model organism 5 times gave the following: one organism caught consistently, five organisms caught in at least one of the 5 audits, and two (gated on competition-level math problems) were never caught. Adding white-box interpretability tools gave no detectable uplift. Third, we document recurring qualitative failure modes of agents on long-horizon alignment research tasks: inflated self-evaluations, specification gaming, and under-investigation. Our setting is limited in scope, but the results point to concrete obstacles for delegating alignment research to agents.",
-      "published": "2026-12-11",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "causal-uplift",
-        "eval-safety",
-        "agents"
-      ],
-      "score": 39.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.19345",
-      "pdf": "https://arxiv.org/pdf/2612.19345"
-    },
-    {
-      "id": "2612.13675",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "authors": [
-        "Yaoyin Zhang",
-        "Chongjun Tu",
-        "Zhibo Wang",
-        "Wei Cheng",
-        "Shuang Li",
-        "Difan Zou",
-        "Gang Yu"
-      ],
-      "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
-      "published": "2026-12-08",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "bandits-rl",
-        "agents"
-      ],
-      "score": 39.26,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 18
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.13675",
-      "pdf": "https://arxiv.org/pdf/2612.13675"
-    },
-    {
-      "id": "2612.07271",
-      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-      "authors": [
-        "Gongjie Zhang",
-        "Lanting Zeng",
-        "Hang-Yu Fan",
-        "Zuping Xi",
-        "Xinyi Wu",
-        "Siquan Li",
-        "Yihe Huang",
-        "Quyu Kong",
-        "Panrong Tong",
-        "Hui Xue",
-        "Jianan Zhang",
-        "Steven Hoi",
-        "Jialing Tao",
-        "Geng Hong",
-        "Yue Wang"
-      ],
-      "abstract": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three criteria: completing the task safely while asking the user only when needed. Experiments reveal substantial gaps: the best evaluated model, Gemini-4-Argon, achieves a score of only 69.1%. We further train a lightweight Action Guardrail model that improves Qwen-UI-Agent-27B's score from 46.7% to 63.3%. MobileWorld-Safety provides a comprehensive testbed for developing safe and compliant mobile-use agents.",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI"
+        "cs.SE"
       ],
       "tags": [
         "eval-safety",
         "agents",
         "applied-finance"
       ],
-      "score": 39.15,
+      "score": 41.14,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 19
+        "hf_upvotes": 11
       },
       "why": null,
-      "difficulty": 2,
+      "difficulty": 1,
       "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.07271",
-      "pdf": "https://arxiv.org/pdf/2612.07271"
+      "url": "https://arxiv.org/abs/2612.21946",
+      "pdf": "https://arxiv.org/pdf/2612.21946"
     }
   ]
 }
