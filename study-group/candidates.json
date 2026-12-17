@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T05:31:49Z",
+  "generated": "2026-12-17T05:30:49Z",
   "window_days": 42,
   "items": [
     {
@@ -58,7 +58,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 69.08,
+      "score": 68.76,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -90,7 +90,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 65.02,
+      "score": 64.62,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -142,7 +142,7 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 52.59,
+      "score": 51.94,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -172,7 +172,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 49.57,
+      "score": 48.97,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -268,7 +268,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 49.22,
+      "score": 48.89,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -306,9 +306,9 @@
         "genai-llm",
         "bandits-rl"
       ],
-      "score": 48.79,
+      "score": 48.83,
       "signals": {
-        "hn_points": 230,
+        "hn_points": 232,
         "hn_comments": 43,
         "hn_url": "https://news.ycombinator.com/item?id=50855968",
         "hf_upvotes": null
@@ -341,7 +341,7 @@
         "eval-safety",
         "recsys-nba"
       ],
-      "score": 46.93,
+      "score": 46.55,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -353,37 +353,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.04936",
       "pdf": "https://arxiv.org/pdf/2612.04936"
-    },
-    {
-      "id": "2611.41722",
-      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
-      "authors": [
-        "Jincheng Xiong",
-        "Jiarong Han",
-        "Hang Zhang",
-        "Mu Xu",
-        "Ming Qian"
-      ],
-      "abstract": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias in early frames. This limitation stems from two coupled factors: (1) the existing KV-cache-based causal architecture strictly prohibits access to future information, resulting in information-poor early caches; and (2) current methods typically anchor the pose constraints to the initial frame, amplifying the early bias throughout the sequence. To address these challenges, we propose Stable3R, a holistic framework that establishes stable geometric references by refining historical caches and anchoring poses to prefixes rather than a single initial frame. Specifically, we first introduce a lookahead-augmented attention mechanism, integrating future observations into past caches. Second, we build on a frame-equivariant architecture and adapt relative-pose supervision to causal prefixes, alleviating the reliance on the biased initial frame. Extensive experiments across multiple benchmarks show that our method consistently boosts reconstruction quality within a strictly causal inference schedule.",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.CV"
-      ],
-      "tags": [
-        "causal-uplift"
-      ],
-      "score": 46.22,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 8
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.41722",
-      "pdf": "https://arxiv.org/pdf/2611.41722"
     },
     {
       "id": "2611.30134",
@@ -406,7 +375,7 @@
         "recsys-nba",
         "eval-safety"
       ],
-      "score": 45.83,
+      "score": 45.6,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -462,7 +431,7 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 45.52,
+      "score": 44.98,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -490,18 +459,90 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 45.33,
+      "score": 44.89,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 117
+        "hf_upvotes": 119
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.16318",
       "pdf": "https://arxiv.org/pdf/2612.16318"
+    },
+    {
+      "id": "2612.26242",
+      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+      "authors": [
+        "Vishalaksh Aggarwal",
+        "Suriya Venkatesan",
+        "Jagan Varadarajan",
+        "Nick Tucey",
+        "Santosh Shankar"
+      ],
+      "abstract": "Music search queries are often ambiguous: \"red\" could be a song, an album, or an artist, depending on the user's intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user's history, requires no separate user tower or additional training. A relevance-gated score combines user features with the base ranker and prevents filter bubbles. The personalization term pairs a discovery signal (taste similarity) with a historical-match signal (play-count affinity), and the mechanism degrades gracefully when no history is available. Online A/B testing on the US storefront yields +0.26% overall conversion and +0.56% on affected sessions, and the mechanism now runs worldwide.",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "causal-uplift"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.26242",
+      "pdf": "https://arxiv.org/pdf/2612.26242"
+    },
+    {
+      "id": "2612.22573",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "authors": [
+        "Yao Zhang",
+        "Shijie Lian",
+        "Bin Yu",
+        "Haishan Liu",
+        "Changti Wu",
+        "Hang Phung",
+        "Zheng Hu",
+        "Ruoqi Yang",
+        "Tao Luo",
+        "Kai Hu",
+        "Yichao Du",
+        "Zhirui Zhang",
+        "Zhaoyang Zeng",
+        "Yu Wu",
+        "Kai Chen"
+      ],
+      "abstract": "Can plain pretrained visual encoders master $360^\\circ$ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, $360^\\circ$-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "tags": [],
+      "score": 43.98,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 241
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.22573",
+      "pdf": "https://arxiv.org/pdf/2612.22573"
     },
     {
       "id": "2612.10511",
@@ -547,7 +588,7 @@
         "applied-finance",
         "agents"
       ],
-      "score": 44.45,
+      "score": 43.98,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -578,7 +619,7 @@
         "eval-safety",
         "applied-finance"
       ],
-      "score": 44.42,
+      "score": 43.88,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -626,7 +667,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 44.34,
+      "score": 43.8,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -638,6 +679,158 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.17172",
       "pdf": "https://arxiv.org/pdf/2612.17172"
+    },
+    {
+      "id": "2612.24647",
+      "title": "A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning",
+      "authors": [
+        "Cedric Pruski",
+        "Celia Da Costa Pereira",
+        "Marcos Da Silveira",
+        "Gabriele Marconi",
+        "Marie Gallais",
+        "Andrea G. B. Tettamanzi"
+      ],
+      "abstract": "In a labor market shaped by automation and digital transformation, lifelong learning is essential for employability and workforce resilience. However, two major challenges limit effective upskilling and reskilling: identifying the competencies required for evolving occupations and selecting training opportunities aligned with individual learning needs. Job advertisements, resumes, and course descriptions often contain implicit, ambiguous, or inconsistent references to skills, making competency matching difficult at scale. To address this problem, we propose a hybrid artificial intelligence framework for personalized learning recommendation in workforce development applications. The proposed method combines generative artificial intelligence with symbolic reasoning in two stages. First, large language models enrich job and training documents with concepts from the European Skills, Competences, Qualifications and Occupations classification. To improve semantic consistency and interoperability, we introduce a graph-based disambiguation method that aligns generated annotations with standardized taxonomy concepts. Second, we develop a logic-based recommendation engine that identifies pedagogically relevant training opportunities according to learners existing competencies and targeted career paths. The framework follows the search-as-learning paradigm and integrates labor-market relevance criteria into the recommendation process. The approach is evaluated on real-world datasets using a manually annotated corpus and expert assessment from human resource specialists. Results demonstrate that the proposed hybrid artificial intelligence approach improves the accuracy and relevance of competency extraction and training recommendation, supporting scalable lifelong learning and intelligent workforce transition management.",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "genai-llm"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.24647",
+      "pdf": "https://arxiv.org/pdf/2612.24647"
+    },
+    {
+      "id": "2612.25623",
+      "title": "Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates",
+      "authors": [
+        "Lawrence Liu",
+        "Wenjie Hu",
+        "Renjie Jiang",
+        "Bin Kuang",
+        "Xuezhu Tian",
+        "Li Yu",
+        "Bin Ren",
+        "Maggie Wu",
+        "Songbin Liu",
+        "Peng Wu",
+        "Linna Du",
+        "Tianqi Lu",
+        "Ziliang Zhao",
+        "Xuhang He",
+        "Yuting Zhang",
+        "Rui Li",
+        "Qunshu Zhang",
+        "Ji Liu"
+      ],
+      "abstract": "Modern recommender systems typically score user-item pairs independently, even though users consume recommendations as ordered slates. This mismatch prevents rankers from modeling how an item's utility depends on earlier recommendations and can place redundant content close together, reducing diversity and degrading user experience. To solve this problem, we propose Generative Contextual Ranking (GCR), which replaces independent scoring with autoregressive, request-level slate construction. At each step, GCR selects an item conditioned on the user's history and the items already placed, capturing inter-item effects such as topical redundancy, complementarity and position dependence. GCR is a lightweight architectural change that can be inserted at any ranking stage without a full-stack rewrite. Its principal cost is the serving overhead of autoregressive decoding, which we offset with a set of serving optimizations that improve throughput by approximately 10x. Experiments on a large-scale short-form video platform and on a public benchmark demonstrate GCR can improve offline prediction quality and deliver statistically significant online gains.",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.25623",
+      "pdf": "https://arxiv.org/pdf/2612.25623"
+    },
+    {
+      "id": "2612.23903",
+      "title": "Hook First, Play Real: Balancing Personalization and Gameplay Fidelity in Game Video Advertising",
+      "authors": [
+        "Ruoxuan Xia",
+        "Yiyan Xu",
+        "Xinting Hu",
+        "Xiaoyou Zhou",
+        "Jiayi Lyu",
+        "Haodong Chen",
+        "Wei Jiang",
+        "Jiaming Zhang",
+        "Liu Zhaojie",
+        "Wenwu Ou",
+        "Wenjie Wang",
+        "Fuli Feng"
+      ],
+      "abstract": "Game video advertising plays an important role in attracting potential players on short-video platforms. Existing rule-based editing approaches preserve gameplay fidelity but offer limited personalization and diversity, whereas directly generating video ads may introduce hallucinated game visuals and mechanics, potentially misleading users. To balance these objectives, we introduce a hybrid generation paradigm that combines personalized generative hooks with authentic gameplay footage, enabling engaging, interest-aligned advertising without compromising gameplay fidelity. To achieve this, we propose GameHook, a hook-centric multi-agent framework that coordinates personalized hook generation and its seamless integration with authentic gameplay. Specifically, GameHook models user preferences at the group level and employs specialized agents to jointly plan ad narratives, generate and refine personalized hooks, and compose coherent audiovisual ads grounded in real gameplay. Furthermore, we develop a two-stage optimization strategy that combines supervised fine-tuning for personalized hook planning with reinforcement learning guided by a reward model trained on 14 million real-world user interaction records. Real-world online A/B experiments demonstrate significant improvements in advertising engagement and game participation, validating the effectiveness of GameHook at industrial scale.",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.CV",
+        "cs.IR"
+      ],
+      "tags": [
+        "agents",
+        "recsys-nba",
+        "bandits-rl"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.23903",
+      "pdf": "https://arxiv.org/pdf/2612.23903"
+    },
+    {
+      "id": "2612.25649",
+      "title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions",
+      "authors": [
+        "Keerthi Gopalakrishnan",
+        "Aysenur Inan",
+        "Abhinav Prakash",
+        "Yokila Arora",
+        "Sushant Kumar",
+        "Kannan Achan"
+      ],
+      "abstract": "A promotional slot often has to pick one action among unlike conversions: signing up for a subscription or credit product (binary), taking a delivery or completing transactions (counts), or redeeming cash rewards (continuous dollars). These labels do not share a relevance scale, and they are not worth the same. Standard learning-to-rank assumes they do, so richer label spaces produce more dispersed pairwise label differences and a shared optimizer can allocate capacity by label resolution rather than user affinity. Scalar per-type reweighting cannot compress that within-type dispersion. We formalize this as heterogeneous entity ranking and present CaVE, a comparable-value mixture-of-experts that makes expected-value ranking well-defined across types. CaVE maps each raw label to a common conversion event so per-type probabilities are comparable, pairs them with an externally estimated causal value term, and routes a shared expert pool with a type-conditioned gate so representations do not collapse. Two heads on the same representation give a controllable value-coverage choice. CaVE-M keeps value out of training, ranks by p*V at scoring, attains the highest value-weighted NDCG (0.762) and expected-value capture (0.870), and can retarget without retraining, but concentrates (coverage 0.332). CaVE-V folds value into training; it trades a little value quality (vNDCG 0.691) for broader coverage (0.622) and is what we deploy. In a large-scale online A/B test against a conversion-optimized production ranker, CaVE-V lifted 30-day customer lifetime revenue by 0.48%. High-value conversions rose, the low-value binary type fell, and click-through per user rose 16%, without collapsing onto a single type.",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "causal-uplift"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.25649",
+      "pdf": "https://arxiv.org/pdf/2612.25649"
     },
     {
       "id": "2612.20551",
@@ -661,7 +854,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 43.98,
+      "score": 43.35,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -673,102 +866,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.20551",
       "pdf": "https://arxiv.org/pdf/2612.20551"
-    },
-    {
-      "id": "2612.21285",
-      "title": "Trust-Aware Recommenders in Multi-Armed Bandits",
-      "authors": [
-        "Lee Cohen",
-        "Connie Hong",
-        "Sigal Oren"
-      ],
-      "abstract": "Many settings involve repeated interaction between a human and an AI agent, in which the AI recommends actions and the human decides whether to follow them. Prior work has studied how the AI should adapt its recommendations to the human's learning process. We focus on another central component of this interaction: trust. We introduce a multi-armed bandit model in which a human follows recommendations with a probability determined by their trust, which evolves according to the outcomes of past recommendations. We show that trust-blind versions of UCB, MOSS, and Thompson Sampling recommenders can cause trust to collapse with positive probability, leading to linear regret. We then introduce a trust-aware policy that temporarily aligns with the human's preferred action when trust is low. We derive a general regret upper bound in terms of the behavior of the base recommender and show that, for UCB, MOSS, and Thompson Sampling, the trust-aware policy retains the standard dependence on the time horizon.",
-      "published": "2026-12-14",
-      "categories": [
-        "cs.LG"
-      ],
-      "tags": [
-        "bandits-rl",
-        "recsys-nba"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.21285",
-      "pdf": "https://arxiv.org/pdf/2612.21285"
-    },
-    {
-      "id": "2612.21451",
-      "title": "Latent Readouts for LLM-Based Recommendation",
-      "authors": [
-        "Zesheng Li",
-        "Shan Chen",
-        "Chengchang Pan",
-        "Honggang Qi"
-      ],
-      "abstract": "Language-model recommenders form latent states by feeding back hidden states or generating preliminary recommendations. Can the title decoder form these states as it reads the interaction history? ReadRec appends learned readouts to the history prompt. Causal attention lets each readout gather evidence from the history. Next-title prediction trains the readouts and decoder jointly. We derive how the readouts depend on historical tokens and how title supervision updates their queries. On three product domains, ReadRec improves all four metrics over the corresponding decoder baseline under both decoding settings. It leads IntuRec in 11 of 12 comparisons under B decoding and all 12 under D. Four readouts add 6,144 parameters to a 1.5B decoder. ReadRec reaches 2.65--2.68 times IntuRec's online throughput on an A800 and uses 50.2% fewer parameters in its online recommendation pipeline. The code is available at https://github.com/LIZESHENG13/ReadRec.",
-      "published": "2026-12-14",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "genai-llm"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.21451",
-      "pdf": "https://arxiv.org/pdf/2612.21451"
-    },
-    {
-      "id": "2612.21573",
-      "title": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
-      "authors": [
-        "Zhipeng Yi",
-        "Ruizi Wang",
-        "Chen Xu",
-        "Chuyuan Wang",
-        "Xiaoshuang Chen",
-        "Kaiqiao Zhan",
-        "Yongqi Liu",
-        "Wenjie Wang"
-      ],
-      "abstract": "The emergence of Large Language Models (LLMs) has made user simulation a promising paradigm for evaluating recommendation strategies without costly online experiments. Short-video recommendation is especially challenging because users watch continuous video sequences within each visit while exhibiting persistent consumption patterns across sessions. Existing LLM-based simulators rely on prompting or token-level fine-tuning to model item-level or single-session responses, leaving cross-session behavioral consistency unmodeled in the training objective. Through an empirical analysis of longitudinal short-video logs, we observe substantial cross-session persistence in user consumption intensity. Grounded in economic habit-formation theory, where past consumption accumulates into a habit stock that shapes current utility, we propose HabitSim, a habit-aware LLM user simulator. HabitSim formulates a surrogate reward that integrates concave intra-session gratification utility with a session-level habit bonus governed by the user's historical habit stock. To make parameter estimation reliable on real-world interaction logs, we introduce a multi-task denoising module that extracts a calibrated engagement target from noisy click and completion feedback, and design a reliability-weighted hybrid reward that interpolates between population-level and personalized utility parameters according to user-level data support. Initialized via supervised fine-tuning, HabitSim optimizes session-level watch-time trajectories with Group Relative Policy Optimization (GRPO). Extensive experiments on two real-world datasets demonstrate that HabitSim outperforms traditional watch-time predictors and representative LLM-based simulators across video-level, session-level, and distributional metrics, while providing informative signals for downstream policy analysis and cold-start recommendation.",
-      "published": "2026-12-14",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "genai-llm",
-        "recsys-nba"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.21573",
-      "pdf": "https://arxiv.org/pdf/2612.21573"
     },
     {
       "id": "2611.21885",
@@ -794,7 +891,7 @@
       "tags": [
         "genai-llm"
       ],
-      "score": 43.5,
+      "score": 43.34,
       "signals": {
         "hn_points": 495,
         "hn_comments": 147,
@@ -808,58 +905,20 @@
       "pdf": "https://arxiv.org/pdf/2611.21885"
     },
     {
-      "id": "2612.20728",
-      "title": "Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems",
+      "id": "2612.21285",
+      "title": "Trust-Aware Recommenders in Multi-Armed Bandits",
       "authors": [
-        "Michael Benigni",
-        "Andrea Pisani",
-        "Matteo D'Agostino",
-        "Paolo Cremonesi",
-        "Maurizio Ferrari Dacrema",
-        "Dietmar Jannach"
+        "Lee Cohen",
+        "Connie Hong",
+        "Sigal Oren"
       ],
-      "abstract": "In 2019, an alarming reproducibility study of then-recent recommendation models identified major shortcomings in common research practices. Beyond limited reproducibility, the authors found that progress in the field was largely hampered by experimental designs in which newly proposed models were compared against weak or insufficiently tuned baselines. Half a decade later, we revisit these concerns to assess whether the community has adopted more rigorous methodological standards and whether claims of outperforming the state-of-the-art can be validated more reliably today. To this end, we attempted to reproduce the results of seven papers published at a premier venue for recommender systems research. We also refine the methodology of previous reproducibility studies through a three-way comparison of published measurements, results obtained from the original source code, and repeated executions of validated ported implementations. Combined with a reproducibility criterion based on relative error across repeated runs and statistical significance testing, this approach enables a more detailed investigation of the potential causes of non-reproducibility and the empirical evidence supporting claimed improvements. Our findings are sobering. Reproducibility remains an unresolved challenge, with many results proving difficult to reproduce. More concerningly, the reported effectiveness gains largely disappear when the proposed methods are compared with properly tuned baseline methods from the literature: of the seven analyzed methods, only one approach reliably outperformed baselines in most, though not all, evaluated settings. These findings suggest that methodological weaknesses continue to persist in the field and highlight the need for greater rigor throughout the scientific process, including experimental design, research reporting, and peer review.",
-      "published": "2026-12-13",
+      "abstract": "Many settings involve repeated interaction between a human and an AI agent, in which the AI recommends actions and the human decides whether to follow them. Prior work has studied how the AI should adapt its recommendations to the human's learning process. We focus on another central component of this interaction: trust. We introduce a multi-armed bandit model in which a human follows recommendations with a probability determined by their trust, which evolves according to the outcomes of past recommendations. We show that trust-blind versions of UCB, MOSS, and Thompson Sampling recommenders can cause trust to collapse with positive probability, leading to linear regret. We then introduce a trust-aware policy that temporarily aligns with the human's preferred action when trust is low. We derive a general regret upper bound in terms of the behavior of the base recommender and show that, for UCB, MOSS, and Thompson Sampling, the trust-aware policy retains the standard dependence on the time horizon.",
+      "published": "2026-12-14",
       "categories": [
-        "cs.IR",
-        "cs.AI",
         "cs.LG"
       ],
       "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.20728",
-      "pdf": "https://arxiv.org/pdf/2612.20728"
-    },
-    {
-      "id": "2612.20941",
-      "title": "TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation",
-      "authors": [
-        "Sundaram",
-        "Sambhav Mishra",
-        "Aggimalla Abhishek",
-        "Nenavath Likhith Naik",
-        "Snehalatha S H",
-        "Animesh Chaturvedi"
-      ],
-      "abstract": "Travel planning requires coordinating multiple heterogeneous services, often leading to fragmented user experiences. We present TravelPlanner, a cloud-based full-stack system that integrates large language models (LLMs) with real-time data services to generate personalized, end-to-end travel itineraries. The system combines (i) Gemini-based itinerary generation, (ii) a schedule-aware multimodal route optimization module using A* search, and (iii) cloud-native data services for scalable personalization via user historical data. Unlike traditional recommenders, TravelPlanner produces coherent day-by-day plans directly from natural language inputs while respecting constraints such as budget, duration, and transport availability. The comparative route analysis demonstrates fastest, cheapest, and balanced routes with respect to travel time and overall cost.",
-      "published": "2026-12-13",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "tags": [
-        "genai-llm",
+        "bandits-rl",
         "recsys-nba"
       ],
       "score": 42.93,
@@ -872,42 +931,8 @@
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.20941",
-      "pdf": "https://arxiv.org/pdf/2612.20941"
-    },
-    {
-      "id": "2612.20940",
-      "title": "CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems",
-      "authors": [
-        "Huishi Luo",
-        "Suixin Zhang",
-        "Wei Chen",
-        "Yiqing Wu",
-        "Longrui Chen",
-        "Fuzhen Zhuang",
-        "Hao Geng"
-      ],
-      "abstract": "Feature selection is a critical step for optimizing large-scale deep recommendation systems. Most existing methods follow a score-only paradigm that assigns an independent scalar importance score to each feature field. However, such methods are prone to an early-score lock-in phenomenon: features favored during early optimization become entrenched through representation co-adaptation, preventing informative but initially underestimated features from recovering their utility. Furthermore, they fail to eliminate structural redundancy among highly correlated features. Consequently, the model inevitably converges on a suboptimal feature subset. To address these issues, we propose CRAFT, a structure-aware feature selection framework that explicitly models inter-feature dependencies to rectify credit misallocation. Specifically, CRAFT parameterizes feature dependencies in a differentiable manner and propagates feature representations over the learned graph, enabling the dependency structure to be jointly optimized with the recommendation objective. Additionally, we introduce causally-inspired counterfactual interventions over multiple features to estimate their joint effects, such as synergy and interference, which guide hierarchical credit reallocation along the learned dependency paths. Extensive experiments on four public datasets and five backbones demonstrate that CRAFT significantly outperforms existing methods. The learned dependency graph not only improves performance but also provides transparent insights into feature relationships, offering actionable guidance for subsequent feature engineering.",
-      "published": "2026-12-13",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "tabular-timeseries"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.20940",
-      "pdf": "https://arxiv.org/pdf/2612.20940"
+      "url": "https://arxiv.org/abs/2612.21285",
+      "pdf": "https://arxiv.org/pdf/2612.21285"
     },
     {
       "id": "2612.21487",
@@ -940,7 +965,7 @@
         "bandits-rl",
         "genai-llm"
       ],
-      "score": 42.68,
+      "score": 42.03,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -954,68 +979,61 @@
       "pdf": "https://arxiv.org/pdf/2612.21487"
     },
     {
-      "id": "2612.22942",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "id": "2612.25940",
+      "title": "Neyman-Orthogonal Kernel Tests for Equality of Regression Functions with Implications for Causal Inference",
       "authors": [
-        "Jini Yang",
-        "Chenglin Cui",
-        "Seungryong Kim",
-        "Changjae Oh"
+        "Ao Sun",
+        "Paromita Dubey"
       ],
-      "abstract": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.",
-      "published": "2026-12-14",
+      "abstract": "We study testing equality of regression functions across two populations with different covariate distributions, where the regression functions are estimated by flexible machine learning. We construct pseudo-residuals by multiplying residuals from the pooled outcome and population-indicator regressions. Under strict overlap, their conditional mean identifies the regression contrast, while Neyman orthogonality removes first-order population bias from nuisance estimation. We embed this conditional mean in a reproducing kernel Hilbert space to define the Neyman-orthogonal regression discrepancy, and calibrate the test using a Gaussian multiplier bootstrap. We establish a finite-sample calibration bound separating oracle Gaussian approximation, nuisance estimation and covariance estimation errors. Our result gives conditions for valid and powerful inference without sample splitting. In a fixed Gaussian regression model, our test attains the minimax separation rate given by the inverse square root of the sample size. Under suitable assumptions, the test covers tests of zero conditional average treatment effects, zero conditional local average treatment effects, and zero conditional treatment effects in sharp regression discontinuity designs, without estimating these effect functions. Numerical studies examine size and power and illustrate gains over competing methods. We apply the test to negotiation dialogues to assess whether the relationship between participant satisfaction and opening-language covariates differs across environments.",
+      "published": "2026-12-16",
       "categories": [
-        "cs.CV"
+        "stat.ME",
+        "stat.ML"
       ],
       "tags": [
-        "tabular-timeseries"
+        "causal-uplift",
+        "ml-methods"
       ],
-      "score": 41.19,
+      "score": 41.28,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 31
+        "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.22942",
-      "pdf": "https://arxiv.org/pdf/2612.22942"
+      "difficulty": 4,
+      "kind": "theory",
+      "url": "https://arxiv.org/abs/2612.25940",
+      "pdf": "https://arxiv.org/pdf/2612.25940"
     },
     {
-      "id": "2612.21946",
-      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "id": "2612.25389",
+      "title": "Generalized Difference-in-Differences: Honest DiD on Two Axes, and Its Regularization Counterpart",
       "authors": [
-        "Yifei Li",
-        "Zhehao Yin",
-        "Jie Yan",
-        "Zhensu Sun"
+        "Keunkwan Ryu"
       ],
-      "abstract": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining research validity and capital safety. Yet existing repository-level benchmarks focus on general-purpose software infrastructure, leaving quantitative engineering reliability unmeasured. To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading with audited contracts. Across 19 models from 8 families, even the strongest frontier models resolve under 60% of tasks, with 72.0% of failures arising from silent quantitative or regression violations versus 9.7% general SE errors, confirming a persistent reliability gap in quantitative software engineering. The SWE-Quant dataset will be publicly released upon acceptance.",
-      "published": "2026-12-14",
+      "abstract": "Difference-in-differences rests on parallel trends, which the data cannot confirm. Honest DiD relaxes the assumption rather than imposing it exactly: it allows parallel trends to fail by up to a bounded multiple of the pre-treatment deviation the design displays, and reports the largest multiple that can be allowed without overturning a conclusion, its breakdown value. This paper develops Generalized Difference-in-Differences (GDD), which poses the same question as a regularization problem. The breakdown value, an identification concept, turns out to be derivable from a seemingly unrelated regularization problem, and the answer to that problem in turn takes the form of a breakdown value. The breakdown value is a ratio of coefficients from the long regression, in which all interactions enter together, the treatment coefficient over the largest placebo coefficient, and it is exactly the largest handicap the treatment coefficient can carry and still be the last shrunk to zero under soft thresholding. Conversely, the critical handicap of an asymmetrically penalized GDD regression, the GDD LASSO, is exactly a ratio of the same form, built from short regressions that each contain a single interaction. The two thus arrive at the same form, yet they are never the same function of the cell means, because the long regression measures each interaction net of the others and the short regressions measure each on its own. GDD extends honesty from the time axis to the group axis, opened by a second comparison group, and to both at once, and shows that pooling either axis away tends to overstate robustness. Both multipliers are point identified, and we report one-sided lower confidence bounds for them.",
+      "published": "2026-12-15",
       "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.SE"
+        "econ.EM"
       ],
       "tags": [
-        "eval-safety",
-        "agents",
-        "applied-finance"
+        "causal-uplift"
       ],
-      "score": 41.14,
+      "score": 40.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 11
+        "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 1,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.21946",
-      "pdf": "https://arxiv.org/pdf/2612.21946"
+      "difficulty": 3,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.25389",
+      "pdf": "https://arxiv.org/pdf/2612.25389"
     }
   ]
 }
