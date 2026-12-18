@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T05:30:49Z",
+  "generated": "2026-12-18T05:32:48Z",
   "window_days": 42,
   "items": [
     {
@@ -58,7 +58,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 68.76,
+      "score": 68.44,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -90,7 +90,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 64.62,
+      "score": 64.24,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -142,12 +142,12 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 51.94,
+      "score": 61.28,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 40
+        "hf_upvotes": 238
       },
       "why": null,
       "difficulty": 2,
@@ -172,18 +172,56 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 48.97,
+      "score": 49.63,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 86
+        "hf_upvotes": 107
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.20313",
       "pdf": "https://arxiv.org/pdf/2612.20313"
+    },
+    {
+      "id": "2509.24372",
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "authors": [
+        "Xin Qiu",
+        "Yulu Gan",
+        "Conor F. Hayes",
+        "Qiyao Liang",
+        "Yinggan Xu",
+        "Roberto Dailey",
+        "Elliot Meyerson",
+        "Babak Hodjat",
+        "Risto Miikkulainen"
+      ],
+      "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
+      "published": "2025-09-29",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "tags": [
+        "genai-llm",
+        "bandits-rl"
+      ],
+      "score": 48.83,
+      "signals": {
+        "hn_points": 232,
+        "hn_comments": 43,
+        "hn_url": "https://news.ycombinator.com/item?id=50855968",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "pdf": "https://arxiv.org/pdf/2509.24372"
     },
     {
       "id": "2611.40844",
@@ -268,7 +306,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 48.89,
+      "score": 48.58,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -280,44 +318,6 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2611.40844",
       "pdf": "https://arxiv.org/pdf/2611.40844"
-    },
-    {
-      "id": "2509.24372",
-      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
-      "authors": [
-        "Xin Qiu",
-        "Yulu Gan",
-        "Conor F. Hayes",
-        "Qiyao Liang",
-        "Yinggan Xu",
-        "Roberto Dailey",
-        "Elliot Meyerson",
-        "Babak Hodjat",
-        "Risto Miikkulainen"
-      ],
-      "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
-      "published": "2025-09-29",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.NE"
-      ],
-      "tags": [
-        "genai-llm",
-        "bandits-rl"
-      ],
-      "score": 48.83,
-      "signals": {
-        "hn_points": 232,
-        "hn_comments": 43,
-        "hn_url": "https://news.ycombinator.com/item?id=50855968",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "pdf": "https://arxiv.org/pdf/2509.24372"
     },
     {
       "id": "2612.04936",
@@ -341,7 +341,7 @@
         "eval-safety",
         "recsys-nba"
       ],
-      "score": 46.55,
+      "score": 46.19,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -355,38 +355,32 @@
       "pdf": "https://arxiv.org/pdf/2612.04936"
     },
     {
-      "id": "2611.30134",
-      "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+      "id": "2612.16318",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
       "authors": [
-        "Linxi Xie",
-        "Chonghua Liao",
-        "Mengxuan Wu",
-        "Guandao Yang",
-        "Zhangyang Wang",
-        "Kai Wang"
+        "LingSante Team"
       ],
-      "abstract": "Personalized large language models (LLMs) should continually adapt to users' evolving preferences. Yet extracting preference changes from noisy interaction histories while supporting inexpensive updates remains challenging. We introduce WASP (Weight Adaptation for Streaming Personalization), a recurrent framework that captures fine-grained preferences directly from raw user interactions and generates personalized LoRA adapters without expensive per-user optimization. Specifically, WASP achieves this by training a shared hypernetwork that maintains a compact user representation and outputs adapter weights in a single forward pass. As new interactions arrive, WASP updates this representation without reprocessing full interaction history, enabling continual adaptation with per-update costs independent of history length. Experiments on personalization benchmarks and chronological interaction streams show that WASP sustains high-quality personalization over long horizons under fixed compute and storage budgets. Together, these results support efficient streaming personalization and facilitate privacy-preserving on-device deployment.",
-      "published": "2026-11-23",
+      "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
+      "published": "2026-12-10",
       "categories": [
-        "cs.AI"
+        "cs.CL"
       ],
       "tags": [
-        "genai-llm",
-        "recsys-nba",
-        "eval-safety"
+        "agents",
+        "bandits-rl"
       ],
-      "score": 45.6,
+      "score": 44.42,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 16
+        "hf_upvotes": 120
       },
       "why": null,
-      "difficulty": 1,
+      "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2611.30134",
-      "pdf": "https://arxiv.org/pdf/2611.30134"
+      "url": "https://arxiv.org/abs/2612.16318",
+      "pdf": "https://arxiv.org/pdf/2612.16318"
     },
     {
       "id": "2612.17181",
@@ -431,78 +425,18 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 44.98,
+      "score": 44.09,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 121
+        "hf_upvotes": 113
       },
       "why": null,
       "difficulty": 2,
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.17181",
       "pdf": "https://arxiv.org/pdf/2612.17181"
-    },
-    {
-      "id": "2612.16318",
-      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "authors": [
-        "LingSante Team"
-      ],
-      "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.CL"
-      ],
-      "tags": [
-        "agents",
-        "bandits-rl"
-      ],
-      "score": 44.89,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 119
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.16318",
-      "pdf": "https://arxiv.org/pdf/2612.16318"
-    },
-    {
-      "id": "2612.26242",
-      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
-      "authors": [
-        "Vishalaksh Aggarwal",
-        "Suriya Venkatesan",
-        "Jagan Varadarajan",
-        "Nick Tucey",
-        "Santosh Shankar"
-      ],
-      "abstract": "Music search queries are often ambiguous: \"red\" could be a song, an album, or an artist, depending on the user's intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user's history, requires no separate user tower or additional training. A relevance-gated score combines user features with the base ranker and prevents filter bubbles. The personalization term pairs a discovery signal (taste similarity) with a historical-match signal (play-count affinity), and the mechanism degrades gracefully when no history is available. Online A/B testing on the US storefront yields +0.26% overall conversion and +0.56% on affected sessions, and the mechanism now runs worldwide.",
-      "published": "2026-12-16",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "causal-uplift"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.26242",
-      "pdf": "https://arxiv.org/pdf/2612.26242"
     },
     {
       "id": "2612.22573",
@@ -531,18 +465,50 @@
         "cs.AI"
       ],
       "tags": [],
-      "score": 43.98,
+      "score": 44.06,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 241
+        "hf_upvotes": 273
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.22573",
       "pdf": "https://arxiv.org/pdf/2612.22573"
+    },
+    {
+      "id": "2612.26242",
+      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+      "authors": [
+        "Vishalaksh Aggarwal",
+        "Suriya Venkatesan",
+        "Jagan Varadarajan",
+        "Nick Tucey",
+        "Santosh Shankar"
+      ],
+      "abstract": "Music search queries are often ambiguous: \"red\" could be a song, an album, or an artist, depending on the user's intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user's history, requires no separate user tower or additional training. A relevance-gated score combines user features with the base ranker and prevents filter bubbles. The personalization term pairs a discovery signal (taste similarity) with a historical-match signal (play-count affinity), and the mechanism degrades gracefully when no history is available. Online A/B testing on the US storefront yields +0.26% overall conversion and +0.56% on affected sessions, and the mechanism now runs worldwide.",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "causal-uplift"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.26242",
+      "pdf": "https://arxiv.org/pdf/2612.26242"
     },
     {
       "id": "2612.10511",
@@ -588,7 +554,7 @@
         "applied-finance",
         "agents"
       ],
-      "score": 43.98,
+      "score": 43.54,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -600,37 +566,6 @@
       "kind": "survey",
       "url": "https://arxiv.org/abs/2612.10511",
       "pdf": "https://arxiv.org/pdf/2612.10511"
-    },
-    {
-      "id": "2612.16507",
-      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
-      "authors": [
-        "Tao Han",
-        "Haiyan Yin",
-        "Jie-Jing Shao"
-      ],
-      "abstract": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared spatial sensitivities and aligned perturbation directions. We then propose alignment-based fusion rules on a bank of public models to improve transfer across scales. Across six held-out targets and three seeds, fusion raises the mean ASR over a single D3-9B source from 12.9\\% to 27.3\\% on Hateful Memes, 20.1\\% to 48.7\\% on FinMME, 13.6\\% to 39.6\\% on KIE, and 21.0\\% to 52.1\\% on DecisionRobust. We also evaluate the model-bank attack on two commercial APIs, including Jev. Adversarial training mitigates model-bank attacks within the training domain, whereas its effects on other domains are smaller and less consistent, underscoring the need for lineage-aware defenses for private decision models. Keywords: AI Safety, Jev, System One Models, Adversarial Attacks, Red Teaming",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "tags": [
-        "eval-safety",
-        "applied-finance"
-      ],
-      "score": 43.88,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 23
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.16507",
-      "pdf": "https://arxiv.org/pdf/2612.16507"
     },
     {
       "id": "2612.17172",
@@ -667,12 +602,12 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 43.8,
+      "score": 43.46,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 98
+        "hf_upvotes": 101
       },
       "why": null,
       "difficulty": 2,
@@ -681,26 +616,163 @@
       "pdf": "https://arxiv.org/pdf/2612.17172"
     },
     {
-      "id": "2612.24647",
-      "title": "A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning",
+      "id": "2612.16507",
+      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
       "authors": [
-        "Cedric Pruski",
-        "Celia Da Costa Pereira",
-        "Marcos Da Silveira",
-        "Gabriele Marconi",
-        "Marie Gallais",
-        "Andrea G. B. Tettamanzi"
+        "Tao Han",
+        "Haiyan Yin",
+        "Jie-Jing Shao"
       ],
-      "abstract": "In a labor market shaped by automation and digital transformation, lifelong learning is essential for employability and workforce resilience. However, two major challenges limit effective upskilling and reskilling: identifying the competencies required for evolving occupations and selecting training opportunities aligned with individual learning needs. Job advertisements, resumes, and course descriptions often contain implicit, ambiguous, or inconsistent references to skills, making competency matching difficult at scale. To address this problem, we propose a hybrid artificial intelligence framework for personalized learning recommendation in workforce development applications. The proposed method combines generative artificial intelligence with symbolic reasoning in two stages. First, large language models enrich job and training documents with concepts from the European Skills, Competences, Qualifications and Occupations classification. To improve semantic consistency and interoperability, we introduce a graph-based disambiguation method that aligns generated annotations with standardized taxonomy concepts. Second, we develop a logic-based recommendation engine that identifies pedagogically relevant training opportunities according to learners existing competencies and targeted career paths. The framework follows the search-as-learning paradigm and integrates labor-market relevance criteria into the recommendation process. The approach is evaluated on real-world datasets using a manually annotated corpus and expert assessment from human resource specialists. Results demonstrate that the proposed hybrid artificial intelligence approach improves the accuracy and relevance of competency extraction and training recommendation, supporting scalable lifelong learning and intelligent workforce transition management.",
+      "abstract": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared spatial sensitivities and aligned perturbation directions. We then propose alignment-based fusion rules on a bank of public models to improve transfer across scales. Across six held-out targets and three seeds, fusion raises the mean ASR over a single D3-9B source from 12.9\\% to 27.3\\% on Hateful Memes, 20.1\\% to 48.7\\% on FinMME, 13.6\\% to 39.6\\% on KIE, and 21.0\\% to 52.1\\% on DecisionRobust. We also evaluate the model-bank attack on two commercial APIs, including Jev. Adversarial training mitigates model-bank attacks within the training domain, whereas its effects on other domains are smaller and less consistent, underscoring the need for lineage-aware defenses for private decision models. Keywords: AI Safety, Jev, System One Models, Adversarial Attacks, Red Teaming",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "tags": [
+        "eval-safety",
+        "applied-finance"
+      ],
+      "score": 43.37,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 23
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.16507",
+      "pdf": "https://arxiv.org/pdf/2612.16507"
+    },
+    {
+      "id": "2611.21885",
+      "title": "Language Models Can Rewrite Their Own Weights",
+      "authors": [
+        "Jiajun Fan",
+        "Neil He",
+        "Changyi Yang",
+        "Andy Mao",
+        "Xi Zhu",
+        "Chaoran Cheng",
+        "Kaiqu Liang",
+        "Shuaike Shen",
+        "Zetian Li",
+        "Ruihan Guo",
+        "Ge Liu"
+      ],
+      "abstract": "A language model is trained once and frozen. Making it better takes another training run, or a prompt, a harness or extra computation at inference that is gone once the task ends. We show a third way: to our knowledge for the first time, a language model rewrites its own weights by its own reasoning and becomes better, with no gradients and no training. We call this self-rewriting: the model is its own optimizer. In earlier work, a frontier model edited a much smaller one; here an open 27B model, given its weights, its graded answers and the ability to run itself, diagnoses its own failure and rewrites the weights behind it. It surpasses itself: its own edit makes it 6.6 points more accurate on problems it never saw. It keeps getting better: it tests its edits on practice problems and submits only what works, each edit improving on the last, and over eight consecutive sessions its accuracy only rises. It repairs a damaged copy of itself, like a broken robot that fixes itself without being rebuilt: the copy solves almost nothing, yet with no retraining and without ever reading the original weights, the model brings it back to over 80% of the original accuracy on image tasks it never saw. And the ability emerges with scale: in one model family, the smaller models make no edit or break themselves, and only the largest improves and repairs itself. Unlike test-time scaling, self-rewriting writes its gain into the weights, at no cost per answer; unlike training, it runs only forward passes, as serving does. The wall between training and inference is a limit of our tools, not a property of intelligence. We believe self-rewriting is a necessary step toward recursive self-improvement: a model that, like a human, does not separate training from inference could keep upgrading itself for life, with no larger model, no harness or prompt engineering, and no pre- or post-training.",
+      "published": "2026-11-16",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm"
+      ],
+      "score": 43.18,
+      "signals": {
+        "hn_points": 495,
+        "hn_comments": 147,
+        "hn_url": "https://news.ycombinator.com/item?id=50577265",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2611.21885",
+      "pdf": "https://arxiv.org/pdf/2611.21885"
+    },
+    {
+      "id": "2612.21946",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "authors": [
+        "Yifei Li",
+        "Zhehao Yin",
+        "Jie Yan",
+        "Zhensu Sun"
+      ],
+      "abstract": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining research validity and capital safety. Yet existing repository-level benchmarks focus on general-purpose software infrastructure, leaving quantitative engineering reliability unmeasured. To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading with audited contracts. Across 19 models from 8 families, even the strongest frontier models resolve under 60% of tasks, with 72.0% of failures arising from silent quantitative or regression violations versus 9.7% general SE errors, confirming a persistent reliability gap in quantitative software engineering. The SWE-Quant dataset will be publicly released upon acceptance.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "tags": [
+        "eval-safety",
+        "agents",
+        "applied-finance"
+      ],
+      "score": 43.03,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 20
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.21946",
+      "pdf": "https://arxiv.org/pdf/2612.21946"
+    },
+    {
+      "id": "2612.20551",
+      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+      "authors": [
+        "Yanfei Zhang",
+        "Xu Lin",
+        "Gengsheng Li",
+        "Guanting Dong",
+        "Size Wu",
+        "Chengpeng Li",
+        "Xiaohui Wu",
+        "Shuwei Sun",
+        "Jiayi Zhang"
+      ],
+      "abstract": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose capability gaps via token-level KL divergence, synthesizes targeted problems within a fixed pipeline, and iterates self-evolution via on-policy distillation (OPD) and reinforcement learning (RL). Starting from a base model forked into student and teacher copies, SENS performs one cold-start RL update on 1,024 external math problems and then operates entirely without external problem banks under a fixed finite-integer interpreter. Each round trains a synthesizer to amplify teacher-student conditional divergence, transfers preferences via OPD, re-selects RL problems by combining divergence with verifiable accuracy advantage, and runs GRPO from a student copy to form the next teacher. Over nine self-generated rounds on Qwen3-4B, SENS raises the six-benchmark math average by 24.28 percentage points above the cold-start teacher to 68.05% (AIME2024: 28.96% to 60.42%), transferring across mathematical structures to geometry and continuous math (45.33% of AIME net gain) and zero-shot to coding. Mechanistic analysis explains why this loop works: same-architecture teachers allow small-budget synthetic OPD to reliably absorb policy preferences, outcome-advantage re-selection isolates residual gaps even when average token distributions are close, and each RL round introduces new update directions rather than repeating prior extrapolation.",
+      "published": "2026-12-13",
+      "categories": [
+        "cs.LG"
+      ],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 42.95,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 29
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.20551",
+      "pdf": "https://arxiv.org/pdf/2612.20551"
+    },
+    {
+      "id": "2612.25649",
+      "title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions",
+      "authors": [
+        "Keerthi Gopalakrishnan",
+        "Aysenur Inan",
+        "Abhinav Prakash",
+        "Yokila Arora",
+        "Sushant Kumar",
+        "Kannan Achan"
+      ],
+      "abstract": "A promotional slot often has to pick one action among unlike conversions: signing up for a subscription or credit product (binary), taking a delivery or completing transactions (counts), or redeeming cash rewards (continuous dollars). These labels do not share a relevance scale, and they are not worth the same. Standard learning-to-rank assumes they do, so richer label spaces produce more dispersed pairwise label differences and a shared optimizer can allocate capacity by label resolution rather than user affinity. Scalar per-type reweighting cannot compress that within-type dispersion. We formalize this as heterogeneous entity ranking and present CaVE, a comparable-value mixture-of-experts that makes expected-value ranking well-defined across types. CaVE maps each raw label to a common conversion event so per-type probabilities are comparable, pairs them with an externally estimated causal value term, and routes a shared expert pool with a type-conditioned gate so representations do not collapse. Two heads on the same representation give a controllable value-coverage choice. CaVE-M keeps value out of training, ranks by p*V at scoring, attains the highest value-weighted NDCG (0.762) and expected-value capture (0.870), and can retarget without retraining, but concentrates (coverage 0.332). CaVE-V folds value into training; it trades a little value quality (vNDCG 0.691) for broader coverage (0.622) and is what we deploy. In a large-scale online A/B test against a conversion-optimized production ranker, CaVE-V lifted 30-day customer lifetime revenue by 0.48%. High-value conversions rose, the low-value binary type fell, and click-through per user rose 16%, without collapsing onto a single type.",
       "published": "2026-12-15",
       "categories": [
         "cs.IR"
       ],
       "tags": [
         "recsys-nba",
-        "genai-llm"
+        "causal-uplift"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -709,9 +781,9 @@
       },
       "why": null,
       "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.24647",
-      "pdf": "https://arxiv.org/pdf/2612.24647"
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.25649",
+      "pdf": "https://arxiv.org/pdf/2612.25649"
     },
     {
       "id": "2612.25623",
@@ -745,7 +817,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -786,7 +858,7 @@
         "recsys-nba",
         "bandits-rl"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -800,126 +872,24 @@
       "pdf": "https://arxiv.org/pdf/2612.23903"
     },
     {
-      "id": "2612.25649",
-      "title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions",
+      "id": "2612.24647",
+      "title": "A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning",
       "authors": [
-        "Keerthi Gopalakrishnan",
-        "Aysenur Inan",
-        "Abhinav Prakash",
-        "Yokila Arora",
-        "Sushant Kumar",
-        "Kannan Achan"
+        "Cedric Pruski",
+        "Celia Da Costa Pereira",
+        "Marcos Da Silveira",
+        "Gabriele Marconi",
+        "Marie Gallais",
+        "Andrea G. B. Tettamanzi"
       ],
-      "abstract": "A promotional slot often has to pick one action among unlike conversions: signing up for a subscription or credit product (binary), taking a delivery or completing transactions (counts), or redeeming cash rewards (continuous dollars). These labels do not share a relevance scale, and they are not worth the same. Standard learning-to-rank assumes they do, so richer label spaces produce more dispersed pairwise label differences and a shared optimizer can allocate capacity by label resolution rather than user affinity. Scalar per-type reweighting cannot compress that within-type dispersion. We formalize this as heterogeneous entity ranking and present CaVE, a comparable-value mixture-of-experts that makes expected-value ranking well-defined across types. CaVE maps each raw label to a common conversion event so per-type probabilities are comparable, pairs them with an externally estimated causal value term, and routes a shared expert pool with a type-conditioned gate so representations do not collapse. Two heads on the same representation give a controllable value-coverage choice. CaVE-M keeps value out of training, ranks by p*V at scoring, attains the highest value-weighted NDCG (0.762) and expected-value capture (0.870), and can retarget without retraining, but concentrates (coverage 0.332). CaVE-V folds value into training; it trades a little value quality (vNDCG 0.691) for broader coverage (0.622) and is what we deploy. In a large-scale online A/B test against a conversion-optimized production ranker, CaVE-V lifted 30-day customer lifetime revenue by 0.48%. High-value conversions rose, the low-value binary type fell, and click-through per user rose 16%, without collapsing onto a single type.",
+      "abstract": "In a labor market shaped by automation and digital transformation, lifelong learning is essential for employability and workforce resilience. However, two major challenges limit effective upskilling and reskilling: identifying the competencies required for evolving occupations and selecting training opportunities aligned with individual learning needs. Job advertisements, resumes, and course descriptions often contain implicit, ambiguous, or inconsistent references to skills, making competency matching difficult at scale. To address this problem, we propose a hybrid artificial intelligence framework for personalized learning recommendation in workforce development applications. The proposed method combines generative artificial intelligence with symbolic reasoning in two stages. First, large language models enrich job and training documents with concepts from the European Skills, Competences, Qualifications and Occupations classification. To improve semantic consistency and interoperability, we introduce a graph-based disambiguation method that aligns generated annotations with standardized taxonomy concepts. Second, we develop a logic-based recommendation engine that identifies pedagogically relevant training opportunities according to learners existing competencies and targeted career paths. The framework follows the search-as-learning paradigm and integrates labor-market relevance criteria into the recommendation process. The approach is evaluated on real-world datasets using a manually annotated corpus and expert assessment from human resource specialists. Results demonstrate that the proposed hybrid artificial intelligence approach improves the accuracy and relevance of competency extraction and training recommendation, supporting scalable lifelong learning and intelligent workforce transition management.",
       "published": "2026-12-15",
       "categories": [
         "cs.IR"
       ],
       "tags": [
         "recsys-nba",
-        "causal-uplift"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.25649",
-      "pdf": "https://arxiv.org/pdf/2612.25649"
-    },
-    {
-      "id": "2612.20551",
-      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-      "authors": [
-        "Yanfei Zhang",
-        "Xu Lin",
-        "Gengsheng Li",
-        "Guanting Dong",
-        "Size Wu",
-        "Chengpeng Li",
-        "Xiaohui Wu",
-        "Shuwei Sun",
-        "Jiayi Zhang"
-      ],
-      "abstract": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose capability gaps via token-level KL divergence, synthesizes targeted problems within a fixed pipeline, and iterates self-evolution via on-policy distillation (OPD) and reinforcement learning (RL). Starting from a base model forked into student and teacher copies, SENS performs one cold-start RL update on 1,024 external math problems and then operates entirely without external problem banks under a fixed finite-integer interpreter. Each round trains a synthesizer to amplify teacher-student conditional divergence, transfers preferences via OPD, re-selects RL problems by combining divergence with verifiable accuracy advantage, and runs GRPO from a student copy to form the next teacher. Over nine self-generated rounds on Qwen3-4B, SENS raises the six-benchmark math average by 24.28 percentage points above the cold-start teacher to 68.05% (AIME2024: 28.96% to 60.42%), transferring across mathematical structures to geometry and continuous math (45.33% of AIME net gain) and zero-shot to coding. Mechanistic analysis explains why this loop works: same-architecture teachers allow small-budget synthetic OPD to reliably absorb policy preferences, outcome-advantage re-selection isolates residual gaps even when average token distributions are close, and each RL round introduces new update directions rather than repeating prior extrapolation.",
-      "published": "2026-12-13",
-      "categories": [
-        "cs.LG"
-      ],
-      "tags": [
-        "bandits-rl"
-      ],
-      "score": 43.35,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 28
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.20551",
-      "pdf": "https://arxiv.org/pdf/2612.20551"
-    },
-    {
-      "id": "2611.21885",
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "authors": [
-        "Jiajun Fan",
-        "Neil He",
-        "Changyi Yang",
-        "Andy Mao",
-        "Xi Zhu",
-        "Chaoran Cheng",
-        "Kaiqu Liang",
-        "Shuaike Shen",
-        "Zetian Li",
-        "Ruihan Guo",
-        "Ge Liu"
-      ],
-      "abstract": "A language model is trained once and frozen. Making it better takes another training run, or a prompt, a harness or extra computation at inference that is gone once the task ends. We show a third way: to our knowledge for the first time, a language model rewrites its own weights by its own reasoning and becomes better, with no gradients and no training. We call this self-rewriting: the model is its own optimizer. In earlier work, a frontier model edited a much smaller one; here an open 27B model, given its weights, its graded answers and the ability to run itself, diagnoses its own failure and rewrites the weights behind it. It surpasses itself: its own edit makes it 6.6 points more accurate on problems it never saw. It keeps getting better: it tests its edits on practice problems and submits only what works, each edit improving on the last, and over eight consecutive sessions its accuracy only rises. It repairs a damaged copy of itself, like a broken robot that fixes itself without being rebuilt: the copy solves almost nothing, yet with no retraining and without ever reading the original weights, the model brings it back to over 80% of the original accuracy on image tasks it never saw. And the ability emerges with scale: in one model family, the smaller models make no edit or break themselves, and only the largest improves and repairs itself. Unlike test-time scaling, self-rewriting writes its gain into the weights, at no cost per answer; unlike training, it runs only forward passes, as serving does. The wall between training and inference is a limit of our tools, not a property of intelligence. We believe self-rewriting is a necessary step toward recursive self-improvement: a model that, like a human, does not separate training from inference could keep upgrading itself for life, with no larger model, no harness or prompt engineering, and no pre- or post-training.",
-      "published": "2026-11-16",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
         "genai-llm"
-      ],
-      "score": 43.34,
-      "signals": {
-        "hn_points": 495,
-        "hn_comments": 147,
-        "hn_url": "https://news.ycombinator.com/item?id=50577265",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2611.21885",
-      "pdf": "https://arxiv.org/pdf/2611.21885"
-    },
-    {
-      "id": "2612.21285",
-      "title": "Trust-Aware Recommenders in Multi-Armed Bandits",
-      "authors": [
-        "Lee Cohen",
-        "Connie Hong",
-        "Sigal Oren"
-      ],
-      "abstract": "Many settings involve repeated interaction between a human and an AI agent, in which the AI recommends actions and the human decides whether to follow them. Prior work has studied how the AI should adapt its recommendations to the human's learning process. We focus on another central component of this interaction: trust. We introduce a multi-armed bandit model in which a human follows recommendations with a probability determined by their trust, which evolves according to the outcomes of past recommendations. We show that trust-blind versions of UCB, MOSS, and Thompson Sampling recommenders can cause trust to collapse with positive probability, leading to linear regret. We then introduce a trust-aware policy that temporarily aligns with the human's preferred action when trust is low. We derive a general regret upper bound in terms of the behavior of the base recommender and show that, for UCB, MOSS, and Thompson Sampling, the trust-aware policy retains the standard dependence on the time horizon.",
-      "published": "2026-12-14",
-      "categories": [
-        "cs.LG"
-      ],
-      "tags": [
-        "bandits-rl",
-        "recsys-nba"
       ],
       "score": 42.93,
       "signals": {
@@ -931,8 +901,8 @@
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.21285",
-      "pdf": "https://arxiv.org/pdf/2612.21285"
+      "url": "https://arxiv.org/abs/2612.24647",
+      "pdf": "https://arxiv.org/pdf/2612.24647"
     },
     {
       "id": "2612.21487",
@@ -965,12 +935,12 @@
         "bandits-rl",
         "genai-llm"
       ],
-      "score": 42.03,
+      "score": 42.47,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 47
+        "hf_upvotes": 57
       },
       "why": null,
       "difficulty": 2,
@@ -979,23 +949,24 @@
       "pdf": "https://arxiv.org/pdf/2612.21487"
     },
     {
-      "id": "2612.25940",
-      "title": "Neyman-Orthogonal Kernel Tests for Equality of Regression Functions with Implications for Causal Inference",
+      "id": "2612.21451",
+      "title": "Latent Readouts for LLM-Based Recommendation",
       "authors": [
-        "Ao Sun",
-        "Paromita Dubey"
+        "Zesheng Li",
+        "Shan Chen",
+        "Chengchang Pan",
+        "Honggang Qi"
       ],
-      "abstract": "We study testing equality of regression functions across two populations with different covariate distributions, where the regression functions are estimated by flexible machine learning. We construct pseudo-residuals by multiplying residuals from the pooled outcome and population-indicator regressions. Under strict overlap, their conditional mean identifies the regression contrast, while Neyman orthogonality removes first-order population bias from nuisance estimation. We embed this conditional mean in a reproducing kernel Hilbert space to define the Neyman-orthogonal regression discrepancy, and calibrate the test using a Gaussian multiplier bootstrap. We establish a finite-sample calibration bound separating oracle Gaussian approximation, nuisance estimation and covariance estimation errors. Our result gives conditions for valid and powerful inference without sample splitting. In a fixed Gaussian regression model, our test attains the minimax separation rate given by the inverse square root of the sample size. Under suitable assumptions, the test covers tests of zero conditional average treatment effects, zero conditional local average treatment effects, and zero conditional treatment effects in sharp regression discontinuity designs, without estimating these effect functions. Numerical studies examine size and power and illustrate gains over competing methods. We apply the test to negotiation dialogues to assess whether the relationship between participant satisfaction and opening-language covariates differs across environments.",
-      "published": "2026-12-16",
+      "abstract": "Language-model recommenders form latent states by feeding back hidden states or generating preliminary recommendations. Can the title decoder form these states as it reads the interaction history? ReadRec appends learned readouts to the history prompt. Causal attention lets each readout gather evidence from the history. Next-title prediction trains the readouts and decoder jointly. We derive how the readouts depend on historical tokens and how title supervision updates their queries. On three product domains, ReadRec improves all four metrics over the corresponding decoder baseline under both decoding settings. It leads IntuRec in 11 of 12 comparisons under B decoding and all 12 under D. Four readouts add 6,144 parameters to a 1.5B decoder. ReadRec reaches 2.65--2.68 times IntuRec's online throughput on an A800 and uses 50.2% fewer parameters in its online recommendation pipeline. The code is available at https://github.com/LIZESHENG13/ReadRec.",
+      "published": "2026-12-14",
       "categories": [
-        "stat.ME",
-        "stat.ML"
+        "cs.IR"
       ],
       "tags": [
-        "causal-uplift",
-        "ml-methods"
+        "recsys-nba",
+        "genai-llm"
       ],
-      "score": 41.28,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1003,26 +974,29 @@
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 4,
-      "kind": "theory",
-      "url": "https://arxiv.org/abs/2612.25940",
-      "pdf": "https://arxiv.org/pdf/2612.25940"
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.21451",
+      "pdf": "https://arxiv.org/pdf/2612.21451"
     },
     {
-      "id": "2612.25389",
-      "title": "Generalized Difference-in-Differences: Honest DiD on Two Axes, and Its Regularization Counterpart",
+      "id": "2612.21285",
+      "title": "Trust-Aware Recommenders in Multi-Armed Bandits",
       "authors": [
-        "Keunkwan Ryu"
+        "Lee Cohen",
+        "Connie Hong",
+        "Sigal Oren"
       ],
-      "abstract": "Difference-in-differences rests on parallel trends, which the data cannot confirm. Honest DiD relaxes the assumption rather than imposing it exactly: it allows parallel trends to fail by up to a bounded multiple of the pre-treatment deviation the design displays, and reports the largest multiple that can be allowed without overturning a conclusion, its breakdown value. This paper develops Generalized Difference-in-Differences (GDD), which poses the same question as a regularization problem. The breakdown value, an identification concept, turns out to be derivable from a seemingly unrelated regularization problem, and the answer to that problem in turn takes the form of a breakdown value. The breakdown value is a ratio of coefficients from the long regression, in which all interactions enter together, the treatment coefficient over the largest placebo coefficient, and it is exactly the largest handicap the treatment coefficient can carry and still be the last shrunk to zero under soft thresholding. Conversely, the critical handicap of an asymmetrically penalized GDD regression, the GDD LASSO, is exactly a ratio of the same form, built from short regressions that each contain a single interaction. The two thus arrive at the same form, yet they are never the same function of the cell means, because the long regression measures each interaction net of the others and the short regressions measure each on its own. GDD extends honesty from the time axis to the group axis, opened by a second comparison group, and to both at once, and shows that pooling either axis away tends to overstate robustness. Both multipliers are point identified, and we report one-sided lower confidence bounds for them.",
-      "published": "2026-12-15",
+      "abstract": "Many settings involve repeated interaction between a human and an AI agent, in which the AI recommends actions and the human decides whether to follow them. Prior work has studied how the AI should adapt its recommendations to the human's learning process. We focus on another central component of this interaction: trust. We introduce a multi-armed bandit model in which a human follows recommendations with a probability determined by their trust, which evolves according to the outcomes of past recommendations. We show that trust-blind versions of UCB, MOSS, and Thompson Sampling recommenders can cause trust to collapse with positive probability, leading to linear regret. We then introduce a trust-aware policy that temporarily aligns with the human's preferred action when trust is low. We derive a general regret upper bound in terms of the behavior of the base recommender and show that, for UCB, MOSS, and Thompson Sampling, the trust-aware policy retains the standard dependence on the time horizon.",
+      "published": "2026-12-14",
       "categories": [
-        "econ.EM"
+        "cs.LG"
       ],
       "tags": [
-        "causal-uplift"
+        "bandits-rl",
+        "recsys-nba"
       ],
-      "score": 40.59,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1030,10 +1004,54 @@
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 3,
+      "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.25389",
-      "pdf": "https://arxiv.org/pdf/2612.25389"
+      "url": "https://arxiv.org/abs/2612.21285",
+      "pdf": "https://arxiv.org/pdf/2612.21285"
+    },
+    {
+      "id": "2612.21936",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "authors": [
+        "Chaozhuo Li",
+        "Xin Yao",
+        "Yuhui Wang",
+        "Zihao Xiao",
+        "Zelong Yu",
+        "You Wu",
+        "Yuanbo Zhao",
+        "Chenxi Li",
+        "Litian Zhang",
+        "Yiming Hei",
+        "Lin Shi",
+        "Zhiwei Yu",
+        "Tian Tian",
+        "Huanran Wang",
+        "Zheng Liu",
+        "Qiwei Ye",
+        "Zhongyuan Wang"
+      ],
+      "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize \\textbf{machine-centric safety}, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward \\textbf{human-centric safety}, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose \\textbf{Embodied-SafeWorld}, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct \\textbf{ESW-Vista} for behavior generation and \\textbf{ESW-Arena} for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "tags": [
+        "eval-safety"
+      ],
+      "score": 42.1,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 193
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.21936",
+      "pdf": "https://arxiv.org/pdf/2612.21936"
     }
   ]
 }
