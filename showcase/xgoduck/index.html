@@ -383,7 +383,7 @@ figure img{border:0; border-radius:6px; background:transparent}
   55%{transform:translateX(calc(var(--d, 1) * -6px)) scaleX(1.03) skewX(calc(var(--d, 1) * 1deg)); opacity:1} 100%{transform:none}}
 @keyframes shove{0%{transform:none} 30%{transform:scaleX(.86) skewX(calc(var(--d, 1) * 4deg))} 65%{transform:scaleX(1.02)} 100%{transform:none}}
 @media (prefers-reduced-motion: reduce){ .arrive,.shove{animation:none} .bench-head{transition:none} }
-</style>
+</style><link rel="stylesheet" href="../../assets/monograph/skin.css"><link rel="stylesheet" href="../../assets/monograph/xgoduck.css">
 
 <nav class="nav" aria-label="Chapters">
   <a class="brand" href="#top"><i></i>XGO-Duck <span style="color:var(--pla-orange)">π</span></a>
@@ -1968,4 +1968,4 @@ function fallback(msg){
 }).catch(() => { renderer.domElement.remove(); fallback('The 3D model file could not be loaded. Keep the assets folder next to this page.'); track(); });
 })();
 </script>
-<a class="pf-back" href="../../" style="position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:999;background:rgba(23,24,27,.82);color:#fff;font:600 13px/1 system-ui,-apple-system,sans-serif;padding:9px 13px;border-radius:999px;text-decoration:none;backdrop-filter:blur(6px)" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}">← Portfolio</a><script>if(window.self!==window.top)document.querySelector('.pf-back').remove()</script>
+<a class="pf-back" href="../../" style="position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:999;background:rgba(23,24,27,.82);color:#fff;font:600 13px/1 system-ui,-apple-system,sans-serif;padding:9px 13px;border-radius:999px;text-decoration:none;backdrop-filter:blur(6px)" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}">← Portfolio</a><script>if(window.self!==window.top)document.querySelector('.pf-back').remove()</script><div class="mg-chrome mg-showcase" aria-hidden="true"><div class="mg-grain"></div><svg class="mg-arcs" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><span class="mg-c mg-tr">ARCHIVE // showcase</span><span class="mg-c mg-br">C.SPECIMEN // XGODUCK ⊗</span></div><script>if(window.self!==window.top)document.documentElement.classList.add('mg-embed')</script>

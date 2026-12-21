@@ -5,14 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Automating Your Website Updates with Hugo and GitHub Pages · Valerio Ciotti</title>
 <meta name="description" content="I was looking for a way to automate the process behind updating my site, and I found one.">
-<meta name="theme-color" content="#080b12">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..600;1,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../../style.css">
+<meta name="theme-color" content="#171719">
+<link rel="stylesheet" href="../../style.css?v=6b29040a">
+<link rel="stylesheet" href="../../plex.css?v=6b29040a">
+<link rel="stylesheet" href="../../vb.css?v=6b29040a">
+<link rel="stylesheet" href="../../vc.css?v=6b29040a">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="canonical" href="https://valkiii.github.io/writing/automating-website-updates/"><meta property="og:title" content="Automating Your Website Updates with Hugo and GitHub Pages · Valerio Ciotti"><meta property="og:description" content="I was looking for a way to automate the process behind updating my site, and I found one."><meta property="og:image" content="https://valkiii.github.io/media/og-default.png"><meta property="og:url" content="https://valkiii.github.io/writing/automating-website-updates/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Automating Your Website Updates with Hugo and GitHub Pages · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/og-default.png"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
-<body class="">
-<header class="top">
+<body class=" vc" data-variant="vc">
+<div class="grain" aria-hidden="true"></div>
+<svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<p class="margin-text" aria-hidden="true">VALERIO CIOTTI — DATA SCIENTIST · NETWORK SCIENTIST · TINKERER — WRITING — FIG.45</p><header class="top">
   <a class="brand" href="../../">Valerio Ciotti</a>
   <nav aria-label="Sections">
 <a href="../../">Orbit</a><a href="../../projects/">All work</a><a href="../" aria-current="page">Writing</a><a href="../../research/">Research</a><a href="../../study-group/">Study group</a><a href="../../about/">About</a>  </nav>
@@ -68,13 +70,28 @@
 </main>
 <footer class="foot">
   <p class="big-sign">Imagine, try, solve.</p>
-  <p><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
+  <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION WRITING</span><span>// 2016 → 2026</span></p>
+  <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
 </footer>
 <link rel="stylesheet" href="../../assets/lenis.css">
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><svg class="emblem" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="9.5" r="6.5"/><circle cx="22.5" cy="16" r="6.5"/><circle cx="16" cy="22.5" r="6.5"/><circle cx="9.5" cy="16" r="6.5"/><rect x="14.75" y="14.75" width="2.5" height="2.5"/></svg>
+<script src="../../inspect.js"></script>
+<script>
+(() => {
+  const slug = "automating-website-updates", name = img => decodeURIComponent((img.getAttribute("src") || "").split(/[?#]/)[0].split("/").pop());
+  // the still picture on the right (desktop) and its inline twin above each text (phones)
+  document.querySelectorAll(".scrolly .frame img, .scrolly figure.inline img").forEach(img => {
+    const inline = !!img.closest(".inline"), box = Inspect(img, { mode: "xray", tag: name(img), note: "not.xray", w: inline ? .4 : .36, h: inline ? .46 : .42 });
+    if (box) Inspect.annotate(box, { name: name(img), slug, n: inline ? 3 : 8 });
+  });
+  const hero = document.querySelector(".story-hero .bg img");
+  if (hero) Inspect(hero, { mode: "xray", tag: name(hero), note: "not.xray", w: .2, h: .46, rest: [.6, .44], track: hero.closest(".story-hero") });
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.mathzone'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
 </body>
 </html>

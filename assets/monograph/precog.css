@@ -1,0 +1,28 @@
+/* precog: milk glass → black. story.js reads these variables (hex, it adds alpha itself): motion (amber) becomes
+   white ink, "it fired" stays the one crimson, the other states fall to grays. */
+:root:root:root { color-scheme: dark;
+  --bg: #050506; --surface: #0F0F12; --sunk: #0A0A0C; --ink: #F2F2EE; --ink-2: #C8C8C4; --ink-3: #8E8E93; --line: #2A2A2E;
+  --amber: #F2F2EE; --fired: #E01E1E; --violet: #8E8E93; --green: #C8C8C4;
+  --display: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+.kicker { font-size: 11px; letter-spacing: .14em; }
+.kicker b { color: var(--fired); }
+.act .num { font-size: 11px; color: var(--ink-3); }
+.act .num::before { content: "// "; color: var(--fired); }
+.figs b { font-family: "IBM Plex Mono", "Arial Narrow", sans-serif; font-weight: 200; font-variation-settings: normal; }
+.cover .sub { font-weight: 300; letter-spacing: -.02em; }
+.cover .sub em { color: var(--ink); border-bottom: 1px solid var(--fired); }
+.does li i { color: var(--fired); }
+.panel { background: var(--surface); border-color: var(--line); }
+.btn { background: transparent; font: 400 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+.btn.primary, .btn:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.tabs button { font-size: 12px; letter-spacing: .08em; }
+.rail i { width: 8px; height: 8px; left: -3px; border-width: 1px; }
+.rail i.on { background: var(--fired); border-color: var(--fired); }
+.progress i { background: var(--fired); }
+.chip { background: var(--bg); font-size: 12px; letter-spacing: .08em; }
+.pip { background: var(--bg); }
+.links a { border-bottom: 1px solid var(--fired); }
+.grid-view { background: rgba(5,5,6,.97); }
+.laser { background: var(--fired); }
+.mg-br { display: none; } /* the camera dock owns the bottom-right corner */
