@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T05:31:48Z",
+  "generated": "2026-12-21T05:30:48Z",
   "window_days": 42,
   "items": [
     {
@@ -58,7 +58,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 67.86,
+      "score": 67.59,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -90,7 +90,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 63.53,
+      "score": 63.21,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -142,7 +142,7 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 55.58,
+      "score": 55.04,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -187,7 +187,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 53.28,
+      "score": 52.66,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -221,7 +221,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 52.03,
+      "score": 51.41,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -289,7 +289,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 48.63,
+      "score": 48.14,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -385,7 +385,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 48.0,
+      "score": 47.73,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -419,7 +419,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 47.77,
+      "score": 47.15,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -455,10 +455,10 @@
       "tags": [
         "agents"
       ],
-      "score": 46.68,
+      "score": 46.13,
       "signals": {
-        "hn_points": 209,
-        "hn_comments": 66,
+        "hn_points": 210,
+        "hn_comments": 67,
         "hn_url": "https://news.ycombinator.com/item?id=50946331",
         "hf_upvotes": null
       },
@@ -483,7 +483,7 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 43.13,
+      "score": 42.69,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -523,7 +523,7 @@
         "cs.AI"
       ],
       "tags": [],
-      "score": 42.96,
+      "score": 42.42,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -535,68 +535,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.22573",
       "pdf": "https://arxiv.org/pdf/2612.22573"
-    },
-    {
-      "id": "2612.28748",
-      "title": "Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective",
-      "authors": [
-        "Yu Wang",
-        "Yonghui Yang",
-        "Le Wu",
-        "Pengyang Shao",
-        "Yunshan Ma",
-        "Richang Hong"
-      ],
-      "abstract": "Modern generative recommendation (GR) is largely built around generalization: semantic IDs (SIDs) allow related items to share discrete tokens and transfer knowledge across items. Yet generalization alone is insufficient for recommendation: when interaction patterns recur across users, effectively reusing such recurring knowledge is equally important. This raises a key question: when should a generative recommender generalize, and when should it remember? We revisit GR from a data-centric perspective by distinguishing interaction instances according to whether their target transitions are supported by recurring cross-user behaviors, yielding memory and generalization subsets. Our analysis shows that memory specialization improves performance on the memory subset at the cost of generalization and overall performance, while gradients from the two subsets frequently conflict. To address this trade-off, we propose MemOPSD, a memory-driven on-policy self-distillation framework. MemOPSD trains a memory-specialized teacher on recurring interactions and selectively transfers its knowledge only to memory samples while retaining the original GR objective on all training instances, strengthening memory without indiscriminately imposing memory-oriented supervision on generalization data. Since conventional distillation relies on fixed prefixes that differ from student-generated states at inference time, MemOPSD further performs on-policy distillation along student-generated SID trajectories, transferring memory knowledge at the states actually visited by the student. Extensive experiments on three benchmark datasets and four GR backbones demonstrate consistent improvements in overall and memory recommendation performance. The code is available at https://github.com/wangyu0627/MemOPSD.",
-      "published": "2026-12-17",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "ml-methods"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "position",
-      "url": "https://arxiv.org/abs/2612.28748",
-      "pdf": "https://arxiv.org/pdf/2612.28748"
-    },
-    {
-      "id": "2612.28530",
-      "title": "Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation",
-      "authors": [
-        "Yijie Zhang",
-        "Congcong Ma"
-      ],
-      "abstract": "Sequential Point-of-Interest (POI) recommendation requires modeling not only sequential dependencies but also spatial and temporal signals. Attention-based sequential recommenders such as SASRec capture long-range dependencies in parallel, but standard self-attention ignores the time gaps, periodic patterns, and geographic distances that are essential in POI recommendation. Flashback-style spatio-temporal modulation has been shown to be effective in RNN-based models, but directly transferring it to self-attention is non-trivial because the inner-product score can be negative and causal masking is required. We propose STARec, whose core module, SpatioTemporal Attention (STAttention), modulates the standard attention score with a temporal term combining periodicity and temporal decay and a spatial term modeling distance decay. STAttention applies softmax normalization and an additive causal mask, preserving parallel computation while injecting spatio-temporal signals only at the score-computation step. Experiments on Gowalla and Foursquare show that the benefit of spatio-temporal modulation is conditional rather than universal. Attention-based models occupy the top two positions on both datasets. STARec achieves the best HR\\(^+\\)@10 and NDCG\\(^+\\)@10 on Gowalla, while SASRec remains stronger on Foursquare and STARec is second. We further use a distance-aware negative sampling protocol that selects the 1,000 locations closest to the user's last location, making evaluation more spatially realistic and challenging than random sampling. Our analysis suggests that lower training loss does not guarantee better test performance and that the temporal term can be redundant or slightly harmful on sparse data, whereas the spatial term is the main contributor. These results indicate that spatio-temporal signals should be injected selectively and validated under dataset-specific conditions.",
-      "published": "2026-12-17",
-      "categories": [
-        "cs.IR",
-        "cs.LG"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.28530",
-      "pdf": "https://arxiv.org/pdf/2612.28530"
     },
     {
       "id": "2612.10511",
@@ -642,7 +580,7 @@
         "applied-finance",
         "agents"
       ],
-      "score": 42.72,
+      "score": 42.34,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -654,6 +592,68 @@
       "kind": "survey",
       "url": "https://arxiv.org/abs/2612.10511",
       "pdf": "https://arxiv.org/pdf/2612.10511"
+    },
+    {
+      "id": "2612.28530",
+      "title": "Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation",
+      "authors": [
+        "Yijie Zhang",
+        "Congcong Ma"
+      ],
+      "abstract": "Sequential Point-of-Interest (POI) recommendation requires modeling not only sequential dependencies but also spatial and temporal signals. Attention-based sequential recommenders such as SASRec capture long-range dependencies in parallel, but standard self-attention ignores the time gaps, periodic patterns, and geographic distances that are essential in POI recommendation. Flashback-style spatio-temporal modulation has been shown to be effective in RNN-based models, but directly transferring it to self-attention is non-trivial because the inner-product score can be negative and causal masking is required. We propose STARec, whose core module, SpatioTemporal Attention (STAttention), modulates the standard attention score with a temporal term combining periodicity and temporal decay and a spatial term modeling distance decay. STAttention applies softmax normalization and an additive causal mask, preserving parallel computation while injecting spatio-temporal signals only at the score-computation step. Experiments on Gowalla and Foursquare show that the benefit of spatio-temporal modulation is conditional rather than universal. Attention-based models occupy the top two positions on both datasets. STARec achieves the best HR\\(^+\\)@10 and NDCG\\(^+\\)@10 on Gowalla, while SASRec remains stronger on Foursquare and STARec is second. We further use a distance-aware negative sampling protocol that selects the 1,000 locations closest to the user's last location, making evaluation more spatially realistic and challenging than random sampling. Our analysis suggests that lower training loss does not guarantee better test performance and that the temporal term can be redundant or slightly harmful on sparse data, whereas the spatial term is the main contributor. These results indicate that spatio-temporal signals should be injected selectively and validated under dataset-specific conditions.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.28530",
+      "pdf": "https://arxiv.org/pdf/2612.28530"
+    },
+    {
+      "id": "2612.28748",
+      "title": "Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective",
+      "authors": [
+        "Yu Wang",
+        "Yonghui Yang",
+        "Le Wu",
+        "Pengyang Shao",
+        "Yunshan Ma",
+        "Richang Hong"
+      ],
+      "abstract": "Modern generative recommendation (GR) is largely built around generalization: semantic IDs (SIDs) allow related items to share discrete tokens and transfer knowledge across items. Yet generalization alone is insufficient for recommendation: when interaction patterns recur across users, effectively reusing such recurring knowledge is equally important. This raises a key question: when should a generative recommender generalize, and when should it remember? We revisit GR from a data-centric perspective by distinguishing interaction instances according to whether their target transitions are supported by recurring cross-user behaviors, yielding memory and generalization subsets. Our analysis shows that memory specialization improves performance on the memory subset at the cost of generalization and overall performance, while gradients from the two subsets frequently conflict. To address this trade-off, we propose MemOPSD, a memory-driven on-policy self-distillation framework. MemOPSD trains a memory-specialized teacher on recurring interactions and selectively transfers its knowledge only to memory samples while retaining the original GR objective on all training instances, strengthening memory without indiscriminately imposing memory-oriented supervision on generalization data. Since conventional distillation relies on fixed prefixes that differ from student-generated states at inference time, MemOPSD further performs on-policy distillation along student-generated SID trajectories, transferring memory knowledge at the states actually visited by the student. Extensive experiments on three benchmark datasets and four GR backbones demonstrate consistent improvements in overall and memory recommendation performance. The code is available at https://github.com/wangyu0627/MemOPSD.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "ml-methods"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "position",
+      "url": "https://arxiv.org/abs/2612.28748",
+      "pdf": "https://arxiv.org/pdf/2612.28748"
     },
     {
       "id": "2612.17181",
@@ -698,7 +698,7 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 42.62,
+      "score": 42.17,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -746,7 +746,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 42.51,
+      "score": 42.06,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -777,7 +777,7 @@
         "eval-safety",
         "applied-finance"
       ],
-      "score": 42.42,
+      "score": 41.98,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -811,7 +811,7 @@
         "agents",
         "applied-finance"
       ],
-      "score": 42.38,
+      "score": 41.84,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -844,7 +844,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -877,7 +877,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -912,7 +912,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 42.03,
+      "score": 41.52,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -943,7 +943,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 42.03,
+      "score": 41.4,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -988,7 +988,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 41.71,
+      "score": 41.14,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1021,7 +1021,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 41.71,
+      "score": 41.14,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
