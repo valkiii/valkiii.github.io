@@ -83,8 +83,13 @@ void main(){
   vB=v;
   vA=(sq>.5?.18:.4)*(.12+.88*v)*min(1.,px*px)*uFade*(1.-.35*dust);
 }`;
-  const FS = `precision mediump float; varying float vA; varying float vB;
-void main(){ vec3 col=mix(vec3(.71,.706,.682),vec3(.871,.863,.839),clamp(vB*1.2,0.,1.)); gl_FragColor=vec4(col*vA,vA); }`;
+  // colour comes from the theme: bone on x-ray film, carbon on paper (uLo for faint dots, uHi for lit ones)
+  const FS = `precision mediump float; varying float vA; varying float vB; uniform vec3 uLo, uHi; uniform float uGain;
+void main(){ vec3 col=mix(uLo,uHi,clamp(vB*1.2,0.,1.)); float a=min(1.,vA*uGain); gl_FragColor=vec4(col*a,a); }`;
+  const hex = h => { h = h.trim().replace("#", ""); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) / 255); };
+  // paper: ordinary "over" blending, so stacked dots darken like ink; x-ray: additive, so ridges glow like film
+  const palette = () => { const cs = getComputedStyle(document.documentElement), paper = document.documentElement.dataset.theme === "light";
+    return { lo: hex(cs.getPropertyValue("--dot-lo") || "#B5B4AE"), hi: hex(cs.getPropertyValue("--dot-hi") || "#DEDCD6"), gain: paper ? 1.5 : 1, paper }; };
 
   function MonographDots(canvas, opts) {
     const order = opts.order, shapes = opts.shapes, N = opts.count, DUR = reduce ? 1 : (opts.duration || 3000);
@@ -102,11 +107,17 @@ void main(){ vec3 col=mix(vec3(.71,.706,.682),vec3(.871,.863,.839),clamp(vB*1.2,
       if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(prog));
       gl.useProgram(prog);
       const U = n => gl.getUniformLocation(prog, n);
-      u = { T: U("uT"), U: U("uU"), Off: U("uOff"), Yaw: U("uYaw"), Fade: U("uFade"), Dpr: U("uDpr"), C: U("uC"), Res: U("uRes"), Ptr: U("uPtr"), R: U("uR"), Carry: U("uCarry"), Den: U("uDen") };
+      u = { T: U("uT"), U: U("uU"), Off: U("uOff"), Yaw: U("uYaw"), Fade: U("uFade"), Dpr: U("uDpr"), C: U("uC"), Res: U("uRes"), Ptr: U("uPtr"), R: U("uR"), Carry: U("uCarry"), Den: U("uDen"), Lo: U("uLo"), Hi: U("uHi"), Gain: U("uGain") };
       const buf = (data, name, usage) => { const bo = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bo); gl.bufferData(gl.ARRAY_BUFFER, data, usage); const l = gl.getAttribLocation(prog, name); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 4, gl.FLOAT, false, 0, 0); return bo; };
       bA = buf(A, "a", gl.DYNAMIC_DRAW); bB = buf(B, "b", gl.DYNAMIC_DRAW); buf(R, "r", gl.STATIC_DRAW);
-      gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE);
+      gl.enable(gl.BLEND); blend();
     }
+    let pal = palette(), palFrom = pal, palT0 = -1e9;
+    const blend = () => pal.paper ? gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA) : gl.blendFunc(gl.ONE, gl.ONE);
+    // a theme switch: fade the ink colours over 600 ms, swap the blending at once; motion carries on untouched
+    document.addEventListener("themechange", () => { palFrom = curPal(performance.now()); pal = palette(); palT0 = performance.now(); if (!lost) blend(); });
+    const curPal = ts => { const k = Math.min(1, (ts - palT0) / 600), m = (a, b) => a.map((x, i) => x + (b[i] - x) * k);
+      return { lo: m(palFrom.lo, pal.lo), hi: m(palFrom.hi, pal.hi), gain: palFrom.gain + (pal.gain - palFrom.gain) * k }; };
     init();
     canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); lost = true; });
     canvas.addEventListener("webglcontextrestored", () => { init(); lost = false; });
@@ -140,6 +151,7 @@ void main(){ vec3 col=mix(vec3(.71,.706,.682),vec3(.871,.863,.839),clamp(vB*1.2,
       gl.uniform1f(u.Yaw, reduce ? 0 : .1 * Math.sin(t * .17)); gl.uniform1f(u.Fade, fade); gl.uniform1f(u.Dpr, dpr);
       gl.uniform2f(u.C, cx * dpr, cy * dpr); gl.uniform2f(u.Res, W * dpr, H * dpr); gl.uniform1f(u.R, Rpx * dpr);
       gl.uniform2f(u.Ptr, pu[0], pu[1]); gl.uniform1f(u.Carry, carry); gl.uniform1f(u.Den, den);
+      const cp = curPal(ts); gl.uniform3fv(u.Lo, cp.lo); gl.uniform3fv(u.Hi, cp.hi); gl.uniform1f(u.Gain, cp.gain);
       gl.drawArrays(gl.POINTS, 0, N);
       if (opts.onFrame) {
         const k = ease(uu), sa = shapes[order[from]], sb = shapes[order[cur]], mix = (x, y) => x + (y - x) * k;

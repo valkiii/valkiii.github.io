@@ -5,20 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Valerio Ciotti</title>
 <meta name="description" content="I lead data science teams by day and build things by night: games, hand-gesture interfaces, robot arms, self-hosted tools and the occasional network of my own heartbeat. Each project here started as a question. Some became products, some became talks, all of them taught me something.">
-<meta name="theme-color" content="#171719">
-<link rel="stylesheet" href="style.css?v=6b29040a">
-<link rel="stylesheet" href="plex.css?v=6b29040a">
-<link rel="stylesheet" href="vb.css?v=6b29040a">
-<link rel="stylesheet" href="vc.css?v=6b29040a">
+<meta name="theme-color" content="#E5E2DB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161618" media="(prefers-color-scheme: dark)">
+<script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
+(function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
+<link rel="stylesheet" href="style.css?v=6b2912ea">
+<link rel="stylesheet" href="plex.css?v=6b2912ea">
+<link rel="stylesheet" href="vb.css?v=6b2912ea">
+<link rel="stylesheet" href="vc.css?v=6b2912ea">
 <link rel="canonical" href="https://valkiii.github.io/"><meta property="og:title" content="Valerio Ciotti"><meta property="og:description" content="I lead data science teams by day and build things by night: games, hand-gesture interfaces, robot arms, self-hosted tools and the occasional network of my own heartbeat. Each project here started as a question. Some became products, some became talks, all of them taught me something."><meta property="og:image" content="https://valkiii.github.io/media/og-default.png"><meta property="og:url" content="https://valkiii.github.io/"><meta property="og:type" content="website"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/og-default.png"><link rel="icon" href="favicon.svg" type="image/svg+xml"></head>
 <body class="home va" data-variant="va">
 <div class="grain" aria-hidden="true"></div>
-<div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<div class="graph-grid" aria-hidden="true"></div><svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
 <header class="top">
-  <a class="brand" href="./">Valerio Ciotti</a>
+<a class="brand" href="./">Valerio<i aria-hidden="true"> / </i><span class="sr-gap"> </span>Ciotti</a>
   <nav aria-label="Sections">
 <a href="./" aria-current="page">Orbit</a><a href="projects/">All work</a><a href="writing/">Writing</a><a href="research/">Research</a><a href="study-group/">Study group</a><a href="about/">About</a>  </nav>
+  <button class="mode" type="button" aria-label="Switch between paper and x-ray"><span data-m="light">Paper</span> / <span data-m="dark">X-ray</span></button>
 </header>
+<script>
+(function () {
+  var b = document.querySelector(".mode"), root = document.documentElement;
+  function mark() { b.querySelectorAll("span").forEach(function (s) { s.toggleAttribute("data-on", s.dataset.m === root.dataset.theme); }); b.setAttribute("aria-pressed", root.dataset.theme === "dark"); }
+  b.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mono-theme", root.dataset.theme); } catch (e) {}
+    mark(); document.dispatchEvent(new CustomEvent("themechange"));
+  });
+  mark();
+})();
+</script>
 <main>
 <div class="sky" aria-hidden="true"><canvas id="dots"></canvas><svg id="telemetry"></svg><p class="readout" id="readout"></p></div>
 <nav class="ruler" aria-label="Topics">
@@ -29,7 +45,7 @@
 <section class="hero" id="top">
   <div class="wrap">
     <p class="kicker">Valerio Ciotti — Data scientist · network scientist · tinkerer</p>
-    <h1 class="title hero-title">Ideas <span>in orbit.</span></h1>
+    <h1 class="title hero-title">Ideas in <em>orbit</em><i class="stop" aria-hidden="true"></i></h1>
     <p class="lede">I lead data science teams by day and build things by night: games, hand-gesture interfaces, robot arms, self-hosted tools and the occasional network of my own heartbeat. Each project here started as a question. Some became products, some became talks, all of them taught me something.
 </p>
   </div>
@@ -303,7 +319,7 @@
 <section class="outro" id="networks">
   <div class="wrap">
     <p class="num">07 / 07 — 4 papers</p>
-    <h2>And before all this,<br>networks.</h2>
+    <h2>And before all this,<br><em>networks</em>.</h2>
     <p class="lede">I did my PhD on complex networks at Queen Mary University of London: signed social networks, citation networks, the worldwide start-up network. That's why everything here ends up drawn as a graph.</p>
     <div class="duo">
       <a href="research/"><span class="kicker">Research</span><span class="pt">4 papers</span></a>
@@ -322,9 +338,9 @@
 <script src="assets/lenis.min.js" defer></script>
 <script src="assets/smooth-scroll.js" defer></script>
 <script src="motion.js"></script>
-<script src="assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="masks.js?v=6b29040a"></script>
-<script src="dots.js?v=6b29040a"></script>
-<script src="telemetry.js?v=6b29040a"></script>
+<script src="assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="masks.js?v=6b2912ea"></script>
+<script src="dots.js?v=6b2912ea"></script>
+<script src="telemetry.js?v=6b2912ea"></script>
 <script>
 (() => {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -337,7 +353,7 @@
   const N = low ? 30000 : Math.round(Math.max(40000, Math.min(120000, innerWidth * innerHeight / (1440 * 900) * 110000)));
 
   // the crosshair goes where a reader looks, not on a face: per-mask aim in image fractions (else the brightest region)
-  const AIM = { index: [.36, .84] };
+  const AIM = { index: [.5, .5], seeing: [.49, .51] };
   const shapes = {}, seed = i => 1009 * (i + 1);
   MonographMasks.load(order, "assets/masks/").then(imgs => {
     const missing = order.filter(k => !imgs[k]).map(k => `assets/masks/${k}.png`);
