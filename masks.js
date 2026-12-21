@@ -47,6 +47,14 @@
     }
     const focal = [((bi % G) + .5) / G * 2 - 1, ((bi / G | 0) + .5) / G * 2 - 1];
     if (focalUV) { focal[0] = ((S - w) / 2 + focalUV[0] * w - C) / C; focal[1] = ((S - h) / 2 + focalUV[1] * h - C) / C; }
+    // fit the inked part, not the whole square, to the plate: most masks are a subject on wide black margins
+    const xs = [], ys = [];
+    for (let n = 0; n < N; n += 7) { xs.push(P[4 * n]); ys.push(P[4 * n + 1]); }
+    xs.sort((a, b) => a - b); ys.sort((a, b) => a - b);
+    const q = (a, f) => a[a.length * f | 0], mx = (q(xs, .03) + q(xs, .97)) / 2, my = (q(ys, .03) + q(ys, .97)) / 2;
+    const k2 = .82 / Math.max(.2, (q(xs, .97) - q(xs, .03)) / 2, (q(ys, .97) - q(ys, .03)) / 2);
+    for (let n = 0; n < N; n++) { P[4 * n] = (P[4 * n] - mx) * k2; P[4 * n + 1] = (P[4 * n + 1] - my) * k2; }
+    focal[0] = (focal[0] - mx) * k2; focal[1] = (focal[1] - my) * k2;
     return finish(P, N, focal);
   }
 

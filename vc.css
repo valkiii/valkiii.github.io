@@ -251,13 +251,34 @@
   .pf-tile, .pf-xl { grid-column: 1; grid-row: span 5; }
 }
 
-/* the form is printed into the picture, not laid on it (whale board): it sits under the print, the print's ink
-   runs across it, and the outline forms come back in front for one stretch, so they weave through the subject */
-.pf-img { isolation: isolate; }
-.pf-img .pf-form { z-index: 0; }
-.pf-img img { z-index: 1; }
-.pf-img img { mix-blend-mode: multiply; }
-:root:not([data-theme="light"]) .pf-img { background: #CFC5B5; }   /* x-ray: the print still needs a light stock under it, or multiply goes black */
-.pf-img .pf-front { z-index: 2; display: none; }
-.pf-img .pf-front.pf-frame { display: block; clip-path: inset(56% 0 0 0); }
-.pf-img .pf-front.pf-ring { display: block; clip-path: inset(0 0 0 50%); }
+/* whale-poster sandwich: grey photo, then a flat opaque ink form, then the subject cut out of the same photo
+   (media/cutouts, tools/cutouts.py) so the subject's own silhouette hides the form. One stretch of the cut-out is
+   erased per shape, so the form passes in front of the subject there and behind it elsewhere. */
+:root[data-theme="light"] { --k-crimson: #AD2620; --k-blue: #214F8A; --k-green: #2A6B4A; --k-ochre: #BA7710; }
+:root:not([data-theme="light"]) { --k-crimson: #DE524B; --k-blue: #5A92D6; --k-green: #5DAD83; --k-ochre: #E6AE45; }
+.pf-img img, :root[data-theme="light"] .pf-img img { mix-blend-mode: normal; }
+:root[data-theme="light"] .pf-img img { filter: grayscale(1) sepia(.22) contrast(1.06) brightness(.9); }
+:root[data-theme="light"] .pf-tile:hover .pf-img img, :root[data-theme="light"] .pf-tile:focus-visible .pf-img img { filter: grayscale(1) sepia(.22) contrast(1.12) brightness(.98); }
+.pf-img .pf-form { z-index: 1; mix-blend-mode: normal; opacity: 1; }
+.pf-img .pf-cut { z-index: 2; }
+.pf-frame, .pf-ring { border: 5px solid var(--spot); }
+.pf-block, .pf-disc { background: var(--spot); mix-blend-mode: normal; }
+.pf-bar { height: 5px; background: var(--spot); }
+.pf-w-frame .pf-cut { -webkit-mask-image: linear-gradient(to bottom, transparent 42%, #000 42%); mask-image: linear-gradient(to bottom, transparent 42%, #000 42%); }
+.pf-w-ring .pf-cut { -webkit-mask-image: linear-gradient(to right, transparent 50%, #000 50%); mask-image: linear-gradient(to right, transparent 50%, #000 50%); }
+.pf-w-bar .pf-cut { -webkit-mask-image: linear-gradient(to right, transparent 38%, #000 38%); mask-image: linear-gradient(to right, transparent 38%, #000 38%); }
+.pf-w-block .pf-cut, .pf-w-disc .pf-cut { -webkit-mask-image: linear-gradient(to bottom, transparent 40%, #000 40%); mask-image: linear-gradient(to bottom, transparent 40%, #000 40%); }
+.pf-tile:focus-visible { outline-color: var(--spot); }
+.ps-title .stop { display: inline-block; width: .16em; height: .16em; margin-left: .05em; background: var(--spot, var(--red)); }
+.pf-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 22px; }
+.pf-legend button { display: inline-flex; align-items: center; gap: 8px; padding: 6px 2px; border: 0; border-bottom: 1px solid transparent; background: none; cursor: pointer;
+  font: 600 13px/1 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.pf-legend button i { width: 11px; height: 11px; background: var(--spot); }
+.pf-legend button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.pf-legend button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* a finished poster cover (media/covers/poster-*) already carries its own ink form: show it in its own colours */
+.pf-poster img, :root[data-theme="light"] .pf-poster img { filter: none; object-position: 50% 45%; }
+:root[data-theme="light"] .pf-poster img { mix-blend-mode: multiply; }
+:root:not([data-theme="light"]) .pf-poster img { filter: brightness(.86) contrast(1.04); }
+.pf-tile:hover .pf-poster img, :root[data-theme="light"] .pf-tile:hover .pf-poster img { filter: brightness(1.04); }

@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b294480">
-<link rel="stylesheet" href="../../plex.css?v=6b294480">
-<link rel="stylesheet" href="../../vb.css?v=6b294480">
-<link rel="stylesheet" href="../../vc.css?v=6b294480">
-<link rel="canonical" href="https://valkiii.github.io/projects/diary/"><meta property="og:title" content="A notebook that writes back · Valerio Ciotti"><meta property="og:description" content="Tom Riddle&#39;s diary on a Supernote e-ink tablet. Write and rest your pen; your ink fades into the page and an answer writes itself back, letter by letter."><meta property="og:image" content="https://valkiii.github.io/media/covers/diary.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/diary/"><meta property="og:type" content="website"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A notebook that writes back · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/diary.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b295e64">
+<link rel="stylesheet" href="../../plex.css?v=6b295e64">
+<link rel="stylesheet" href="../../vb.css?v=6b295e64">
+<link rel="stylesheet" href="../../vc.css?v=6b295e64">
+<link rel="canonical" href="https://valkiii.github.io/projects/diary/"><meta property="og:title" content="A notebook that writes back · Valerio Ciotti"><meta property="og:description" content="Tom Riddle&#39;s diary on a Supernote e-ink tablet. Write and rest your pen; your ink fades into the page and an answer writes itself back, letter by letter."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-diary.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/diary/"><meta property="og:type" content="website"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A notebook that writes back · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-diary.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -37,8 +37,8 @@
 </script>
 <main>
 <article class="story" style="--c: var(--uc-tools)">
-  <header class="poster" style="--n: 5">
-<img class="ps-img" src="../../media/covers/diary.gif" alt="" aria-hidden="true">    <p class="ps-name" aria-hidden="true"><span>D</span><span>I</span><span>A</span><span>R</span><span>Y</span></p>
+  <header class="poster" style="--n: 5; --spot: var(--k-blue)">
+<img class="ps-img" src="../../media/covers/poster-diary.jpg" alt="" aria-hidden="true">    <p class="ps-name" aria-hidden="true"><span>D</span><span>I</span><span>A</span><span>R</span><span>Y</span></p>
     <p class="ps-edge" aria-hidden="true">THE DIARY 2026</p>
     <div class="ps-left">
       <p class="ps-date"><b>2026</b><span>OCT</span></p>
@@ -87,7 +87,7 @@
 </section>
 </div>
 <section class="wrap block"><h2 class="sub">In the same orbit</h2><div class="rows"><a class="row" href="../../showcase/claudesphere/" style="--c: var(--uc-data)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/claudesphere.gif" alt="" loading="lazy"></span>
+  <span class="thumb"><img src="../../media/covers/poster-claudesphere.jpg" alt="" loading="lazy"></span>
   <span class="txt">
     <span class="q">Every prompt I sent, as a sphere</span>
     <span class="meta"><span class="nm">claudesphere</span> · Nov 2026 · prototype</span>
@@ -95,7 +95,7 @@
   <span class="arrow" aria-hidden="true">→</span>
 </a>
 <a class="row" href="../../showcase/xgoduck/" style="--c: var(--uc-robots)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/xgoduck.jpg" alt="" loading="lazy"></span>
+  <span class="thumb"><img src="../../media/covers/poster-xgoduck.jpg" alt="" loading="lazy"></span>
   <span class="txt">
     <span class="q">A robot duck, rebuilt around a Raspberry Pi</span>
     <span class="meta"><span class="nm">XGO-Duck</span> · Nov 2026 · building</span>
@@ -103,7 +103,7 @@
   <span class="arrow" aria-hidden="true">→</span>
 </a>
 <a class="row" href="../../showcase/precog/" style="--c: var(--uc-vision)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/precog.jpg" alt="" loading="lazy"></span>
+  <span class="thumb"><img src="../../media/covers/poster-precog.jpg" alt="" loading="lazy"></span>
   <span class="txt">
     <span class="q">Conducting my desktop with bare hands</span>
     <span class="meta"><span class="nm">Precog</span> · Oct 2026 · prototype</span>
@@ -121,6 +121,6 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../print.js?v=6b294480"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../print.js?v=6b295e64"></script>
 </body>
 </html>

@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b294480">
-<link rel="stylesheet" href="../../plex.css?v=6b294480">
-<link rel="stylesheet" href="../../vb.css?v=6b294480">
-<link rel="stylesheet" href="../../vc.css?v=6b294480">
-<link rel="canonical" href="https://valkiii.github.io/projects/pulp/"><meta property="og:title" content="Slicing fruit with a glance · Valerio Ciotti"><meta property="og:description" content="A browser game where fruit is thrown up from the bottom of the screen and you cut it in mid-air, first with a fingertip, then, in an experimental mode, with your eyes alone."><meta property="og:image" content="https://valkiii.github.io/media/covers/pulp.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/pulp/"><meta property="og:type" content="website"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Slicing fruit with a glance · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/pulp.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b295e64">
+<link rel="stylesheet" href="../../plex.css?v=6b295e64">
+<link rel="stylesheet" href="../../vb.css?v=6b295e64">
+<link rel="stylesheet" href="../../vc.css?v=6b295e64">
+<link rel="canonical" href="https://valkiii.github.io/projects/pulp/"><meta property="og:title" content="Slicing fruit with a glance · Valerio Ciotti"><meta property="og:description" content="A browser game where fruit is thrown up from the bottom of the screen and you cut it in mid-air, first with a fingertip, then, in an experimental mode, with your eyes alone."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-pulp.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/pulp/"><meta property="og:type" content="website"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Slicing fruit with a glance · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-pulp.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -37,8 +37,8 @@
 </script>
 <main>
 <article class="story" style="--c: var(--uc-play)">
-  <header class="poster" style="--n: 4">
-<img class="ps-img" src="../../media/covers/pulp.jpg" alt="" aria-hidden="true">    <p class="ps-name" aria-hidden="true"><span>P</span><span>U</span><span>L</span><span>P</span></p>
+  <header class="poster" style="--n: 4; --spot: var(--k-ochre)">
+<img class="ps-img" src="../../media/covers/poster-pulp.jpg" alt="" aria-hidden="true">    <p class="ps-name" aria-hidden="true"><span>P</span><span>U</span><span>L</span><span>P</span></p>
     <p class="ps-edge" aria-hidden="true">PULP 2026</p>
     <div class="ps-left">
       <p class="ps-date"><b>2026</b><span>OCT</span></p>
@@ -92,7 +92,7 @@
 </section>
 </div>
 <section class="wrap block"><h2 class="sub">In the same orbit</h2><div class="rows"><a class="row" href="../../showcase/precog/" style="--c: var(--uc-vision)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/precog.jpg" alt="" loading="lazy"></span>
+  <span class="thumb"><img src="../../media/covers/poster-precog.jpg" alt="" loading="lazy"></span>
   <span class="txt">
     <span class="q">Conducting my desktop with bare hands</span>
     <span class="meta"><span class="nm">Precog</span> · Oct 2026 · prototype</span>
@@ -100,7 +100,7 @@
   <span class="arrow" aria-hidden="true">→</span>
 </a>
 <a class="row" href="../../showcase/eulerian/" style="--c: var(--uc-vision)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/eulerian.jpg" alt="" loading="lazy"></span>
+  <span class="thumb"><img src="../../media/covers/poster-eulerian.jpg" alt="" loading="lazy"></span>
   <span class="txt">
     <span class="q">Seeing the invisible</span>
     <span class="meta"><span class="nm">Eulerian magnification</span> · Oct 2026 · prototype</span>
@@ -108,7 +108,7 @@
   <span class="arrow" aria-hidden="true">→</span>
 </a>
 <a class="row" href="../../showcase/robot/" style="--c: var(--uc-robots)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/robot.jpg" alt="" loading="lazy"></span>
+  <span class="thumb"><img src="../../media/covers/poster-robot.jpg" alt="" loading="lazy"></span>
   <span class="txt">
     <span class="q">Someone to play with</span>
     <span class="meta"><span class="nm">SO-101 robot arm</span> · Sep 2026 · in progress</span>
@@ -126,6 +126,6 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../print.js?v=6b294480"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../print.js?v=6b295e64"></script>
 </body>
 </html>
