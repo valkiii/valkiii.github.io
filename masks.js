@@ -56,6 +56,26 @@
     return { P, focal: [0, 0], box: [-.3, -.3, .3, .3] };
   }
 
+  // the index plate: not a picture but a surface. Three twisted bands wound round a seven-lobed ring, points
+  // spread evenly over each band; where a band turns edge-on the dots stack into a crease (dark ink on paper,
+  // a bright ridge on x-ray). Points sit on 26 lines across each band, as in a stippled engraving.
+  function ribbon(N, seed) {
+    const r = rngOf(seed), P = new Float32Array(N * 4), TAU = Math.PI * 2;
+    const bands = [{ R: .55, a: .2, ph: 0, tw: 5, w: .12, z: .2 }, { R: .6, a: .16, ph: 1.9, tw: -4, w: .1, z: .24 }, { R: .5, a: .23, ph: 3.8, tw: 6, w: .085, z: .16 }];
+    for (let n = 0; n < N; n++) {
+      const b = bands[n % 3], u = r() * TAU;
+      const v = ((Math.floor(r() * 26) + .5) / 26 - .5) * 2 + (r() - .5) * .01;  // striation lines across the band
+      const R = b.R * (1 + b.a * Math.sin(7 * u + b.ph) + .05 * Math.sin(3 * u + 2 * b.ph));
+      const cx = R * Math.cos(u), cy = R * Math.sin(u), cz = b.z * Math.sin(5 * u + b.ph);
+      const th = b.tw * u / 2 + 1.1 * Math.sin(7 * u + b.ph * 1.3);  // the band twists as it goes round
+      const w = b.w * (1 + .35 * Math.sin(7 * u + b.ph + 1));
+      const k = v * w * Math.cos(th), h = v * w * Math.sin(th);
+      P[4 * n] = cx + k * Math.cos(u); P[4 * n + 1] = cy + k * Math.sin(u); P[4 * n + 2] = cz + h;
+      P[4 * n + 3] = .62 + .3 * (1 - Math.pow(Math.abs(v), 6)) + .08 * r();  // band edges a touch fainter
+    }
+    return finish(P, N, [0, 0]);
+  }
+
   // box from the 2nd/98th percentiles (strays ignored); points sorted by bearing round the focal core, so a change
   // of topic carries each point to a similar bearing and reads as the form unwinding
   function finish(P, N, focal) {
@@ -73,5 +93,5 @@
     return { P: out, focal, box };
   }
 
-  root.MonographMasks = { load, sample, empty, rngOf };
+  root.MonographMasks = { load, sample, empty, ribbon, rngOf };
 })(window);

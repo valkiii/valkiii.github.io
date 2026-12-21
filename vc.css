@@ -130,3 +130,6 @@
   .xp-when { grid-area: when; font-size: 22px; }
   .aboutpage .xp-body { grid-area: body; }
 }
+.emblem { display: none; }  /* the brief: no stray ⊗ marks */
+/* words printed over the photo: always bone, the photo is dark in both modes */
+.ab-frag, .ab-motto { color: #DEDCD6; } .ab-fig { color: rgba(222, 220, 214, .7); }

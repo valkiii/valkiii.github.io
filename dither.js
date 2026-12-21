@@ -9,7 +9,11 @@
     3, 35, 11, 43, 1, 33, 9, 41, 51, 19, 59, 27, 49, 17, 57, 25, 15, 47, 7, 39, 13, 45, 5, 37, 63, 31, 55, 23, 61, 29, 53, 21];
   // crop zones as CSS inset (top right bottom left, %): half clean / half bitmap, a window, a band
   const ZONES = ["0 0 0 50%", "14% 10% 22% 38%", "0 50% 0 0", "48% 0 0 0", "10% 30% 34% 12%"];
-  const INK = [242, 242, 238];
+  // colours follow the theme: bone dots on charcoal (x-ray), carbon dots on paper, sized by darkness on paper
+  let INK, BG, PAPER;
+  const theme = () => { const cs = getComputedStyle(document.documentElement), hx = v => { v = v.trim().replace("#", ""); return [0, 2, 4].map(i => parseInt(v.slice(i, i + 2), 16)); };
+    INK = hx(cs.getPropertyValue("--ink") || "#DEDCD6"); BG = hx(cs.getPropertyValue("--bg") || "#161618"); PAPER = document.documentElement.dataset.theme === "light"; };
+  theme();
   // seeded noise, so a resize redraws the same grain: the bitmap should look printed, not computed
   const rng = seed => () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t ^= t + Math.imul(t ^ (t >>> 7), 61 | t); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 
@@ -37,10 +41,10 @@
       const L = sample(img, cols, rows);
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.fillStyle = "#050506"; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = `rgb(${BG})`; ctx.fillRect(0, 0, W, H);
       ctx.fillStyle = `rgb(${INK})`;
       for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
-        const v = L[y * cols + x] + (rnd() - .5) * .28;   // ink spread: sizes wobble, a few dots drop out or stray
+        const v = (PAPER ? 1 - L[y * cols + x] : L[y * cols + x]) + (rnd() - .5) * .28;   // ink spread: sizes wobble, a few dots drop out or stray
         const r = step * .5 * Math.sqrt(Math.max(0, v)) * (.75 + rnd() * .4);
         if (r > .55 && rnd() > .04) { ctx.beginPath(); ctx.arc(x * step + step / 2 + (rnd() - .5) * 1.6, y * step + step / 2 + (rnd() - .5) * 1.6, r, 0, 6.2832); ctx.fill(); }
         else if (rnd() < .012) { ctx.fillRect(x * step + rnd() * step, y * step + rnd() * step, 1, 1); }
@@ -51,8 +55,8 @@
       cv.width = w; cv.height = h;
       const out = ctx.createImageData(w, h), o = out.data;
       for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-        const i = y * w + x, on = L[i] + (rnd() - .5) * .22 > (B8[(y & 7) * 8 + (x & 7)] + .5) / 64;
-        o[4 * i] = on ? INK[0] : 5; o[4 * i + 1] = on ? INK[1] : 5; o[4 * i + 2] = on ? INK[2] : 6; o[4 * i + 3] = 255;
+        const i = y * w + x, on = (PAPER ? 1 - L[i] : L[i]) + (rnd() - .5) * .22 > (B8[(y & 7) * 8 + (x & 7)] + .5) / 64;
+        o[4 * i] = on ? INK[0] : BG[0]; o[4 * i + 1] = on ? INK[1] : BG[1]; o[4 * i + 2] = on ? INK[2] : BG[2]; o[4 * i + 3] = 255;
       }
       ctx.putImageData(out, 0, 0);
     }
@@ -77,4 +81,5 @@
     if (img.complete && img.naturalWidth) el._dz(); else img.addEventListener("load", () => el._dz && el._dz(), { once: true });
     ro ? ro.observe(el) : addEventListener("resize", () => el._dz && el._dz());
   });
+  document.addEventListener("themechange", () => { theme(); els.forEach(el => el._dz && el._dz()); });
 })();

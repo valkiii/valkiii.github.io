@@ -607,7 +607,7 @@ button.btn { cursor: pointer; font-family: var(--body); }
 .cw-3d .cw-hero { position: absolute; inset: 0; z-index: 4; margin: 0; max-width: none; padding: 0 24px 6vh; display: grid; place-content: center; justify-items: center; text-align: center; gap: 10px; pointer-events: none; will-change: transform, opacity; }
 .cw-3d .cw-hero a { pointer-events: auto; }
 .cw-3d .cw-hero.gone { visibility: hidden; }
-.cw-3d .cw-title-big { font-size: clamp(110px, 15vw, 270px); line-height: .88; letter-spacing: -.03em; max-width: none; margin: 4px 0; white-space: nowrap; color: #f3eee2; text-shadow: 0 6px 60px rgba(3, 5, 9, .7); }
+.cw-3d .cw-title-big { font-size: clamp(110px, 15vw, 270px); line-height: .88; letter-spacing: -.03em; max-width: none; margin: 4px 0; white-space: nowrap; color: var(--ink); text-shadow: none; }
 .cw-3d .cw-w { display: inline-block; }
 .cw-3d .cw-l { display: inline-block; animation: cw-letter 1.1s var(--ease) calc(var(--k) * 80ms + 250ms) both; }
 @keyframes cw-letter { from { opacity: 0; filter: blur(18px); transform: translateY(.22em) scale(1.08); } }
@@ -872,11 +872,11 @@ input, select, textarea { background: var(--bg-2) !important; border: 1px solid 
 .va .hero .wrap { width: 100%; }
 .va .hero .wrap > * { width: fit-content; }
 .va .hero .kicker { margin-bottom: 22px; max-width: 34ch; }  /* wraps, so it never reaches the art band */
-.hero-title { font-weight: 700; font-size: clamp(46px, 6.2vw, 104px); line-height: .95; letter-spacing: -.05em; text-transform: uppercase; max-width: 6.2em; color: var(--ink); }
+.hero-title { font-family: "Inter Tight", var(--display); font-weight: 700; font-size: clamp(46px, 6.2vw, 104px); line-height: .95; letter-spacing: -.05em; text-transform: uppercase; max-width: 6.2em; color: var(--ink); }
 .hero-title em { color: var(--red); }
-/* the one word that names each section is set in crimson, like ORBIT in the title */
-.va .chapter h2, .va .outro h2 em { color: var(--red); }
-.hero-title .stop { display: inline-block; width: .15em; height: .15em; margin-left: .06em; background: var(--red); }
+/* red stays scarce: section titles in ink, only the small index number in crimson */
+.va .num b { font-weight: 400; color: var(--red); }
+.hero-title .stop { display: inline-block; width: .15em; height: .15em; margin-left: .01em; background: var(--red); }
 .va .hero .lede { font-size: 14.5px; line-height: 1.6; max-width: 42ch; color: var(--ink-mute); margin-top: 26px; }
 
 /* topics: number, title, a ledger of works */
@@ -924,5 +924,19 @@ input, select, textarea { background: var(--bg-2) !important; border: 1px solid 
 /* home plate furniture: a coarse engineering grid in both modes; orbital arcs only on x-ray film */
 .va .graph-grid { background-size: 120px 120px; background-image: linear-gradient(rgba(var(--ink-rgb), var(--grid)) 1px, transparent 1px), linear-gradient(90deg, rgba(var(--ink-rgb), var(--grid)) 1px, transparent 1px); mask-image: none; }
 .va .arcs { transition: opacity .6s; } :root[data-theme="light"] .va .arcs { opacity: 0; }
-:root[data-theme="light"] img { filter: grayscale(1) contrast(1.05); }
 @media (max-width: 860px) { .mode { padding-left: 10px; } }
+
+/* All work (the Orbit ring, re-inked): no coloured glow, no dark pills or shadows, hairlines in the theme ink */
+.wx-glow { display: none; }
+.wx-chip { outline-color: var(--line-2); box-shadow: none; }
+.wx-card { box-shadow: 0 0 0 1px var(--line-2); } .wx-card.lift { box-shadow: 0 0 0 1px var(--ink-3); }
+.wx-index .on button::after { width: 4px; height: 4px; background: var(--red); }
+.wx-list { background: var(--bg); border-color: var(--line-2); font: 400 10px/1 var(--mono); letter-spacing: .15em; text-transform: uppercase; }
+.wx-iris { background: var(--bg); }
+.wx-iris::after { background: linear-gradient(90deg, rgba(var(--bg-rgb), .9) 0%, rgba(var(--bg-rgb), .55) 38%, rgba(var(--bg-rgb), 0) 70%); }
+.wx-close { border-color: var(--line-2); }
+/* Bookshelf (cardwall post): the stage takes the paper or the film, not the old navy */
+.cw-stage { background: var(--bg) !important; background-image: radial-gradient(70% 60% at 62% 34%, rgba(var(--ink-rgb), .05), transparent 70%) !important; }
+.cw-floor { opacity: .35; }
+.cw-panel { background: var(--bg) !important; border-color: var(--line-2) !important; }
+.cw-x { background: none !important; }

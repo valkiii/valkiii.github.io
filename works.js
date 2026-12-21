@@ -20,6 +20,7 @@
    (trackpad inertia is swallowed until the wheel is quiet for 180 ms). The "list" link, PageDown or End go to the plain
    list below, which leads on to the footer; back at the top the stage takes the wheel again after a short pause.
    One rAF loop, asleep while the stage is off screen or the tab is hidden. */
+const INKRGB = () => getComputedStyle(document.documentElement).getPropertyValue("--ink-rgb").trim() || "222, 220, 214";  // thread colour follows paper / x-ray
 (() => {
   const st = document.getElementById("wx");
   if (!st || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -162,7 +163,7 @@
       ctx.beginPath();   // one hairline through every chip, closed and smoothed through the midpoints
       pts.forEach((p, i) => { const q = pts[(i + 1) % N], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; i ? ctx.quadraticCurveTo(p[0], p[1], m[0], m[1]) : ctx.moveTo(m[0], m[1]); });
       ctx.quadraticCurveTo(pts[0][0], pts[0][1], (pts[0][0] + pts[1][0]) / 2, (pts[0][1] + pts[1][1]) / 2);
-      ctx.strokeStyle = `rgba(255,255,255,${.2 * clamp((now - T0) / BLOOM) * (1 - oe)})`; ctx.lineWidth = 1; ctx.stroke();
+      ctx.strokeStyle = `rgba(${INKRGB()},${.2 * clamp((now - T0) / BLOOM) * (1 - oe)})`; ctx.lineWidth = 1; ctx.stroke();
       chainA = qOut(clamp((o - .35) / .65));
       if (o > .45) st.classList.add("chain");
       if (o >= 1) { phase = "chain"; ringEl.style.display = "none"; }
@@ -194,7 +195,7 @@
         const L = p1[1] - p0[1]; if (L < 8) continue;
         const sw = Math.sin(s * .8 + k) * 10;
         const path = () => { ctx.beginPath(); ctx.moveTo(p1[0], p1[1]); ctx.bezierCurveTo(p1[0] - sw, p1[1] - L * .45, p0[0] + sw, p0[1] + L * .45, p0[0], p0[1]); };
-        ctx.setLineDash([]); ctx.globalAlpha = chainA; path(); ctx.strokeStyle = "rgba(255,255,255,.2)"; ctx.lineWidth = 1; ctx.stroke();
+        ctx.setLineDash([]); ctx.globalAlpha = chainA; path(); ctx.strokeStyle = `rgba(${INKRGB()},.2)`; ctx.lineWidth = 1; ctx.stroke();
         if (k + 1 === target && ink > 0) { path(); ctx.setLineDash([L * 1.15 * qOut(ink), 1e4]); ctx.strokeStyle = W[mod(target)].c; ctx.lineWidth = 2; ctx.stroke(); ctx.setLineDash([]); }
         ctx.globalAlpha = 1;
       }
