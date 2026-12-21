@@ -1,0 +1,26 @@
+/* eulerian: the canvas paints the page from these variables (movie.js reads them as hex), so both tones become
+   near-black and ink. The film keeps its pulse (skin) and motion (blue) colours: they are the data, and the night
+   chapters hard-code the same two hues in movie.js. Type and controls move to the monograph system. */
+:root:root:root { color-scheme: dark;
+  --paper: #0F0F12; --ink: #F2F2EE; --ink-2: #C8C8C4; --ink-3: #8E8E93; --rule: #26262A;
+  --night: #050506; --nink: #F2F2EE; --nink-2: #C8C8C4; --nink-3: #8E8E93; --nrule: #1C1C20;
+  --skin: #e48d6a; --sway: #6d9bff;
+  --display: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+a, .sources a { color: var(--fg); }
+h1 i, h2 i { color: var(--fg); font-style: normal; }
+h1 i { -webkit-text-stroke: 1px var(--fg); color: transparent; }
+.kicker, .cue, .loading, .railbtn { font-family: var(--mono) !important; font-size: 11px !important; letter-spacing: .14em !important; }
+.kicker::before { content: "// "; color: #E01E1E; }
+.note, .ctl { font-family: var(--mono); font-size: 14px; }
+.ctl output { color: #E01E1E; }
+.txt::before { background: radial-gradient(closest-side, color-mix(in srgb, var(--bg) 92%, transparent) 66%, transparent); }
+.seg button, .chips button { font: 400 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; border-color: rgba(242,242,238,.25); }
+.seg button[aria-pressed="true"], .chips button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.rail a { font-family: var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.rail a::after { width: 6px; height: 6px; border-width: 1px; }
+.rail a.on::after { background: #E01E1E; border-color: #E01E1E; transform: none; }
+.sources { background: var(--night); border-top: 1px solid rgba(242,242,238,.22); }
+.sources ul, .sources .fine { color: var(--ink-2); }
+.mg-tr { display: none; } /* the chapter rail owns the right edge */
+.mg-br { right: 24px; }

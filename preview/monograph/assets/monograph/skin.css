@@ -1,0 +1,66 @@
+/* MONOGRAPH skin for the hand-made pages (showcase/*, play/*). Linked by build.py only for --theme monograph, right after
+   each page's own <style>, so the shared sources stay untouched. Per-page patches (<name>.css) remap that page's own
+   colour and font variables; this file sets the common ground: black paper, off-white ink, Geist / Geist Mono / Barlow
+   Condensed, square corners, no shadows or blur, one signal crimson for focus and small accents, grayscale pictures,
+   grain, orbital arcs and corner labels. */
+/* IBM Plex, self-hosted (SIL Open Font License), so no visitor request goes to a font CDN */
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/plex/ibm-plex-sans-latin-ext-400.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/plex/ibm-plex-sans-latin-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/plex/ibm-plex-sans-latin-ext-500.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/plex/ibm-plex-sans-latin-500.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/plex/ibm-plex-mono-latin-ext-400.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/plex/ibm-plex-mono-latin-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/plex/ibm-plex-mono-latin-ext-500.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/plex/ibm-plex-mono-latin-500.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+:root {
+  --mg-bg: #050506; --mg-bg-2: #0F0F12; --mg-ink: #F2F2EE; --mg-ink-hi: #FFFFFF; --mg-ink-2: #D8D8D4; --mg-body-2: #B4B4B0; --mg-ink-3: #8E8E93;
+  --mg-line: rgba(242, 242, 238, .12); --mg-line-2: rgba(242, 242, 238, .22); --mg-red: #E01E1E;
+  --mg-sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; --mg-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --mg-cond: "IBM Plex Mono", "Arial Narrow", sans-serif;
+  color-scheme: dark; scrollbar-color: #3a3a3e #050506;
+}
+html, html body { background-color: var(--mg-bg) !important; background-image: none !important; }
+html body { font-family: var(--mg-sans); }
+html body b, html body strong { font-weight: 500; }
+code, pre, kbd, samp { font-family: var(--mg-mono) !important; }
+*, *::before, *::after { border-radius: 0 !important; box-shadow: none !important; text-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+::selection { background: var(--mg-red); color: var(--mg-ink-hi); }
+html body :focus-visible { outline: 1px solid var(--mg-red) !important; outline-offset: 3px !important; }
+html body a { text-decoration-color: var(--mg-red); text-underline-offset: 3px; }
+input[type=range], input[type=checkbox], input[type=radio], progress { accent-color: var(--mg-red); }
+
+/* one title setting, overriding site-type.css (Schibsted Grotesk, weight 500) */
+html body h1, html body h2, html body h3, html body h4, html body .title, html body .display {
+  font-family: var(--mg-sans) !important; font-style: normal !important; text-transform: none !important; font-variation-settings: normal !important; }
+html body h1 { font-weight: 200 !important; letter-spacing: -.045em !important; line-height: .92 !important; }
+html body h2, html body .title, html body .display { font-weight: 300 !important; letter-spacing: -.045em !important; }
+html body h3 { font-weight: 300 !important; letter-spacing: -.03em !important; }
+html body h4 { font-weight: 400 !important; letter-spacing: -.01em !important; }
+
+/* pictures read as archive prints; hover shows the original */
+html body img { filter: grayscale(1) contrast(1.06); transition: filter .4s; }
+html body img:hover { filter: none; }
+
+/* the shared chrome from build.py: back link and comments */
+html body .pf-back { background: var(--mg-bg) !important; color: var(--mg-ink) !important; border: 1px solid var(--mg-line-2) !important;
+  font: 400 11px/1 var(--mg-mono) !important; letter-spacing: .12em !important; text-transform: uppercase; padding: 10px 12px !important; }
+html body .pf-back:hover { background: var(--mg-ink) !important; color: var(--mg-bg) !important; }
+html body .comments { font-family: var(--mg-sans) !important; color: var(--mg-ink-2); border-top: 1px solid var(--mg-line-2); padding-top: 28px; }
+html body .comments .sub { font: 300 30px/1.1 var(--mg-sans) !important; letter-spacing: -.045em !important; color: var(--mg-ink); }
+html body .comments .meta { font: 400 11px/1.5 var(--mg-mono) !important; letter-spacing: .12em; text-transform: uppercase; color: var(--mg-ink-3); opacity: 1; }
+html body .comments .meta::before { content: "// "; color: var(--mg-red); }
+
+/* grain, orbital arcs and two corner labels; never catch the pointer, gone inside an embed */
+.mg-chrome { position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; }
+.mg-grain { position: absolute; inset: 0; opacity: .07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.mg-arcs { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: rgba(242, 242, 238, .055); stroke-width: 1; }
+.mg-arcs circle { vector-effect: non-scaling-stroke; }
+.mg-play .mg-arcs { display: none; }
+.mg-c { position: absolute; font: 400 12px/1 var(--mg-cond); letter-spacing: .16em; text-transform: uppercase; color: var(--mg-ink-3); white-space: nowrap; }
+.mg-c::first-letter { color: var(--mg-red); }
+.mg-tr { top: calc(14px + env(safe-area-inset-top, 0px)); right: 24px; }
+.mg-br { bottom: calc(18px + env(safe-area-inset-bottom, 0px)); right: 24px; }
+.mg-embed .mg-chrome, .mg-embed .pf-back { display: none !important; }
+@media (max-width: 700px) { .mg-c, .mg-arcs { display: none; } }
