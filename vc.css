@@ -18,7 +18,7 @@
 .ix .ix-sharp { position: relative; z-index: 1; }
 .ix:not(.ix-ready) .ix-base, .ix:not(.ix-ready) .ix-win { visibility: hidden; }
 .ix-win { position: absolute; left: 0; top: 0; z-index: 3; border: 1px solid rgba(242, 242, 238, .92); will-change: transform; touch-action: none;
-  font: 400 10px/1 var(--mono); letter-spacing: .04em; color: var(--ink-hi); }
+  font: 500 11.5px/1 var(--cond); letter-spacing: .04em; color: var(--ink-hi); }
 .ix-win.held { border-color: var(--red); }
 .ix-win .ix-l { position: absolute; left: 7px; top: 7px; max-width: calc(100% - 14px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ix-win .ix-r { position: absolute; right: 7px; bottom: 7px; }
@@ -53,7 +53,7 @@
 .vc .frame .ix img, .vc .frame .ix .ix-base { width: 100%; height: auto; max-height: 70vh; min-width: 0; object-fit: contain; }
 .vc .frame .ix .ix-base { height: 100%; max-height: none; }
 .vc .frame iframe { border: 1px solid var(--line-2); }
-.vc .frame figcaption, .vc .inline figcaption { font: 400 11px/1.6 var(--mono); letter-spacing: .04em; color: var(--ink-3); justify-self: center; max-width: 60ch; }
+.vc .frame figcaption, .vc .inline figcaption { font: 500 12.5px/1.6 var(--cond); letter-spacing: .04em; color: var(--ink-3); justify-self: center; max-width: 60ch; }
 .vc .frame figcaption::before, .vc .inline figcaption::before { content: "FIG. — "; color: var(--red); }
 .vc .inline .ix { margin: 6px 0 26px; }
 .vc .inline .ix img { width: 100%; height: auto; }
@@ -133,3 +133,131 @@
 .emblem { display: none; }  /* the brief: no stray ⊗ marks */
 /* words printed over the photo: always bone, the photo is dark in both modes */
 .ab-frag, .ab-motto { color: #DEDCD6; } .ab-fig { color: rgba(222, 220, 214, .7); }
+
+/* ======================================================================================================
+   Story sheets (21 Dec): one printed opening per kind of work, a billing block, crisp figures
+   ====================================================================================================== */
+.title .stop { display: inline-block; width: .13em; height: .13em; margin-left: .04em; background: var(--red); }
+.sheet { position: relative; padding-top: 72px; }
+.sheet .plate { position: relative; margin: 0; height: min(64vh, 640px); overflow: hidden; border-bottom: 2px solid var(--ink); }
+.sheet .plate > img, .sheet .plate .ix, .sheet .plate .ix img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sheet .head { padding-top: 44px; display: grid; gap: 16px; }
+.sheet .head .title { max-width: 16em; }
+.sheet .head .lede { max-width: 58ch; }
+.post .posthead .title { max-width: 16em; }
+
+/* billing block: two rules, hairline cells, condensed caps, as at the foot of a poster */
+.billing { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); margin-top: 36px; margin-bottom: 56px;
+  border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.billing > div { padding: 10px 14px 12px; border-left: 1px solid var(--line-2); min-width: 0; }
+.billing > div:first-child { border-left: 0; padding-left: 0; }
+.billing dt { font: 500 11px/1.3 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.billing dd { margin: 4px 0 0; font: 600 13.5px/1.35 var(--cond); letter-spacing: .03em; text-transform: uppercase; color: var(--ink); overflow-wrap: anywhere; }
+
+/* newsprint: one photo per page earns the coarse 45° screen */
+.plate-print { margin-top: 0; margin-bottom: 56px; }
+.plate-print canvas { display: block; width: 100%; aspect-ratio: 2 / 1; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); }
+
+/* figures inside the story stay legible: no filter, a hairline frame, a numbered caption */
+.mathzone, .story { counter-reset: fig; }
+.scrolly .frame img, .scrolly .inline img { filter: none !important; opacity: 1 !important; box-shadow: none !important; border: 1px solid var(--line-2); background: var(--bg); }
+.scrolly .frame figcaption::before, .scrolly .inline figcaption::before { counter-increment: fig; content: "Fig. " counter(fig, decimal-leading-zero) " — "; font-family: var(--mono); color: var(--ink-3); }
+.scrolly .frame figcaption, .scrolly .inline figcaption { font: 500 12px/1.5 var(--cond); letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); }
+
+@media (max-width: 860px) {
+  .sheet .plate { height: 52vh; }
+  .billing > div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
+}
+
+/* ======================================================================================================
+   Project poster (21 Dec, Ethernit / Agony): full-height grey photo, the name stacked down the middle,
+   // lists and a date block on the left, the headline under a rule on the right, one crimson mark
+   ====================================================================================================== */
+.poster { position: relative; min-height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  padding: 120px clamp(20px, 4vw, 64px) 56px; column-gap: clamp(20px, 3vw, 48px); border-bottom: 2px solid var(--ink); }
+.ps-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;
+  filter: grayscale(1) contrast(1.05) brightness(1.05); opacity: .34; }
+:root:not([data-theme="light"]) .ps-img { filter: grayscale(1) contrast(1.15) brightness(.62); opacity: .9; }
+.poster::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgba(var(--bg-rgb), .55), transparent 40%, transparent 60%, rgba(var(--bg-rgb), .55)); }
+.poster > :not(.ps-img) { position: relative; z-index: 1; }
+.ps-left, .ps-right { background: rgba(var(--bg-rgb), .86); padding: 18px 20px 20px; }   /* text sits on its own stock, never on the mid-grey photo */
+.ps-name { grid-column: 2; grid-row: 1 / span 2; align-self: center; margin: 0; display: flex; flex-direction: column; align-items: center;
+  font: 800 min(15vh, calc(76svh / var(--n))) / .86 var(--display); letter-spacing: 0; color: var(--ink); }
+.ps-name span { display: block; }
+.ps-edge { position: absolute !important; right: 14px; top: 50%; margin: 0; writing-mode: vertical-rl; transform: translateY(-50%);
+  font: 500 11px/1 var(--cond); letter-spacing: .9em; color: rgba(var(--ink-rgb), .45); }
+.ps-left { grid-column: 1; grid-row: 1; align-self: start; display: grid; gap: 22px; max-width: 34ch; }
+.ps-date { margin: 0; display: grid; justify-items: start; gap: 6px; }
+.ps-date b { font: 800 clamp(64px, 7vw, 112px)/.85 var(--display); letter-spacing: -.03em; color: var(--ink); }
+.ps-date span { font: 600 20px/1 var(--cond); letter-spacing: .5em; color: var(--ink); }
+.ps-date i { font: 600 11px/1 var(--cond); font-style: normal; letter-spacing: .3em; padding: 4px 8px; background: var(--ink); color: var(--bg); }
+.poster hr { width: 140px; margin: 0; border: 0; border-top: 1px solid var(--ink); }
+.ps-list { list-style: none; margin: 0; padding: 0; font: 400 clamp(18px, 1.7vw, 24px)/1.45 var(--body); color: var(--ink); }
+.ps-list li::before { content: "// "; color: var(--red); }
+.ps-tag { margin: 0; font: 400 15px/1.55 var(--mono); color: var(--ink-2); }
+.ps-right { grid-column: 3; grid-row: 2; align-self: end; display: grid; gap: 14px; max-width: 30ch; justify-self: end; }
+.ps-right hr { width: 100%; }
+.ps-title { margin: 0; font: 700 clamp(26px, 2.6vw, 40px)/1.05 var(--display); letter-spacing: -.025em; color: var(--ink); }
+.ps-stack { margin: 0; font: 500 12.5px/1.5 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.poster { grid-template-rows: 1fr auto; }
+@media (max-width: 860px) {
+  .poster { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto; padding-top: 140px; row-gap: 36px; }
+  .ps-name { grid-column: 2; grid-row: 1 / span 2; font-size: min(10vh, calc(70svh / var(--n))); }
+  .ps-left { grid-column: 1; } .ps-right { grid-column: 1; grid-row: 2; justify-self: start; }
+  .ps-edge { display: none; }
+}
+
+/* ======================================================================================================
+   Portfolio mosaic: plates of different sizes, grey prints, one crimson form per plate
+   ====================================================================================================== */
+.pf-head { padding-top: 128px; }
+.pf-title { margin: 10px 0 0; font: 800 clamp(72px, 13vw, 220px)/.86 var(--display); letter-spacing: -.045em; color: var(--ink); }
+.pf-head .billing { margin-bottom: 40px; }
+.pf-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: clamp(64px, 7vw, 104px); grid-auto-flow: dense; gap: 14px; padding-bottom: 120px; }
+.pf-tile { position: relative; display: block; overflow: hidden; text-decoration: none; color: var(--ink); background: var(--bg-2); outline: 1px solid var(--line-2); }
+.pf-tile { grid-column: span var(--w); grid-row: span var(--h); }
+/* on paper the prints are multiplied into the kraft, so white sketch paper takes the ground's dirt */
+:root[data-theme="light"] .pf-img img, :root[data-theme="light"] .ps-img { mix-blend-mode: multiply; }
+.pf-img, .pf-img img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pf-img img { object-fit: cover; filter: grayscale(1) contrast(1.08) brightness(1.02); transition: filter .6s var(--ease), transform 1.2s var(--ease); }
+:root:not([data-theme="light"]) .pf-img img { filter: grayscale(1) contrast(1.12) brightness(.72); }
+.pf-tile:hover .pf-img img, .pf-tile:focus-visible .pf-img img { transform: scale(1.03); filter: grayscale(1) contrast(1.15) brightness(1.1); }
+/* the form: part of the print, crossing the subject like the frame through the whale */
+.pf-form { position: absolute; z-index: 1; pointer-events: none; transition: transform .8s var(--ease); }
+.pf-frame { left: 50%; top: 14%; width: 17%; height: 72%; border: 3px solid var(--red); transform: translateX(-50%); }
+.pf-ring { left: 50%; top: 50%; width: 46%; aspect-ratio: 1; border: 3px solid var(--red); border-radius: 50%; transform: translate(-50%, -50%); }
+.pf-block { right: 16%; top: 22%; width: 13%; aspect-ratio: 1; background: var(--red); mix-blend-mode: multiply; }
+:root:not([data-theme="light"]) .pf-block { mix-blend-mode: normal; }
+.pf-bar { left: 0; right: 0; top: 58%; height: 3px; background: var(--red); }
+.pf-disc { left: 30%; top: 28%; width: 22%; aspect-ratio: 1; border-radius: 50%; background: var(--red); mix-blend-mode: multiply; }
+:root:not([data-theme="light"]) .pf-disc { mix-blend-mode: normal; opacity: .9; }
+.pf-tile:hover .pf-frame { transform: translateX(-50%) scaleY(1.06); } .pf-tile:hover .pf-ring { transform: translate(-50%, -50%) scale(1.06); }
+.pf-no, .pf-yr { position: absolute; z-index: 2; top: 10px; padding: 3px 7px; font: 600 12px/1 var(--cond); letter-spacing: .12em; background: var(--bg); color: var(--ink); }
+.pf-no { left: 10px; } .pf-yr { right: 10px; background: var(--ink); color: var(--bg); }
+.pf-cap { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; display: grid; gap: 3px; padding: 26px 12px 11px;
+  background: linear-gradient(transparent, rgba(var(--bg-rgb), .92) 42%); }
+.pf-cap b { font: 700 clamp(17px, 1.5vw, 22px)/1.05 var(--display); letter-spacing: -.02em; }
+.pf-cap span { font: 400 13.5px/1.35 var(--body); color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pf-cap em { font: 500 11.5px/1.3 var(--cond); font-style: normal; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.pf-xl .pf-cap b { font-size: clamp(24px, 2.4vw, 36px); }
+.pf-tile:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 980px) {
+  .pf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 70px; }
+  .pf-tile { grid-column: span 1; grid-row: span 5; } .pf-xl { grid-column: span 2; grid-row: span 6; }
+}
+@media (max-width: 560px) {
+  .pf-grid { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 64px; gap: 12px; }
+  .pf-tile, .pf-xl { grid-column: 1; grid-row: span 5; }
+}
+
+/* the form is printed into the picture, not laid on it (whale board): it sits under the print, the print's ink
+   runs across it, and the outline forms come back in front for one stretch, so they weave through the subject */
+.pf-img { isolation: isolate; }
+.pf-img .pf-form { z-index: 0; }
+.pf-img img { z-index: 1; }
+.pf-img img { mix-blend-mode: multiply; }
+:root:not([data-theme="light"]) .pf-img { background: #CFC5B5; }   /* x-ray: the print still needs a light stock under it, or multiply goes black */
+.pf-img .pf-front { z-index: 2; display: none; }
+.pf-img .pf-front.pf-frame { display: block; clip-path: inset(56% 0 0 0); }
+.pf-img .pf-front.pf-ring { display: block; clip-path: inset(0 0 0 50%); }

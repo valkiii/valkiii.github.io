@@ -34,7 +34,8 @@
       while (lo < hi) { const m = (lo + hi) >> 1; if (W[m] < q) lo = m + 1; else hi = m; }
       const l = L[lo];
       P[4 * n] = (lo % S + r() - C) / C; P[4 * n + 1] = ((lo / S | 0) + r() - C) / C;
-      P[4 * n + 2] = (l - .5) * .35 + (r() - .5) * .06; P[4 * n + 3] = l;
+      const px = P[4 * n], py = P[4 * n + 1];   // relief from brightness on a shallow dome, so a turn reads as a solid, not a card
+      P[4 * n + 2] = (l - .5) * .3 + .12 * Math.max(0, 1 - px * px - py * py) + (r() - .5) * .04; P[4 * n + 3] = l;
     }
     // focal core: the brightest region after a wide blur (box blur on a 64-grid)
     const G = 64, g = new Float32Array(G * G);

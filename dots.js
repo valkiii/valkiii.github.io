@@ -43,7 +43,7 @@ vec2 curl(vec3 p){ return curl1(p)+.45*curl1(p*2.13+vec3(5.2,1.3,0.)); }`;
 
   const VS = `precision highp float;
 attribute vec4 a; attribute vec4 b; attribute vec4 r;
-uniform float uT, uU, uOff, uYaw, uFade, uDpr, uR, uCarry, uDen; uniform vec2 uC, uRes, uPtr;
+uniform float uT, uU, uOff, uYaw, uPitch, uFade, uDpr, uR, uCarry, uDen; uniform vec2 uC, uRes, uPtr;
 varying float vA; varying float vB;
 ${NOISE}
 void main(){
@@ -58,31 +58,23 @@ void main(){
   vec3 base=mix(a.xyz,b.xyz,e);
   // a retarget mid-flight starts at p=0: carry the old billow and let it settle instead of snapping
   float env=max(pow(sin(3.14159*p),1.2),uCarry*(1.-smoothstep(0.,.35,uU)));
-  base.xy*=1.+.012*sin(uT*.45);
-  float amp=.022*(1.-.65*v)+.2*env, tt=uT*.11;  // lit detail holds, faint veils flow more  // at rest the field keeps evolving, so every dot drifts and the form churns
+  float amp=.2*env, tt=uT*.11;  // only a transition billows; at rest the form is rigid and only turns in space
   vec3 pos=base;
   if(env>.02){ // silk: advect twice through the two-octave field, so neighbours stay together in sheets that fold over
     vec3 q=base; q.xy+=curl(vec3(base.xy*1.25,tt))*amp*.5;
     pos.xy+=curl(vec3(q.xy*1.25,tt+3.1))*amp;
     pos.xy+=normalize(base.xy+1e-4)*env*.18*length(base.xy);
-  } else pos.xy+=curl(vec3(base.xy*1.25,tt+3.1))*amp;  // at rest: two octaves, one pass
-  // a slow ripple travelling through the sheet, like cloth in a draught
-  pos.xy+=normalize(vec2(.8,-.6))*.014*sin(dot(base.xy,vec2(3.1,2.3))-uT*.9+r.z*.6);
-  pos.z+=.05*sin(dot(base.xy,vec2(-2.,2.7))-uT*.6);
-  // peeling: about 12% of the dots keep lifting off the form along the flow, thinning out, then settling back
-  float peel=step(.085,r.w)*step(r.w,.205), ph=fract(uT*.06+r.z*7.31), lift=0.;
-  if(peel>.5){ lift=smoothstep(0.,1.,ph); vec2 pd=normalize(curl1(vec3(base.xy*.9,tt*.7+17.))+vec2(.6,-.25));
-    pos.xy+=pd*lift*(.08+.3*r.y); }
-  if(dust>.5){ // a thin trail of dust leaving the form on one side, never an even starfield
-    vec2 dir=normalize(curl1(vec3(base.xy*.7,tt*.6+9.))+vec2(.9,-.35));
-    pos.xy+=dir*(.03+.42*r.z*r.z)*(1.+.25*sin(uT*.2+r.z*6.28));
   }
-  // cursor: a soft eddy
-  vec2 dv=pos.xy-uPtr; float dd=dot(dv,dv);
-  if(dd<.09){ float ang=(1.-dd/.09)*.45; float c=cos(ang), s=sin(ang); pos.xy=uPtr+mat2(c,s,-s,c)*dv; }
-  float cy=cos(uYaw), sy=sin(uYaw);
-  float x=pos.x*cy+pos.z*sy, z=-pos.x*sy+pos.z*cy, f=3./(3.6-z);
-  vec2 sc=uC+vec2(x,pos.y)*f*uR;
+  float lift=0.;
+  if(dust>.5){ // a fixed halo of dust on one side, part of the object: it turns with it, never drifts
+    vec2 dir=normalize(curl1(vec3(base.xy*.7,9.))+vec2(.9,-.35));
+    pos.xy+=dir*(.03+.42*r.z*r.z); pos.z+=(r.y-.5)*.3;
+  }
+  // rigid 3D turn: yaw, then pitch, then perspective
+  float cy=cos(uYaw), sy=sin(uYaw), cp=cos(uPitch), sp=sin(uPitch);
+  float x=pos.x*cy+pos.z*sy, z0=-pos.x*sy+pos.z*cy;
+  float y=pos.y*cp-z0*sp, z=pos.y*sp+z0*cp, f=3./(3.6-z);
+  vec2 sc=uC+vec2(x,y)*f*uR;
   gl_Position=vec4(sc.x/uRes.x*2.-1.,1.-sc.y/uRes.y*2.,0.,1.);
   float sq=step(.98,r.w)*step(.5,v);  // ~2% square nodes, only in the lit parts
   float s=sq>.5?2.+fract(r.z*13.):.5+.7*pow(fract(r.z*7.31),1.6);
@@ -114,7 +106,7 @@ void main(){ vec3 col=mix(uLo,uHi,clamp(vB*1.2,0.,1.)); float a=min(1.,vA*uGain)
       if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(prog));
       gl.useProgram(prog);
       const U = n => gl.getUniformLocation(prog, n);
-      u = { T: U("uT"), U: U("uU"), Off: U("uOff"), Yaw: U("uYaw"), Fade: U("uFade"), Dpr: U("uDpr"), C: U("uC"), Res: U("uRes"), Ptr: U("uPtr"), R: U("uR"), Carry: U("uCarry"), Den: U("uDen"), Lo: U("uLo"), Hi: U("uHi"), Gain: U("uGain") };
+      u = { T: U("uT"), U: U("uU"), Off: U("uOff"), Yaw: U("uYaw"), Pitch: U("uPitch"), Fade: U("uFade"), Dpr: U("uDpr"), C: U("uC"), Res: U("uRes"), Ptr: U("uPtr"), R: U("uR"), Carry: U("uCarry"), Den: U("uDen"), Lo: U("uLo"), Hi: U("uHi"), Gain: U("uGain") };
       const buf = (data, name, usage) => { const bo = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bo); gl.bufferData(gl.ARRAY_BUFFER, data, usage); const l = gl.getAttribLocation(prog, name); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 4, gl.FLOAT, false, 0, 0); return bo; };
       bA = buf(A, "a", gl.DYNAMIC_DRAW); bB = buf(B, "b", gl.DYNAMIC_DRAW); buf(R, "r", gl.STATIC_DRAW);
       gl.enable(gl.BLEND); blend();
@@ -141,7 +133,7 @@ void main(){ vec3 col=mix(uLo,uHi,clamp(vB*1.2,0.,1.)); float a=min(1.,vA*uGain)
     addEventListener("pointermove", e => { if (e.pointerType === "mouse") ptr = [e.clientX, e.clientY]; }, { passive: true });
     document.addEventListener("mouseleave", () => { ptr = null; });
 
-    const start = performance.now();
+    const start = performance.now(), lean = [0, 0]; let swing = 1;
     function frame(ts) {
       requestAnimationFrame(frame);
       if (document.hidden || lost) { lastTs = 0; return; }
@@ -155,17 +147,26 @@ void main(){ vec3 col=mix(uLo,uHi,clamp(vB*1.2,0.,1.)); float a=min(1.,vA*uGain)
       const pu = ptr && !reduce ? [(ptr[0] - cx) / (Rpx * .833), (ptr[1] - cy) / (Rpx * .833)] : [9, 9];
       gl.viewport(0, 0, canvas.width, canvas.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
       gl.uniform1f(u.T, reduce ? 0 : t); gl.uniform1f(u.U, uu); gl.uniform1f(u.Off, off);
-      gl.uniform1f(u.Yaw, reduce ? 0 : .22 * Math.sin(t * .13)); gl.uniform1f(u.Fade, fade); gl.uniform1f(u.Dpr, dpr);
+      // a slow swing so the depth reads, leaning a little toward the cursor (eased, so it never jerks)
+      const tx = pu[0] < 5 ? Math.max(-1, Math.min(1, pu[0])) : 0, ty = pu[1] < 5 ? Math.max(-1, Math.min(1, pu[1])) : 0;
+      lean[0] += (tx - lean[0]) * .04; lean[1] += (ty - lean[1]) * .04;
+      // a true 3D form (the ribbon) takes the full swing; a photo plate only a gentle one, or it stops reading as itself
+      const sw = order[cur] === "index" ? 1 : .22; swing += (sw - swing) * (sw < swing ? .25 : .03);   // down fast: a plate must never show folded
+      const yaw = reduce ? 0 : swing * (.62 * Math.sin(t * .16) + .3 * lean[0]), pitch = reduce ? 0 : swing * (.22 + .12 * Math.sin(t * .11) - .2 * lean[1]);
+      gl.uniform1f(u.Yaw, yaw); gl.uniform1f(u.Pitch, pitch); gl.uniform1f(u.Fade, fade); gl.uniform1f(u.Dpr, dpr);
       gl.uniform2f(u.C, cx * dpr, cy * dpr); gl.uniform2f(u.Res, W * dpr, H * dpr); gl.uniform1f(u.R, Rpx * dpr);
       gl.uniform2f(u.Ptr, pu[0], pu[1]); gl.uniform1f(u.Carry, carry); gl.uniform1f(u.Den, den);
       const cp = curPal(ts); gl.uniform3fv(u.Lo, cp.lo); gl.uniform3fv(u.Hi, cp.hi); gl.uniform1f(u.Gain, cp.gain);
       gl.drawArrays(gl.POINTS, 0, N);
       if (opts.onFrame) {
         const k = ease(uu), sa = shapes[order[from]], sb = shapes[order[cur]], mix = (x, y) => x + (y - x) * k;
-        const toS = (x, y) => [cx + x * Rpx * .833, cy + y * Rpx * .833];  // f = 3/3.6 at z = 0
+        const toS = (x, y) => { const z0 = -x * Math.sin(yaw), yy = y * Math.cos(pitch) - z0 * Math.sin(pitch), z = y * Math.sin(pitch) + z0 * Math.cos(pitch), f = 3 / (3.6 - z);
+          return [cx + x * Math.cos(yaw) * f * Rpx, cy + yy * f * Rpx]; };
+        const bx = (a, b) => { const c = [toS(a[0], a[1]), toS(b[0], a[1]), toS(a[0], b[1]), toS(b[0], b[1])];
+          return [[Math.min(...c.map(p => p[0])), Math.min(...c.map(p => p[1]))], [Math.max(...c.map(p => p[0])), Math.max(...c.map(p => p[1]))]]; };
         opts.onFrame({ key: order[cur], index: cur, u: uu, W, H, center: [cx, cy], radius: Rpx, count: N, pending: sb.pending,
           focal: toS(mix(sa.focal[0], sb.focal[0]), mix(sa.focal[1], sb.focal[1])),
-          box: [toS(mix(sa.box[0], sb.box[0]), mix(sa.box[1], sb.box[1])), toS(mix(sa.box[2], sb.box[2]), mix(sa.box[3], sb.box[3]))] });
+          box: bx([mix(sa.box[0], sb.box[0]), mix(sa.box[1], sb.box[1])], [mix(sa.box[2], sb.box[2]), mix(sa.box[3], sb.box[3])]) });
       }
     }
     requestAnimationFrame(frame);
