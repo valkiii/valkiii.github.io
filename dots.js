@@ -59,13 +59,20 @@ void main(){
   // a retarget mid-flight starts at p=0: carry the old billow and let it settle instead of snapping
   float env=max(pow(sin(3.14159*p),1.2),uCarry*(1.-smoothstep(0.,.35,uU)));
   base.xy*=1.+.012*sin(uT*.45);
-  float amp=.006+.2*env, tt=uT*.05;
+  float amp=.022*(1.-.65*v)+.2*env, tt=uT*.11;  // lit detail holds, faint veils flow more  // at rest the field keeps evolving, so every dot drifts and the form churns
   vec3 pos=base;
   if(env>.02){ // silk: advect twice through the two-octave field, so neighbours stay together in sheets that fold over
     vec3 q=base; q.xy+=curl(vec3(base.xy*1.25,tt))*amp*.5;
     pos.xy+=curl(vec3(q.xy*1.25,tt+3.1))*amp;
     pos.xy+=normalize(base.xy+1e-4)*env*.18*length(base.xy);
-  } else pos.xy+=curl1(vec3(base.xy*1.25,tt+3.1))*amp;  // at rest: one octave, one pass, a slow breath
+  } else pos.xy+=curl(vec3(base.xy*1.25,tt+3.1))*amp;  // at rest: two octaves, one pass
+  // a slow ripple travelling through the sheet, like cloth in a draught
+  pos.xy+=normalize(vec2(.8,-.6))*.014*sin(dot(base.xy,vec2(3.1,2.3))-uT*.9+r.z*.6);
+  pos.z+=.05*sin(dot(base.xy,vec2(-2.,2.7))-uT*.6);
+  // peeling: about 12% of the dots keep lifting off the form along the flow, thinning out, then settling back
+  float peel=step(.085,r.w)*step(r.w,.205), ph=fract(uT*.06+r.z*7.31), lift=0.;
+  if(peel>.5){ lift=smoothstep(0.,1.,ph); vec2 pd=normalize(curl1(vec3(base.xy*.9,tt*.7+17.))+vec2(.6,-.25));
+    pos.xy+=pd*lift*(.08+.3*r.y); }
   if(dust>.5){ // a thin trail of dust leaving the form on one side, never an even starfield
     vec2 dir=normalize(curl1(vec3(base.xy*.7,tt*.6+9.))+vec2(.9,-.35));
     pos.xy+=dir*(.03+.42*r.z*r.z)*(1.+.25*sin(uT*.2+r.z*6.28));
@@ -81,7 +88,7 @@ void main(){
   float s=sq>.5?2.+fract(r.z*13.):.5+.7*pow(fract(r.z*7.31),1.6);
   float px=s*uDpr; gl_PointSize=max(1.,px);
   vB=v;
-  vA=(sq>.5?.18:.4)*(.12+.88*v)*min(1.,px*px)*uFade*(1.-.35*dust);
+  vA=(sq>.5?.18:.4)*(.12+.88*v)*min(1.,px*px)*uFade*(1.-.35*dust)*(1.-.85*lift*lift);
 }`;
   // colour comes from the theme: bone on x-ray film, carbon on paper (uLo for faint dots, uHi for lit ones)
   const FS = `precision mediump float; varying float vA; varying float vB; uniform vec3 uLo, uHi; uniform float uGain;
@@ -148,7 +155,7 @@ void main(){ vec3 col=mix(uLo,uHi,clamp(vB*1.2,0.,1.)); float a=min(1.,vA*uGain)
       const pu = ptr && !reduce ? [(ptr[0] - cx) / (Rpx * .833), (ptr[1] - cy) / (Rpx * .833)] : [9, 9];
       gl.viewport(0, 0, canvas.width, canvas.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
       gl.uniform1f(u.T, reduce ? 0 : t); gl.uniform1f(u.U, uu); gl.uniform1f(u.Off, off);
-      gl.uniform1f(u.Yaw, reduce ? 0 : .1 * Math.sin(t * .17)); gl.uniform1f(u.Fade, fade); gl.uniform1f(u.Dpr, dpr);
+      gl.uniform1f(u.Yaw, reduce ? 0 : .22 * Math.sin(t * .13)); gl.uniform1f(u.Fade, fade); gl.uniform1f(u.Dpr, dpr);
       gl.uniform2f(u.C, cx * dpr, cy * dpr); gl.uniform2f(u.Res, W * dpr, H * dpr); gl.uniform1f(u.R, Rpx * dpr);
       gl.uniform2f(u.Ptr, pu[0], pu[1]); gl.uniform1f(u.Carry, carry); gl.uniform1f(u.Den, den);
       const cp = curPal(ts); gl.uniform3fv(u.Lo, cp.lo); gl.uniform3fv(u.Hi, cp.hi); gl.uniform1f(u.Gain, cp.gain);
