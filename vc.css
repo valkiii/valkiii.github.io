@@ -254,8 +254,8 @@
 /* whale-poster sandwich: grey photo, then a flat opaque ink form, then the subject cut out of the same photo
    (media/cutouts, tools/cutouts.py) so the subject's own silhouette hides the form. One stretch of the cut-out is
    erased per shape, so the form passes in front of the subject there and behind it elsewhere. */
-:root[data-theme="light"] { --k-crimson: #AD2620; --k-blue: #214F8A; --k-green: #2A6B4A; --k-ochre: #BA7710; }
-:root:not([data-theme="light"]) { --k-crimson: #DE524B; --k-blue: #5A92D6; --k-green: #5DAD83; --k-ochre: #E6AE45; }
+:root[data-theme="light"] { --k-crimson: #AD2620; --k-purple: #5A3F7B; --k-blue: #264C7C; --k-teal: #1A6570; --k-green: #2D6649; --k-ochre: #B37C2C; --k-wine: #983B5D; }  /* sampled from the posters' own spot inks */
+:root:not([data-theme="light"]) { --k-crimson: #DE524B; --k-purple: #A288C8; --k-blue: #5A92D6; --k-teal: #4FA6B0; --k-green: #5DAD83; --k-ochre: #E6AE45; --k-wine: #D46A90; }
 .pf-img img, :root[data-theme="light"] .pf-img img { mix-blend-mode: normal; }
 :root[data-theme="light"] .pf-img img { filter: grayscale(1) sepia(.22) contrast(1.06) brightness(.9); }
 :root[data-theme="light"] .pf-tile:hover .pf-img img, :root[data-theme="light"] .pf-tile:focus-visible .pf-img img { filter: grayscale(1) sepia(.22) contrast(1.12) brightness(.98); }

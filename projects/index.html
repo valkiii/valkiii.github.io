@@ -9,10 +9,10 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../style.css?v=6b295e64">
-<link rel="stylesheet" href="../plex.css?v=6b295e64">
-<link rel="stylesheet" href="../vb.css?v=6b295e64">
-<link rel="stylesheet" href="../vc.css?v=6b295e64">
+<link rel="stylesheet" href="../style.css?v=6b296f02">
+<link rel="stylesheet" href="../plex.css?v=6b296f02">
+<link rel="stylesheet" href="../vb.css?v=6b296f02">
+<link rel="stylesheet" href="../vc.css?v=6b296f02">
 <link rel="canonical" href="https://valkiii.github.io/projects/"><meta property="og:title" content="Portfolio · Valerio Ciotti"><meta property="og:description" content="I lead data science teams by day and build things by night: games, hand-gesture interfaces, robot arms, self-hosted tools and the occasional network of my own heartbeat. Each project here started as a question. Some became products, some became talks, all of them taught me something."><meta property="og:image" content="https://valkiii.github.io/media/og-default.png"><meta property="og:url" content="https://valkiii.github.io/projects/"><meta property="og:type" content="website"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Portfolio · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/og-default.png"><link rel="icon" href="../favicon.svg" type="image/svg+xml"></head>
 <body class=" vb" data-variant="vb">
 <div class="grain" aria-hidden="true"></div>
@@ -48,16 +48,16 @@
 </section>
 <nav class="pf-legend wrap" aria-label="Filter by ink">
   <button type="button" aria-pressed="true" data-ink="">All</button>
-<button type="button" aria-pressed="false" data-ink="crimson" style="--spot: var(--k-crimson)"><i aria-hidden="true"></i>Data &amp; networks</button><button type="button" aria-pressed="false" data-ink="blue" style="--spot: var(--k-blue)"><i aria-hidden="true"></i>Seeing &amp; tools</button><button type="button" aria-pressed="false" data-ink="green" style="--spot: var(--k-green)"><i aria-hidden="true"></i>Robots &amp; devices</button><button type="button" aria-pressed="false" data-ink="ochre" style="--spot: var(--k-ochre)"><i aria-hidden="true"></i>Games &amp; teaching</button></nav>
+<button type="button" aria-pressed="false" data-ink="ochre" style="--spot: var(--k-ochre)"><i aria-hidden="true"></i>Games</button><button type="button" aria-pressed="false" data-ink="blue" style="--spot: var(--k-blue)"><i aria-hidden="true"></i>Seeing</button><button type="button" aria-pressed="false" data-ink="green" style="--spot: var(--k-green)"><i aria-hidden="true"></i>Robots &amp; devices</button><button type="button" aria-pressed="false" data-ink="purple" style="--spot: var(--k-purple)"><i aria-hidden="true"></i>Data science</button><button type="button" aria-pressed="false" data-ink="teal" style="--spot: var(--k-teal)"><i aria-hidden="true"></i>Tools</button><button type="button" aria-pressed="false" data-ink="wine" style="--spot: var(--k-wine)"><i aria-hidden="true"></i>Teaching</button></nav>
 <p id="pf-count" class="visually-hidden" aria-live="polite"></p>
 <section class="pf-grid wrap" aria-label="All 16 works">
-  <a class="pf-tile pf-xl" href="../study-group/" style="--w: 6; --h: 6; --spot: var(--k-ochre)" data-ink="ochre" data-reveal>
+  <a class="pf-tile pf-xl" href="../study-group/" style="--w: 6; --h: 6; --spot: var(--k-wine)" data-ink="wine" data-reveal>
 <span class="pf-img pf-w-frame pf-poster"><img src="../media/covers/poster-studygroup.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">01</span>
     <span class="pf-yr" aria-hidden="true">2026</span>
     <span class="pf-cap"><b>Paper Study Group</b><span>Six papers, seventy minutes, every two weeks</span><em>// Teaching</em></span>
   </a>
-  <a class="pf-tile" href="../showcase/claudesphere/" style="--w: 6; --h: 3; --spot: var(--k-crimson)" data-ink="crimson" data-reveal>
+  <a class="pf-tile" href="../showcase/claudesphere/" style="--w: 6; --h: 3; --spot: var(--k-purple)" data-ink="purple" data-reveal>
 <span class="pf-img pf-w-ring pf-poster"><img src="../media/covers/poster-claudesphere.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">02</span>
     <span class="pf-yr" aria-hidden="true">2026</span>
@@ -81,7 +81,7 @@
     <span class="pf-yr" aria-hidden="true">2026</span>
     <span class="pf-cap"><b>PULP</b><span>Slicing fruit with a glance</span><em>// Games // Seeing</em></span>
   </a>
-  <a class="pf-tile" href="../showcase/clustering/" style="--w: 4; --h: 4; --spot: var(--k-crimson)" data-ink="crimson" data-reveal>
+  <a class="pf-tile" href="../showcase/clustering/" style="--w: 4; --h: 4; --spot: var(--k-purple)" data-ink="purple" data-reveal>
 <span class="pf-img pf-w-disc pf-poster"><img src="../media/covers/poster-clustering.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">06</span>
     <span class="pf-yr" aria-hidden="true">2026</span>
@@ -93,13 +93,13 @@
     <span class="pf-yr" aria-hidden="true">2026</span>
     <span class="pf-cap"><b>Eulerian magnification</b><span>Seeing the invisible</span><em>// Seeing // Data science</em></span>
   </a>
-  <a class="pf-tile" href="sqlsprint/" style="--w: 5; --h: 5; --spot: var(--k-ochre)" data-ink="ochre" data-reveal>
+  <a class="pf-tile" href="sqlsprint/" style="--w: 5; --h: 5; --spot: var(--k-wine)" data-ink="wine" data-reveal>
 <span class="pf-img pf-w-ring pf-poster"><img src="../media/covers/poster-sqlsprint.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">08</span>
     <span class="pf-yr" aria-hidden="true">2026</span>
     <span class="pf-cap"><b>SQL Sprint</b><span>Back at the keyboard, one query at a time</span><em>// Teaching</em></span>
   </a>
-  <a class="pf-tile" href="diary/" style="--w: 4; --h: 5; --spot: var(--k-blue)" data-ink="blue" data-reveal>
+  <a class="pf-tile" href="diary/" style="--w: 4; --h: 5; --spot: var(--k-teal)" data-ink="teal" data-reveal>
 <span class="pf-img pf-w-block pf-poster"><img src="../media/covers/poster-diary.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">09</span>
     <span class="pf-yr" aria-hidden="true">2026</span>
@@ -111,19 +111,19 @@
     <span class="pf-yr" aria-hidden="true">2026</span>
     <span class="pf-cap"><b>SO-101 robot arm</b><span>Someone to play with</span><em>// Robots &amp; devices // Seeing // Games</em></span>
   </a>
-  <a class="pf-tile" href="maieutica/" style="--w: 4; --h: 4; --spot: var(--k-crimson)" data-ink="crimson" data-reveal>
+  <a class="pf-tile" href="maieutica/" style="--w: 4; --h: 4; --spot: var(--k-purple)" data-ink="purple" data-reveal>
 <span class="pf-img pf-w-frame pf-poster"><img src="../media/covers/poster-maieutica.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">11</span>
     <span class="pf-yr" aria-hidden="true">2026</span>
     <span class="pf-cap"><b>Maieutica</b><span>The org chart nobody draws</span><em>// Data science // Tools</em></span>
   </a>
-  <a class="pf-tile pf-xl" href="retro/" style="--w: 6; --h: 6; --spot: var(--k-blue)" data-ink="blue" data-reveal>
+  <a class="pf-tile pf-xl" href="retro/" style="--w: 6; --h: 6; --spot: var(--k-teal)" data-ink="teal" data-reveal>
 <span class="pf-img pf-w-disc pf-poster"><img src="../media/covers/poster-retro.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">12</span>
     <span class="pf-yr" aria-hidden="true">2026</span>
     <span class="pf-cap"><b>Team retro</b><span>One prompt, one retro</span><em>// Tools // Teaching</em></span>
   </a>
-  <a class="pf-tile" href="spindle/" style="--w: 6; --h: 3; --spot: var(--k-blue)" data-ink="blue" data-reveal>
+  <a class="pf-tile" href="spindle/" style="--w: 6; --h: 3; --spot: var(--k-teal)" data-ink="teal" data-reveal>
 <span class="pf-img pf-w-frame pf-poster"><img src="../media/covers/poster-spindle.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">13</span>
     <span class="pf-yr" aria-hidden="true">2026</span>
@@ -135,13 +135,13 @@
     <span class="pf-yr" aria-hidden="true">2025</span>
     <span class="pf-cap"><b>Connect 4 ensemble</b><span>Four in a row against five networks</span><em>// Games // Data science</em></span>
   </a>
-  <a class="pf-tile" href="../writing/hunting-unicorns-with-network-analysis/" style="--w: 4; --h: 4; --spot: var(--k-crimson)" data-ink="crimson" data-reveal>
+  <a class="pf-tile" href="../writing/hunting-unicorns-with-network-analysis/" style="--w: 4; --h: 4; --spot: var(--k-purple)" data-ink="purple" data-reveal>
 <span class="pf-img pf-w-block pf-poster"><img src="../media/covers/poster-pydata.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">15</span>
     <span class="pf-yr" aria-hidden="true">2024</span>
     <span class="pf-cap"><b>PyData Amsterdam 2024</b><span>Hunting unicorns with network analysis</span><em>// Data science // Teaching</em></span>
   </a>
-  <a class="pf-tile" href="../showcase/heartbeat/" style="--w: 8; --h: 4; --spot: var(--k-crimson)" data-ink="crimson" data-reveal>
+  <a class="pf-tile" href="../showcase/heartbeat/" style="--w: 8; --h: 4; --spot: var(--k-purple)" data-ink="purple" data-reveal>
 <span class="pf-img pf-w-bar pf-poster"><img src="../media/covers/poster-heartbeat.jpg" alt="" loading="lazy"></span>
     <span class="pf-no" aria-hidden="true">16</span>
     <span class="pf-yr" aria-hidden="true">2024</span>

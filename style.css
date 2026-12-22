@@ -786,7 +786,7 @@ button.btn { cursor: pointer; font-family: var(--body); }
 :root[data-theme="light"] {  /* Paper (light): soot ink on dirty kraft grey, sampled from the Power Trip poster */
   --bg: #CBC1B1; --bg-rgb: 203, 193, 177; --bg-2: #C2B7A6; --bg-3: #B8AD9B; --glass: #C2B7A6;
   --ink: #231F1C; --ink-rgb: 35, 31, 28; --ink-hi: #1C1916; --silver: #4A443E; --ink-2: #342F2A; --ink-mute: #4A443E; --ink-3: #554E46; --dim: #A89E8E;
-  --red: #8E1F18; --red-solid: #8E1F18; --vignette: rgba(70, 58, 40, .28); --grid: .07; --grain-invert: 1; --grain: .14;
+  --red: #A8291F; --red-solid: #A8291F; --vignette: rgba(70, 58, 40, .28); --grid: .07; --grain-invert: 1; --grain: .14;
   --dot-lo: #4A443E; --dot-hi: #1C1916;
   color-scheme: light;
 }
@@ -839,7 +839,8 @@ main, .foot { position: relative; z-index: 2; }
 .top nav { gap: 6px; }
 .top nav a { position: relative; font: 500 12.5px/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); padding: 8px 10px; background: none !important; transition: color .25s; }
 .top nav a:hover { color: var(--ink); }
-.top nav a[aria-current="page"] { color: var(--ink); background: none; }
+.top nav a[aria-current="page"] { color: var(--red-solid); background: none; }
+mark.hl { background: var(--red-solid); color: #1C1916; padding: 0 .05em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .top nav a[aria-current="page"]::before { content: ""; position: absolute; left: 0; top: 50%; width: 4px; height: 4px; margin-top: -2px; background: var(--red-solid); }
 
 /* footer: motto, then a meta strip and links between hairlines */
@@ -885,7 +886,7 @@ input, select, textarea { background: var(--bg-2) !important; border: 1px solid 
 .va .chapter .wrap > *, .va .outro .wrap > * { max-width: min(480px, 36vw); }
 .va .chapter.tl .wrap > *, .va .outro .wrap > * { margin-left: 0; margin-right: auto; }
 .va .outro .wrap { width: 100%; justify-self: stretch; }
-.va .chapter.tr .wrap > * { margin-left: auto; margin-right: 250px; }
+.va .chapter.tr .wrap > * { margin-left: auto; margin-right: 190px; }
 .rows { counter-reset: ledger; border-top: 1px solid var(--line); margin-top: 28px; }
 .va .row { counter-increment: ledger; display: grid; grid-template-columns: 28px 88px 1fr 20px; gap: 18px; align-items: center; padding: 14px 0; border: 0 !important; border-bottom: 1px solid rgba(var(--ink-rgb), .14) !important; background: none !important; text-decoration: none; }
 .va .row::before { content: counter(ledger, decimal-leading-zero); font: 400 11px/1 var(--mono); letter-spacing: .08em; color: var(--ink-3); transition: color .3s; }
