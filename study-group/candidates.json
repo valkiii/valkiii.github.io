@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:30:48Z",
+  "generated": "2026-12-22T05:31:48Z",
   "window_days": 42,
   "items": [
     {
@@ -58,12 +58,12 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 67.59,
+      "score": 67.47,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
         "hn_url": "https://news.ycombinator.com/item?id=50736518",
-        "hf_upvotes": 40
+        "hf_upvotes": 41
       },
       "why": null,
       "difficulty": 4,
@@ -90,7 +90,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 63.21,
+      "score": 62.89,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -142,7 +142,7 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 55.04,
+      "score": 54.53,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -187,18 +187,55 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 52.66,
+      "score": 52.58,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 51
+        "hf_upvotes": 56
       },
       "why": null,
       "difficulty": 2,
       "kind": "case-study",
       "url": "https://arxiv.org/abs/2612.29132",
       "pdf": "https://arxiv.org/pdf/2612.29132"
+    },
+    {
+      "id": "2612.28863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "authors": [
+        "Hengjie Zhu",
+        "Yongxin Wang",
+        "Dayan Wu",
+        "Jingxuan Yu",
+        "Sijia Yao",
+        "Siyuan Liu",
+        "Peng Fu",
+        "Zheng Lin",
+        "Weiping Wang",
+        "Ruqian Shi",
+        "Sicheng Zhou",
+        "Zhiyong Cao"
+      ],
+      "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
+      "published": "2026-12-17",
+      "categories": [],
+      "tags": [
+        "causal-uplift",
+        "agents"
+      ],
+      "score": 51.37,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 45
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.28863",
+      "pdf": "https://arxiv.org/pdf/2612.28863"
     },
     {
       "id": "2612.28814",
@@ -221,7 +258,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 51.41,
+      "score": 50.81,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -233,44 +270,6 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.28814",
       "pdf": "https://arxiv.org/pdf/2612.28814"
-    },
-    {
-      "id": "2509.24372",
-      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
-      "authors": [
-        "Xin Qiu",
-        "Yulu Gan",
-        "Conor F. Hayes",
-        "Qiyao Liang",
-        "Yinggan Xu",
-        "Roberto Dailey",
-        "Elliot Meyerson",
-        "Babak Hodjat",
-        "Risto Miikkulainen"
-      ],
-      "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
-      "published": "2025-09-29",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.NE"
-      ],
-      "tags": [
-        "genai-llm",
-        "bandits-rl"
-      ],
-      "score": 48.83,
-      "signals": {
-        "hn_points": 232,
-        "hn_comments": 43,
-        "hn_url": "https://news.ycombinator.com/item?id=50855968",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "pdf": "https://arxiv.org/pdf/2509.24372"
     },
     {
       "id": "2612.20313",
@@ -289,12 +288,12 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 48.14,
+      "score": 47.73,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 108
+        "hf_upvotes": 109
       },
       "why": null,
       "difficulty": 2,
@@ -385,7 +384,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 47.73,
+      "score": 47.48,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -419,7 +418,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 47.15,
+      "score": 46.55,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -455,9 +454,9 @@
       "tags": [
         "agents"
       ],
-      "score": 46.13,
+      "score": 45.61,
       "signals": {
-        "hn_points": 210,
+        "hn_points": 212,
         "hn_comments": 67,
         "hn_url": "https://news.ycombinator.com/item?id=50946331",
         "hf_upvotes": null
@@ -467,6 +466,104 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.26424",
       "pdf": "https://arxiv.org/pdf/2612.26424"
+    },
+    {
+      "id": "2612.32030",
+      "title": "Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
+      "authors": [
+        "Xiaoyan Zhao",
+        "Xiang Li",
+        "Zipeng Zhan",
+        "Chunyuan Zheng",
+        "Yang Zhang",
+        "Weihao Liu",
+        "Haoxuan Li",
+        "Tat-Seng Chua"
+      ],
+      "abstract": "Medication recommendation aims to support accurate, safe, and personalized prescribing from electronic health records (EHRs). Existing retrieval-augmented methods retrieve external evidence based on semantic relevance rather than its utility for medication decisions. As a result, clinically relevant evidence is often insufficient to distinguish among competing medications or resolve patient-specific uncertainty, limiting personalized decision-making. We therefore reformulate the task as a proactive deep-research process and propose MedDR, which plans patient-specific research objectives, iteratively acquires decision-oriented evidence, and generates evidence-grounded recommendations under drug-drug interaction (DDI) constraints. To train effective evidence acquisition, we introduce a necessity- and sufficiency-guided step-wise reward that measures the counterfactual contribution of each research step to the final medication decision and optimizes the research process with GRPO. Experiments on MIMIC-III and MIMIC-IV across four representative base recommenders demonstrate that MedDR consistently improves recommendation quality, maintains competitive medication safety, and produces evidence-grounded recommendations for personalized medication decisions. Our code is available at https://github.com/lixiang-222/MedDR.",
+      "published": "2026-12-19",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "recsys-nba",
+        "agents",
+        "genai-llm"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.32030",
+      "pdf": "https://arxiv.org/pdf/2612.32030"
+    },
+    {
+      "id": "2612.31943",
+      "title": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives",
+      "authors": [
+        "Gezheng Wen",
+        "Michael Cancino",
+        "Raviteja Anantha",
+        "Melissa Cha",
+        "Layne C. Price"
+      ],
+      "abstract": "Sequential recommender systems use a user's interaction history, such as clicks, views or purchases, to predict what the user will interact with next. They are commonly trained with a softmax that scores the observed next item against every other item in the catalog. For large catalogs containing millions of items, computing this full softmax is very expensive, so these models are usually trained against a small sample of negative items, i.e., other catalog items that the model learns to rank below the true next item. However, negatives drawn from a fixed distribution are usually too easy: the model already ranks them far below the target item, while informative hard negatives, which the model ranks near the top, are rarely sampled. In this paper, we present pool-and-resample training, where at each step, the model scores a large candidate pool without backpropagating through it, then samples the training negatives from that pool using importance resampling. The resulting loss is an importance-weighted approximation to the full softmax. We also propose rank-band, a resampling proposal that combines broad coverage of the pool with a small number of hard negatives. On two public e-commerce datasets, OTTO (1.86M items) and MegaMarket (1.66M items), pool-and-resample improves test Recall@20 over tuned gBCE by 18% and 32%, respectively. When given the same matrix-multiplication cost per training step, it also outperforms top-k selection from the same pool. Compared with full softmax, it improves Recall@20 by 4--5% while using less than a quarter of its training time, with MRR@20 comparable on OTTO and up to 5.4% lower on MegaMarket. Rank-band matches the Recall@20 of the classical score-proportional proposal while remaining stable in performance across various learning rates.",
+      "published": "2026-12-19",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.31943",
+      "pdf": "https://arxiv.org/pdf/2612.31943"
+    },
+    {
+      "id": "2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "authors": [
+        "Bingyang Wang",
+        "Xinyan Velocity Yu",
+        "Yunjie Tian",
+        "Haozheng Luo",
+        "Di Fu",
+        "Nuno Vasconcelos",
+        "Yijiang Li"
+      ],
+      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
+      "published": "2026-12-08",
+      "categories": [],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 42.77,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 142
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.12272",
+      "pdf": "https://arxiv.org/pdf/2612.12272"
     },
     {
       "id": "2612.16318",
@@ -483,18 +580,189 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 42.69,
+      "score": 42.37,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 113
+        "hf_upvotes": 115
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.16318",
       "pdf": "https://arxiv.org/pdf/2612.16318"
+    },
+    {
+      "id": "2612.30399",
+      "title": "Degree-Corrected Motif Closure for Graph Contrastive Recommendation",
+      "authors": [
+        "Muhammad Naeem",
+        "Jian Yu",
+        "Zardad Khan",
+        "Pola Wang",
+        "Zhizhong Liu",
+        "Guiling Wang"
+      ],
+      "abstract": "Graph-based recommender systems achieve reasonable performance by modeling user-item interactions as a bipartite graph and propagating collaborative signals via higher-order neigh borhoods. However, there is remain the key issue of sparse interaction sensitivity and pop ularity bias in existing graph collaborative filtering and graph contrastive learning methods. More specifically, high-degree items generally participate in various ways and local subgraphs, making it hard to find whether an observed motif is really informative or only a consequence of node degree. Toaddress this key limitation, we proposed a Degree-Null Motif Surprisal Closure model for recommendation. This method evaluates motif closures against a degree-preserving null expectation and retains only those closures that are surprising beyond popularity effects. Furthermore, a sparse motif-enhanced graph view is formed from retained closures and inte grated with a LightGCN-style recommendation backbone. Furthermore, it is optimized with a ranking loss and graph contrastive regularization. The proposed method preserves useful higher-order motif signals while reducing noisy signals from popular items with the help of comparing each and every motif structure with a degree-preserving null model.",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "ml-methods"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.30399",
+      "pdf": "https://arxiv.org/pdf/2612.30399"
+    },
+    {
+      "id": "2612.30575",
+      "title": "GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering",
+      "authors": [
+        "Zhongzheng Wang",
+        "Zhewei Li",
+        "Yuanhe Tian",
+        "Quanming Yao",
+        "Shuxin Zheng"
+      ],
+      "abstract": "Generative recommendation aims to create and recommend novel items beyond fixed catalogs, addressing users' evolving or unrepresented preferences that existing catalogs cannot adequately capture. It is important to generate content aligned with users' historical preferences while reliably extrapolating beyond observed history. We formulate this task as collaborative preference-field completion in continuous item space, with user-based and item-based collaborative filtering providing two completion mechanisms. We instantiate this formulation in GReCF, our proposed reference-free generative recommender in the image modality. GReCF represents users with adaptive multi-interest themes, anchors each generation to one theme, and injects user and theme conditions into a pretrained diffusion model through residual preference attention. Shared training transfers evidence across users, while masked-interest training learns relations among co-occurring themes to support extrapolation beyond observed history. To support generative recommendation research, we construct CIGR, a synthetic dataset with one million positive interactions. We also introduce an extrapolation-focused evaluation protocol specifically for the generative recommendation task. Across three datasets, GReCF achieves competitive ranking, strong personalization, favorable image quality, high coverage, and reliable CF extrapolation with few unsupported generations. We further investigate the cold-start generation capability of GReCF and show that it preserves initial interests while enabling CF extrapolation.",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.30575",
+      "pdf": "https://arxiv.org/pdf/2612.30575"
+    },
+    {
+      "id": "2612.31572",
+      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "authors": [
+        "Zhimei Chen",
+        "Mu Chen"
+      ],
+      "abstract": "AutoResearch agents increasingly run the experimental loop of recommender-systems research: they implement a method, tune it on validation data and report its gain over baselines. Such a report is trustworthy only under a hidden premise, namely that the baselines received the same search effort as the method. The loop makes this premise fragile. It keeps editing and re-scoring the method while each baseline typically runs once at its defaults, and the report records the gain but not the number of trials behind each side. A gain obtained in this way can be leak-free, correctly measured and honestly reported, so existing audits of benchmark choice, leakage, metrics and post-hoc selection cannot tell how much of it was bought by search. The question is pressing because recommendation harnesses already feed such gains into papers and deployment decisions. To solve this problem, we present Tare, a budget-parity audit that reads the search budget of each side from the run's trace and re-scores the baseline at the method's budget with a reference curve estimated once per benchmark. It splits every claimed gain into an audited gain, a tuning deficit and a reporting gap. In a controlled study that replaces the agent with a scripted keep-if-better searcher, search asymmetry alone lets each of four recommenders on MovieLens-1M beat its own default by 2.48 to 3.20 NDCG@10 points after 20 trials. The audit brings these placebo gains to within 0.17 points of zero, and only 4 of 12 positive cross-family claims survive it. On Gowalla the inflation is smaller, and for one family the audit removes only 54% of a placebo gain, which marks the limit of a random-search reference. Our audit also provides insights into how automated research should account for effort, and its code and raw results will be made publicly available.",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "eval-safety",
+        "agents"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.31572",
+      "pdf": "https://arxiv.org/pdf/2612.31572"
+    },
+    {
+      "id": "2612.29876",
+      "title": "Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead",
+      "authors": [
+        "Kairan Zhang",
+        "Haoran Wang",
+        "Xiongfeng Shan",
+        "Hanchong Chen",
+        "Xing Tang",
+        "Xiuqiang He"
+      ],
+      "abstract": "Generative recommenders decode items as semantic IDs (SIDs) from interaction history, yet users often express immediate preferences in natural language, including negations and mixed requests like \"something lighthearted, no politics.\" Fine-tuning the recommender on such requests causes request misreading: in diagnostic probes, polarity accuracy on held-out negation idioms falls from 67.6% to 40.0%, and single-polarity controllers cannot express mixed constraints. We propose ReqSteer, which keeps the recommender frozen and delegates parsing to a Compositional Request Reader scoring attributes and constraint count via textual entailment. Because SIDs form a finite catalog trie, Cumulative Descendant Look-Ahead aggregates over real descendant items so compliant candidates survive early beam pruning, while Co-Visitation History Support addresses user-agnostic tie-breaking. Under cross-annotation and dual-threshold evaluation on MIND, Beauty, and ML-25M, ReqSteer attains the highest positive satisfaction among frozen-backbone controllers in all three domains, outperforms a backbone-retrained controller sharing the same Reader on every ML-25M request metric and every Beauty ranking metric, improves joint satisfaction across all six MIND dual-condition groups, and transfers across five backbones and two domains without retraining.",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.29876",
+      "pdf": "https://arxiv.org/pdf/2612.29876"
+    },
+    {
+      "id": "2612.30146",
+      "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
+      "authors": [
+        "Yi Wu",
+        "Klemen Kloboves",
+        "Ruixiao Sun",
+        "Daokun Jiang",
+        "Mengyu Fu",
+        "Yujie Zhou",
+        "Libo Wang",
+        "Yincheng Mao",
+        "Zhenrui Yue",
+        "Bhaswati Das Gupta",
+        "Sagar Savla",
+        "Xiaojie Dai",
+        "Liang Liu",
+        "Hong Yan"
+      ],
+      "abstract": "LLM agents can now implement new modeling ideas in hours, shifting the bottleneck in large-scale recommender systems from ideation to evaluation, where verifying a change in production still takes weeks to months. A common way to evaluate faster is to train on a random subsample of traffic, but random subsampling thins out the user-item interaction graph and degrades model quality. We instead propose the Regional Sandbox: train the unchanged production architecture on all data from one small, self-contained region, preserving dense local interactions at a fraction of the cost. Evaluated on the ranking model of a major short-form video platform, the Regional Sandbox matches production quality in a live regional experiment, whereas an equal-size random-subsample model significantly degrades satisfied user engagement. It trains an order of magnitude faster in streaming mode -- and nearly two orders of magnitude faster on a materialized snapshot -- while producing an offline signal with lower run-to-run noise and higher directional agreement with production than random subsampling. We further propose a multi-evaluator agent framework that coordinates sandbox and production evaluations through a shared journal, enabling engineers and LLM agents to find changes later adopted in production.",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba",
+        "agents"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.30146",
+      "pdf": "https://arxiv.org/pdf/2612.30146"
     },
     {
       "id": "2612.22573",
@@ -523,12 +791,12 @@
         "cs.AI"
       ],
       "tags": [],
-      "score": 42.42,
+      "score": 42.09,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 276
+        "hf_upvotes": 285
       },
       "why": null,
       "difficulty": 2,
@@ -580,7 +848,7 @@
         "applied-finance",
         "agents"
       ],
-      "score": 42.34,
+      "score": 41.98,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -592,68 +860,6 @@
       "kind": "survey",
       "url": "https://arxiv.org/abs/2612.10511",
       "pdf": "https://arxiv.org/pdf/2612.10511"
-    },
-    {
-      "id": "2612.28530",
-      "title": "Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation",
-      "authors": [
-        "Yijie Zhang",
-        "Congcong Ma"
-      ],
-      "abstract": "Sequential Point-of-Interest (POI) recommendation requires modeling not only sequential dependencies but also spatial and temporal signals. Attention-based sequential recommenders such as SASRec capture long-range dependencies in parallel, but standard self-attention ignores the time gaps, periodic patterns, and geographic distances that are essential in POI recommendation. Flashback-style spatio-temporal modulation has been shown to be effective in RNN-based models, but directly transferring it to self-attention is non-trivial because the inner-product score can be negative and causal masking is required. We propose STARec, whose core module, SpatioTemporal Attention (STAttention), modulates the standard attention score with a temporal term combining periodicity and temporal decay and a spatial term modeling distance decay. STAttention applies softmax normalization and an additive causal mask, preserving parallel computation while injecting spatio-temporal signals only at the score-computation step. Experiments on Gowalla and Foursquare show that the benefit of spatio-temporal modulation is conditional rather than universal. Attention-based models occupy the top two positions on both datasets. STARec achieves the best HR\\(^+\\)@10 and NDCG\\(^+\\)@10 on Gowalla, while SASRec remains stronger on Foursquare and STARec is second. We further use a distance-aware negative sampling protocol that selects the 1,000 locations closest to the user's last location, making evaluation more spatially realistic and challenging than random sampling. Our analysis suggests that lower training loss does not guarantee better test performance and that the temporal term can be redundant or slightly harmful on sparse data, whereas the spatial term is the main contributor. These results indicate that spatio-temporal signals should be injected selectively and validated under dataset-specific conditions.",
-      "published": "2026-12-17",
-      "categories": [
-        "cs.IR",
-        "cs.LG"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.28530",
-      "pdf": "https://arxiv.org/pdf/2612.28530"
-    },
-    {
-      "id": "2612.28748",
-      "title": "Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective",
-      "authors": [
-        "Yu Wang",
-        "Yonghui Yang",
-        "Le Wu",
-        "Pengyang Shao",
-        "Yunshan Ma",
-        "Richang Hong"
-      ],
-      "abstract": "Modern generative recommendation (GR) is largely built around generalization: semantic IDs (SIDs) allow related items to share discrete tokens and transfer knowledge across items. Yet generalization alone is insufficient for recommendation: when interaction patterns recur across users, effectively reusing such recurring knowledge is equally important. This raises a key question: when should a generative recommender generalize, and when should it remember? We revisit GR from a data-centric perspective by distinguishing interaction instances according to whether their target transitions are supported by recurring cross-user behaviors, yielding memory and generalization subsets. Our analysis shows that memory specialization improves performance on the memory subset at the cost of generalization and overall performance, while gradients from the two subsets frequently conflict. To address this trade-off, we propose MemOPSD, a memory-driven on-policy self-distillation framework. MemOPSD trains a memory-specialized teacher on recurring interactions and selectively transfers its knowledge only to memory samples while retaining the original GR objective on all training instances, strengthening memory without indiscriminately imposing memory-oriented supervision on generalization data. Since conventional distillation relies on fixed prefixes that differ from student-generated states at inference time, MemOPSD further performs on-policy distillation along student-generated SID trajectories, transferring memory knowledge at the states actually visited by the student. Extensive experiments on three benchmark datasets and four GR backbones demonstrate consistent improvements in overall and memory recommendation performance. The code is available at https://github.com/wangyu0627/MemOPSD.",
-      "published": "2026-12-17",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "ml-methods"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "position",
-      "url": "https://arxiv.org/abs/2612.28748",
-      "pdf": "https://arxiv.org/pdf/2612.28748"
     },
     {
       "id": "2612.17181",
@@ -698,7 +904,7 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 42.17,
+      "score": 41.75,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -712,52 +918,48 @@
       "pdf": "https://arxiv.org/pdf/2612.17181"
     },
     {
-      "id": "2612.17172",
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "id": "2612.21936",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
       "authors": [
-        "Ruiyang Si",
-        "Guodong Lv",
-        "Jiayu Huang",
-        "Haoqing Wang",
-        "Xiaoyi Zhang",
-        "Kewei Zhang",
-        "Feixiang Ruan",
-        "Yintianrun Zhang",
-        "Yufan Deng",
-        "Yichen Liu",
-        "Xu Huang",
-        "Ye Huang",
-        "Yihao Zhang",
-        "Hao Chen",
-        "Shukai Gong",
-        "Duomin Wang",
-        "Haiwen Feng",
-        "Xiuyu Li",
-        "Zhen Dong",
-        "Daquan Zhou"
+        "Chaozhuo Li",
+        "Xin Yao",
+        "Yuhui Wang",
+        "Zihao Xiao",
+        "Zelong Yu",
+        "You Wu",
+        "Yuanbo Zhao",
+        "Chenxi Li",
+        "Litian Zhang",
+        "Yiming Hei",
+        "Lin Shi",
+        "Zhiwei Yu",
+        "Tian Tian",
+        "Huanran Wang",
+        "Zheng Liu",
+        "Qiwei Ye",
+        "Zhongyuan Wang"
       ],
-      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
-      "published": "2026-12-10",
+      "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize \\textbf{machine-centric safety}, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward \\textbf{human-centric safety}, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose \\textbf{Embodied-SafeWorld}, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct \\textbf{ESW-Vista} for behavior generation and \\textbf{ESW-Arena} for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+      "published": "2026-12-14",
       "categories": [
-        "cs.RO"
+        "cs.RO",
+        "cs.HC"
       ],
       "tags": [
-        "genai-llm",
-        "bandits-rl",
-        "agents"
+        "eval-safety"
       ],
-      "score": 42.06,
+      "score": 41.64,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 101
+        "hf_upvotes": 263
       },
       "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.17172",
-      "pdf": "https://arxiv.org/pdf/2612.17172"
+      "difficulty": 1,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.21936",
+      "pdf": "https://arxiv.org/pdf/2612.21936"
     },
     {
       "id": "2612.16507",
@@ -777,7 +979,7 @@
         "eval-safety",
         "applied-finance"
       ],
-      "score": 41.98,
+      "score": 41.56,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -789,106 +991,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.16507",
       "pdf": "https://arxiv.org/pdf/2612.16507"
-    },
-    {
-      "id": "2612.21946",
-      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
-      "authors": [
-        "Yifei Li",
-        "Zhehao Yin",
-        "Jie Yan",
-        "Zhensu Sun"
-      ],
-      "abstract": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining research validity and capital safety. Yet existing repository-level benchmarks focus on general-purpose software infrastructure, leaving quantitative engineering reliability unmeasured. To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading with audited contracts. Across 19 models from 8 families, even the strongest frontier models resolve under 60% of tasks, with 72.0% of failures arising from silent quantitative or regression violations versus 9.7% general SE errors, confirming a persistent reliability gap in quantitative software engineering. The SWE-Quant dataset will be publicly released upon acceptance.",
-      "published": "2026-12-14",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.SE"
-      ],
-      "tags": [
-        "eval-safety",
-        "agents",
-        "applied-finance"
-      ],
-      "score": 41.84,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 22
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.21946",
-      "pdf": "https://arxiv.org/pdf/2612.21946"
-    },
-    {
-      "id": "2612.27439",
-      "title": "STOP: Sparse Task-Orthogonal Projections for Controlled Sharing in Multi-Task Recommendation",
-      "authors": [
-        "Yiming Che",
-        "Rajdeep Arora",
-        "Omid Memarrast",
-        "Ali Yaqoob",
-        "Sinduja Subramaniam",
-        "Evren Korpeoglu"
-      ],
-      "abstract": "Multi-task recommenders share parameters so that sparse tasks can borrow strength from dense ones. Progressive Layered Extraction (PLE) and its single-level form, Customized Gate Control (CGC), are widely used in industrial recommenders but leave two routes of interference uncontrolled. Every task reads the embeddings through unconstrained maps, so task gradients can conflict anywhere on them. Softmax gates give every shared expert a strictly positive weight, so every task, including the dense ones with their large gradients, keeps training all shared experts. STEM controls the first route with per-task embedding tables, which multiply the parameters, and leaves the second open. We propose STOP (Sparse Task-Orthogonal Projections), a variant of CGC that controls both routes with one embedding table and 0.1-0.7% more parameters. A single learned orthonormal basis splits each task input into a shared and a private subspace, and a stop-gradient lets the shared experts write only to the shared subspace, so per-sample gradients on the embeddings can conflict only within this subspace of tunable rank. We show that, through the task branches, this holds for all gradients the tasks send back if and only if their views are orthogonal outside the shared subspace. Sparsemax gates let a task opt out of the shared experts exactly. On KuaiRand-1K, STOP improves the mean AUC of CGC by 0.89 points, mostly on the two rarest tasks, whereas a second PLE level gains 0.55 points with 18% more parameters. There, sparse gating lets the dense tasks leave the shared experts to the sparse ones and raises the AUC of the three rarest tasks by 0.40-1.78 points. STOP also improves on CGC on QK-Video, where a second level does not help, matches it on an industrial dataset, and matches or exceeds STEM in mean AUC on all three datasets with 15-34% of its parameters.",
-      "published": "2026-12-16",
-      "categories": [
-        "cs.LG",
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 41.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "case-study",
-      "url": "https://arxiv.org/abs/2612.27439",
-      "pdf": "https://arxiv.org/pdf/2612.27439"
-    },
-    {
-      "id": "2612.27576",
-      "title": "Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation",
-      "authors": [
-        "Diego Correa da Silva",
-        "Denis Robson Dantas Boaventura",
-        "Mayki dos Santos Oliveira",
-        "Eduardo Ferreira da Silva",
-        "Joel Machado Pires",
-        "Frederico Araújo Durão"
-      ],
-      "abstract": "Traditional recommender systems generate lists of the most relevant items for a user's profile and may omit less prominent aspects of the user's preferences. Calibrated recommender systems address this issue by using the user's preference distribution as the target of the recommendation list. Along a calibrated recommendation pipeline, each user is represented by three G-dimensional distributions, where G is the number of genres: the preference distribution, the candidate-item distribution, and the distribution of the recommendation list. This paper investigates the structure of these distributions. We fit fifteen labeling models on the preference distributions of three movie datasets, project the users of every later stage onto the groups found on the preferences, and assess group preservation with matching-invariant measures, of which the ARI and the AMI are also chance-corrected, cohesion with the Silhouette coefficient, and reproducibility across folds, with dispersion and approximate statistical tests over five folds. The genre distributions show a weak and coarse structure: almost all partition and mixture models find two to four groups with a Silhouette of at most 0.32, reproducible for partition models on the larger datasets and dominated by the presence of rare single-genre categories. After candidate generation, the users' assignments to the preference groups agree only at chance level and concentrate in one group, although the users do not always become more similar; the uncalibrated top-10 list does not recover the assignments, and calibration restores a large part of them, to an extent that depends on the recommender, while, with the divergence used, calibration weights from 0.1 to 1.0 replace part of the recommended items but keep the genres of the lists and their miscalibration, and have no further structural effect.",
-      "published": "2026-12-16",
-      "categories": [
-        "cs.IR",
-        "cs.LG"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 41.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.27576",
-      "pdf": "https://arxiv.org/pdf/2612.27576"
     },
     {
       "id": "2612.20551",
@@ -912,7 +1014,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 41.52,
+      "score": 41.03,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -924,115 +1026,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.20551",
       "pdf": "https://arxiv.org/pdf/2612.20551"
-    },
-    {
-      "id": "2612.29072",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "authors": [
-        "Zigeng Chen",
-        "Zhenxiong Tan",
-        "Ruonan Yu",
-        "Xinchao Wang"
-      ],
-      "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
-      "published": "2026-12-17",
-      "categories": [
-        "cs.RO"
-      ],
-      "tags": [
-        "bandits-rl",
-        "agents"
-      ],
-      "score": 41.4,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 47
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.29072",
-      "pdf": "https://arxiv.org/pdf/2612.29072"
-    },
-    {
-      "id": "2612.25623",
-      "title": "Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates",
-      "authors": [
-        "Lawrence Liu",
-        "Wenjie Hu",
-        "Renjie Jiang",
-        "Bin Kuang",
-        "Xuezhu Tian",
-        "Li Yu",
-        "Bin Ren",
-        "Maggie Wu",
-        "Songbin Liu",
-        "Peng Wu",
-        "Linna Du",
-        "Tianqi Lu",
-        "Ziliang Zhao",
-        "Xuhang He",
-        "Yuting Zhang",
-        "Rui Li",
-        "Qunshu Zhang",
-        "Ji Liu"
-      ],
-      "abstract": "Modern recommender systems typically score user-item pairs independently, even though users consume recommendations as ordered slates. This mismatch prevents rankers from modeling how an item's utility depends on earlier recommendations and can place redundant content close together, reducing diversity and degrading user experience. To solve this problem, we propose Generative Contextual Ranking (GCR), which replaces independent scoring with autoregressive, request-level slate construction. At each step, GCR selects an item conditioned on the user's history and the items already placed, capturing inter-item effects such as topical redundancy, complementarity and position dependence. GCR is a lightweight architectural change that can be inserted at any ranking stage without a full-stack rewrite. Its principal cost is the serving overhead of autoregressive decoding, which we offset with a set of serving optimizations that improve throughput by approximately 10x. Experiments on a large-scale short-form video platform and on a public benchmark demonstrate GCR can improve offline prediction quality and deliver statistically significant online gains.",
-      "published": "2026-12-15",
-      "categories": [
-        "cs.IR",
-        "cs.LG"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 41.14,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.25623",
-      "pdf": "https://arxiv.org/pdf/2612.25623"
-    },
-    {
-      "id": "2612.24647",
-      "title": "A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning",
-      "authors": [
-        "Cedric Pruski",
-        "Celia Da Costa Pereira",
-        "Marcos Da Silveira",
-        "Gabriele Marconi",
-        "Marie Gallais",
-        "Andrea G. B. Tettamanzi"
-      ],
-      "abstract": "In a labor market shaped by automation and digital transformation, lifelong learning is essential for employability and workforce resilience. However, two major challenges limit effective upskilling and reskilling: identifying the competencies required for evolving occupations and selecting training opportunities aligned with individual learning needs. Job advertisements, resumes, and course descriptions often contain implicit, ambiguous, or inconsistent references to skills, making competency matching difficult at scale. To address this problem, we propose a hybrid artificial intelligence framework for personalized learning recommendation in workforce development applications. The proposed method combines generative artificial intelligence with symbolic reasoning in two stages. First, large language models enrich job and training documents with concepts from the European Skills, Competences, Qualifications and Occupations classification. To improve semantic consistency and interoperability, we introduce a graph-based disambiguation method that aligns generated annotations with standardized taxonomy concepts. Second, we develop a logic-based recommendation engine that identifies pedagogically relevant training opportunities according to learners existing competencies and targeted career paths. The framework follows the search-as-learning paradigm and integrates labor-market relevance criteria into the recommendation process. The approach is evaluated on real-world datasets using a manually annotated corpus and expert assessment from human resource specialists. Results demonstrate that the proposed hybrid artificial intelligence approach improves the accuracy and relevance of competency extraction and training recommendation, supporting scalable lifelong learning and intelligent workforce transition management.",
-      "published": "2026-12-15",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "genai-llm"
-      ],
-      "score": 41.14,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.24647",
-      "pdf": "https://arxiv.org/pdf/2612.24647"
     }
   ]
 }
