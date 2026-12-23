@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T05:31:48Z",
+  "generated": "2026-12-23T05:30:48Z",
   "window_days": 42,
   "items": [
     {
@@ -58,7 +58,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 67.47,
+      "score": 67.23,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -90,7 +90,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 62.89,
+      "score": 62.6,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -102,6 +102,43 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2612.07426",
       "pdf": "https://arxiv.org/pdf/2612.07426"
+    },
+    {
+      "id": "2612.34300",
+      "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+      "authors": [
+        "Mingming Ha",
+        "Jianxi Feng",
+        "Linxun Chen",
+        "Lei Liang",
+        "Guanchen Wang",
+        "Zhaojie Liu",
+        "BaoLin Ye",
+        "Xiao Liang",
+        "Yanan Niu",
+        "Han Li",
+        "Wenwu Ou"
+      ],
+      "abstract": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scaling of feature interaction and sequence modeling within a single module, and a UI-nUniMixer-Seq architecture to share the user-side computation. UniMixer-V2 achieves substantial improvements in both scaling efficiency and performance, where a Dual-Axis Heterogeneous Mixer (DAHM) module is developed to achieve global element-wise feature mixing. Compared with nUniMixer-Seq, UI-nUniMixer-Seq achieves 4-5x higher queries per second (QPS) per machine during online inference serving. Extensive offline and online experiments across diverse tasks and application scenarios demonstrate the superior scalability of UniMixer-V2. In the advertising delivery scenario on Kuaishou, nUniMixer achieves cumulative active days +4.775% without requiring additional GPUs for inference, and in the push notification scenario, nUniMixer-Seq achieves daily active users (DAU) +0.063% with inference resource consumption increasing by only 9%, respectively.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 54.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 6
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.34300",
+      "pdf": "https://arxiv.org/pdf/2612.34300"
     },
     {
       "id": "2612.22396",
@@ -142,7 +179,7 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 54.53,
+      "score": 54.04,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -187,7 +224,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 52.58,
+      "score": 52.02,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -224,7 +261,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 51.37,
+      "score": 50.8,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -236,6 +273,35 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.28863",
       "pdf": "https://arxiv.org/pdf/2612.28863"
+    },
+    {
+      "id": "2612.34550",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "authors": [
+        "The Ichnia Project Team"
+      ],
+      "abstract": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "bandits-rl",
+        "agents",
+        "recsys-nba"
+      ],
+      "score": 50.48,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 47
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.34550",
+      "pdf": "https://arxiv.org/pdf/2612.34550"
     },
     {
       "id": "2612.28814",
@@ -258,7 +324,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 50.81,
+      "score": 50.25,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -288,7 +354,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 47.73,
+      "score": 47.29,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -384,7 +450,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 47.48,
+      "score": 47.23,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -418,7 +484,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 46.55,
+      "score": 45.99,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -454,9 +520,9 @@
       "tags": [
         "agents"
       ],
-      "score": 45.61,
+      "score": 45.1,
       "signals": {
-        "hn_points": 212,
+        "hn_points": 213,
         "hn_comments": 67,
         "hn_url": "https://news.ycombinator.com/item?id=50946331",
         "hf_upvotes": null
@@ -466,6 +532,136 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.26424",
       "pdf": "https://arxiv.org/pdf/2612.26424"
+    },
+    {
+      "id": "2612.34628",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "authors": [
+        "Xinglang Zhang",
+        "Hang Li",
+        "Donglin Bai",
+        "Yiqiu Guo",
+        "Xueting Han",
+        "Jing Bai"
+      ],
+      "abstract": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "tags": [
+        "agents",
+        "genai-llm"
+      ],
+      "score": 43.24,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 188
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.34628",
+      "pdf": "https://arxiv.org/pdf/2612.34628"
+    },
+    {
+      "id": "2612.35234",
+      "title": "Keep Moving, Robot",
+      "authors": [
+        "Shihua Zhang",
+        "Zhenxiong Tan",
+        "Shizun Wang",
+        "Qiuhong Shen",
+        "Xinchao Wang"
+      ],
+      "abstract": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a draft for speculative decoding accelerates this correction. Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions. Together, these three components of AsyncRUA turn a native RUA's synchronous loop into an asynchronous one. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates. The project page is available at https://suhzhang.github.io/AsyncRUA/.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "tags": [
+        "tabular-timeseries",
+        "genai-llm",
+        "agents"
+      ],
+      "score": 42.73,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 41
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.35234",
+      "pdf": "https://arxiv.org/pdf/2612.35234"
+    },
+    {
+      "id": "2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "authors": [
+        "Bingyang Wang",
+        "Xinyan Velocity Yu",
+        "Yunjie Tian",
+        "Haozheng Luo",
+        "Di Fu",
+        "Nuno Vasconcelos",
+        "Yijiang Li"
+      ],
+      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
+      "published": "2026-12-08",
+      "categories": [],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 42.41,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 142
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.12272",
+      "pdf": "https://arxiv.org/pdf/2612.12272"
+    },
+    {
+      "id": "2612.31943",
+      "title": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives",
+      "authors": [
+        "Gezheng Wen",
+        "Michael Cancino",
+        "Raviteja Anantha",
+        "Melissa Cha",
+        "Layne C. Price"
+      ],
+      "abstract": "Sequential recommender systems use a user's interaction history, such as clicks, views or purchases, to predict what the user will interact with next. They are commonly trained with a softmax that scores the observed next item against every other item in the catalog. For large catalogs containing millions of items, computing this full softmax is very expensive, so these models are usually trained against a small sample of negative items, i.e., other catalog items that the model learns to rank below the true next item. However, negatives drawn from a fixed distribution are usually too easy: the model already ranks them far below the target item, while informative hard negatives, which the model ranks near the top, are rarely sampled. In this paper, we present pool-and-resample training, where at each step, the model scores a large candidate pool without backpropagating through it, then samples the training negatives from that pool using importance resampling. The resulting loss is an importance-weighted approximation to the full softmax. We also propose rank-band, a resampling proposal that combines broad coverage of the pool with a small number of hard negatives. On two public e-commerce datasets, OTTO (1.86M items) and MegaMarket (1.66M items), pool-and-resample improves test Recall@20 over tuned gBCE by 18% and 32%, respectively. When given the same matrix-multiplication cost per training step, it also outperforms top-k selection from the same pool. Compared with full softmax, it improves Recall@20 by 4--5% while using less than a quarter of its training time, with MRR@20 comparable on OTTO and up to 5.4% lower on MegaMarket. Rank-band matches the Recall@20 of the classical score-proportional proposal while remaining stable in performance across various learning rates.",
+      "published": "2026-12-19",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.31,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.31943",
+      "pdf": "https://arxiv.org/pdf/2612.31943"
     },
     {
       "id": "2612.32030",
@@ -490,7 +686,7 @@
         "agents",
         "genai-llm"
       ],
-      "score": 42.93,
+      "score": 42.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -502,68 +698,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.32030",
       "pdf": "https://arxiv.org/pdf/2612.32030"
-    },
-    {
-      "id": "2612.31943",
-      "title": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives",
-      "authors": [
-        "Gezheng Wen",
-        "Michael Cancino",
-        "Raviteja Anantha",
-        "Melissa Cha",
-        "Layne C. Price"
-      ],
-      "abstract": "Sequential recommender systems use a user's interaction history, such as clicks, views or purchases, to predict what the user will interact with next. They are commonly trained with a softmax that scores the observed next item against every other item in the catalog. For large catalogs containing millions of items, computing this full softmax is very expensive, so these models are usually trained against a small sample of negative items, i.e., other catalog items that the model learns to rank below the true next item. However, negatives drawn from a fixed distribution are usually too easy: the model already ranks them far below the target item, while informative hard negatives, which the model ranks near the top, are rarely sampled. In this paper, we present pool-and-resample training, where at each step, the model scores a large candidate pool without backpropagating through it, then samples the training negatives from that pool using importance resampling. The resulting loss is an importance-weighted approximation to the full softmax. We also propose rank-band, a resampling proposal that combines broad coverage of the pool with a small number of hard negatives. On two public e-commerce datasets, OTTO (1.86M items) and MegaMarket (1.66M items), pool-and-resample improves test Recall@20 over tuned gBCE by 18% and 32%, respectively. When given the same matrix-multiplication cost per training step, it also outperforms top-k selection from the same pool. Compared with full softmax, it improves Recall@20 by 4--5% while using less than a quarter of its training time, with MRR@20 comparable on OTTO and up to 5.4% lower on MegaMarket. Rank-band matches the Recall@20 of the classical score-proportional proposal while remaining stable in performance across various learning rates.",
-      "published": "2026-12-19",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.93,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.31943",
-      "pdf": "https://arxiv.org/pdf/2612.31943"
-    },
-    {
-      "id": "2612.12272",
-      "title": "Demystifying Thinking With Images",
-      "authors": [
-        "Bingyang Wang",
-        "Xinyan Velocity Yu",
-        "Yunjie Tian",
-        "Haozheng Luo",
-        "Di Fu",
-        "Nuno Vasconcelos",
-        "Yijiang Li"
-      ],
-      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
-      "published": "2026-12-08",
-      "categories": [],
-      "tags": [
-        "bandits-rl"
-      ],
-      "score": 42.77,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 142
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.12272",
-      "pdf": "https://arxiv.org/pdf/2612.12272"
     },
     {
       "id": "2612.16318",
@@ -580,7 +714,7 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 42.37,
+      "score": 41.97,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -592,71 +726,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.16318",
       "pdf": "https://arxiv.org/pdf/2612.16318"
-    },
-    {
-      "id": "2612.30399",
-      "title": "Degree-Corrected Motif Closure for Graph Contrastive Recommendation",
-      "authors": [
-        "Muhammad Naeem",
-        "Jian Yu",
-        "Zardad Khan",
-        "Pola Wang",
-        "Zhizhong Liu",
-        "Guiling Wang"
-      ],
-      "abstract": "Graph-based recommender systems achieve reasonable performance by modeling user-item interactions as a bipartite graph and propagating collaborative signals via higher-order neigh borhoods. However, there is remain the key issue of sparse interaction sensitivity and pop ularity bias in existing graph collaborative filtering and graph contrastive learning methods. More specifically, high-degree items generally participate in various ways and local subgraphs, making it hard to find whether an observed motif is really informative or only a consequence of node degree. Toaddress this key limitation, we proposed a Degree-Null Motif Surprisal Closure model for recommendation. This method evaluates motif closures against a degree-preserving null expectation and retains only those closures that are surprising beyond popularity effects. Furthermore, a sparse motif-enhanced graph view is formed from retained closures and inte grated with a LightGCN-style recommendation backbone. Furthermore, it is optimized with a ranking loss and graph contrastive regularization. The proposed method preserves useful higher-order motif signals while reducing noisy signals from popular items with the help of comparing each and every motif structure with a degree-preserving null model.",
-      "published": "2026-12-18",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "ml-methods"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.30399",
-      "pdf": "https://arxiv.org/pdf/2612.30399"
-    },
-    {
-      "id": "2612.30575",
-      "title": "GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering",
-      "authors": [
-        "Zhongzheng Wang",
-        "Zhewei Li",
-        "Yuanhe Tian",
-        "Quanming Yao",
-        "Shuxin Zheng"
-      ],
-      "abstract": "Generative recommendation aims to create and recommend novel items beyond fixed catalogs, addressing users' evolving or unrepresented preferences that existing catalogs cannot adequately capture. It is important to generate content aligned with users' historical preferences while reliably extrapolating beyond observed history. We formulate this task as collaborative preference-field completion in continuous item space, with user-based and item-based collaborative filtering providing two completion mechanisms. We instantiate this formulation in GReCF, our proposed reference-free generative recommender in the image modality. GReCF represents users with adaptive multi-interest themes, anchors each generation to one theme, and injects user and theme conditions into a pretrained diffusion model through residual preference attention. Shared training transfers evidence across users, while masked-interest training learns relations among co-occurring themes to support extrapolation beyond observed history. To support generative recommendation research, we construct CIGR, a synthetic dataset with one million positive interactions. We also introduce an extrapolation-focused evaluation protocol specifically for the generative recommendation task. Across three datasets, GReCF achieves competitive ranking, strong personalization, favorable image quality, high coverage, and reliable CF extrapolation with few unsupported generations. We further investigate the cold-start generation capability of GReCF and show that it preserves initial interests while enabling CF extrapolation.",
-      "published": "2026-12-18",
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.30575",
-      "pdf": "https://arxiv.org/pdf/2612.30575"
     },
     {
       "id": "2612.31572",
@@ -676,7 +745,7 @@
         "eval-safety",
         "agents"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -708,7 +777,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -722,36 +791,25 @@
       "pdf": "https://arxiv.org/pdf/2612.29876"
     },
     {
-      "id": "2612.30146",
-      "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
+      "id": "2612.30575",
+      "title": "GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering",
       "authors": [
-        "Yi Wu",
-        "Klemen Kloboves",
-        "Ruixiao Sun",
-        "Daokun Jiang",
-        "Mengyu Fu",
-        "Yujie Zhou",
-        "Libo Wang",
-        "Yincheng Mao",
-        "Zhenrui Yue",
-        "Bhaswati Das Gupta",
-        "Sagar Savla",
-        "Xiaojie Dai",
-        "Liang Liu",
-        "Hong Yan"
+        "Zhongzheng Wang",
+        "Zhewei Li",
+        "Yuanhe Tian",
+        "Quanming Yao",
+        "Shuxin Zheng"
       ],
-      "abstract": "LLM agents can now implement new modeling ideas in hours, shifting the bottleneck in large-scale recommender systems from ideation to evaluation, where verifying a change in production still takes weeks to months. A common way to evaluate faster is to train on a random subsample of traffic, but random subsampling thins out the user-item interaction graph and degrades model quality. We instead propose the Regional Sandbox: train the unchanged production architecture on all data from one small, self-contained region, preserving dense local interactions at a fraction of the cost. Evaluated on the ranking model of a major short-form video platform, the Regional Sandbox matches production quality in a live regional experiment, whereas an equal-size random-subsample model significantly degrades satisfied user engagement. It trains an order of magnitude faster in streaming mode -- and nearly two orders of magnitude faster on a materialized snapshot -- while producing an offline signal with lower run-to-run noise and higher directional agreement with production than random subsampling. We further propose a multi-evaluator agent framework that coordinates sandbox and production evaluations through a shared journal, enabling engineers and LLM agents to find changes later adopted in production.",
+      "abstract": "Generative recommendation aims to create and recommend novel items beyond fixed catalogs, addressing users' evolving or unrepresented preferences that existing catalogs cannot adequately capture. It is important to generate content aligned with users' historical preferences while reliably extrapolating beyond observed history. We formulate this task as collaborative preference-field completion in continuous item space, with user-based and item-based collaborative filtering providing two completion mechanisms. We instantiate this formulation in GReCF, our proposed reference-free generative recommender in the image modality. GReCF represents users with adaptive multi-interest themes, anchors each generation to one theme, and injects user and theme conditions into a pretrained diffusion model through residual preference attention. Shared training transfers evidence across users, while masked-interest training learns relations among co-occurring themes to support extrapolation beyond observed history. To support generative recommendation research, we construct CIGR, a synthetic dataset with one million positive interactions. We also introduce an extrapolation-focused evaluation protocol specifically for the generative recommendation task. Across three datasets, GReCF achieves competitive ranking, strong personalization, favorable image quality, high coverage, and reliable CF extrapolation with few unsupported generations. We further investigate the cold-start generation capability of GReCF and show that it preserves initial interests while enabling CF extrapolation.",
       "published": "2026-12-18",
       "categories": [
         "cs.IR",
-        "cs.AI",
-        "cs.LG"
+        "cs.AI"
       ],
       "tags": [
-        "recsys-nba",
-        "agents"
+        "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -760,9 +818,9 @@
       },
       "why": null,
       "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.30146",
-      "pdf": "https://arxiv.org/pdf/2612.30146"
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.30575",
+      "pdf": "https://arxiv.org/pdf/2612.30575"
     },
     {
       "id": "2612.22573",
@@ -791,7 +849,7 @@
         "cs.AI"
       ],
       "tags": [],
-      "score": 42.09,
+      "score": 41.6,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -805,117 +863,35 @@
       "pdf": "https://arxiv.org/pdf/2612.22573"
     },
     {
-      "id": "2612.10511",
-      "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+      "id": "2612.16507",
+      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
       "authors": [
-        "Han Wu",
-        "Lu Zhang",
-        "Jihao Gu",
-        "Xiaoxu He",
-        "Yichen Wang",
-        "Hanbo Song",
-        "Zheyou Ai",
-        "Wayne Cao",
-        "Lingxiao Han",
-        "Yihua Huo",
-        "Li Jiang",
-        "Jiawei Li",
-        "Keman Li",
-        "Elliot Liu",
-        "Gloria Liu",
-        "Shucen Liu",
-        "Zixun Liu",
-        "Mingwei Lyu",
-        "Zheng Tan",
-        "Siyu Wang",
-        "Beacon Wu",
-        "Billy Yang",
-        "Ivan Yang",
-        "Jingyi Yu",
-        "Jing Zhang",
-        "Yinuo Zhang",
-        "Guanghui Zheng",
-        "Zoey Zhou",
-        "Pengyu Zhao",
-        "Yeyi Yun"
+        "Tao Han",
+        "Haiyan Yin",
+        "Jie-Jing Shao"
       ],
-      "abstract": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields deeply unsaturated evaluations. We introduce Finance Last Exam, a benchmark of 28 long-horizon tasks (1,346 atomic checks, including 89 hard red-line gates) across five verticals -- PE & Fundamental Research (7), Investment Banking (3), Asset Management & Risk (6), Strategy Consulting & Commercial Due Diligence (6), and Insurance & Actuarial (6) -- spanning seven global and China markets. Co-created via value-chain decomposition and ~40 Task-World-Rubric interviews with senior practitioners from leading buy-side mega-funds, bulge-bracket banks, top-tier strategy consultancies, asset managers, and global insurers, each task pairs a terse Brief dispatch with a Detailed playbook over realistic offline data rooms (1-587 files), tagging checks across five capability dimensions and Mechanical vs. Judgment mode. Across eight frontier models graded by a blind three-family sandbox jury (< 0.5 pp net bias; zero false kills across 3 gold packages / 14 gates), hard gates cut Brief scores by 19.8-24.8 points (49.8 to 27.6; 0/8 >= 40/100), Detailed playbooks add +12.2 to +23.8 points, and full 28-task attribution exposes a +10.5 pp Brief scissors gap separating Mechanical (59.3%) from Judgment (48.8%) execution. We welcome contributions and collaboration from financial practitioners to expand the benchmark to additional verticals and core workflows; project overview and live leaderboard: https://financelastexam.ai/.",
-      "published": "2026-12-07",
+      "abstract": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared spatial sensitivities and aligned perturbation directions. We then propose alignment-based fusion rules on a bank of public models to improve transfer across scales. Across six held-out targets and three seeds, fusion raises the mean ASR over a single D3-9B source from 12.9\\% to 27.3\\% on Hateful Memes, 20.1\\% to 48.7\\% on FinMME, 13.6\\% to 39.6\\% on KIE, and 21.0\\% to 52.1\\% on DecisionRobust. We also evaluate the model-bank attack on two commercial APIs, including Jev. Adversarial training mitigates model-bank attacks within the training domain, whereas its effects on other domains are smaller and less consistent, underscoring the need for lineage-aware defenses for private decision models. Keywords: AI Safety, Jev, System One Models, Adversarial Attacks, Red Teaming",
+      "published": "2026-12-10",
       "categories": [
+        "cs.CR",
         "cs.AI"
       ],
       "tags": [
-        "applied-finance",
-        "agents"
+        "eval-safety",
+        "applied-finance"
       ],
-      "score": 41.98,
+      "score": 41.16,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 3
+        "hf_upvotes": 23
       },
       "why": null,
       "difficulty": 2,
-      "kind": "survey",
-      "url": "https://arxiv.org/abs/2612.10511",
-      "pdf": "https://arxiv.org/pdf/2612.10511"
-    },
-    {
-      "id": "2612.17181",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "authors": [
-        "Junwei He",
-        "Hongbo Ma",
-        "Qinfeng Xiao",
-        "Jiakui Hu",
-        "Heyuan Li",
-        "Xiangchen Yin",
-        "Meng Luo",
-        "Runyi Yang",
-        "Liaoyuan Fan",
-        "Yapeng Mi",
-        "Song Wang",
-        "Yanjun Zhao",
-        "Yuanhao Su",
-        "Xiao Cui",
-        "Jie Huang",
-        "Zhe Cao",
-        "Dubing Chen",
-        "Sibo Wang",
-        "Shuangkang Fang",
-        "Guanting Dong",
-        "Guanyu Jiang",
-        "Rui Huang",
-        "Yiwu Zhong",
-        "Xiaoguang Han",
-        "Chenfanfu Jiang",
-        "Houqiang Li",
-        "Ping Luo",
-        "Marc Pollefeys",
-        "Luc Van Gool"
-      ],
-      "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.GR"
-      ],
-      "tags": [
-        "agents",
-        "bandits-rl"
-      ],
-      "score": 41.75,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 103
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.17181",
-      "pdf": "https://arxiv.org/pdf/2612.17181"
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.16507",
+      "pdf": "https://arxiv.org/pdf/2612.16507"
     },
     {
       "id": "2612.21936",
@@ -948,7 +924,7 @@
       "tags": [
         "eval-safety"
       ],
-      "score": 41.64,
+      "score": 41.15,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -960,37 +936,6 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.21936",
       "pdf": "https://arxiv.org/pdf/2612.21936"
-    },
-    {
-      "id": "2612.16507",
-      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
-      "authors": [
-        "Tao Han",
-        "Haiyan Yin",
-        "Jie-Jing Shao"
-      ],
-      "abstract": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared spatial sensitivities and aligned perturbation directions. We then propose alignment-based fusion rules on a bank of public models to improve transfer across scales. Across six held-out targets and three seeds, fusion raises the mean ASR over a single D3-9B source from 12.9\\% to 27.3\\% on Hateful Memes, 20.1\\% to 48.7\\% on FinMME, 13.6\\% to 39.6\\% on KIE, and 21.0\\% to 52.1\\% on DecisionRobust. We also evaluate the model-bank attack on two commercial APIs, including Jev. Adversarial training mitigates model-bank attacks within the training domain, whereas its effects on other domains are smaller and less consistent, underscoring the need for lineage-aware defenses for private decision models. Keywords: AI Safety, Jev, System One Models, Adversarial Attacks, Red Teaming",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "tags": [
-        "eval-safety",
-        "applied-finance"
-      ],
-      "score": 41.56,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 23
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.16507",
-      "pdf": "https://arxiv.org/pdf/2612.16507"
     },
     {
       "id": "2612.20551",
@@ -1014,7 +959,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 41.03,
+      "score": 40.57,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
