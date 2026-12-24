@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b2cb781">
-<link rel="stylesheet" href="../../plex.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vb.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vc.css?v=6b2cb781">
-<link rel="stylesheet" href="../../article.css?v=6b2cb781"><link rel="stylesheet" href="../../articles/precog.css?v=6b2cb781"><link rel="canonical" href="https://valkiii.github.io/projects/precog/"><meta property="og:title" content="Conducting my desktop with bare hands · Valerio Ciotti"><meta property="og:description" content="Gesture control for macOS. Swipe between desktops in mid-air, pinch to click, throw windows to the other screen."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-precog.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/precog/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Conducting my desktop with bare hands · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-precog.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cce00">
+<link rel="stylesheet" href="../../plex.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vb.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vc.css?v=6b2cce00">
+<link rel="stylesheet" href="../../article.css?v=6b2cce00"><link rel="stylesheet" href="../../articles/precog.css?v=6b2cce00"><link rel="canonical" href="https://valkiii.github.io/projects/precog/"><meta property="og:title" content="Conducting my desktop with bare hands · Valerio Ciotti"><meta property="og:description" content="Gesture control for macOS. Swipe between desktops in mid-air, pinch to click, throw windows to the other screen."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-precog.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/precog/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Conducting my desktop with bare hands · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-precog.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -84,7 +84,7 @@
   <div class="tx">
     <p>In pointer mode a pinch is the mouse button. The cursor slows down while my fingers close and freezes when they touch. If I let go without moving, it is a click. If I move first, I am dragging.</p>
     <p>Pull the thumb and finger together. The hand is one of my recordings, but I never recorded a pinch, so those two fingers are bent by the page.</p>
-    <p>My first app switcher held down Command for me, and it felt broken. Now Precog draws its own strip of apps, it opens where the hand settles, and I point and pinch.</p>
+    <p>My first app switcher held down Command for me, and it felt broken. Now Precog draws its own strip of apps. It opens where the hand settles, and I point and pinch.</p>
   </div>
   <figure class="fg pc-pinchfig">
     <canvas id="pc-pinch" tabindex="0" role="application" aria-label="A recorded open hand drawn in large dots. Dragging across it, the slider, or the arrow keys, brings the thumb tip and the index tip together. A ruler along the line from the thumb tip to the index tip is marked at 0.32 and 0.48 hand sizes, and a square shows the current pinch ratio." aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Home End"></canvas>
@@ -153,8 +153,8 @@
   <figure class="fg bleed pc-stage"><canvas id="pc-reach" role="img" aria-label="A very large hand made of dots comes up from the bottom edge and stops short of an empty hatched window outline."></canvas></figure>
   <h2 class="hd">Throwing a real window</h2>
   <div class="tx">
-    <p>Switching desktops works on my Mac, including the spring back. I tested the matcher by playing my recordings through the program, and then I stood in front of the camera and steered the desktop with my hands. It worked fine. What I do not have is a count of how often it fires when it should not.</p>
-    <p>The sequel to this is <a href="../pulp/">PULP</a>, the same hands as a game in the browser.</p>
+    <p>Switching desktops works on my Mac, including the spring back. I tested the matcher by playing my recordings through the program, and then I stood in front of the camera and steered the desktop with my hands. It worked fine. I have not counted yet how often it fires when it should not.</p>
+    <p>The sequel to this is <a href="../pulp/">PULP</a>, a browser game played with the same hand tracking.</p>
   </div>
   <aside class="nt"><p>The hand is one of my recordings. The window is a drawing.</p></aside>
 </section>
@@ -178,7 +178,7 @@
   document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
 })();</script>
 </article>
-<script src="../../articles/cover-lens.js?v=6b2cb781" defer></script>
+<script src="../../articles/cover-lens.js?v=6b2cce00" defer></script>
 </main>
 <footer class="foot">
   <p class="big-sign">Imagine, <i>try</i>, solve.</p>
@@ -189,5 +189,5 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/precog.js?v=6b2cb781" defer></script></body>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/precog.js?v=6b2cce00" defer></script></body>
 </html>

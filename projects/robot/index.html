@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b2cb781">
-<link rel="stylesheet" href="../../plex.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vb.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vc.css?v=6b2cb781">
-<link rel="stylesheet" href="../../article.css?v=6b2cb781"><link rel="stylesheet" href="../../articles/robot.css?v=6b2cb781"><link rel="canonical" href="https://valkiii.github.io/projects/robot/"><meta property="og:title" content="Someone to play with · Valerio Ciotti"><meta property="og:description" content="A Connect 4 network, given eyes and an arm. A camera on the wrist reads the board and the network picks the column. For now I place the token for it."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/robot/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Someone to play with · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cce00">
+<link rel="stylesheet" href="../../plex.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vb.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vc.css?v=6b2cce00">
+<link rel="stylesheet" href="../../article.css?v=6b2cce00"><link rel="stylesheet" href="../../articles/robot.css?v=6b2cce00"><link rel="canonical" href="https://valkiii.github.io/projects/robot/"><meta property="og:title" content="Someone to play with · Valerio Ciotti"><meta property="og:description" content="A Connect 4 network, given eyes and an arm. A camera on the wrist reads the board and the network picks the column. For now I place the token for it."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/robot/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Someone to play with · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -123,7 +123,7 @@
     <p>To drop a token the arm needs millimetres, and the camera gives pixels. The camera sits on the wrist, so what it sees changes every time the arm moves. To read the table the arm first goes back to one fixed pose. From there it sees four printed squares on an A4 mat. I know where they are on the paper, so the code can work out where every other pixel lies on the table. On the corners of those squares the map is off by up to 5.6 mm.</p>
     <p>The wide-angle lens bends straight lines, which that matrix cannot follow. I have written the script that measures the bend, but I have not run the calibration yet, so for now the map ignores it. The printer shrank my mat too: the bar that should measure 100 mm measures 97.5.</p>
   </div>
-  <aside class="nt"><p>The mat is the real one, warped with the matrix from <code>camera_calibration.yaml</code>, fitted on 28 September 2026.</p><p id="rb-mm-say" role="status" aria-live="polite">Move over the picture.</p></aside>
+  <aside class="nt"><p>The mat is the real one, warped with the matrix from <code>camera_calibration.yaml</code>, fitted on 28 September 2026. It maps a flat table to a flat picture. The bend of the lens needs its own calibration, the one still to do.</p><p id="rb-mm-say" role="status" aria-live="polite">Move over the picture.</p></aside>
 </section>
 
 <section class="sh rb-built" id="built">
@@ -158,7 +158,7 @@
 </section>
 
 <section class="sh flip rb-fit" id="fit">
-  <p class="big">2.08 mm<small>average miss on a touch the fit had not seen. The worst was 3.97 mm, at crosshair T5.</small></p>
+  <p class="big">2.08 mm <small>average miss on a touch the fit had not seen. The worst was 3.97 mm, at crosshair T5.</small></p>
   <figure class="fg bleed rb-matflat"><canvas id="rb-fitmat" role="img" aria-label="The calibration mat from above with its 15 crosshairs, T1 to T15. Around each crosshair two circles: a solid one for the miss after the fit, from 0.82 to 2.96 mm, and an open green one for the miss when that touch was left out of the fit, from 1.02 to 3.97 mm. Both are drawn five times larger than the miss."></canvas><figcaption>The mat from above. Around each crosshair, the miss after the fit (solid) and when that touch was left out (open), both drawn five times larger than they are.</figcaption></figure>
   <div class="tx">
     <h2 class="hd s">Fifteen touches, one left out at a time</h2>
@@ -215,7 +215,7 @@
   document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
 })();</script>
 </article>
-<script src="../../articles/cover-lens.js?v=6b2cb781" defer></script>
+<script src="../../articles/cover-lens.js?v=6b2cce00" defer></script>
 </main>
 <footer class="foot">
   <p class="big-sign">Imagine, <i>try</i>, solve.</p>
@@ -226,5 +226,5 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/robot.js?v=6b2cb781" data-art="../../media/stories/robot/" defer></script></body>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/robot.js?v=6b2cce00" data-art="../../media/stories/robot/" defer></script></body>
 </html>

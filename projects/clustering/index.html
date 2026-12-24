@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b2cb781">
-<link rel="stylesheet" href="../../plex.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vb.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vc.css?v=6b2cb781">
-<link rel="stylesheet" href="../../article.css?v=6b2cb781"><link rel="stylesheet" href="../../articles/clustering.css?v=6b2cb781"><link rel="canonical" href="https://valkiii.github.io/projects/clustering/"><meta property="og:title" content="Cluster the reasons · Valerio Ciotti"><meta property="og:description" content="Supervised clustering, told on a simulated animal shelter. A model says why each animal finds a home quickly or waits, and I cluster those reasons into five kinds of animal."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-clustering.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/clustering/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Cluster the reasons · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-clustering.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cce00">
+<link rel="stylesheet" href="../../plex.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vb.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vc.css?v=6b2cce00">
+<link rel="stylesheet" href="../../article.css?v=6b2cce00"><link rel="stylesheet" href="../../articles/clustering.css?v=6b2cce00"><link rel="canonical" href="https://valkiii.github.io/projects/clustering/"><meta property="og:title" content="Cluster the reasons · Valerio Ciotti"><meta property="og:description" content="Supervised clustering, told on a simulated animal shelter. A model says why each animal finds a home quickly or waits, and I cluster those reasons into five kinds of animal."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-clustering.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/clustering/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Cluster the reasons · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-clustering.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -58,7 +58,7 @@
 <section class="sh flip cl-raw">
   <h2 class="hd">Fifty columns, five that matter</h2>
   <div class="tx cl-rawtx">
-    <p>So let us cluster them. A clustering program measures how alike two animals are across all their columns and puts the alike ones together. To look at the result I use UMAP, which squashes the columns onto a flat map where alike animals sit close.</p>
+    <p>So let us cluster them. A clustering program measures how alike two animals are across all their columns and puts similar ones together. To look at the result I use UMAP, which squashes the columns onto a flat map where alike animals sit close.</p>
     <p>The shelter records fifty things about each animal. Five decide how quickly it goes home: age, weight, photos in the listing, volunteer walks a week and a shyness score. The other 45 are noise, and some of it is loud: days since vaccination runs from 0 to 364, weight only from 2 to 48 kilos.</p>
     <p>Here are the 1,000 animals on that map, with the columns left as they come. They make one long horseshoe, and the quick and the slow lie side by side all along it. Big numbers count for more here, which is hard on plain clustering. Further down I put all 50 columns on the same scale and try again.</p>
   </div>
@@ -118,7 +118,7 @@
 <section class="sh flip cl-kinds">
   <h2 class="hd">Five kinds of animal</h2>
   <div class="tx cl-ktx">
-    <p>Every round dot is one animal: filled if it went home within two weeks, open if it waited. The fine outlines of the two big dogs are only drawing. The bars are the reasons: how far, on average, each column pushed these animals towards a quick home (ink) or a long wait (purple).</p>
+    <p>Every round dot is one animal: filled if it went home within two weeks, open if it waited. The outlines of the two big dogs are decoration, not data. The bars are the reasons: how far, on average, each column pushed these animals towards a quick home (ink) or a long wait (purple).</p>
     <p>Three kinds find homes on their own, each for its own reason. Puppies and kittens are young and light. Photogenic stars have the photos, whatever their age. Easy companions get walked, though age and weight push nearly as much. Two kinds wait: shy seniors, who are old and shy too, although the model leans almost only on their age, and big and bouncy animals, who are heavy.</p>
     <p>The kinds match my five built-in groups for 968 of the 985 animals that landed in one.</p>
   </div>
@@ -194,7 +194,7 @@
   document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
 })();</script>
 </article>
-<script src="../../articles/cover-lens.js?v=6b2cb781" defer></script>
+<script src="../../articles/cover-lens.js?v=6b2cce00" defer></script>
 </main>
 <footer class="foot">
   <p class="big-sign">Imagine, <i>try</i>, solve.</p>
@@ -205,5 +205,5 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/clustering.js?v=6b2cb781" defer></script></body>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/clustering.js?v=6b2cce00" defer></script></body>
 </html>

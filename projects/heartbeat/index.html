@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b2cb781">
-<link rel="stylesheet" href="../../plex.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vb.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vc.css?v=6b2cb781">
-<link rel="stylesheet" href="../../article.css?v=6b2cb781"><link rel="stylesheet" href="../../articles/heartbeat.css?v=6b2cb781"><link rel="canonical" href="https://valkiii.github.io/projects/heartbeat/"><meta property="og:title" content="My heart beats like a network · Valerio Ciotti"><meta property="og:description" content="Three runs on the same Breton beach path, one heart-rate reading at a time. Each becomes a visibility graph, laid over the map of where it happened."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-heartbeat.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/heartbeat/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="My heart beats like a network · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-heartbeat.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cce00">
+<link rel="stylesheet" href="../../plex.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vb.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vc.css?v=6b2cce00">
+<link rel="stylesheet" href="../../article.css?v=6b2cce00"><link rel="stylesheet" href="../../articles/heartbeat.css?v=6b2cce00"><link rel="canonical" href="https://valkiii.github.io/projects/heartbeat/"><meta property="og:title" content="My heart beats like a network · Valerio Ciotti"><meta property="og:description" content="Three runs on the same Breton beach path, one heart-rate reading at a time. Each becomes a visibility graph, laid over the map of where it happened."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-heartbeat.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/heartbeat/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="My heart beats like a network · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-heartbeat.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -106,7 +106,7 @@
 </section>
 
 <section class="sh flip hb-hub" id="hub">
-  <p class="big">54<small>readings in sight of the highest one, 141 bpm.</small></p>
+  <p class="big">54 <small>readings in sight of the highest one, 141 bpm.</small></p>
   <figure class="fg bleed hb-f" id="f-hub">
     <div class="mount" role="img" aria-label="The run of 5 August as bars, with the 141 bpm reading at 18 minutes 50 seconds as a tall red bar. 54 lines run from its roof to the roofs of the readings it sees, from minute 0:55 to minute 26:30."></div>
     <figcaption>The bars it can see are in red.</figcaption>
@@ -163,7 +163,7 @@
 </section>
 
 <section class="sh flip hb-deg" id="degrees">
-  <p class="big hb-pct">63%<small>of the readings see ten or fewer others.</small></p>
+  <p class="big hb-pct">63% <small>of the readings see ten or fewer others.</small></p>
   <h2 class="hd"><span class="b">Counting what</span> <span class="f">each reading</span> <span class="b">sees</span></h2>
   <div class="tx hb-degtx">
     <p>Sort all 374 readings by how many others they see and you get a long, low stretch, then a steep climb at the very end. Three readings see forty or more.</p>
@@ -278,7 +278,7 @@
   document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
 })();</script>
 </article>
-<script src="../../articles/cover-lens.js?v=6b2cb781" defer></script>
+<script src="../../articles/cover-lens.js?v=6b2cce00" defer></script>
 </main>
 <footer class="foot">
   <p class="big-sign">Imagine, <i>try</i>, solve.</p>
@@ -292,6 +292,6 @@
 <script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../media/stories/heartbeat/runs.js"></script>
 <script src="../../media/stories/heartbeat/map.js"></script>
 <script src="../../media/stories/heartbeat/relief.js"></script>
-<script src="../../articles/heartbeat.js?v=6b2cb781" defer></script>
+<script src="../../articles/heartbeat.js?v=6b2cce00" defer></script>
 </body>
 </html>

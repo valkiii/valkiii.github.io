@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b2cb781">
-<link rel="stylesheet" href="../../plex.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vb.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vc.css?v=6b2cb781">
-<link rel="stylesheet" href="../../article.css?v=6b2cb781"><link rel="stylesheet" href="../../articles/connect4.css?v=6b2cb781"><link rel="canonical" href="https://valkiii.github.io/projects/connect4/"><meta property="og:title" content="Four in a row against five networks · Valerio Ciotti"><meta property="og:description" content="One network, saved five times while it learned Connect 4, plays as a team. The team came first of 36 in my tournament, and you can play against it here."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-connect4.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/connect4/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Four in a row against five networks · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-connect4.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cce00">
+<link rel="stylesheet" href="../../plex.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vb.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vc.css?v=6b2cce00">
+<link rel="stylesheet" href="../../article.css?v=6b2cce00"><link rel="stylesheet" href="../../articles/connect4.css?v=6b2cce00"><link rel="canonical" href="https://valkiii.github.io/projects/connect4/"><meta property="og:title" content="Four in a row against five networks · Valerio Ciotti"><meta property="og:description" content="One network, saved five times while it learned Connect 4, plays as a team. The team came first of 36 in my tournament, and you can play against it here."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-connect4.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/connect4/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Four in a row against five networks · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-connect4.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -48,7 +48,7 @@
 
 <section class="sh c-big" id="start">
   <figure class="c-print" aria-hidden="true"><img class="lt" src="../../media/art/connect4.webp?v=6b2c14f9" alt="" width="1400" height="1723" loading="lazy"><img class="dk" src="../../media/art/connect4-dark.webp?v=6b2c1505" alt="" width="1400" height="1723" loading="lazy"></figure>
-  <p class="big">4.5 trillion<small>positions on a 7 by 6 grid, more than any network of mine could memorise.</small></p>
+  <p class="big">4.5 trillion <small>positions on a 7 by 6 grid, more than any network of mine could memorise.</small></p>
   <div class="tx">
     <p>I wanted to see what reinforcement learning really needs. My first idea was Risk, which was way too complicated. Connect 4 was the easiest game to start with, small enough to learn and too big to memorise. I began with two opponents that learn nothing: a random player, and a rule player that wins if it can, blocks their win, makes three in a row, prefers the middle and otherwise plays anything. The rule player beats the random one 95 times in 100.</p>
     <p>Over the whole tournament further down, the rule player won 29% of its games and the random one 3%. Remember the rule player, it comes back.</p>
@@ -69,7 +69,7 @@
 </section>
 
 <section class="sh solid c-q" id="runaway">
-  <p class="big">67<small>about what the small network gave five of the seven first moves of an empty board at game 140,000. At game 134,000 all seven were between 12 and 14.</small></p>
+  <p class="big">67 <small>about what the small network gave five of the seven first moves of an empty board at game 140,000. At game 134,000 all seven were between 12 and 14.</small></p>
   <figure class="fg c-fig">
     <div class="c-mount" id="c-q" role="img" aria-label="The seven scores the small network gave to the empty board, from game 120,000 to 157,500. Six columns sit near 14 until game 134,000, then climb to between 51 and 73 after game 140,000. The middle column, D, rises to about 16 and then sinks to about 6."></div>
     <figcaption>The seven columns of the empty board, raw scores, every 500 games. The middle column is the thick line.</figcaption>
@@ -110,12 +110,12 @@
   </div>
   <div class="tx r">
     <p>In the first run the team on this page, five networks with weights 0.30, 0.20, 0.20, 0.15 and 0.15 averaging their scores, won 63.4% of its games, the best of the 36. It won 30 of its 35 pairings, and only two of the five others did better against it than it did against them. Every team stands above every single network.</p>
-    <p>In the second run a team of four networks with random weights won with 64.1% and the five-network team came fourth with 61.1%. The game page still plays the five. Back in the first run, the same five with the same weights scored 63.4% when they averaged, 61.8% when they weighed confidence and 55.5% when they voted.</p>
+    <p>In the second run four trained networks, their scores mixed in random proportions, won with 64.1% and the five-network team came fourth with 61.1%. The game page still plays the five. Back in the first run, the same five with the same weights scored 63.4% when they averaged, 61.8% when they weighed confidence and 55.5% when they voted.</p>
   </div>
 </section>
 
 <section class="sh c-team" id="members">
-  <p class="big">56<small>of 100 games won by the team against the rule player, which four of its members beat 94 to 99 times in the same tournament. In the second run the 750k network won 98 and the team 72.</small></p>
+  <p class="big">56 <small>of 100 games won by the team against the rule player, which four of its members beat 94 to 99 times in the same tournament. In the second run the 750k network won 98 and the team 72.</small></p>
   <figure class="fg c-fig c-teamfig">
     <div class="c-mount" id="c-team" role="img" aria-label="100 discs, 56 of them filled, for the 56 games out of 100 that the five-network team won against the rule player in the first tournament."></div>
       </figure>
@@ -126,7 +126,7 @@
 
 <section class="sh flip c-search" id="search">
   <figure class="c-print" role="img" aria-label="The poster of this project: a Connect 4 board, half of it drawn in dots, with an ochre frame and a small label that says MCTS beside one hole."><img class="lt" src="../../media/art/connect4.webp?v=6b2c14f9" alt="" width="1400" height="1723" loading="lazy"><img class="dk" src="../../media/art/connect4-dark.webp?v=6b2c1505" alt="" width="1400" height="1723" loading="lazy"></figure>
-  <p class="big">5<small>passes through a network per move, one for each save, and no search.</small></p>
+  <p class="big">5 <small>passes through a network per move, one for each save, and no search.</small></p>
   <div class="tx m">
     <p>The label on the poster says MCTS, a way of playing games ahead in your head before you move. These five do not do that. Each looks at the board once and gives its scores.</p>
     <p>The sequel is <a href="../robot/">Someone to play with</a>: a network like these gets a camera and an arm, and for now I still place the disc for it.</p>
@@ -156,7 +156,7 @@
   document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
 })();</script>
 </article>
-<script src="../../articles/cover-lens.js?v=6b2cb781" defer></script>
+<script src="../../articles/cover-lens.js?v=6b2cce00" defer></script>
 </main>
 <footer class="foot">
   <p class="big-sign">Imagine, <i>try</i>, solve.</p>
@@ -167,5 +167,5 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/connect4.js?v=6b2cb781" defer></script></body>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/connect4.js?v=6b2cce00" defer></script></body>
 </html>

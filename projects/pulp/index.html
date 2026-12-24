@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b2cb781">
-<link rel="stylesheet" href="../../plex.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vb.css?v=6b2cb781">
-<link rel="stylesheet" href="../../vc.css?v=6b2cb781">
-<link rel="stylesheet" href="../../article.css?v=6b2cb781"><link rel="stylesheet" href="../../articles/pulp.css?v=6b2cb781"><link rel="canonical" href="https://valkiii.github.io/projects/pulp/"><meta property="og:title" content="Slicing fruit with a glance · Valerio Ciotti"><meta property="og:description" content="A browser game where fruit is thrown up from the bottom of the screen and you cut it in mid-air, first with a fingertip, then, in an experimental mode, with your eyes alone."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-pulp.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/pulp/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Slicing fruit with a glance · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-pulp.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cce00">
+<link rel="stylesheet" href="../../plex.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vb.css?v=6b2cce00">
+<link rel="stylesheet" href="../../vc.css?v=6b2cce00">
+<link rel="stylesheet" href="../../article.css?v=6b2cce00"><link rel="stylesheet" href="../../articles/pulp.css?v=6b2cce00"><link rel="canonical" href="https://valkiii.github.io/projects/pulp/"><meta property="og:title" content="Slicing fruit with a glance · Valerio Ciotti"><meta property="og:description" content="A browser game where fruit is thrown up from the bottom of the screen and you cut it in mid-air, first with a fingertip, then, in an experimental mode, with your eyes alone."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-pulp.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/pulp/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Slicing fruit with a glance · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-pulp.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -54,7 +54,7 @@
     <p>Try it here. This is the blade from the game, without the camera. Drag a mouse or a finger through the orange. Go slowly and you leave a dotted grey line and nothing else, go fast and the trail turns ochre and the fruit comes apart. The bar at the bottom left is your speed. It has to pass 0.75 to start a cut.</p>
     <p>Then switch on Cut at any speed, and even creeping up to a fruit slices it.</p>
   </div>
-  <aside class="nt"><p>No pointer? Tab to the canvas, press Up or Down to choose a height and Space to send the blade across it. The Sweep button does the same.</p><p>In the game the mouse has a fixed limit of 700 pixels a second. Here it follows the hand rule. The fruit here are half as big again as in the game.</p></aside>
+  <aside class="nt"><p>No pointer? Tab to the canvas, press Up or Down to choose a height and Space to send the blade across it. The Sweep button does the same.</p><p>In the game the mouse has a fixed limit of 700 pixels a second. Here it follows the hand rule. The fruit here is half as big again as in the game.</p></aside>
 </section>
 
 <section class="sh p-rules">
@@ -67,10 +67,10 @@
 </section>
 
 <section class="sh p-speed">
-  <p class="big">0.75<small>of the screen's short side per second starts a stroke.</small></p>
+  <p class="big">0.75 <small>of the screen's short side per second starts a stroke.</small></p>
   <figure class="fg p-trace"><svg viewBox="0 0 400 403" role="img" aria-labelledby="t-spd"><title id="t-spd">Speed over time of twelve swipes recorded for Precog, run through the game's blade. A cut starts above 0.75 short sides per second and holds until the speed falls below 0.41. One swipe, drawn in ochre, sags to 0.65 about two fifths of the way across and the cut survives.</title><line class="ln" x1="46" y1="361" x2="388" y2="361"/><line class="ln" x1="46" y1="361" x2="46" y2="36"/><line class="ln" x1="42" y1="361" x2="46" y2="361"/><text x="37" y="361" text-anchor="end" dy=".35em">0</text><line class="ln" x1="42" y1="198.5" x2="46" y2="198.5"/><text x="37" y="198.5" text-anchor="end" dy=".35em">2</text><line class="ln" x1="42" y1="36" x2="46" y2="36"/><text x="37" y="36" text-anchor="end" dy=".35em">4</text><line class="ln th dash" x1="46" y1="300.1" x2="382" y2="300.1"/><text x="37" y="300.1" text-anchor="end" dy=".35em">0.75</text><line class="ln th dash" x1="46" y1="327.5" x2="382" y2="327.5"/><text x="37" y="327.5" text-anchor="end" dy=".35em">0.41</text><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="57.3,316.6 57.3,350.7 68.3,268.9 79.3,212.4 90.1,254.1 100.7,158.1 111.7,200.1 122.5,183.6 133.9,210.7 144.8,236 155.8,291 166.5,306.6 177.4,337.4 188.4,345.5"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="57,295.6 57,346 67.8,258.6 78.8,217.8 89.8,144.4 100.6,110.8 111.6,65.7 122.4,82.5 133.4,153.7 144.3,244.4 155.3,350.8 166.1,356.4 177,340.3 193.5,355.1"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="56.8,310 56.8,349.2 68,267.2 78.8,259.4 89.8,238.5 100.6,231.7 111.4,222.4 122.1,228.3 132.9,207.9 143.8,225.3 155.2,240.8 166.1,243.5 176.6,274.6 187.9,288.4 199.1,317 209.7,327.3 220.7,339.2 231.7,344.8"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="57,284.9 57,343.5 67.5,238.9 78.5,232 89.6,229.7 100.4,226.5 111.1,212.2 121.9,209.6 133,236.6 143.8,224.5 154.8,222.3 166.1,254.6 177,281.5 188.1,311.2 198.4,335.4 209.4,343"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="56.7,329.8 56.7,353.8 67.5,310.9 78.3,306.2 89.3,303.7 100.3,300.8 111.1,294.5 122.1,289.9 132.9,299.2 144,272.5 155,281.5 166.1,279.8 177.1,282 187.8,286.3 198.6,293.1 209.7,304.7 220.2,295.9 231.7,303 242.5,307 253.5,314.1 264.5,324.4 275.3,334 286,336.3 296.8,345.2"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="56.7,294.1 56.7,345.6 67.6,271.8 78.5,249.8 89.6,244.4 100.6,238.9 111.6,260.1 122.4,236.4 133.2,224.9 144.2,250.4 155,239.2 166.1,248.6 177,259.9 187.6,271.6 198.6,297.4 209.7,313.3 220.6,324.7 231.5,337.4 242.5,353.8"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="56.3,296.7 56.3,346.2 67.3,248.6 78.8,232.3 89.8,211.3 100.4,183.2 111.4,197.5 122.4,175.8 133.4,193.7 144.3,207.7 154.8,212.9 166,241.7 177,258 187.9,251.1 198.8,310.5 209.9,330.8 220.2,323.1 231.2,340.8 242.5,349.9"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="57.1,308.6 57.1,348.9 68,266.9 78.9,263.6 89.8,245.1 100.7,241.6 111.7,238.4 122.5,244.3 133.5,259.2 144.5,255.5 155.5,264.8 166.3,262.8 177.1,259.3 188.1,261.3 198.9,254.3 209.9,258.3 220.9,262.6 231.9,267.6 242.7,263.4 253.7,341 264.5,337 275.5,358.5 286.4,358.2"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="57,320.1 57,351.5 67.8,294.6 78.8,286 89.6,277 100.6,269.4 111.6,261.4 122.5,243.5 133.4,262.4 144.2,253.3 155.2,259.4 166,262.1 177.1,260.5 187.9,259.8 198.9,257.3 209.9,259.3 220.6,257.7 231.7,261.1 242.5,266.5 253.5,300.6 264.5,346.7 275.5,352.5 286.3,360.1"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="57,321.1 57,351.7 67.8,289.8 78.6,257.5 89.4,263.2 100.3,264.6 111.4,248.4 122.4,259.7 133.2,261.2 144,271.9 155.3,272.4 166,274.7 177,274 187.9,278 198.9,275.9 209.9,279.2 226.3,295.1 242.7,306 253.5,326.4 264,344 275.1,353.6 286.3,356.8 297.1,352.5"/><polyline fill="none" style="stroke:var(--ink-3);stroke-width:1" points="56.8,295.9 56.8,346.1 67.5,237.7 78.6,210.4 89.8,192.1 100.6,184.4 111.6,179.8 122.5,205.9 133.2,211.8 144.3,229.5 154.7,236.5 165.6,252.1 177.1,271.5 187.9,289.6 198.9,314.4 209.4,339.6 220.9,351.7 231.7,351.9"/><polyline class="sp" style="stroke-width:3.4" points="56.8,324.7 56.8,352.6 67.8,304.9 78.8,298.4 89.8,291.3 100.7,290.5 111.6,293.7 122.5,298.8 133,271.9 144,299.5 155,286.7 166.1,285.9 176.8,308.2 188.1,303.1 198.9,299.2 209.9,297.7 220.7,295.8 231.7,291.3 242.7,286.3 253.5,279 264.5,272.8 275.5,280.4 286.3,296.2 297.3,303.3 307.9,296.8 318.7,291.9 330.2,294.3 341,302.7 351.8,322.1 362.8,333.5 373.8,343.7"/><circle cx="176.8" cy="308.2" r="5" class="fs" stroke="var(--bg)" stroke-width="2"/><path class="ln th" d="M176.8 300.2 V105.1 H184.8"/><text x="190.8" y="105.1" dy=".35em">0.65, still cutting</text><text x="388" y="385" text-anchor="end">time, 2 s</text><text x="50" y="14">speed, short sides per s</text></svg><figcaption>Twelve swipes recorded for Precog, run through the game's blade. The ochre one is the longest: its speed sags to 0.65 and the cut survives.</figcaption></figure>
   <div class="tx">
-    <p>Only speed cuts. On a screen 1,080 pixels high 0.75 is 810 pixels a second. One of the swipes recorded for Precog drops to 0.65 about two fifths of the way across. With a single limit it would have broken into three pieces. The blade lets go only under 55% of the starting limit, about 0.41, so it stays one cut.</p>
+    <p>Only speed cuts. On a screen 1,080 pixels high, 0.75 is 810 pixels a second. One of the swipes recorded for Precog drops to 0.65 about two fifths of the way across. With a single limit it would have broken into three pieces. The blade lets go only under 55% of the starting limit, about 0.41, so it stays one cut.</p>
     <p>The trail lasts 170 milliseconds, and the fingertip goes through a One Euro filter first, which smooths a hand held still and gets out of the way of a fast one. The blade itself is 57 lines of JavaScript.</p>
   </div>
 </section>
@@ -128,16 +128,16 @@
 
 <section class="sh solid p-honest">
   <i class="slash" style="--l:80%;--t:52%;--w:clamp(26px,3.6vw,60px);--h:150%;--a:-28deg"></i>
-  <h2 class="hd">Nobody has tuned it at a webcam yet</h2>
+  <h2 class="hd">Nobody has tuned it with a live webcam yet</h2>
   <div class="tx">
     <p>The unit tests pass, and they include swipes recorded for Precog, played back through the game. Eye mode has been through a simulated calibration and a recorded video of a face. What is missing is a person in front of a live webcam. Until then the speed of a swipe, the 0.38 seconds of a dwell and the blink filter are the values I started with, and I have no accuracy figure to give you.</p>
   </div>
 </section>
 <section class="sh end">
   <p class="links"><a class="btn primary" href="../../play/pulp/">Play it (needs a webcam)</a><a class="btn" href="https://github.com/valkiii/fruit_ninja" target="_blank" rel="noopener">Code on GitHub</a><a class="btn" href="../">All projects</a></p>
-<p class="p-next">Next: a real person, a real webcam, and the swipe speed, dwell time and blink filter tuned on them.</p>
+<p class="p-next">Next: a real person in front of a real webcam, to tune the swipe speed, the dwell time and the blink filter.</p>
 <ol class="refs"><li>The numbers come from the game's source code, or are worked out from it.</li></ol>
-<script src="../../articles/pulp.js?v=6b2cb781" defer></script>
+<script src="../../articles/pulp.js?v=6b2cce00" defer></script>
 </section>
 <div class="wrap"><section class="comments" aria-label="Comments">
   <h2 class="sub">Comments</h2>
@@ -155,7 +155,7 @@
   document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
 })();</script>
 </article>
-<script src="../../articles/cover-lens.js?v=6b2cb781" defer></script>
+<script src="../../articles/cover-lens.js?v=6b2cce00" defer></script>
 </main>
 <footer class="foot">
   <p class="big-sign">Imagine, <i>try</i>, solve.</p>
