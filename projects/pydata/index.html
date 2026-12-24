@@ -1,4 +1,161 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
-<meta http-equiv="refresh" content="0; url=../../writing/hunting-unicorns-with-network-analysis/"><link rel="canonical" href="../../writing/hunting-unicorns-with-network-analysis/"></head>
-<body><p><a href="../../writing/hunting-unicorns-with-network-analysis/">Continue to the full story →</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hunting unicorns with network analysis · Valerio Ciotti</title>
+<meta name="description" content="My PyData Amsterdam 2024 talk. Start-ups linked by the people who moved between them, and what centrality says about their future.">
+<meta name="theme-color" content="#CBC1B1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
+<script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
+(function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/pydata.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/pydata/"><meta property="og:title" content="Hunting unicorns with network analysis · Valerio Ciotti"><meta property="og:description" content="My PyData Amsterdam 2024 talk. Start-ups linked by the people who moved between them, and what centrality says about their future."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-pydata.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/pydata/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Hunting unicorns with network analysis · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-pydata.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<body class=" vc" data-variant="vc">
+<div class="grain" aria-hidden="true"></div>
+<svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<p class="margin-text" aria-hidden="true">VALERIO CIOTTI — DATA SCIENTIST · NETWORK SCIENTIST · TINKERER — PROJECTS — FIG.26</p><header class="top">
+<a class="brand" href="../../">Valerio<i aria-hidden="true"> / </i><span class="sr-gap"> </span>Ciotti</a>
+  <nav aria-label="Sections">
+<a href="../../">Orbit</a><a href="../" aria-current="page">Portfolio</a><a href="../../writing/">Writing</a><a href="../../research/">Research</a><a href="../../study-group/">Study group</a><a href="../../about/">About</a>  </nav>
+  <button class="mode" type="button" aria-label="Switch between paper and x-ray"><span data-m="light">Paper</span> / <span data-m="dark">X-ray</span></button>
+</header>
+<script>
+(function () {
+  var b = document.querySelector(".mode"), root = document.documentElement;
+  function mark() { b.querySelectorAll("span").forEach(function (s) { s.toggleAttribute("data-on", s.dataset.m === root.dataset.theme); }); b.setAttribute("aria-pressed", root.dataset.theme === "dark"); }
+  b.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mono-theme", root.dataset.theme); } catch (e) {}
+    mark(); document.dispatchEvent(new CustomEvent("themechange"));
+  });
+  mark();
+})();
+</script>
+<main>
+<style>.art { --spot-light: #5A3F7B; --spot-dark: #A288C8; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-pydata ink-purple">
+<header class="cv" data-toy="../../media/stories/pydata/toy.json" data-world="../../media/stories/pydata/world.json" data-bets="../../media/stories/pydata/bets.json">
+  <p class="cv-top"><b>PyData Amsterdam // Hunting unicorns</b><span>Talk, September 2024</span></p>
+  <h1>Hunting unicorns with network analysis</h1>
+  <figure class="cv-art" style="--ar: 0.679" data-lens-home="1018 764 356 357"><img class="lt" src="../../media/art/pydata.webp?v=6b2c14c1" alt="A dark lecture hall seen from the back rows, a speaker in front of a network on the screen, crossed by a tall purple bar" width="1400" height="2063"><img class="dk" src="../../media/art/pydata-dark.webp?v=6b2c14c6" alt="A dark lecture hall seen from the back rows, a speaker in front of a network on the screen, crossed by a tall purple bar" width="1400" height="2063"></figure>
+
+  <div class="cv-foot"><p class="lead">Can you see a unicorn before it is one, just by looking at who has worked where? That was my talk at PyData Amsterdam 2024.</p><dl><div><dt>Companies in the study's network</dt><dd class="n">41,830</dd></div><div><dt>Status</dt><dd>study published 2020, talk recorded</dd></div></dl></div>
+</header>
+
+<section class="sh pd-stage">
+  <figure class="fg pd-photo"><img class="grey" src="../../media/stories/pydata/stage.jpg" alt="Me on stage at PyData Amsterdam 2024, in a brown t-shirt with a headset microphone, one hand on a laptop with stickers, a blue slide behind me. Printed in grey." width="1800" height="1200" loading="lazy"></figure>
+  <i class="pd-bar" aria-hidden="true"></i>
+  <h2 class="hd">Who worked where</h2>
+  <div class="tx">
+    <p>In September 2024 I gave this talk at PyData Amsterdam. It asked whether you can tell early which start-ups will do well, just from who has worked where.</p>
+    <p>The study comes from my years in Vito Latora's group at Queen Mary University of London, with Moreno Bonaventura, Pietro Panzarasa, Silvia Liverani and Lucas Lacasa. Moreno and I designed it with Vito, built the database and did the first analysis. Silvia and Lucas added more of it, and all six of us wrote the paper.</p>
+    <p>The word unicorn is in the title of my talk. It is not in the paper, where a start-up does well if it takes over a firm, is bought or goes public within seven years.</p>
+  </div>
+</section>
+
+<section class="sh flip pd-walk">
+  <h2 class="hd">One person, three jobs</h2>
+  <div class="tx">
+    <p>Ines is invented, and so are A, B and C. When she takes a role in a second start-up, the two are linked, and the link stays for good. In the study we assumed that know-how is not lost when a person leaves. When we let the links fade after five or ten years, our lists did worse than a random draw.</p>
+  </div>
+  <div class="ctl" role="group" aria-label="Ines"><button type="button" id="pd-next">Her next job</button><button type="button" id="pd-again">Start again</button></div>
+  <p class="pd-say" id="pd-walk-say" role="status" aria-live="polite"></p>
+  <figure class="fg pd-walkfig"><div id="pd-walk" role="img" aria-label="Three large name badges, A, B and C, each with a punched hole. A purple thread runs through the holes in turn, held by Ines. Each time she takes a new job, a heavy black band grows between the badges where she has worked: first A to B, then B to C and A to C."></div></figure>
+</section>
+
+<section class="sh solid pd-fold">
+  <h2 class="hd">Fold the people away</h2>
+  <div class="tx">
+    <p>The real data has two kinds of dots, people and start-ups, joined by who works where. Fold the people away and what is left is a network of companies, two of them linked when one person has worked at both.</p>
+    <p>Here are five invented people and ten invented companies, the small example in my notebook, with 14 jobs between them. Alice has worked at four, and she alone makes six of the 14 links.</p>
+  </div>
+  <div class="pd-foldctl"><button type="button" class="btn" id="pd-fold-btn">Fold the people away</button><label for="pd-fold-r">Fold</label><input type="range" id="pd-fold-r" min="0" max="100" value="0" aria-describedby="pd-fold-say"></div>
+  <p class="pd-say" id="pd-fold-say" role="status" aria-live="polite"></p>
+  <figure class="fg bleed pd-foldfig"><div id="pd-fold" role="img" aria-label="A sheet of paper with five names in large type, Alice, Bob, Charlie, David and Eve, each with thin lines running to ten companies, A to J, in a column on the right. The slider folds the paper over its crease and away: the names go with it, and what stays are heavy lines between the companies, Alice's the heaviest."></div></figure>
+</section>
+
+<section class="sh pd-close">
+  <h2 class="hd">How near the middle</h2>
+  <div class="tx">
+    <p>Two linked start-ups are one hop apart. A start-up that reaches many others in few hops scores high, and that score is called closeness. We ranked the companies by it every month.</p>
+    <p>This is an invented world of 64 start-ups over 36 months, drawn as a target around T. T is new, and its hires were written in for this page: the first comes from the edge of the network, the others from busy companies. The thin lines show one shortest way to each. Press any start-up to put it in the middle instead.</p>
+  </div>
+  <div class="pd-timectl"><button type="button" class="btn" id="pd-t-play" aria-pressed="false">Play the months</button><label for="pd-t-r">Month</label><input type="range" id="pd-t-r" min="0" max="36" value="36" aria-describedby="pd-time-say"></div>
+  <p class="pd-hops" aria-hidden="true"><b id="pd-hops">2.3</b><span> hops</span></p>
+  <p class="pd-say" id="pd-time-say" role="status" aria-live="polite"></p>
+  <figure class="fg pd-closefig"><div id="pd-time" role="group" aria-label="A printed target of rings, each ring one more hop from the start-up in the middle, with the invented start-ups as dots on the ring where they sit. Every start-up is a button that puts it in the middle."></div></figure>
+</section>
+
+<section class="sh pd-bet">
+  <figure class="fg pd-hall" aria-hidden="false"><div class="pd-crop"><img class="lt" src="../../media/art/pydata.webp?v=6b2c14c1" alt="" width="1400" height="2063"><img class="dk" src="../../media/art/pydata-dark.webp?v=6b2c14c6" alt="" width="1400" height="2063"></div><div class="pd-screen" id="pd-bet" role="group" aria-label="The screen of the lecture hall, showing an invented network of 20 older start-ups as small dots and 12 young ones as large circles labelled a to l. Press one to back it."></div></figure>
+  <h2 class="hd">Place a bet</h2>
+  <div class="tx">
+    <p>Twelve invented start-ups, none funded yet, and one picture of who has worked where. Press the one you would back. The ranking backs the one with the highest closeness. Seven years later, those that did well turn purple, and each right pick scores a point.</p>
+    <p>The odds were made up for this page so that closeness helps. Winning here says nothing about real start-ups.</p>
+  </div>
+  <p class="pd-score" aria-hidden="true"><span>You <b id="pd-me">0</b></span><span>Ranking <b id="pd-rk">0</b></span></p>
+  <p class="pd-say" id="pd-bet-say" role="status" aria-live="polite"></p>
+  <div class="ctl"><button type="button" id="pd-bet-next" aria-disabled="true">Next round</button></div>
+</section>
+
+<section class="sh pd-find">
+  <h2 class="hd">Six in every twenty</h2>
+  <p class="pd-lead">Of the twenty start-ups at the top of our list, about six had been bought, had gone public or had taken over a firm seven years later.</p>
+  <figure class="fg bleed pd-findfig"><div id="pd-find" role="img" aria-label="Three rows of twenty discs. Our list of twenty: 6 filled. The same open deals in random order: about 3 filled. Early-stage funds: 2 to 3 filled."></div></figure>
+  <div class="tx">
+    <p>Every month we took the start-ups under two years old that nobody had funded or bought and that were not on a stock exchange, ranked them by closeness, and looked at the top 20. Then we counted how many had done well seven years on.</p>
+    <p>Across 2000 to 2009 it was about 30 percent. The same lists shuffled at random give about half of that, and the paper puts early-stage funds at 10 to 15 percent. June 2003 was the best month, with 10 in 20, and after mid 2007 it was about 35 percent.</p>
+  </div>
+  <div class="tx r">
+    <p>So “sometimes doubled”, as I wrote about the talk, holds against a random draw and against fund averages. Nobody ran the funds on the same companies. In the dot-com collapse, and again from 2004 to 2007, our lists could not be told from chance.</p>
+  </div>
+</section>
+
+<section class="sh flip pd-last">
+  <div class="pd-six" id="pd-six" aria-hidden="true"></div>
+  <h2 class="hd">The other fourteen</h2>
+  <div class="tx">
+    <p>So, can you see a unicorn before it is one? Not one by one. What we could make was a list of twenty that did about twice as well as a random draw, and about fourteen of the twenty had still not been bought, gone public or taken over anybody seven years later.</p>
+    <p>The list knows only the jobs somebody wrote down. A company that grows large and stays independent, buying nobody, never counts as a success, and one that takes over a small firm does. When we tried to give single start-ups their own chances, we beat guessing only by a little.</p>
+  </div>
+  <div class="pd-fourteen" id="pd-fourteen" aria-hidden="true"></div>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="../">All projects</a></p>
+<p class="pd-yt">If you were not one of the lucky people there, no worries, you can find the talk on YouTube.</p>
+<p class="links"><a class="btn primary" href="https://www.nature.com/articles/s41598-019-57209-w" target="_blank" rel="noopener">Read the paper, open access</a><a class="btn" href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">Watch the talk on YouTube (leaves this site)</a></p>
+<ol class="refs"><li>Moreno Bonaventura, Valerio Ciotti, Pietro Panzarasa, Silvia Liverani, Lucas Lacasa and Vito Latora, Predicting success in the worldwide start-up network, Scientific Reports 10, 345 (2020), CC BY 4.0. Moreno Bonaventura and I share first authorship. Every number about the study is from the paper or its supplement, and the data came from Crunchbase.</li><li>The people and start-ups in the drawings are invented, and so are the odds in the bet. No company or person from the database appears here.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
+  <h2 class="sub">Comments</h2>
+  <p class="meta">Sign in with GitHub to leave a comment or react.</p>
+  <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
+    data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/pydata"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
+    data-loading="lazy" crossorigin="anonymous" async></script>
+</section>
+</div>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
+</main>
+<footer class="foot">
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
+  <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
+  <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
+</footer>
+<link rel="stylesheet" href="../../assets/lenis.css">
+<script src="../../assets/lenis.min.js" defer></script>
+<script src="../../assets/smooth-scroll.js" defer></script>
+<script src="../../motion.js"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/pydata.js?v=6b2cb139" defer></script></body>
+</html>

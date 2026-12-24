@@ -1,4 +1,297 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
-<meta http-equiv="refresh" content="0; url=../../showcase/heartbeat/"><link rel="canonical" href="../../showcase/heartbeat/"></head>
-<body><p><a href="../../showcase/heartbeat/">Continue to the full story →</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My heart beats like a network · Valerio Ciotti</title>
+<meta name="description" content="Three runs on the same Breton beach path, one heart-rate reading at a time. Each becomes a visibility graph, laid over the map of where it happened.">
+<meta name="theme-color" content="#CBC1B1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
+<script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
+(function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/heartbeat.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/heartbeat/"><meta property="og:title" content="My heart beats like a network · Valerio Ciotti"><meta property="og:description" content="Three runs on the same Breton beach path, one heart-rate reading at a time. Each becomes a visibility graph, laid over the map of where it happened."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-heartbeat.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/heartbeat/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="My heart beats like a network · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-heartbeat.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<body class=" vc" data-variant="vc">
+<div class="grain" aria-hidden="true"></div>
+<svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<p class="margin-text" aria-hidden="true">VALERIO CIOTTI — DATA SCIENTIST · NETWORK SCIENTIST · TINKERER — PROJECTS — FIG.29</p><header class="top">
+<a class="brand" href="../../">Valerio<i aria-hidden="true"> / </i><span class="sr-gap"> </span>Ciotti</a>
+  <nav aria-label="Sections">
+<a href="../../">Orbit</a><a href="../" aria-current="page">Portfolio</a><a href="../../writing/">Writing</a><a href="../../research/">Research</a><a href="../../study-group/">Study group</a><a href="../../about/">About</a>  </nav>
+  <button class="mode" type="button" aria-label="Switch between paper and x-ray"><span data-m="light">Paper</span> / <span data-m="dark">X-ray</span></button>
+</header>
+<script>
+(function () {
+  var b = document.querySelector(".mode"), root = document.documentElement;
+  function mark() { b.querySelectorAll("span").forEach(function (s) { s.toggleAttribute("data-on", s.dataset.m === root.dataset.theme); }); b.setAttribute("aria-pressed", root.dataset.theme === "dark"); }
+  b.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mono-theme", root.dataset.theme); } catch (e) {}
+    mark(); document.dispatchEvent(new CustomEvent("themechange"));
+  });
+  mark();
+})();
+</script>
+<main>
+<style>.art { --spot-light: #AD2620; --spot-dark: #DE524B; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-heartbeat ink-crimson">
+<header class="cv" data-lens="../../media/art/heartbeat-clean.webp?v=6b2a534a" data-lens-dark="../../media/art/heartbeat-clean-dark.webp?v=6b2a5354" data-lens-home="826 243 505 480">
+  <p class="cv-top"><b>Heartbeat // Visibility graph</b><span>three runs of one path</span></p>
+  <h1>My heart<br>beats like<br>a network</h1>
+  <figure class="cv-art" style="--ar: 0.852"><img class="lt" src="../../media/art/heartbeat.webp?v=6b2a17cc" alt="A heart drawn as a network, with a red frame passing through it" width="1400" height="1643"><img class="dk" src="../../media/art/heartbeat-dark.webp?v=6b2a17d2" alt="A heart drawn as a network, with a red frame passing through it" width="1400" height="1643"></figure>
+
+  <div class="cv-foot"><p class="lead">Three runs on the same Breton beach path, one heart-rate reading at a time. Each becomes a visibility graph, laid over the map of where it happened.</p><dl><div><dt>Recorded</dt><dd class="n">2026.07.28 to 08.05</dd></div><div><dt>Published</dt><dd>2024.08</dd></div><div><dt>Rebuilt</dt><dd>2026.12</dd></div></dl></div>
+</header>
+
+<section class="sh hb-run" id="run">
+  <h2 class="hd">Three runs, one path</h2>
+  <div class="tx">
+    <p>I have always been a romantic, probably due to the amount and genre of songs I was exposed to in my childhood. The first one I remember is “Ogni volta” by Antonello Venditti, who sings about how everything he did reminded him of a special someone. Even as a child I could sense a hint of the struggle in his lyrics, though my young heart had yet to meet the joy and sorrow that come with love, which governs our heartbeats.</p>
+    <p>My interest in complex systems started during my master's, and a PhD on networks at Queen Mary University of London came after it. During the PhD I did not have a smartwatch good enough to look at a heartbeat, and ever since I heard about visibility graphs I had wanted to see what one would look like. Later I did have the watch, and when I had some time I used to go for a run around the neighbourhood and record it.</p>
+    <p>The watch is an Amazfit now. I ran the same coast path three times, on 28 July, 2 August and 5 August 2026, out and back. Before the data left my own server I cut both ends off every route, because the start of a run tells people where you stay, so each run here starts and ends in the middle of things. What is left is between 4.3 and 4.6 kilometres and about half an hour each. I averaged the heart rate over five seconds, which makes 374 to 389 readings a run.</p>
+  </div>
+  <aside class="nt">
+    <p>The watch also records height, but the readings were unusable: one run says 0 m all along. The contour lines further down come from the French land survey.</p>
+  </aside>
+  <figure class="fg hb-f" id="f-trace">
+    <div class="mount" role="img" aria-label="The heart rate of three runs on the same clock, from 116 to 143 beats per minute over 32 minutes. The run of 5 August is drawn as bars with a heavy line; the runs of 28 July and 2 August are thin lines. A red frame runs from the turning point of 5 August, at 15 minutes 15 seconds, to its highest reading, 141 bpm at 18 minutes 50 seconds."></div>
+    <figcaption>Three runs on the same clock, 5 August in front. The frame runs from the turning point of 5 August to its highest reading.</figcaption>
+  </figure>
+</section>
+
+<section class="sh flip hb-rule" id="rule">
+  <h2 class="hd">Skyscrapers on one street</h2>
+  <figure class="fg w8 hb-f" id="f-towers">
+    <div class="mount" role="img" aria-label="Three towers on a street. Tower A is 50 metres, tower B is 100 metres, tower C stands halfway between them. With C at 120 metres it blocks the line from roof A to roof B. With C at 60 metres the line passes over it, at 75 metres above the street."></div>
+    <div class="ctl" role="group" aria-label="Height of tower C">
+      <button type="button" data-c="120" aria-pressed="true">C is 120 m</button>
+      <button type="button" data-c="60" aria-pressed="false">C is 60 m</button>
+    </div>
+    <figcaption id="towers-cap" aria-live="polite">C at 120 m: A cannot see B. The line from roof to roof passes C at 75 m.</figcaption>
+  </figure>
+  <div class="tx r">
+    <p>To turn a list of numbers into a network I use a street of skyscrapers. Each building is a reading and its height is the value. Standing on one roof you can see another roof if nothing in between sticks up into the line of sight.</p>
+    <p>Say A is 50 metres and B is 100 metres, with C halfway between them. If C is 120 metres, A cannot see B. If C is 60 metres, A sees B over its head, because the line from roof to roof passes C at 75 metres. A link between two buildings means they see each other, and that is the whole construction, proposed by Lacasa and colleagues in 2008 [1]. It has been used on exchange rates [2] and on EEG [3].</p>
+  </div>
+  <aside class="nt hb-rulenote">
+    <p>For readings: two of them are linked when every reading between them lies below the straight line joining them, that is</p>
+    <p><code>y<sub>c</sub> &lt; y<sub>b</sub> + (y<sub>a</sub> &minus; y<sub>b</sub>) (t<sub>b</sub> &minus; t<sub>c</sub>) / (t<sub>b</sub> &minus; t<sub>a</sub>)</code></p>
+    <p>for every reading c between a and b. Neighbours always see each other, so the graph is connected. A link has no direction, and rescaling or shifting either axis changes nothing. Testing every pair means about 70,000 pairs here.</p>
+    <p>The 2024 post drew the towers as stick figures in Excalidraw, strongly suggested by Christian te Riet, Excalidraw's evangelist.</p>
+  </aside>
+</section>
+
+<section class="sh hb-street" id="street-sheet">
+  <h2 class="hd s">A street you can rearrange</h2>
+  <div class="tx m">
+    <p>Fifteen buildings in a row, the way readings sit along a time axis. Drag a roof, or click a building to see which roofs it can see; the dashed lines are its lines of sight. Under the street is the graph it makes, one node per building and one arc per line of sight.</p>
+    <p>Make one building very tall and it blocks every arc that used to pass over it, and gains arcs of its own.</p>
+  </div>
+  <aside class="nt">
+    <p>Keys: left and right choose a building, up and down change its height. On a phone, tap a building and use the buttons.</p>
+  </aside>
+  <div class="hb-live">
+    <div class="ctl" role="group" aria-label="The street">
+      <button type="button" id="st-new">New street</button>
+      <button type="button" id="st-reset">Reset</button>
+      <button type="button" id="st-up">Taller</button>
+      <button type="button" id="st-down">Shorter</button>
+    </div>
+    <canvas id="street" tabindex="0" role="application" aria-label="A street of 15 buildings with their visibility graph underneath. Drag a roof to change its height, or press the arrow keys. Left and right choose a building, up and down change its height."></canvas>
+    <p class="hb-cap" id="street-info" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="sh flip hb-hub" id="hub">
+  <p class="big">54<small>readings in sight of the highest one, 141 bpm.</small></p>
+  <figure class="fg bleed hb-f" id="f-hub">
+    <div class="mount" role="img" aria-label="The run of 5 August as bars, with the 141 bpm reading at 18 minutes 50 seconds as a tall red bar. 54 lines run from its roof to the roofs of the readings it sees, from minute 0:55 to minute 26:30."></div>
+    <figcaption>The bars it can see are in red.</figcaption>
+  </figure>
+  <div class="tx r">
+    <p>Nothing in this run is taller than the 141 bpm reading at 18:50, and it still sees only 54 of the other 373. The rest are hidden behind roofs that touch the line of sight, even though they are all lower than the peak. The first one it sees is at 0:55, the last at 26:30.</p>
+    <p>The next hubs see 42, 40, 37 and 36.</p>
+  </div>
+</section>
+
+<section class="sh hb-map" id="map">
+  <h2 class="hd">The graph on its own map</h2>
+  <div class="tx">
+    <p>Each dot is a reading, placed where the watch recorded it, and each arc is a line of sight. The arc rises higher when the two places are further apart. On 5 August half of the links join places less than 86 m apart, 61 join places more than a kilometre apart, and the longest, 1,800 m, joins 0:55 and 13:25.</p>
+    <p>Distance does not decide who sees whom, only the heart rate and the clock do. Neighbouring readings always see each other and are a few metres apart, so most arcs are short. A long arc needs two readings with nothing between them tall enough to block the view, as in the street.</p>
+  </div>
+  <div class="hb-mapctl">
+    <div class="ctl" role="group" aria-label="Run"><button type="button" data-run="0" aria-pressed="false">28 July</button><button type="button" data-run="1" aria-pressed="false">2 August</button><button type="button" data-run="2" aria-pressed="true">5 August</button></div>
+    <label class="hb-lift"><span>Lift</span><input type="range" id="iso-lift" min="0" max="1" step="0.01" value="0.8" aria-label="Lift: 0 lays everything flat on the map, 1 pulls the sheets apart"><output id="iso-lift-out" for="iso-lift">0.80</output></label>
+  </div>
+  <canvas class="hb-iso" id="iso" tabindex="0" role="application" aria-label="The visibility graph of the chosen run drawn above its map, on four stacked sheets: sea and coast, land, the route, and the graph. Each reading is a dot at its true place and each link an arc that rises higher the longer it is. Left and right arrow keys step through the readings; the slider lifts the sheets apart."></canvas>
+  <p class="hb-info" id="iso-info" role="status" aria-live="polite"></p>
+  <p class="hb-cap hb-credit">Sheets from the bottom: sea and coast; land, roads and buildings; the route; the graph. Map data &copy; OpenStreetMap contributors.</p>
+</section>
+
+<section class="sh hb-live-sheet" id="live">
+  <h2 class="hd">The run, replayed</h2>
+  <div class="tx r">
+    <p>I hope I didn't lose too many of you with the serious talk. Below is the result of my run. It's nothing special, except for the fact that I can actually visualise how my heartbeat's time series becomes a graph, an object that I studied for many years of my life.</p>
+    <p>The run takes 48 seconds here, but the heart beats at the real rate of the reading on screen. Pick a run, hover a reading or tap it to see what it sees, and drag along the strip to move through it. Behind the network lie the contour lines of that coast, one for every metre and a heavier one every five, on land and on the sea floor. The network has a shape of its own, so only the red square is at its true place.</p>
+  </div>
+  <aside class="nt hb-ecgnote"><p>The ECG line is a drawing. The watch only stored beats per minute, so I use a standard beat shape and space it by the reading on screen.</p></aside>
+  <div class="hb-mon" id="mon">
+    <div class="hb-ctls">
+      <div class="ctl" role="group" aria-label="Replay"><button type="button" id="mon-play">Replay the run</button>
+        <button type="button" data-speed="1" aria-pressed="true">1x</button><button type="button" data-speed="2" aria-pressed="false">2x</button><button type="button" data-speed="4" aria-pressed="false">4x</button></div>
+      <div class="ctl" role="group" aria-label="Run"><button type="button" data-run="0" aria-pressed="false">28 July</button><button type="button" data-run="1" aria-pressed="false">2 August</button><button type="button" data-run="2" aria-pressed="true">5 August</button></div>
+      <div class="ctl" role="group" aria-label="Layout"><button type="button" data-layout="series" aria-pressed="false">Skyline</button><button type="button" data-layout="net" aria-pressed="true">Network</button><button type="button" data-layout="heart" aria-pressed="false">Heart</button><button type="button" data-layout="map" aria-pressed="false">Map</button></div>
+      <div class="ctl" role="group" aria-label="Colour"><button type="button" data-color="hr" aria-pressed="true">BPM</button><button type="button" data-color="comm" aria-pressed="false">Communities</button></div>
+      <div class="ctl"><button type="button" id="mon-sound" aria-pressed="false">Sound off</button></div>
+    </div>
+    <div class="hb-read">
+      <p class="hb-bpm" aria-live="off"><span id="mon-bpm">131</span><small>bpm</small></p>
+      <p class="hb-clock" id="mon-clock"></p>
+      <p class="hb-clock" id="mon-links"></p>
+      <canvas class="hb-heartc" id="mon-heart" aria-hidden="true"></canvas>
+      <p class="hb-legend" id="mon-legend" aria-hidden="true"><span class="hb-lg0">126</span><span class="hb-sw"></span><span class="hb-lg1">141 bpm</span></p>
+    </div>
+    <canvas class="hb-net" id="mon-net" tabindex="0" role="application" aria-label="The visibility graph of the chosen run, drawn live. Each dot is a reading, each line a line of sight. Left and right arrow keys step through the readings."></canvas>
+    <p class="hb-info" id="mon-info" role="status" aria-live="polite">Hover or tap a reading to see what it sees.</p>
+    <canvas class="hb-ecg" id="mon-ecg" aria-hidden="true"></canvas>
+    <canvas class="hb-strip" id="mon-strip" tabindex="0" role="slider" aria-label="Position in the run" aria-valuemin="1" aria-valuemax="374" aria-valuenow="374"></canvas>
+  </div>
+</section>
+
+<section class="sh flip hb-deg" id="degrees">
+  <p class="big hb-pct">63%<small>of the readings see ten or fewer others.</small></p>
+  <h2 class="hd"><span class="b">Counting what</span> <span class="f">each reading</span> <span class="b">sees</span></h2>
+  <div class="tx hb-degtx">
+    <p>Sort all 374 readings by how many others they see and you get a long, low stretch, then a steep climb at the very end. Three readings see forty or more.</p>
+    <p>On average, about 70% of the pairs a reading can see also see each other (clustering 0.695). Going from roof to roof, any two readings are 3.93 hops apart.</p>
+  </div>
+  <figure class="fg r4 hb-f hb-inset" id="f-deg2">
+    <div class="mount" role="img" aria-label="Degree distribution on log axes. Each dot is a number of sightlines, from 1 to 54, against the share of readings with that many. A fitted line with slope minus 2.12 runs through the binned values; the last ones fall below it."></div>
+    <figcaption>The line is a least-squares fit through all the binned counts, slope about &minus;2.12. It is a rough fit from one run, and the last dots fall well below it, so I will not call the graph scale-free on the strength of it.</figcaption>
+  </figure>
+  <figure class="fg bleed hb-f hb-bars" id="f-deg">
+    <div class="mount" role="img" aria-label="All 374 readings as bars sorted by how many others they see. Most are low: 63 per cent see ten or fewer. The tallest bar, at the far right, sees 54. The three that see forty or more are red."></div>
+  </figure>
+</section>
+
+<section class="sh hb-comm" id="communities">
+  <h2 class="hd">Eight communities</h2>
+  <div class="tx">
+    <p>Louvain splits the graph into 8 communities, groups of readings that see each other more than they see the rest. Plot each reading's community against time and every one is a single unbroken stretch of the run: the label changes only seven times in 374 readings.</p>
+    <p>On the map the stretches become pieces of path. The largest, in red, has 92 readings, from 18:50 to 26:25 on the way back, and the busiest reading is its first. The smallest has 11.</p>
+  </div>
+  <aside class="nt"><p>Modularity 0.764 (Louvain, seed 7). The way back is drawn a little lower than the way out, so the two legs do not cover each other.</p></aside>
+  <figure class="fg hb-f hb-netfig" id="f-comm">
+    <div class="mount" role="img" aria-label="Above, the route on the map with each of the 8 stretches in its own tint and the largest, 92 readings, in red. Below, the finished network of 374 readings and 2,007 links, with the largest community in red inside a red frame."></div>
+  </figure>
+  <figure class="fg hb-f hb-ribbon" id="f-ribbon">
+    <div class="mount" role="img" aria-label="The run from 0 to 31 minutes as a ribbon of 8 stretches, numbered 1 to 8, each in one community. The largest, 7, is red."></div>
+    <figcaption>The same stretches along the clock; the largest is red.</figcaption>
+  </figure>
+</section>
+
+<section class="sh flip hb-three" id="three">
+  <h2 class="hd">Three runs, three networks</h2>
+  <div class="tx">
+    <p>The busiest reading is not always the highest one. On 5 August they are the same reading. On 28 July the busiest sees 57 and the highest sees 24, and on 2 August the busiest sees 60 and the highest sees 37.</p>
+  </div>
+  <figure class="hb-r3" id="f-r3-0">
+    <p class="big" aria-hidden="true">57</p>
+    <div class="mount" role="img" aria-label="The network of 28 July, 380 readings and 2,092 links. The busiest reading, 138 bpm at 8:05, is red and sees 57; the highest, 142 bpm at 30:25, is ringed and sees 24."></div>
+    <figcaption>28 July: 380 readings, 2,092 links.</figcaption>
+  </figure>
+  <figure class="hb-r3" id="f-r3-1">
+    <p class="big" aria-hidden="true">60</p>
+    <div class="mount" role="img" aria-label="The network of 2 August, 389 readings and 1,926 links. The busiest reading, 131 bpm at 26:25, is red and sees 60; the highest, 132 bpm at 17:40, is ringed and sees 37."></div>
+    <figcaption>2 August: 389 readings, 1,926 links.</figcaption>
+  </figure>
+  <figure class="hb-r3" id="f-r3-2">
+    <p class="big" aria-hidden="true">54</p>
+    <div class="mount" role="img" aria-label="The network of 5 August, 374 readings and 2,007 links. The busiest reading, 141 bpm at 18:50, is red and ringed: it is also the highest. It sees 54."></div>
+    <figcaption>5 August: 374 readings, 2,007 links.</figcaption>
+  </figure>
+</section>
+
+<section class="sh solid hb-heart" id="heart">
+  <h2 class="hd">Where the heart comes from</h2>
+  <figure class="fg w8 hb-f" id="f-heart">
+    <div class="ctl" role="group" aria-label="What to draw inside the heart">
+      <button type="button" data-h="dots" aria-pressed="false">Outline only</button>
+      <button type="button" data-h="run" aria-pressed="true">My run</button>
+      <button type="button" data-h="shuf" aria-pressed="false">Same readings, shuffled</button>
+    </div>
+    <div class="mount" role="img" aria-label="374 points placed in time order along a heart-shaped curve. Three views: points only, the lines of sight of the real run drawn as chords inside, and the lines of sight of the same readings shuffled in time."></div>
+    <figcaption id="heart-cap" aria-live="polite"></figcaption>
+  </figure>
+  <div class="tx r">
+    <p>I made a small surprise playing around with the network layout, and the 2024 post ended with &ldquo;my heartbeat graph was hiding a heart!&rdquo;. It was not hiding very well, since I had put it there myself: I wrote the standard parametric heart curve and placed the 374 readings along it in time order.</p>
+    <p>Any 374 points would make the same outline, which is what the first button shows. What is mine are the chords inside, the lines of sight of that run. Shuffled, the same readings give 1,075 lines of sight instead of 2,007.</p>
+  </div>
+  <aside class="nt hb-heartnt">
+    <p><code>x = 16 sin<sup>3</sup> t</code></p>
+    <p><code>y = 13 cos t &minus; 5 cos 2t &minus; 2 cos 3t &minus; cos 4t</code></p>
+  </aside>
+</section>
+
+<section class="sh hb-made" id="made">
+  <h2 class="hd s">How the first versions were made</h2>
+  <div class="tx hb-madetx">
+    <p>There is not much of a deep meaning to be found in this piece of analysis. It was made for the sake of introducing visibility graphs to a wider audience.</p>
+    <p>The 2024 graph came from the networkx function <code>visibility_graph</code>, run on the bare list of readings, which treats them as evenly spaced. The first picture used a force layout (Fruchterman-Reingold, 1,500 iterations, seed 42), and I saved one frame per reading and joined them into a GIF. The next version was a Plotly page, and an AI assistant helped me with the Plotly versions. The 2024 street had 15 buildings with random heights from 1 to 9, seed 42. That page used another run, from January 2023: 691 readings from a Garmin watch.</p>
+  </div>
+  <figure class="fg hb-print">
+    <div class="pr" style="--pr:url(../../media/stories/heartbeat/first-graph-mask.png)"><img class="grey print" src="../../media/stories/heartbeat/first-graph.png" width="640" height="480" alt="A network of 691 sky-blue nodes, each carrying its reading number, joined by grey lines; this is the first picture of the January 2023 run, made in July 2024. Printed here in grey."></div>
+    <figcaption>My first picture of the 2023 run, July 2024, enlarged and printed in grey.</figcaption>
+  </figure>
+  <p class="hb-30"><b>30 MB</b><span>the GIF</span></p>
+  <p class="hb-sm"><b>33 MB</b><span>the Plotly page</span></p>
+  <p class="hb-sm"><b>178 KB</b><span>the three runs, the map and the relief here, without the code that draws them</span></p>
+  <div class="tx hb-madetx2">
+    <p>In December 2026 I rebuilt the page around the Amazfit runs, with the real seconds between readings and the map underneath. The three runs have 2,092, 1,926 and 2,007 links, against 3,081 for the 2024 run.</p>
+  </div>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="../">All projects</a></p>
+<ol class="refs">
+  <li>Lacasa, Luque, Ballesteros, Luque &amp; Nuño (2008). From time series to complex networks: the visibility graph. <i>PNAS</i> 105(13), 4972–4975.</li>
+  <li>Yang, Wang, Yang &amp; Mang (2009). Visibility graph approach to exchange rate series. <i>Physica A</i> 388(20), 4431–4437.</li>
+  <li>Ahmadlou, Adeli &amp; Adeli (2010). New diagnostic EEG markers of the Alzheimer's disease using visibility graph. <i>Journal of Neural Transmission</i> 117(9), 1099–1109.</li>
+</ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
+  <h2 class="sub">Comments</h2>
+  <p class="meta">Sign in with GitHub to leave a comment or react.</p>
+  <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
+    data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/heartbeat"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
+    data-loading="lazy" crossorigin="anonymous" async></script>
+</section>
+</div>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
+</main>
+<footer class="foot">
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
+  <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
+  <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
+</footer>
+<link rel="stylesheet" href="../../assets/lenis.css">
+<script src="../../assets/lenis.min.js" defer></script>
+<script src="../../assets/smooth-scroll.js" defer></script>
+<script src="../../motion.js"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../media/stories/heartbeat/runs.js"></script>
+<script src="../../media/stories/heartbeat/map.js"></script>
+<script src="../../media/stories/heartbeat/relief.js"></script>
+<script src="../../articles/heartbeat.js?v=6b2cb139" defer></script>
+</body>
+</html>

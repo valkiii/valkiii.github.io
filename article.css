@@ -1,0 +1,103 @@
+/* ======================================================================================================
+   The article kit: every project story is a run of poster sheets. One kit, a different composition per article.
+   Sheets: .cv cover, .sh text and figure sheet, .flip the opposite paper, .solid the spot ink, .pin a figure
+   that holds still while its text scrolls. Everything sits on the same 12 columns.
+   ====================================================================================================== */
+.art { --col: clamp(14px, 1.6vw, 26px); --edge: clamp(20px, 4vw, 64px); --rule: 5px; color: var(--ink); counter-reset: fig; }
+.vc:has(.art) .top { background: var(--bg); padding-top: calc(12px + env(safe-area-inset-top, 0px)); padding-bottom: 10px; border-bottom: 1px solid var(--line-2); }  /* sheets change colour under it, so the header keeps its own stock */
+.vc:has(.art) .margin-text { display: none; }
+.art ::selection { background: var(--spot); color: var(--bg); }
+.art b, .art strong { font-weight: 600; }
+.art a:not(.btn) { color: inherit; text-decoration: underline; text-decoration-color: var(--spot); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+/* paper: .flip swaps kraft and soot, .solid floods the sheet with the spot ink */
+.sh { position: relative; background: var(--bg); color: var(--ink); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col);
+  padding: clamp(72px, 13vh, 150px) var(--edge); align-items: start; }
+.sh:not(.flip):not(.solid) { background: none; }
+.sh:not(.flip, .solid) + .sh:not(.flip, .solid) { padding-top: 0; }  /* two plain sheets in a row share one gap */
+:root[data-theme="light"] .flip { --bg: #231F1C; --bg-rgb: 35, 31, 28; --bg-2: #2B2622; --ink: #DEDCD6; --ink-rgb: 222, 220, 214; --ink-hi: #F2F2EE; --ink-2: #C9C5BC; --ink-3: #9C958A;
+  --line: rgba(222, 220, 214, .16); --line-2: rgba(222, 220, 214, .34);
+  --k-crimson: #DE524B; --k-purple: #A288C8; --k-blue: #5A92D6; --k-teal: #4FA6B0; --k-green: #5DAD83; --k-ochre: #E6AE45; --k-wine: #D46A90; --spot: var(--spot-dark); }
+:root:not([data-theme="light"]) .flip { --bg: #CBC1B1; --bg-rgb: 203, 193, 177; --bg-2: #C2B7A6; --ink: #231F1C; --ink-rgb: 35, 31, 28; --ink-hi: #1C1916; --ink-2: #342F2A; --ink-3: #554E46;
+  --line: rgba(35, 31, 28, .16); --line-2: rgba(35, 31, 28, .38);
+  --k-crimson: #AD2620; --k-purple: #5A3F7B; --k-blue: #264C7C; --k-teal: #1A6570; --k-green: #2D6649; --k-ochre: #B37C2C; --k-wine: #983B5D; --spot: var(--spot-light); }
+/* the flood takes near-white or near-black ink, whichever reads on it: ochre is light in both papers, the others flip */
+.solid { background: var(--spot); --ink: #F2F2EE; --ink-2: #F2F2EE; --ink-3: #F2F2EE; --bg: var(--spot); --line-2: rgba(242, 242, 238, .5); color: var(--ink); }
+:root:not([data-theme="light"]) .solid, .ink-ochre .solid { --ink: #1C1916; --ink-2: #1C1916; --ink-3: #1C1916; --line-2: rgba(28, 25, 22, .5); }
+
+/* ---------- cover: the poster re-set as a page, its art printed into the ground ---------- */
+.cv { position: relative; min-height: 100svh; overflow: hidden; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col); grid-template-rows: auto 1fr auto;
+  padding: 88px var(--edge) 28px; }
+.cv-art { grid-column: 5 / -1; grid-row: 1 / -1; align-self: center; justify-self: end; width: min(100%, calc((100svh - 116px) * var(--ar, .9))); margin: 0 clamp(18px, 3vw, 50px) 0 0; position: relative; }
+.art img { filter: none; }  /* the site prints pictures grey; here the spot ink must show. Use .grey for a grey print */
+.cv-art img { display: block; width: 100%; height: auto; }
+/* poster art is printed twice, for kraft (.lt) and for soot (.dk): one shows, the other one on a flipped sheet */
+:root[data-theme="light"] .art img.dk, :root:not([data-theme="light"]) .art img.lt { display: none; }
+:root[data-theme="light"] .art .flip img.lt, :root:not([data-theme="light"]) .art .flip img.dk { display: none; }
+:root[data-theme="light"] .art .flip img.dk, :root:not([data-theme="light"]) .art .flip img.lt { display: block; }
+.cv > :not(.cv-art) { position: relative; z-index: 2; }
+.cv-top { grid-column: 1 / 7; grid-row: 1; display: grid; gap: 5px; padding: 12px 0 0 14px; border-left: 1px solid var(--ink); border-top: 1px solid var(--ink); width: max-content; max-width: 100%; }
+.cv-top b { font: 700 clamp(15px, 1.35vw, 20px)/1.15 var(--display); letter-spacing: -.005em; text-transform: uppercase; }
+.cv-top span { font: 400 13px/1.35 var(--mono); color: var(--ink-2); }
+.cv h1 { grid-column: 1 / 8; grid-row: 2; align-self: center; margin: 2vh 0; font: 800 clamp(52px, min(8.2vw, 14.5svh), 158px)/.86 var(--display); letter-spacing: -.045em; text-wrap: balance; }
+.cv-side { position: absolute !important; right: calc(var(--edge) * .4); top: 50%; margin: 0; writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg); font: 400 clamp(14px, 1.2vw, 18px)/1 var(--body); }
+.cv-foot { grid-column: 1 / 7; grid-row: 3; display: grid; gap: 16px; }
+.cv-foot .lead { margin: 0; max-width: 40ch; font: 400 clamp(17px, 1.35vw, 21px)/1.42 var(--body); }
+.cv-foot dl { margin: 0; display: grid; gap: 3px; font: 400 13px/1.35 var(--mono); }
+.cv-foot dl div { display: flex; gap: .6em; align-items: baseline; } .cv-foot dt::after { content: " ="; } .cv-foot dd { margin: 0; }
+.cv-foot dd.n { font-size: clamp(20px, 1.8vw, 27px); line-height: 1; }
+
+/* ---------- type on a sheet ---------- */
+.hd { grid-column: 1 / 11; margin: 0 0 clamp(28px, 5vh, 56px); font: 800 clamp(38px, 5.4vw, 96px)/.9 var(--display); letter-spacing: -.04em; text-wrap: balance; }
+.hd.s { font-size: clamp(28px, 3.1vw, 52px); line-height: .98; letter-spacing: -.03em; }
+.tx { grid-column: 1 / 7; font: 400 clamp(17px, 1.22vw, 20px)/1.58 var(--body); color: var(--ink); max-width: 62ch; }
+.tx.r { grid-column: 7 / -1; } .tx.m { grid-column: 4 / 10; }
+.tx > * { margin: 0; } .tx > * + * { margin-top: 1.05em; }
+.tx ul, .tx ol { padding-left: 1.2em; } .tx li + li { margin-top: .45em; }
+.tx code, .nt code { font: 400 .88em var(--mono); }
+.nt { grid-column: 9 / -1; margin: 0; padding-top: 10px; border-top: 1px solid var(--ink); font: 400 14px/1.55 var(--mono); color: var(--ink-2); }
+.nt > * { margin: 0; } .nt > * + * { margin-top: .8em; }
+.big { grid-column: 1 / -1; margin: 0; font: 800 clamp(64px, 15vw, 280px)/.8 var(--display); letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+.big small { display: block; margin-top: .9em; max-width: 34ch; font: 400 clamp(17px, 1.5vw, 23px)/1.4 var(--body); letter-spacing: 0; }
+
+/* ---------- figures ---------- */
+.fg { grid-column: 1 / -1; margin: 0; position: relative; min-width: 0; }
+.fg.w8 { grid-column: 1 / 9; } .fg.r8 { grid-column: 5 / -1; } .fg.w6 { grid-column: 1 / 7; } .fg.r6 { grid-column: 7 / -1; } .fg.r4 { grid-column: 9 / -1; }
+.fg.bleed { margin-inline: calc(var(--edge) * -1); }
+.fg img, .fg svg, .fg canvas, .fg video { display: block; width: 100%; height: auto; }
+.fg figcaption { margin-top: 12px; max-width: 64ch; font: 400 13px/1.5 var(--mono); color: var(--ink-2); }
+.fg.bleed figcaption { margin-inline: var(--edge); }
+.fg img.grey { filter: grayscale(1) sepia(.12) contrast(1.06); }
+:root[data-theme="light"] .art :not(.flip) > .fg img.print { mix-blend-mode: multiply; }
+/* drawings share one pen: soot lines, one spot ink, mono labels with square ends */
+.ln { fill: none; stroke: var(--ink); stroke-width: 1.5; vector-effect: non-scaling-stroke; } .ln.th { stroke-width: .8; } .ln.dash { stroke-dasharray: 2 4; }
+.sp { fill: none; stroke: var(--spot); stroke-width: 5; vector-effect: non-scaling-stroke; } .fi { fill: var(--ink); } .fs { fill: var(--spot); }
+.fg svg text { font: 400 13px var(--mono); fill: var(--ink); } .fg svg text.hot { fill: var(--ink); }  /* spot ink is too light for 13px words: colour the leader, not the label */
+
+/* a figure that holds still while its steps scroll; motion.js marks the current .beat and .frame */
+.pin { grid-column: 1 / -1; }
+.art .scrolly { max-width: none; padding-inline: 0; }
+
+/* ---------- buttons for the live pieces ---------- */
+.ctl { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.ctl button, .art .btn { min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border: 1.5px solid var(--ink); border-radius: 0; background: none; color: var(--ink); cursor: pointer;
+  font: 600 15px/1 var(--cond); letter-spacing: .02em; text-decoration: none; }
+.ctl button[aria-pressed="true"], .art .btn.primary, .ctl button:hover, .art .btn:hover { background: var(--ink); color: var(--bg); }
+.ctl button:focus-visible, .art .btn:focus-visible, .art canvas:focus-visible { outline: 3px solid var(--spot); outline-offset: 3px; }
+
+/* ---------- the end sheet ---------- */
+.end { padding-top: clamp(72px, 13vh, 150px) !important; }
+.end .links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 44px; }
+.end .refs { grid-column: 1 / 9; margin: 0; padding-left: 1.4em; font: 400 14px/1.55 var(--mono); color: var(--ink-2); } .end .refs li + li { margin-top: 6px; }
+
+@media (max-width: 860px) {
+  .cv { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto auto; padding-top: 150px; row-gap: 18px; }
+  .cv-top, .cv h1, .cv-foot, .cv-art { grid-column: 1; } .cv-top { grid-row: 1; } .cv h1 { grid-row: 2; margin: 8px 0 0; font-size: clamp(50px, 16vw, 92px); }
+  .cv-art { grid-row: 3; width: 100%; margin: 0; } .cv-foot { grid-row: 4; } .cv-side { display: none; }
+  .sh > * { grid-column: 1 / -1 !important; } .sh > * + .tx, .sh > * + .nt, .sh > * + .fg { margin-top: 32px; }
+}
+@media (prefers-reduced-motion: reduce) { .art * { animation: none !important; transition: none !important; } }
+
+/* the square on the cover (cover-lens.js) */
+.cv-art .lens { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; }
+.cv-art.lens-on img { visibility: hidden; }

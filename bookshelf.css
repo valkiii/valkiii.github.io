@@ -1,0 +1,58 @@
+/* The bookshelf: printed spines on a heavy rule, one shelf per category. A book is a box with two faces, spine and cover; opening it turns the
+   box a quarter and gives it the width of its cover, so the neighbours slide apart. */
+.bks { --edge: clamp(20px, 4vw, 64px); --H: clamp(300px, 52svh, 620px); --turn: .75s cubic-bezier(.5, .05, .15, 1); padding: 96px 0 90px; }
+.bkpage .margin-text { display: none; }
+.bks-head { padding: 0 var(--edge); display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 40px; }
+.bks-head h1 { margin: 0; font: 800 clamp(58px, 11vw, 190px)/.84 var(--display); letter-spacing: -.055em; }
+.bks-intro { max-width: 34ch; font: 400 17px/1.5 var(--body); padding-bottom: .4em; }
+.bks-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 30px; margin: 30px var(--edge) 0; padding-top: 12px; border-top: 1px solid var(--ink); }
+.bks-view { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.bks button { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+.bks-view button { min-height: 40px; font: 600 17px/1 var(--display); letter-spacing: -.01em; color: var(--ink-3); }
+.bks-view button[aria-pressed="true"] { color: var(--ink); box-shadow: inset 0 -2px var(--red-solid); }
+
+.bks-shelves { display: flex; flex-wrap: wrap; gap: 44px clamp(24px, 4vw, 60px); padding: 26px var(--edge) 0; }
+.bks-shelf { flex: var(--n) 1 28%; min-width: 0; } .bks-shelf.full { flex-basis: 100%; }
+.bks-shelf h2 { margin: 0; font: 700 clamp(20px, 1.9vw, 30px)/1 var(--display); letter-spacing: -.025em; } .bks-shelf sup { margin-left: 4px; font: 500 12px/1 var(--mono); color: var(--ink-3); }
+.bks-scroll { overflow-x: auto; overflow-y: hidden; padding: 24px 0 0; scrollbar-width: none; }
+.bks-scroll::-webkit-scrollbar { display: none; }
+.bks-row { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; gap: 5px; width: max-content; min-width: 100%; min-height: calc(var(--H) + 9px); border-bottom: 9px solid var(--ink); }  /* same height everywhere: neighbouring shelves line up */
+.bk { --d: calc(var(--th) / 415 * var(--H)); --h: calc(var(--tall) * var(--H)); --w: calc(var(--h) * var(--ratio)); flex: none; width: var(--d); height: var(--h); perspective: 1700px; transition: width var(--turn), margin var(--turn), opacity .3s; }
+.bk.open { width: var(--w); margin-inline: 10px; }
+.bk > button { display: block; position: relative; width: 100%; height: 100%; transition: transform .35s var(--ease); }
+.bk-box { position: absolute; left: 0; top: 0; width: var(--d); height: 100%; transform-style: preserve-3d; transform-origin: 0 50%; transition: transform var(--turn); }
+.bk.open .bk-box { transform: translateZ(calc(var(--d) * -1)) rotateY(-90deg); }
+.bk-spine, .bk-cover { position: absolute; top: 0; height: 100%; display: flex; background: var(--c); color: var(--i); overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.bk-spine { left: 0; width: 100%; writing-mode: vertical-rl; justify-content: space-between; align-items: center; padding: calc(var(--H) * .035) 0; box-shadow: inset 1px 0 rgba(0, 0, 0, .18), inset -1px 0 rgba(0, 0, 0, .18); }
+.bk-t { font: 800 calc(var(--d) * var(--ts) * .92)/.95 var(--display); letter-spacing: -.035em; max-height: 84%; text-align: left; }
+.bk-spine:has(i) .bk-t { max-height: 68%; }
+.bk-a { font: 500 max(12px, calc(var(--H) * .022))/1 var(--cond); letter-spacing: .02em; }
+.bk-spine i { position: absolute; left: 0; right: 0; bottom: 24%; height: 12px; background: var(--red-solid); border-block: 1.5px solid var(--i); }
+.bk-cover { left: 100%; width: var(--w); transform: rotateY(90deg); transform-origin: 0 50%; flex-direction: column; justify-content: space-between; align-items: flex-start; padding: calc(var(--w) * .065); text-align: left; box-shadow: inset 9px 0 rgba(0, 0, 0, .1); }
+.bk-ct { font: 800 calc(var(--w) * .145 * var(--cs))/.92 var(--display); letter-spacing: -.04em; }
+.bk-ca { font: 500 max(12px, calc(var(--w) * .04))/1.25 var(--cond); }
+.bk-form { align-self: center; width: 74%; flex: 0 1 auto; min-height: 0; overflow: visible; }
+.bk-form .k { fill: currentColor; stroke: none; } .bk-form .x { fill: var(--x); stroke: none; } .bk-form .xs { stroke: var(--x); }
+.bk-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.86) contrast(.97); }
+/* one ink per book: the site's spot inks, soot and two papers. c cover, i its type, x the second colour of the drawing */
+.bk-c0 { --c: #231F1C; --i: #DEDCD6; --x: #B37C2C; } .bk-c1 { --c: #B37C2C; --i: #1C1916; --x: #F2EDE2; } .bk-c2 { --c: #E4DCCD; --i: #231F1C; --x: #A8291F; } .bk-c3 { --c: #264C7C; --i: #F2EDE2; --x: #D9A441; }
+.bk-c4 { --c: #8E857A; --i: #1C1916; --x: #A8291F; } .bk-c5 { --c: #5A3F7B; --i: #F2EDE2; --x: #D9A441; } .bk-c6 { --c: #1A6570; --i: #F2EDE2; --x: #E4DCCD; } .bk-c7 { --c: #DDD2BF; --i: #231F1C; --x: #264C7C; }
+.bk-c8 { --c: #2D6649; --i: #F2EDE2; --x: #D9A441; } .bk-c9 { --c: #983B5D; --i: #F2EDE2; --x: #231F1C; }
+:root:not([data-theme="light"]) .bk-c0 { --c: #0F0D0C; }
+
+.bks-info { flex: 0 0 100%; margin-top: -20px; padding-bottom: 16px; } .bks-info[hidden] { display: none; }
+.bks-hint { margin: 0; align-self: center; font: 400 14px/1.5 var(--mono); color: var(--ink-2); } .bks-hint::before { content: ""; display: inline-block; width: 26px; height: 8px; margin-right: 10px; background: var(--red-solid); }
+.bks-open { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 18px 40px; }
+.bks-open h3 { margin: 0; font: 800 clamp(30px, 4.4vw, 74px)/.92 var(--display); letter-spacing: -.04em; text-wrap: balance; }
+.bks-open dl { margin: 6px 0 0; display: grid; gap: 7px; font: 400 15px/1.4 var(--mono); } .bks-open dl div { display: grid; grid-template-columns: 82px 1fr; } .bks-open dt { color: var(--ink-3); } .bks-open dd { margin: 0; }
+.bks-open .d-n { grid-column: 1; margin: 0; max-width: 56ch; font: 400 18px/1.55 var(--body); } .d-n:empty { display: none; }
+.bks-acts { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; }
+.bks .bks-acts :is(button, a) { min-width: 44px; min-height: 44px; padding: 0 15px; display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid var(--ink); font: 600 15px/1 var(--cond); text-decoration: none; } .bks-acts a[hidden] { display: none; }
+.bks-back { margin: 50px var(--edge) 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 30px; font: 400 15px/1.4 var(--body); } .bks-back span { font: 400 13px/1.4 var(--mono); color: var(--ink-3); }
+.bks :focus-visible { outline: 3px solid var(--red-solid); outline-offset: 3px; }
+@media (hover: hover) {
+  .bk:not(.open) > button:hover { transform: translateY(-16px); } .bk > button:hover .bk-spine, .bk > button:hover .bk-cover { box-shadow: inset 0 0 0 4px var(--red-solid); }
+  .bks-view button:hover { color: var(--red-solid); } .bks .bks-acts :is(button, a):hover { background: var(--red-solid); border-color: var(--red-solid); color: var(--on-red) !important; }
+}
+@media (max-width: 860px) { .bks { --H: clamp(300px, 50svh, 440px); padding-top: 130px; } .bks-shelf { flex-basis: 100%; } .bks-open { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .bks * { transition: none !important; } }

@@ -1,4 +1,209 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
-<meta http-equiv="refresh" content="0; url=../../showcase/clustering/"><link rel="canonical" href="../../showcase/clustering/"></head>
-<body><p><a href="../../showcase/clustering/">Continue to the full story →</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cluster the reasons · Valerio Ciotti</title>
+<meta name="description" content="Supervised clustering, told on a simulated animal shelter. A model says why each animal finds a home quickly or waits, and I cluster those reasons into five kinds of animal.">
+<meta name="theme-color" content="#CBC1B1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
+<script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
+(function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/clustering.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/clustering/"><meta property="og:title" content="Cluster the reasons · Valerio Ciotti"><meta property="og:description" content="Supervised clustering, told on a simulated animal shelter. A model says why each animal finds a home quickly or waits, and I cluster those reasons into five kinds of animal."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-clustering.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/clustering/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Cluster the reasons · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-clustering.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<body class=" vc" data-variant="vc">
+<div class="grain" aria-hidden="true"></div>
+<svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<p class="margin-text" aria-hidden="true">VALERIO CIOTTI — DATA SCIENTIST · NETWORK SCIENTIST · TINKERER — PROJECTS — FIG.30</p><header class="top">
+<a class="brand" href="../../">Valerio<i aria-hidden="true"> / </i><span class="sr-gap"> </span>Ciotti</a>
+  <nav aria-label="Sections">
+<a href="../../">Orbit</a><a href="../" aria-current="page">Portfolio</a><a href="../../writing/">Writing</a><a href="../../research/">Research</a><a href="../../study-group/">Study group</a><a href="../../about/">About</a>  </nav>
+  <button class="mode" type="button" aria-label="Switch between paper and x-ray"><span data-m="light">Paper</span> / <span data-m="dark">X-ray</span></button>
+</header>
+<script>
+(function () {
+  var b = document.querySelector(".mode"), root = document.documentElement;
+  function mark() { b.querySelectorAll("span").forEach(function (s) { s.toggleAttribute("data-on", s.dataset.m === root.dataset.theme); }); b.setAttribute("aria-pressed", root.dataset.theme === "dark"); }
+  b.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mono-theme", root.dataset.theme); } catch (e) {}
+    mark(); document.dispatchEvent(new CustomEvent("themechange"));
+  });
+  mark();
+})();
+</script>
+<main>
+<style>.art { --spot-light: #5A3F7B; --spot-dark: #A288C8; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-clustering ink-purple">
+<header class="cv" data-animals="../../media/stories/clustering/animals.json" data-art="../../media/stories/clustering/animals-art.json">
+  <p class="cv-top"><b>Supervised clustering // Reasons</b><span>A worked example on a shelter I made up</span></p>
+  <h1>Cluster the reasons</h1>
+  <figure class="cv-art" style="--ar: 1.045" data-lens-home="204 131 383 383"><img class="lt" src="../../media/art/clustering.webp?v=6b2c1417" alt="Five clouds of points on one map, parted by straight borders, two of them held in tilted purple frames" width="1400" height="1340"><img class="dk" src="../../media/art/clustering-dark.webp?v=6b2c141f" alt="Five clouds of points on one map, parted by straight borders, two of them held in tilted purple frames" width="1400" height="1340"></figure>
+
+  <div class="cv-foot"><p class="lead">Supervised clustering, told on a simulated animal shelter. A model says why each animal finds a home quickly or waits, and I cluster those reasons into five kinds of animal.</p><dl><div><dt>Animals</dt><dd class="n">1,000</dd></div><div><dt>Status</dt><dd>essay, every animal simulated</dd></div></dl></div>
+</header>
+
+<section class="sh cl-rule">
+  <h2 class="hd">Under two years old, they will be fine</h2>
+  <figure class="fg bleed cl-agefig"><canvas id="cl-age" role="img" aria-label="All 1,000 simulated animals as dots along an age axis from 0 to 15 years. A purple blade stands at two years. Filled dots went home within two weeks, open dots waited. 268 animals are under two and 183 of them went home within two weeks. 732 are two or older and 303 of them went home within two weeks."></canvas></figure>
+  <div class="tx">
+    <p>Which of our animals will wait a long time for a home, and what would help each of them? That is the question at Tails &amp; Whiskers, a shelter I made up, animals included. It has a few volunteers, a website and one photographer on Saturdays. The volunteers have a rule: under two years old, they will be fine. Everyone else gets extra help. It is one column, and everyone loves a puppy.</p>
+    <p>Of the 268 animals under two, 183 went home within two weeks. Of the other 732, 303 did. In all, 486 of the 1,000 go home that fast and 514 wait longer.</p>
+  </div>
+</section>
+
+<section class="sh flip cl-raw">
+  <h2 class="hd">Fifty columns, five that matter</h2>
+  <div class="tx cl-rawtx">
+    <p>So let us cluster them. A clustering program measures how alike two animals are across all their columns and puts the alike ones together. To look at the result I use UMAP, which squashes the columns onto a flat map where alike animals sit close.</p>
+    <p>The shelter records fifty things about each animal. Five decide how quickly it goes home: age, weight, photos in the listing, volunteer walks a week and a shyness score. The other 45 are noise, and some of it is loud: days since vaccination runs from 0 to 364, weight only from 2 to 48 kilos.</p>
+    <p>Here are the 1,000 animals on that map, with the columns left as they come. They make one long horseshoe, and the quick and the slow lie side by side all along it. Big numbers count for more here, which is hard on plain clustering. Further down I put all 50 columns on the same scale and try again.</p>
+  </div>
+  <figure class="fg cl-cols"><svg id="cl-cols" role="img" aria-label="Fifty squares, one per column of the shelter's records. Five are filled: age, weight, photos in the listing, volunteer walks a week and shyness. Forty-five are outlines."></svg></figure>
+  <figure class="fg cl-rawfig"><canvas id="cl-raw" role="img" aria-label="Map of the 1,000 animals made from the raw columns. Filled dots went home within two weeks, open dots waited. They lie in one long horseshoe with no visible groups, and filled and open dots are mixed."></canvas><figcaption>Filled: home within two weeks. Open: waited longer.</figcaption></figure>
+</section>
+
+<section class="sh cl-trees">
+  <h2 class="hd">A hundred small trees</h2>
+  <div class="tx">
+    <p>So I ask a model first. It guesses whether an animal goes home within two weeks, and it only has to be good enough to show me which columns it uses.</p>
+    <p>I use gradient boosting, in a package called XGBoost. A tree here is a short flow chart of yes or no questions that ends in a small number. One tree guesses badly. The second is built to fix what the first got wrong, the third fixes what is left, and so on a hundred times. Add up what each tree gives an animal and you have its score.</p>
+    <p>The big one is the first. The second starts with the same questions. The other 99 behind it are only sketched.</p>
+    <p>Take one animal that went home within two weeks and one that did not: in 82 cases out of 100 the model scores the quick one higher. The 82 comes from five models. Each one learned from four fifths of the animals and scored the fifth it had not seen. It will not get much better, because I built the noise in: about one animal in six goes against its kind, a shy senior who finds a family within two weeks.</p>
+  </div>
+  <figure class="cl-treebg" id="cl-bigtree" role="img" aria-label="The first tree of the model, large, with its trunk running off the bottom of the sheet. It asks whether weight is under 20.4 kilos. If yes it asks whether age is under 8.0 years, if no whether photos in the listing are under 8. Each of those has two more branches, cut off at a dashed line labelled one more question, then a number. Behind it, drawn schematically, thin small trees run off the right edge, standing for the other 99."></figure>
+</section>
+
+<section class="sh solid cl-twins">
+  <h2 class="hd">Two animals, nearly one score</h2>
+  <div class="tx cl-twtx">
+    <p>A score does not say why. Animal A is seven months old, weighs 16 kilos and has three photos. The model gives it an 89% chance of a quick home. Animal B is seven years old, weighs 6 kilos and has nine photos, and gets 86%. Both went home within two weeks.</p>
+    <p>To open a score up I use SHAP. It starts from the average score and shares the distance to this animal's score out among the columns, and the shares add up exactly. The scale is the model's own, where 0 means fifty-fifty. For A almost all of it is age and weight. For B it is mostly the photos.</p>
+    <p>On the age rule A is fine, and B, at seven, would be sent for extra help it did not need.</p>
+  </div>
+  <div class="cl-pps">
+    <figure class="cl-pp pa" role="img" aria-label="Animal A, a puppy, 7 months old, 16 kilos, 3 photos. Starting from the average score, age adds 1.14 and weight adds 0.92, the other columns add little, and the score is 2.12, which is an 89% chance of a quick home."><canvas class="cl-art" data-art="0" aria-hidden="true"></canvas><div id="cl-wa"></div></figure>
+    <figure class="cl-pp pb" role="img" aria-label="Animal B, a photogenic dog, 7 years old, 6 kilos, 9 photos. Starting from the average score, photos add 0.92, weight 0.57 and age 0.50, and the score is 1.84, which is an 86% chance of a quick home."><canvas class="cl-art" data-art="1" aria-hidden="true"></canvas><div id="cl-wb"></div></figure>
+  </div>
+  <p class="cl-rp"><button class="btn" type="button" id="cl-replay">Add them up again</button></p>
+</section>
+
+<section class="sh flip cl-matrix">
+  <h2 class="hd">The table I cluster</h2>
+  <div class="tx r cl-mtx">
+    <p>I did the same for all 1,000 animals. That gives a table with one row per animal and one column per thing the shelter records, and every cell is a SHAP value. Below, each row of dots is one column of that table. For five columns the dots spread wide. For days since vaccination, the length of the name, the kennel row and a random intake column they stay close to zero.</p>
+    <p>The columns that did not help the model hardly count any more, and a year of age can now be compared with a kilo of weight. So I cluster the reasons and leave the raw columns alone.</p>
+  </div>
+  <figure class="fg bleed cl-matfig"><canvas id="cl-mat" role="img" aria-label="Nine rows of 1,000 dots each, one row per column of the SHAP table. Photos, walks, age, weight and shyness spread from about minus two to plus two. Days since vaccination, letters in the name, kennel row and one random intake column stay near zero."></canvas></figure>
+  <aside class="nt cl-mnt"><p>Another 41 random columns are not drawn. In a repeat run a few of them carried a little weight.</p></aside>
+</section>
+
+<section class="sh cl-map">
+  <h2 class="hd s">The same animals, before and after</h2>
+  <div class="tx cl-maptx">
+    <p><span id="cl-map-hint">The animals move by themselves; press Raw columns to send them back.</span> The clustering program is HDBSCAN. It looks for crowded places on the map and leaves loners out. On the SHAP map it finds five crowds and leaves 15 animals alone. Each crowd carries the name of the group, of the five I built, that most of its animals come from.</p>
+    <p>Then press Scaled columns. My five groups are there too, but they run into each other, and HDBSCAN finds only two clusters. K-means, another program, does better on those columns: 981 of the 1,000 animals right, at its best of 20 starts and once I tell it to look for five.</p>
+  </div>
+  <div class="cl-mapbar">
+    <div class="ctl" id="cl-mappos" role="group" aria-label="Which map"><button type="button" data-pos="0" aria-pressed="true">Raw columns</button><button type="button" data-pos="1" aria-pressed="false">Scaled columns</button><button type="button" data-pos="2" aria-pressed="false">SHAP values</button></div>
+    <div class="ctl" id="cl-mapmode" role="group" aria-label="What to show on the map"><button type="button" data-mode="outcome" aria-pressed="true">Home or waited</button><button type="button" data-mode="kinds" aria-pressed="false">Five kinds</button><button type="button" data-mode="photos" aria-pressed="false">Photos</button><button type="button" data-mode="age" aria-pressed="false">Age</button><button type="button" data-mode="weight" aria-pressed="false">Weight</button><button type="button" data-mode="vacc" aria-pressed="false">Days since vaccination</button></div>
+  </div>
+  <p class="cl-out" id="cl-map-out" role="status" aria-live="polite"></p>
+  <figure class="fg cl-mapfig"><canvas id="cl-map" role="img" aria-label="Map of the 1,000 simulated animals. It starts on the raw columns, where filled and open dots are mixed in one cloud, and moves to the SHAP values, where the animals that went home quickly and the ones that waited separate into five crowds. The buttons switch between the raw, scaled and SHAP maps and colour the animals by the five kinds or by one column at a time."></canvas></figure>
+</section>
+
+<section class="sh flip cl-kinds">
+  <h2 class="hd">Five kinds of animal</h2>
+  <div class="tx cl-ktx">
+    <p>Every round dot is one animal: filled if it went home within two weeks, open if it waited. The fine outlines of the two big dogs are only drawing. The bars are the reasons: how far, on average, each column pushed these animals towards a quick home (ink) or a long wait (purple).</p>
+    <p>Three kinds find homes on their own, each for its own reason. Puppies and kittens are young and light. Photogenic stars have the photos, whatever their age. Easy companions get walked, though age and weight push nearly as much. Two kinds wait: shy seniors, who are old and shy too, although the model leans almost only on their age, and big and bouncy animals, who are heavy.</p>
+    <p>The kinds match my five built-in groups for 968 of the 985 animals that landed in one.</p>
+  </div>
+  <div class="cl-small">
+    <article class="cl-kind" data-k="0"><h3 class="cl-kn"></h3><p class="cl-ks"></p><canvas class="cl-ka" data-k="0" role="img" aria-label="Puppies and kittens, drawn with one dot for each of the 209 animals, mostly filled."></canvas><p class="cl-km"></p></article>
+    <article class="cl-kind" data-k="1"><h3 class="cl-kn"></h3><p class="cl-ks"></p><canvas class="cl-ka" data-k="1" role="img" aria-label="Photogenic stars, drawn with one dot for each of the 115 animals, mostly filled."></canvas><p class="cl-km"></p></article>
+    <article class="cl-kind" data-k="2"><h3 class="cl-kn"></h3><p class="cl-ks"></p><canvas class="cl-ka" data-k="2" role="img" aria-label="Easy companions, drawn with one dot for each of the 148 animals, mostly filled."></canvas><p class="cl-km"></p></article>
+  </div>
+  <article class="cl-kind wait cl-b3" data-k="3"><h3 class="cl-kn"></h3><p class="cl-ks"></p><canvas class="cl-ka" data-k="3" role="img" aria-label="Shy seniors, a dog lying in its bed under a blanket, with one dot for each of the 295 animals: 240 open, 55 filled. A purple frame stands behind it."></canvas><p class="cl-km"></p></article>
+  <article class="cl-kind wait cl-b4" data-k="4"><h3 class="cl-kn"></h3><p class="cl-ks"></p><canvas class="cl-ka" data-k="4" role="img" aria-label="Big and bouncy, a big dog with a stick, running off the right edge, with one dot for each of the 218 animals in its body, mostly open. A purple frame stands behind it."></canvas><p class="cl-km"></p></article>
+  <div class="cl-strip" role="group" aria-label="Average push of each column, for each kind">
+    <figure><figcaption>Puppies and kittens</figcaption><svg class="cl-kb" data-k="0" role="img" aria-label="Puppies and kittens: age and weight push towards a quick home."></svg></figure>
+    <figure><figcaption>Photogenic stars</figcaption><svg class="cl-kb" data-k="1" role="img" aria-label="Photogenic stars: photos push towards a quick home."></svg></figure>
+    <figure><figcaption>Easy companions</figcaption><svg class="cl-kb" data-k="2" role="img" aria-label="Easy companions: walks, age and weight push towards a quick home."></svg></figure>
+    <figure><figcaption>Shy seniors</figcaption><svg class="cl-kb" data-k="3" role="img" aria-label="Shy seniors: age pushes towards a long wait."></svg></figure>
+    <figure><figcaption>Big and bouncy</figcaption><svg class="cl-kb" data-k="4" role="img" aria-label="Big and bouncy: weight pushes towards a long wait."></svg></figure>
+  </div>
+  <aside class="nt cl-knt"><p>The model was asked for quick or slow, so of course the map splits that way. The reasons inside each side are what I was after.</p></aside>
+</section>
+
+<section class="sh cl-new" id="cl-new">
+  <h2 class="hd">Describe a new arrival</h2>
+  <div class="tx">
+    <p>A volunteer should be able to sort a new arrival without a model. So I fitted a small decision tree to the five columns that matter, to give back the kind the clustering found. With the thresholds rounded it asks four questions at most, and it puts 971 of the 985 animals in the kind the clustering gave them. Describe an animal with the sliders and follow the path.</p>
+  </div>
+  <div class="cl-form">
+    <div class="ctl"><button type="button" id="cl-new-a">Animal A</button><button type="button" id="cl-new-b">Animal B</button><button type="button" id="cl-new-r">Any animal of the 1,000</button></div>
+    <div class="cl-nout" id="cl-new-out" role="status" aria-live="polite"></div>
+    <label class="cl-sl"><span>Age <output id="cl-v-age"></output></span><input type="range" data-k="age" aria-label="Age in years"></label>
+    <label class="cl-sl"><span>Weight <output id="cl-v-kg"></output></span><input type="range" data-k="kg" aria-label="Weight in kilos"></label>
+    <label class="cl-sl"><span>Photos in the listing <output id="cl-v-photos"></output></span><input type="range" data-k="photos" aria-label="Photos in the listing"></label>
+    <label class="cl-sl"><span>Volunteer walks <output id="cl-v-walks"></output></span><input type="range" data-k="walks" aria-label="Volunteer walks a week"></label>
+    <label class="cl-sl"><span>Shyness <output id="cl-v-shy"></output></span><input type="range" data-k="shy" aria-label="Shyness score, 0 to 10"></label>
+  </div>
+  <figure class="fg cl-rulefig"><svg id="cl-rules" aria-hidden="true"></svg><ol id="cl-rules-list" class="cl-list" aria-label="The questions, with the answers for the animal described"></ol></figure>
+  <aside class="nt cl-nnt"><p>14 of the 985 animals land in another kind than the clustering gave them. Shyness is not a question, only a check on the answer. The small map shows where the kind sits on the SHAP map.</p><canvas id="cl-mini" role="img" aria-label="The SHAP map with the animals of the kind found for the new arrival in purple."></canvas></aside>
+</section>
+
+<section class="sh flip cl-wrong">
+  <h2 class="hd">What the age rule gets wrong</h2>
+  <div class="cl-bigrow">
+    <p class="big cl-bigw"><span id="cl-wrong-n">388</span></p>
+    <div class="cl-bigside"><div class="ctl" id="cl-wrongrule" role="group" aria-label="Which rule"><button type="button" data-rule="age" aria-pressed="true">The age rule</button><button type="button" data-rule="kinds" aria-pressed="false">The five-kind rules</button></div><p class="cl-bigt" id="cl-wrong-t"></p></div>
+  </div>
+  <figure class="fg bleed cl-wrongfig"><canvas id="cl-wrong" role="img" aria-label="The 1,000 animals as dots in two blocks, the 268 under two years old and the 732 aged two or more, with a purple blade between them. Purple dots are animals for which the rule gave the wrong call."></canvas></figure>
+  <div class="tx">
+    <p>Of the 268 animals under two, 85 waited anyway. Of the 732 sent for extra help, 303 went home within two weeks without it. That is 388 calls out of 1,000 that did not fit what happened, each one a purple dot.</p>
+    <p>Of those 303, 91 photogenic stars and 124 easy companions got help they did not need. And 47 big and bouncy animals under two were called fine, 40 of them waited.</p>
+  </div>
+  <div class="tx r">
+    <p>The five-kind rules are wrong for 172 of the 1,000, which is about what the one-in-six noise in my simulation allows. I fitted these rules on the same 1,000 animals, so on new ones I would expect more than 172.</p>
+    <p>What I like about this method is that it helps me understand the data I have, even with a weak model.</p>
+    <p>Next I would give the new kind of help to half of each waiting kind, chosen at random, and compare how long they wait, with the measure fixed before I look.</p>
+  </div>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="../">All projects</a></p>
+<ol class="refs"><li>Every animal is simulated: 1,000 animals, 50 columns of which 5 matter, five hidden groups, and noise so that about one animal in six goes against its group. Model: XGBoost. Explanations: SHAP, computed out of fold. Maps: UMAP. Clusters: HDBSCAN. Scaled run: all 50 columns standardised, UMAP and HDBSCAN with the same settings, five seeds, always two clusters; k-means with k = 5, best of 20 starts. Tails &amp; Whiskers is made up, and the help ideas have never been tried.</li><li>UMAP before clustering: Allaoui, Kherfi and Cheriet, ICISP 2020.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
+  <h2 class="sub">Comments</h2>
+  <p class="meta">Sign in with GitHub to leave a comment or react.</p>
+  <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
+    data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/clustering"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
+    data-loading="lazy" crossorigin="anonymous" async></script>
+</section>
+</div>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
+</main>
+<footer class="foot">
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
+  <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
+  <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
+</footer>
+<link rel="stylesheet" href="../../assets/lenis.css">
+<script src="../../assets/lenis.min.js" defer></script>
+<script src="../../assets/smooth-scroll.js" defer></script>
+<script src="../../motion.js"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/clustering.js?v=6b2cb139" defer></script></body>
+</html>

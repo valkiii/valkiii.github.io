@@ -1,4 +1,198 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
-<meta http-equiv="refresh" content="0; url=../../showcase/xgoduck/"><link rel="canonical" href="../../showcase/xgoduck/"></head>
-<body><p><a href="../../showcase/xgoduck/">Continue to the full story →</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A robot duck, rebuilt around a Raspberry Pi · Valerio Ciotti</title>
+<meta name="description" content="A 3D-printed duck on two legs, rebuilt around a Pi Zero 2 W. All 15 servos answer, and the first walk is still ahead.">
+<meta name="theme-color" content="#CBC1B1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
+<script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
+(function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/xgoduck.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/xgoduck/"><meta property="og:title" content="A robot duck, rebuilt around a Raspberry Pi · Valerio Ciotti"><meta property="og:description" content="A 3D-printed duck on two legs, rebuilt around a Pi Zero 2 W. All 15 servos answer, and the first walk is still ahead."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-xgoduck.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/xgoduck/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A robot duck, rebuilt around a Raspberry Pi · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-xgoduck.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<body class=" vc" data-variant="vc">
+<div class="grain" aria-hidden="true"></div>
+<svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<p class="margin-text" aria-hidden="true">VALERIO CIOTTI — DATA SCIENTIST · NETWORK SCIENTIST · TINKERER — PROJECTS — FIG.27</p><header class="top">
+<a class="brand" href="../../">Valerio<i aria-hidden="true"> / </i><span class="sr-gap"> </span>Ciotti</a>
+  <nav aria-label="Sections">
+<a href="../../">Orbit</a><a href="../" aria-current="page">Portfolio</a><a href="../../writing/">Writing</a><a href="../../research/">Research</a><a href="../../study-group/">Study group</a><a href="../../about/">About</a>  </nav>
+  <button class="mode" type="button" aria-label="Switch between paper and x-ray"><span data-m="light">Paper</span> / <span data-m="dark">X-ray</span></button>
+</header>
+<script>
+(function () {
+  var b = document.querySelector(".mode"), root = document.documentElement;
+  function mark() { b.querySelectorAll("span").forEach(function (s) { s.toggleAttribute("data-on", s.dataset.m === root.dataset.theme); }); b.setAttribute("aria-pressed", root.dataset.theme === "dark"); }
+  b.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mono-theme", root.dataset.theme); } catch (e) {}
+    mark(); document.dispatchEvent(new CustomEvent("themechange"));
+  });
+  mark();
+})();
+</script>
+<main>
+<style>.art { --spot-light: #2D6649; --spot-dark: #5DAD83; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-xgoduck ink-green">
+<header class="cv">
+  <p class="cv-top"><b>XGO-Duck // Robot duck</b><span>Build log, October to November 2026</span></p>
+  <h1>A robot duck, rebuilt around a Raspberry Pi</h1>
+  <figure class="cv-art" style="--ar: 0.824" data-lens-home="857 550 418 495"><img class="lt" src="../../media/art/xgoduck.webp?v=6b2c14b4" alt="An imagined robot duck of metal and circuit boards, standing on four legs in a tall green frame, its back half dissolving into dots, with a Raspberry Pi on its back" width="1400" height="1700"><img class="dk" src="../../media/art/xgoduck-dark.webp?v=6b2c14bc" alt="An imagined robot duck of metal and circuit boards, standing on four legs in a tall green frame, its back half dissolving into dots, with a Raspberry Pi on its back" width="1400" height="1700"></figure>
+
+  <div class="cv-foot"><p class="lead">A 3D-printed duck on two legs, rebuilt around a Pi Zero 2 W. All 15 servos answer, and the first walk is still ahead.</p><dl><div><dt>Servos on one bus</dt><dd class="n">15</dd></div><div><dt>Status</dt><dd>building, it has not walked yet</dd></div></dl></div>
+</header>
+
+<section class="sh xd-why" id="why">
+  <figure class="fg xd-poster" aria-hidden="true"><img class="lt print" src="../../media/art/xgoduck.webp?v=6b2c14b4" alt="" width="1400" height="1700" loading="lazy"><img class="dk print" src="../../media/art/xgoduck-dark.webp?v=6b2c14bc" alt="" width="1400" height="1700" loading="lazy"></figure>
+  <h2 class="hd">Their duck walks, mine does not yet</h2>
+  <div class="tx">
+    <p>I wanted to see if a duck could have a Raspberry Pi in its head. The Pi Zero 2 W is small enough to fit, and if it can keep up with the legs, the duck gets a camera and a gamepad almost for free.</p>
+    <p>The duck on the poster has four legs. The real one has two, fifteen servos and a printed body in orange and yellow, with soft feet and a soft beak.</p>
+    <p>Pollen Robotics designed the first one, Microduck. Luwu Dynamics turned it into XGO-Duck and taught it to walk in a simulator, where 4,096 virtual ducks practise at once, with points for staying upright and points off for falling. Theirs walks and picks things up with its beak.</p>
+  </div>
+  <aside class="nt"><p>XGO-Duck by Luwu Dynamics, based on Microduck and microduck_rl by Pollen Robotics. The duck drawn in dots on this page is made from their model, simplified, and the head is Luwu's shell with my changes. The Pi port is mine, written with Claude.</p></aside>
+</section>
+
+<section class="sh xd-real" id="real">
+  <h2 class="hd">Orange, yellow and a beak that opens</h2>
+  <div class="tx">
+    <p>Here is the real one, on 5 November, wires and all. The beak has a servo of its own. The eye is only a hole for now: the camera comes later.</p>
+  </div>
+  <figure class="fg xd-beakfig">
+    <i class="xd-frame back" aria-hidden="true"></i>
+    <button type="button" class="xd-beak" id="xd-beak" aria-label="A photograph of the real duck, cut out: a round orange head with one hole for an eye, a yellow beak, a body full of coloured wires and one yellow foot. Press to open the beak." aria-pressed="false"><img class="shut" src="../../media/stories/xgoduck/beak-closed.webp" width="674" height="1200" alt="" loading="lazy"><img class="wide" src="../../media/stories/xgoduck/beak-open.webp" width="674" height="1200" alt="" loading="lazy"></button>
+    <i class="xd-frame front" aria-hidden="true"></i>
+    <span class="xd-tag eye" aria-hidden="true">[the eye, no camera behind it yet]</span>
+    <span class="xd-tag jaw" aria-hidden="true">[beak, servo 34]</span>
+    <figcaption class="xd-hint">Press the duck.</figcaption>
+  </figure>
+</section>
+
+<section class="sh flip xd-lab" id="lab">
+  <h2 class="hd"><span class="xd-m">The duck, joint by joint</span><span class="xd-n">Two legs, one eye and a beak</span></h2>
+  <figure class="fg xd-labfig xd-fig"><div class="xd-still" role="img" aria-label="The duck from the side, printed in dots and lit from the upper left, with its beak in green dots." style="--still:url(../../media/stories/xgoduck/still-lab.webp)"></div><canvas id="xd-lab" tabindex="0" role="application" aria-label="The duck, printed in dots and lit from the upper left, swaying slowly. Drag to turn it or use the arrow keys. The selected joint is drawn in green dots with a label." aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown"></canvas></figure>
+  <div class="xd-side">
+    <div class="tx">
+      <p><span class="xd-m">The same duck again, drawn from its 3D model: two legs, one eye and a beak that opens. Turn it, pick a joint and bend it. The slider stops just before the parts would hit each other.</span><span class="xd-n">The same duck again, from the side and drawn in dots: two legs, one eye and a beak that opens.</span></p>
+    </div>
+    <div class="xd-needs">
+      <div class="ctl" role="group" aria-label="Poses and views"><button type="button" data-pose="zero">Straight</button><button type="button" data-pose="home">Standing</button><button type="button" data-pose="squat">Squat, not tried yet</button><button type="button" data-view="side">Side</button><button type="button" data-view="front">Front</button></div>
+      <div class="xd-slide">
+        <label for="xd-ang" id="xd-ang-l">Joint</label>
+        <input type="range" id="xd-ang" min="-90" max="90" step="0.5" value="0" aria-describedby="xd-read">
+        <p class="xd-read" id="xd-read" role="status" aria-live="polite"></p>
+      </div>
+      <ul class="xd-joints" id="xd-joints" aria-label="Joints"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sh xd-swap" id="swap">
+  <h2 class="hd"><s>UNO Q</s> Pi Zero 2&#8239;W</h2>
+  <figure class="fg xd-pifig"><canvas id="xd-pi" role="img" aria-label="A Raspberry Pi Zero 2 W seen from above, drawn in hatching and dots at about 14 pixels to the millimetre: the square processor, the HDMI and two micro-USB ports along one long edge, the 40-pin header with the pins of the motion sensor ringed, the SD card slot at one end and the empty camera socket at the other. Three leader lines name the motion sensor, the servo adapter port and the camera socket."></canvas></figure>
+  <div class="tx">
+    <p>Their duck runs on an Arduino UNO Q, which is two computers on one board. One runs Linux, the network and the web page. The other talks to the servos about a hundred times a second. The Pi has to do both jobs alone. Half of the original program runs on it as it is. The half that talks to the servos I rewrote in Python, with Claude.</p>
+    <p>The servos now hang on a USB adapter, and a small regulator makes 5 V for the Pi from the servo battery. I had started with a second battery in the head and took it out again.</p>
+  </div>
+</section>
+
+<section class="sh flip xd-head" id="head">
+  <h2 class="hd">Where the Pi had to go</h2>
+  <div class="tx">
+    <p>On the poster the Pi sits on the back. Mine is in the head. As a backpack it came out 78 mm wide, too wide to fit between the legs. Stacked on the back, it would have kept the duck from getting up off the floor. The head had the room, and there a camera can look out through the eye.</p>
+    <p>The first shell I printed, on 8 November, would not close over the Pi, because the plugs on the jumper wires stand up above the pin header. In this cut the first shell is dashed and the second solid, up to 15 mm higher. I estimate the head is now about 23 g heavier than the one the walk was trained on.</p>
+  </div>
+  <figure class="fg xd-pishot"><img src="../../media/stories/xgoduck/shell-pi.webp" width="1100" height="1116" alt="A photograph of the printed orange head shell, upside down, with the Pi Zero 2 W lying in it and jumper wires standing up from its pins." loading="lazy"><figcaption>The Pi in a printed shell. The plugs on the jumper wires stand up above the header.</figcaption></figure>
+  <figure class="fg bleed xd-shell xd-fig"><div class="xd-still" role="img" aria-label="The duck's head from the side in dots, cut through the shell. A dashed line marks the first printed shell and a solid line the second, which rises above it by up to 15 millimetres at the back. Inside, the Pi lies as a thick green bar with its pin header hatched above it and a dashed box above that for the plugs." style="--still:url(../../media/stories/xgoduck/still-head.webp)"></div><canvas id="xd-head" role="img" aria-label="The duck's head from the side in dots, facing right, with one eye, an open green beak, and a window cut in its shell. A dashed line marks the first printed shell and a solid line the second, which rises above it by up to 15 millimetres at the back. Inside, the Pi lies as a thick green bar with its pin header hatched above it and a dashed box above that for the plugs. The plugs fit under the second shell and would have hit the first."></canvas></figure>
+</section>
+
+<section class="sh xd-zero" id="zero">
+  <h2 class="hd">Teaching it where zero is</h2>
+  <div class="tx">
+    <p>A servo knows its number, from 0 to 4095. It has no idea which number means a straight leg. I have to teach it.</p>
+    <p>My first calibration saved nothing. After a restart the duck had forgotten all of it. The calibration page also has a trap. Open it and it switches the torque on and sends every servo to 2047 at once. My neck servo sat at 276, so the neck alone would have swung 156 degrees.</p>
+    <p>So I wrote a tool instead. I hold the duck straight by hand, torque off, and it records the zeros. Held that way, the hips read 24 degrees from straight, and I have not yet checked by eye whether the legs really were.</p>
+  </div>
+  <div class="xd-zctl xd-needs"><div class="ctl" role="group" aria-label="The calibration page"><button type="button" id="xd-open">Open the calibration page</button><button type="button" id="xd-back">Put it back</button></div>
+    <p class="xd-out" id="xd-zero-out" role="status" aria-live="polite"></p></div>
+  <figure class="fg xd-zerofig xd-fig"><div class="xd-still" role="img" aria-label="The duck folded up in dots, its neck in green, with a huge outlined 2047 behind it: the number every servo would have been told." style="--still:url(../../media/stories/xgoduck/still-zero.webp)"></div><canvas id="xd-zero" role="img" aria-label="The duck sitting folded up, with its head resting on its body, in dots, and a huge outlined 2047 behind it. When the button is pressed the whole duck unfolds to what every servo would be told, 2047: the legs shoot out and the neck, in green, swings through 156 degrees."></canvas><figcaption>A drawing of what the page would have asked for, worked out from the values I recorded.</figcaption></figure>
+</section>
+
+<section class="sh flip xd-legs" id="legs">
+  <h2 class="hd">Sending the legs to zero</h2>
+  <figure class="fg xd-legfig xd-fig"><div class="xd-still" role="img" aria-label="The duck from its right side in dots, with a faint outline of the pose the legs were asked for. The right ankle is in green and stops short of the outline." style="--still:url(../../media/stories/xgoduck/still-legs.webp)"></div><canvas id="xd-legs" role="img" aria-label="The duck from its right side, only the legs moving, in dots. A thin outline is the zero pose the software aims for. The right ankle is drawn in green. When the run reaches its target, the ankle stops visibly short of the outline."></canvas>
+    <div class="xd-trans xd-needs"><button type="button" class="xd-play" id="xd-play" aria-pressed="false">Play</button><input type="range" id="xd-t" min="0" max="1000" value="0" aria-label="Time in the run"><span id="xd-clock">0.0 s</span></div>
+  </figure>
+  <div class="xd-lside">
+    <div class="tx">
+      <p>On 18 November I held the duck in the air and asked its legs to go straight, slowly. Most joints stopped within two degrees. The right hip roll stopped 5.5 short, and the right ankle 12.3.</p>
+      <p>I asked the right ankle alone for ten degrees and it gave me a third of one. With twice the stiffness it did six. By hand the foot turns freely, so the friction is inside the servo.</p>
+      <p>The same day I had it go to its standing pose and sit back down, twice, without the network, and I had to help it. My note says the hips were within a degree and the right ankle 5 to 8 short.</p>
+    </div>
+    <div class="xd-needs"><div class="ctl" role="group" aria-label="Recorded runs" id="xd-runs"></div>
+    <div class="xd-err" id="xd-err" aria-label="How far the two worst joints stopped from their target, in degrees"></div>
+    <p class="xd-out" id="xd-legs-out" role="status" aria-live="polite"></p></div>
+  </div>
+</section>
+
+<section class="sh solid xd-loop" id="loop">
+  <p class="big xd-ms"><span id="xd-ms">3.5</span> ms<small id="xd-sub">A normal step of the network on the Pi. It has 20.</small></p>
+  <div class="tx">
+    <p>Fifty times a second the network looks at the duck and decides what the joints do next, so each step has 20 milliseconds. I noted that one step in a hundred takes 16.7 or more, and the worst I saw took 22.4, which is too late. If a step is late, the program skips the next one and goes on.</p>
+  </div>
+  <div class="xd-tune">
+    <label for="xd-inf">Time for one step</label>
+    <input type="range" id="xd-inf" min="2" max="45" step="0.1" value="3.5" aria-describedby="xd-loop-out">
+    <div class="ctl"><button type="button" data-ms="3.5">Normal</button><button type="button" data-ms="16.7">1 in 100</button><button type="button" data-ms="22.4">Worst</button></div>
+    <p class="xd-out" id="xd-loop-out" role="status" aria-live="polite"></p>
+  </div>
+  <figure class="fg bleed xd-tape xd-fig"><div class="xd-still" role="img" aria-label="The duck standing still at the left end of a hatched strip, 20 milliseconds to a slot." style="--still:url(../../media/stories/xgoduck/still-walk.webp)"></div><canvas id="xd-walk" role="img" aria-label="A hatched strip running across the sheet, 20 milliseconds to a slot, with the whole duck standing still at its left end. A solid bar along the strip is as long as the step time on the slider. A bar longer than 20 milliseconds runs over the line into the next slot, which fills with grain because it is skipped. The duck has not walked."></canvas><figcaption>The duck is standing still. It has not walked yet.</figcaption></figure>
+</section>
+
+<section class="sh xd-ladder" id="ladder">
+  <h2 class="hd">Twelve rungs before the first step</h2>
+  <figure class="fg xd-ladfig xd-fig"><div class="xd-still" role="img" aria-label="A ladder of twelve rungs leaning to the right, with green rails. The duck stands at its foot, head tilted up and beak open. It has not climbed anything." style="--still:url(../../media/stories/xgoduck/still-ladder.webp)"></div><canvas id="xd-ladder" role="img" aria-label="A ladder of twelve rungs leaning to the right, with green rails running off the top of the sheet. The duck stands at its foot, head tilted up and beak open. It has not climbed anything. Rung 1 is labelled legs straight, checked by eye, rung 6 motion sensor screwed down, rung 10 stand for 30 seconds on its own, and rung 11 walk for two minutes without a fall."></canvas></figure>
+  <ol class="xd-vh" aria-label="The twelve checks, first at the bottom"><li>Legs straight, checked by eye. The next one.</li><li>Neck, head and beak zeros.</li><li>Every joint turns like the model.</li><li>The calibration backed up.</li><li>The safety changes on the Pi.</li><li>The motion sensor screwed down.</li><li>Timing under load.</li><li>Power under load.</li><li>A recorder for every run.</li><li>Stand for 30 seconds on its own.</li><li>Walk for two minutes without a fall.</li><li>Get up, pick something up, roll.</li></ol>
+  <div class="tx">
+    <p>The calibration is not finished, the safety changes are not on the Pi yet, and the motion sensor still sits loose on the table. The walk was trained for a lighter head, so I expect the duck to tip forward the first time it walks. If it does, I will first try tilting its head back.</p>
+    <p>After the twelve there is a plan for the eye: a camera that finds a face, so the duck can turn its head and look at you. The walk it learned already allows for a moving head.</p>
+    <p>I have not climbed any of the twelve yet. The next one is rung 1: hold the duck in the air, run the legs to zero for fifteen seconds and look at it from the side.</p>
+  </div>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="../">All projects</a></p>
+<ol class="refs"><li>The duck in dots is drawn from Luwu's 3D model, and the cut head shows their shell with my changes. The four-legged duck on the poster is imagined.</li><li>The duck in orange and yellow and the Pi in its shell are my photographs, cut out. The open and the closed beak are two pictures from the same day.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
+  <h2 class="sub">Comments</h2>
+  <p class="meta">Sign in with GitHub to leave a comment or react.</p>
+  <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
+    data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/xgoduck"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
+    data-loading="lazy" crossorigin="anonymous" async></script>
+</section>
+</div>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
+</main>
+<footer class="foot">
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
+  <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
+  <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
+</footer>
+<link rel="stylesheet" href="../../assets/lenis.css">
+<script src="../../assets/lenis.min.js" defer></script>
+<script src="../../assets/smooth-scroll.js" defer></script>
+<script src="../../motion.js"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/xgoduck.js?v=6b2cb139" defer></script></body>
+</html>

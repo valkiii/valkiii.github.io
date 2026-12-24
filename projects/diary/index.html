@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b296f02">
-<link rel="stylesheet" href="../../plex.css?v=6b296f02">
-<link rel="stylesheet" href="../../vb.css?v=6b296f02">
-<link rel="stylesheet" href="../../vc.css?v=6b296f02">
-<link rel="canonical" href="https://valkiii.github.io/projects/diary/"><meta property="og:title" content="A notebook that writes back · Valerio Ciotti"><meta property="og:description" content="Tom Riddle&#39;s diary on a Supernote e-ink tablet. Write and rest your pen; your ink fades into the page and an answer writes itself back, letter by letter."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-diary.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/diary/"><meta property="og:type" content="website"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A notebook that writes back · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-diary.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/diary.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/diary/"><meta property="og:title" content="A notebook that writes back · Valerio Ciotti"><meta property="og:description" content="Tom Riddle&#39;s diary on a Supernote e-ink tablet. Write and rest your pen; your ink fades into the page and an answer writes itself back, letter by letter."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-diary.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/diary/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A notebook that writes back · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-diary.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -36,84 +36,123 @@
 })();
 </script>
 <main>
-<article class="story" style="--c: var(--uc-tools)">
-  <header class="poster" style="--n: 5; --spot: var(--k-teal)">
-<img class="ps-img" src="../../media/covers/poster-diary.jpg" alt="" aria-hidden="true">    <p class="ps-name" aria-hidden="true"><span>D</span><span>I</span><span>A</span><span>R</span><span>Y</span></p>
-    <p class="ps-edge" aria-hidden="true">THE DIARY 2026</p>
-    <div class="ps-left">
-      <p class="ps-date"><b>2026</b><span>OCT</span></p>
-      <hr>
-      <ul class="ps-list"><li>Tools</li><li>Robots &amp; devices</li><li>Prototype</li></ul>
-      <p class="ps-tag">Tom Riddle&#39;s diary on a Supernote e-ink tablet. Write and rest your pen; your ink fades into the page and an answer writes itself back, letter by letter.</p>
-    </div>
-    <div class="ps-right">
-      <hr>
-      <p class="kicker"><a href="../../">Orbit</a> · The Diary</p>
-      <h1 class="ps-title">A notebook that writes back<i class="stop" aria-hidden="true"></i></h1>
-      <p class="ps-stack">TypeScript / Kotlin / Supernote plugin SDK / Claude / Ollama</p>
-    </div>
-  </header>
-  <section class="scrolly">
-  <div class="stage" aria-hidden="true">
-<figure class="frame on" data-f="0"><img src="../../media/covers/diary.jpg" alt="" loading="lazy"></figure><figure class="frame" data-f="1"><img src="../../media/covers/diary.jpg" alt="Your words fade on the left; the answer arrives on the right." loading="lazy"><figcaption>Your words fade on the left; the answer arrives on the right.</figcaption></figure><figure class="frame" data-f="2"><img src="../../media/covers/diary.jpg" alt="" loading="lazy"></figure>  </div>
-  <div class="beats">
-    <div class="beat on" data-f="0">
-<figure class="inline"><img src="../../media/covers/diary.jpg" alt="" loading="lazy"></figure>      <div class="prose"><p>In the second Harry Potter book, Harry writes in an old diary and the ink sinks into the paper. Then words appear on the page that he did not write. Maxime Rivest built that idea as "riddle". I wanted it on paper, or the closest thing I own to paper: a Supernote Manta e-ink tablet.</p>
-<p>The magic is that it feels like writing in a notebook, not like typing into a chat window.</p></div>
-    </div>
-    <div class="beat" data-f="1">
-<figure class="inline"><img src="../../media/covers/diary.jpg" alt="Your words fade on the left; the answer arrives on the right." loading="lazy"><figcaption>Your words fade on the left; the answer arrives on the right.</figcaption></figure>      <div class="prose"><p>You write on the page by hand and rest the pen on your last stroke. The tablet's own handwriting recognition reads what you wrote. Then your ink slowly fades, as if the paper were drinking it, while a small bridge on my computer asks a language model for Tom's reply: Claude, or a local model through Ollama.</p>
-<p>The answer writes itself back stroke by stroke in a flowing hand, lingers for eight to forty seconds and disappears. Ask it what it remembers and it answers with dates.</p></div>
-    </div>
-    <div class="beat" data-f="2">
-<figure class="inline"><img src="../../media/covers/diary.jpg" alt="" loading="lazy"></figure>      <div class="prose"><p>Most of the work went into the tablet's limits. The plugin host blocks plain HTTP, so the plugin talks to the bridge over raw sockets in native Kotlin. Adding a single pen line to a page takes 60 to 85 milliseconds and blocks the screen, so a long reply written into the note itself took half a minute. The reply is now drawn on the plugin's own layer instead, and the note only keeps what you wrote.</p>
-<p>It is still a prototype, and the new way of drawing the reply has yet to be tried on the tablet itself.</p></div>
-    </div>
+<style>.art { --spot-light: #2D6649; --spot-dark: #5DAD83; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-diary ink-green">
+<header class="cv" data-hand="../../media/stories/diary/hand.json" data-diary="../../media/stories/diary/diary.json">
+  <p class="cv-top"><b>The Diary // Writing back</b><span>Prototype, 12 October 2026</span></p>
+  <h1>A notebook that writes back</h1>
+  <figure class="cv-art" style="--ar: 0.819" data-lens-home="593 825 592 636"><img class="lt" src="../../media/art/diary.webp?v=6b2c1449" alt="An open notebook with a pen on it, its lower right corner dissolving into dots, and a tall green bar" width="1400" height="1710"><img class="dk" src="../../media/art/diary-dark.webp?v=6b2c144c" alt="An open notebook with a pen on it, its lower right corner dissolving into dots, and a tall green bar" width="1400" height="1710"></figure>
+
+  <div class="cv-foot"><p class="lead">Tom Riddle&#39;s diary on a Supernote e-ink tablet. Write and rest your pen; your ink fades into the page and an answer writes itself back, letter by letter.</p><dl><div><dt>Memory</dt><dd class="n">up to 200 pages</dd></div><div><dt>Status</dt><dd>prototype</dd></div></dl></div>
+</header>
+
+<section class="sh dr-why">
+  <figure class="fg dr-core" aria-hidden="true"><img class="lt" src="../../media/art/diary.webp?v=6b2c1449" alt="" width="1400" height="1710" loading="lazy"><img class="dk" src="../../media/art/diary-dark.webp?v=6b2c144c" alt="" width="1400" height="1710" loading="lazy"></figure>
+  <h2 class="hd">The diary, on my e-ink tablet</h2>
+  <div class="tx">
+    <p>In the second Harry Potter book, Harry writes in an old diary and the ink sinks into the paper. Then words appear on the page that he did not write. The diary was Tom Riddle's. Maxime Rivest turned that idea into a program he called <a href="https://github.com/MaximeRivest/riddle">riddle</a>, and I wanted it on paper, or the closest thing I own to paper: a Supernote Manta e-ink tablet.</p>
+    <p>The magic is that it feels like writing in a notebook. There is one below. Write in it.</p>
   </div>
 </section>
 
-  <section class="wrap coda" data-reveal>
-    <p class="actions">
-<a class="btn" href="https://github.com/valkiii/the_diary" target="_blank" rel="noopener">Code ↗</a>    </p>
-    <p class="madewith">Made with TypeScript, Kotlin, Supernote plugin SDK, Claude / Ollama.</p>
-  </section>
-  <div class="wrap"><section class="comments" aria-label="Comments">
+<section class="sh flip dr-live" id="dr-live">
+  <h2 class="hd">Write something, then lift the pen</h2>
+  <figure class="fg dr-book">
+    <img class="dr-paper" src="../../media/stories/diary/diary-page.webp" alt="" width="1734" height="1446">
+    <canvas id="dr-pad" class="dr-pad" role="img" aria-label="A ruled notebook page. Draw on it with a mouse, a finger or a stylus and lift; a reply writes itself. If you cannot draw, use the Type instead button beside the page."></canvas>
+    <img class="dr-pen" src="../../media/stories/diary/diary-pen.webp" alt="" width="433" height="502">
+  </figure>
+  <div class="dr-side">
+    <div class="tx">
+      <p>Write anything on the page and lift. On the tablet you rest the pen on the last stroke for 1.2 seconds instead.</p>
+      <p>Nothing here reads your writing and nothing is sent anywhere. The replies were made up for this page.</p>
+    </div>
+    <div class="dr-ctl">
+      <p class="dr-status" id="dr-status" aria-hidden="true">empty</p>
+      <div class="ctl" role="group" aria-label="The notebook">
+        <button type="button" id="dr-hand" aria-disabled="false">Hand over now</button>
+        <button type="button" id="dr-clear" aria-disabled="false">Clear</button>
+        <button type="button" id="dr-typebtn" class="q" aria-expanded="false" aria-controls="dr-type">Type instead</button>
+      </div>
+      <form class="dr-type" id="dr-type" autocomplete="off" hidden>
+        <label for="dr-text">A line in plain letters, then Enter</label>
+        <span><input id="dr-text" type="text" maxlength="90"><button type="submit" class="btn">Put it on the page</button></span>
+      </form>
+      <p class="sr" id="dr-reply" role="status" aria-live="polite"></p>
+    </div>
+    <aside class="nt"><p>The handwriting is larger here than on the tablet, so that it can be read on a phone.</p></aside>
+  </div>
+</section>
+
+<section class="sh solid dr-flood">
+  <h2 class="hd s">Where the words go</h2>
+  <div class="tx">
+    <p>The tablet reads the handwriting itself. The words cross the Wi-Fi to a small program on my computer, which asks a language model for the reply: Claude, or a local one. The tablet refuses plain web requests, so the plugin carries a small web client of its own.</p>
+    <p>Of the two local models, the smaller was the quickest and misread a question in Italian. The remembered pages stay on the tablet. What leaves it is the words, those of a few recent pages, and a picture of the page only when no words could be read.</p>
+  </div>
+  <figure class="fg bleed dr-floodfig"><canvas id="dr-flood" role="img" aria-label="Huge handwriting on green, running off both edges: the question Are you there? Its first words are whole ink. A dark bar stands across it, in front of one letter and behind the next. The last word breaks into dots. Three labels above it read tablet, Wi-Fi and my computer. As you scroll, the dots gather again and come back from the right as the word Yes."></canvas></figure>
+</section>
+
+<section class="sh dr-race">
+  <span class="dr-blade" aria-hidden="true"></span>
+  <h2 class="hd">Thirty-two seconds for one reply</h2>
+  <div class="tx">
+    <p>The first way was to write the reply into the note itself. Every pen line took 60 to 85 milliseconds and the plugin could do nothing else meanwhile. A reply of 375 lines took 32 seconds.</p>
+    <p>Now the reply is drawn on a layer laid over the note, and the note only loses what you wrote. Below is one made-up reply, written both ways.</p>
+  </div>
+  <div class="dr-n1"><p class="dr-num" id="dr-na">32 s</p><div class="ctl" role="group" aria-label="The race"><button type="button" id="dr-race-go">Write it both ways</button><button type="button" id="dr-race-end">Show the end</button></div></div>
+  <div class="dr-n2"><p class="dr-num" id="dr-nb">9 s</p></div>
+  <figure class="fg dr-w1"><div class="dr-pg dr-wide"><img class="dr-paper" src="../../media/stories/diary/diary-page.webp" alt="" width="1734" height="1446" loading="lazy"><canvas id="dr-race-a" role="img" aria-label="A page where a reply is written into the note one pen line at a time. It takes 32 seconds."></canvas></div><figcaption>Into the note, one pen line at a time</figcaption></figure>
+  <figure class="fg dr-w2"><div class="dr-pg dr-wide"><img class="dr-paper" src="../../media/stories/diary/diary-page.webp" alt="" width="1734" height="1446" loading="lazy"><canvas id="dr-race-b" role="img" aria-label="The same page where the same reply is drawn by the quill on a layer of its own. It takes 9 seconds."></canvas></div><figcaption>On a layer of its own, by the quill</figcaption></figure>
+</section>
+
+<section class="sh flip dr-mem">
+  <h2 class="hd s">The diary keeps your pages</h2>
+  <figure class="fg dr-wordfig"><canvas id="dr-word" role="img" aria-label="The word remember in huge handwriting, with a green blade standing across it, in front of one letter and behind the next. The blade runs on below as the left edge of a remembered page."></canvas></figure>
+  <span class="dr-blade2" id="dr-blade2" aria-hidden="true"></span>
+  <div class="tx">
+    <p>The diary keeps up to 200 pages, each with its date, your handwriting and the reply. Ask for one and the date comes back first, then your own hand writes itself again, then the old reply, all in grey. Ask what it remembers and it answers in words, with dates.</p>
+    <p>Hand over a page above and it lands in the list. Your pages stay in this tab and are gone when you close it.</p>
+  </div>
+  <div class="dr-memlist">
+    <ol id="dr-catalog" class="dr-catalog" aria-label="Remembered pages, newest first"></ol>
+    <p class="sr" id="dr-mem-status" role="status" aria-live="polite"></p>
+  </div>
+  <figure class="fg dr-memfig"><div class="dr-pg dr-mpage"><img class="dr-paper" src="../../media/stories/diary/diary-page.webp" alt="" width="1734" height="1446" loading="lazy"><canvas id="dr-mem-cv" role="img" aria-label="A remembered page. When one is picked, its date is written first, then the handwriting of that page rewrites itself in grey, then the reply it got."></canvas></div></figure>
+</section>
+
+<section class="sh dr-seen">
+  <div class="dr-endfig" aria-hidden="true"><img class="dr-paper" src="../../media/stories/diary/diary-page.webp" alt="" width="1734" height="1446" loading="lazy"></div>
+  <canvas id="dr-end" class="dr-endcv" role="img" aria-label="A line of handwriting that stops in the middle of a word, with the nib still on the paper, above the page's dissolving corner."></canvas>
+  <h2 class="hd s">On the real tablet</h2>
+  <div class="tx">
+    <p>A long reply is about 2,000 tiny strokes, and I did not know if e-ink could keep up. It works on the Manta: I write, my ink fades, and after a few seconds the answer writes itself on the same page. It remembers the earlier ones too.</p>
+  </div>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="https://github.com/valkiii/the_diary" target="_blank" rel="noopener">Code on GitHub</a><a class="btn" href="../">All projects</a></p>
+<ol class="refs"><li>riddle is by Maxime Rivest, MIT licence: <a href="https://github.com/MaximeRivest/riddle">github.com/MaximeRivest/riddle</a>. The Diary's code is MIT too, with his notice kept. It reuses riddle's prompts, its way of remembering pages and its way of turning a font into pen lines.</li><li>Pen paths traced from Dancing Script, copyright 2016 The Dancing Script Project Authors, SIL Open Font License 1.1; <a href="../../media/stories/diary/OFL.txt">the licence</a> sits beside the data.</li><li>This page cannot read handwriting and sends nothing. Its replies are made up. The notebook picture comes from my poster for this project.</li><li>Tom Riddle, the diary and Harry Potter belong to the books. Not affiliated with Ratta, Supernote or the riddle project.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
   <h2 class="sub">Comments</h2>
   <p class="meta">Sign in with GitHub to leave a comment or react.</p>
   <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
     data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/diary"
-    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="transparent_dark" data-lang="en"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
     data-loading="lazy" crossorigin="anonymous" async></script>
 </section>
 </div>
-<section class="wrap block"><h2 class="sub">In the same orbit</h2><div class="rows"><a class="row" href="../../showcase/claudesphere/" style="--c: var(--uc-data)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/poster-claudesphere.jpg" alt="" loading="lazy"></span>
-  <span class="txt">
-    <span class="q">Every prompt I sent, as a sphere</span>
-    <span class="meta"><span class="nm">claudesphere</span> · Nov 2026 · prototype</span>
-  </span>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-<a class="row" href="../../showcase/xgoduck/" style="--c: var(--uc-robots)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/poster-xgoduck.jpg" alt="" loading="lazy"></span>
-  <span class="txt">
-    <span class="q">A robot duck, rebuilt around a Raspberry Pi</span>
-    <span class="meta"><span class="nm">XGO-Duck</span> · Nov 2026 · building</span>
-  </span>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-<a class="row" href="../../showcase/precog/" style="--c: var(--uc-vision)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/poster-precog.jpg" alt="" loading="lazy"></span>
-  <span class="txt">
-    <span class="q">Conducting my desktop with bare hands</span>
-    <span class="meta"><span class="nm">Precog</span> · Oct 2026 · prototype</span>
-  </span>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-</div></section></article>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
 </main>
 <footer class="foot">
-  <p class="big-sign">Imagine, try, solve.</p>
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
   <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
   <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
 </footer>
@@ -121,6 +160,5 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../print.js?v=6b296f02"></script>
-</body>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/diary.js?v=6b2cb139" defer></script></body>
 </html>

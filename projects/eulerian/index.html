@@ -1,4 +1,237 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
-<meta http-equiv="refresh" content="0; url=../../showcase/eulerian/"><link rel="canonical" href="../../showcase/eulerian/"></head>
-<body><p><a href="../../showcase/eulerian/">Continue to the full story →</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seeing the invisible · Valerio Ciotti</title>
+<meta name="description" content="Eulerian video magnification for clips and live cameras. It amplifies the faint flush of every heartbeat, a baby&#39;s breathing, and reads heart rate from a face.">
+<meta name="theme-color" content="#CBC1B1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
+<script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
+(function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/eulerian.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/eulerian/"><meta property="og:title" content="Seeing the invisible · Valerio Ciotti"><meta property="og:description" content="Eulerian video magnification for clips and live cameras. It amplifies the faint flush of every heartbeat, a baby&#39;s breathing, and reads heart rate from a face."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-eulerian.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/eulerian/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Seeing the invisible · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-eulerian.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<body class=" vc" data-variant="vc">
+<div class="grain" aria-hidden="true"></div>
+<svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<p class="margin-text" aria-hidden="true">VALERIO CIOTTI — DATA SCIENTIST · NETWORK SCIENTIST · TINKERER — PROJECTS — FIG.28</p><header class="top">
+<a class="brand" href="../../">Valerio<i aria-hidden="true"> / </i><span class="sr-gap"> </span>Ciotti</a>
+  <nav aria-label="Sections">
+<a href="../../">Orbit</a><a href="../" aria-current="page">Portfolio</a><a href="../../writing/">Writing</a><a href="../../research/">Research</a><a href="../../study-group/">Study group</a><a href="../../about/">About</a>  </nav>
+  <button class="mode" type="button" aria-label="Switch between paper and x-ray"><span data-m="light">Paper</span> / <span data-m="dark">X-ray</span></button>
+</header>
+<script>
+(function () {
+  var b = document.querySelector(".mode"), root = document.documentElement;
+  function mark() { b.querySelectorAll("span").forEach(function (s) { s.toggleAttribute("data-on", s.dataset.m === root.dataset.theme); }); b.setAttribute("aria-pressed", root.dataset.theme === "dark"); }
+  b.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mono-theme", root.dataset.theme); } catch (e) {}
+    mark(); document.dispatchEvent(new CustomEvent("themechange"));
+  });
+  mark();
+})();
+</script>
+<main>
+<style>.art { --spot-light: #264C7C; --spot-dark: #5A92D6; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-eulerian ink-blue">
+<header class="cv" data-data="../../media/stories/eulerian/data.json" data-bowl="../../media/stories/eulerian/bowl-hd.jpg">
+  <p class="cv-top"><b>Eulerian // Tiny motion</b><span>Prototype, 4 to 7 October 2026</span></p>
+  <h1>Seeing the invisible</h1>
+  <figure class="cv-art" style="--ar: 0.968" data-lens-home="705 116 524 525"><img class="lt" src="../../media/art/eulerian.webp?v=6b2c1457" alt="A dark bowl of water seen from above with rings running over it, a blue frame passing behind and in front" width="1400" height="1447"><img class="dk" src="../../media/art/eulerian-dark.webp?v=6b2c1462" alt="A dark bowl of water seen from above with rings running over it, a blue frame passing behind and in front" width="1400" height="1447"></figure>
+
+  <div class="cv-foot"><p class="lead">Eulerian video magnification for clips and live cameras. It amplifies the faint flush of every heartbeat, a baby&#39;s breathing, and reads heart rate from a face.</p><dl><div><dt>Heart rate read from MIT's face clip</dt><dd class="n">52.7 bpm</dd></div><div><dt>Status</dt><dd>prototype, tested on files</dd></div></dl></div>
+</header>
+
+<section class="sh ev-bowl">
+  <figure class="fg ev-stage"><canvas id="ev-bowl" tabindex="0" role="application" aria-label="The bowl of water from my poster, printed in one ink. A ripple of 0.12 of a pixel runs over it. The Amplify slider multiplies the part of every pixel's brightness that repeats about once a second and adds it back, but only above the blue bar. At zero the bowl is still. At higher settings, rings run across the water above the bar and the picture below it stays as filmed. Click the bowl or use the arrow keys to move the probe, a small square whose brightness is plotted below." aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown"></canvas></figure>
+  <h2 class="hd">A bowl of water, moving 0.12 of a pixel</h2>
+  <div class="tx">
+    <p>I wanted to learn this so that I could see, on a baby monitor, whether my son is breathing. The movement is far too small to see. It also fascinates me that a camera can measure a pulse at all. So I put together a Python version of a method MIT published in 2012. It works on files, but if you took it away I could not write it again on my own yet, and this page is me going through it step by step.</p>
+    <p>You follow nothing. You stand on a bridge and watch one spot of the river, and here the spot is a single pixel. Write down its brightness in every frame, keep what repeats at the speed you care about, multiply it and add it back. Fluid mechanics calls this way of looking Eulerian.</p>
+    <p>The bowl is from my poster. I gave it a ripple of 0.12 of a pixel, once a second, under a flickering lamp and a camera's noise. At zero you cannot see it. Above the blue bar it is multiplied; below, the picture stays as filmed.</p>
+  </div>
+  <div class="ev-ctl"><label for="ev-alpha"><span>Amplify</span><output id="ev-alpha-out" for="ev-alpha" aria-live="off">0</output></label><input type="range" id="ev-alpha" min="0" max="100" step="1" value="0" aria-label="Amplify, from 0 to 100 times"></div>
+  <p class="ev-says" id="ev-bowl-says" role="status" aria-live="polite"></p>
+  <figure class="fg ev-probe"><canvas id="ev-probe" role="img" aria-label="Brightness of the probed point over three seconds, on the scale from 0 to 255. The thin line is the point as filmed, almost flat. The thick line is the point as drawn, with the Amplify setting applied, cut off at 0 and 255."></canvas><figcaption>One point of the picture for three seconds. Thin: as filmed. Thick: as drawn, cut off at 0 and 255.</figcaption></figure>
+  <aside class="nt"><p>This is a test on files. It is no medical device and no baby monitor to rely on. The ripple, the lamp and the noise are my drawing, and a small JavaScript version of MIT's method works on a copy 320 pixels wide.</p></aside>
+</section>
+
+<section class="sh flip ev-grey">
+  <h2 class="hd">Half a grey level</h2>
+  <figure class="fg bleed ev-wide"><canvas id="ev-green" role="img" aria-label="The average green of the forehead and cheeks in MIT's face clip, 301 frames over 10 seconds, with the area under the line printed in dots. On the scale from 0 to 255 it is a flat line. The Scale slider zooms in until the scale runs from about 104 to 108 and the heartbeat shows as a wave."></canvas></figure>
+  <div class="tx">
+    <p>A pixel, followed through a video, is a list of numbers. Each beat sends a little blood into the skin, and the green changes most. In MIT's ten second clip of a face I average the forehead and both cheeks in each of the 301 frames: always between 104.8 and 107.2, on a scale from 0 to 255.</p>
+    <p>On that scale the line is flat. Zoom in and the heart appears, about half a grey level up and half a grey level down.</p>
+  </div>
+  <div class="ev-ctl"><label for="ev-zoom"><span>Scale</span><output id="ev-zoom-out" for="ev-zoom" aria-live="off">0 to 255</output></label><input type="range" id="ev-zoom" min="0" max="100" step="1" value="0" aria-label="Zoom the vertical scale from 0 to 255 down to a few grey levels"></div>
+</section>
+
+<section class="sh ev-lb ev-match">
+  <figure class="fg bleed ev-wide"><canvas id="ev-match" tabindex="0" role="application" aria-label="The green trace, thin, and one wave of the rhythm chosen, dashed. Below them their product, drawn as solid ink where it is above zero and as hatching where it is below. At 54 beats a minute almost all of it is above zero. At other rhythms the two halves nearly cancel. A slider sets the rhythm from 6 to 240 beats a minute." aria-keyshortcuts="ArrowLeft ArrowRight"></canvas></figure>
+  <h2 class="hd">Trying one rhythm at a time</h2>
+  <div class="ev-kit"><div class="ev-ctl"><label for="ev-try"><span>Beats a minute</span><output id="ev-try-out" for="ev-try" aria-live="off">84</output></label><input type="range" id="ev-try" min="1" max="40" step="1" value="14" aria-label="Rhythm to try, in beats a minute"></div>
+    <p class="ev-out" id="ev-match-out" role="status" aria-live="polite"></p>
+  </div>
+  <div class="tx">
+    <p>How do you find a rhythm in a list like that? Take a wave of the rhythm you want to try and multiply the two together, number by number. Where they rise and fall together the products are positive and pile up. Where they do not, there are as many below zero as above, and the sum comes to nearly nothing.</p>
+    <p>That sum is the strength of the rhythm. The noise agrees with every wave a little and with none for long, which is why ten seconds are enough to find a heartbeat of half a grey level in it.</p>
+  </div>
+  <aside class="nt"><p>The wave is slid to where it fits best. In practice you do the sum twice, with a cosine and with a sine, and the two together give the strength and the place in the cycle.</p></aside>
+</section>
+
+<section class="sh flip ev-lb ev-build">
+  <figure class="fg bleed ev-wide"><canvas id="ev-build" tabindex="0" role="application" aria-label="Top: the average green of the face over 10 seconds, thin, and the same trace rebuilt from the waves added so far, thick, on a scale from 104.4 to 107.6. Bottom: all 150 waves of that trace as bars, one for every 6 beats a minute from 6 to 900, taller meaning stronger. One tall bar at 54 beats a minute is the heartbeat; the rest are low and spread over every rhythm. The Waves added slider adds waves back one at a time, strongest first, and the line comes to match the original."></canvas></figure>
+  <h2 class="hd">The trace as a sum of waves</h2>
+  <div class="ev-kit"><div class="ev-ctl"><label for="ev-k"><span>Waves added</span><output id="ev-k-out" for="ev-k" aria-live="off">0</output></label><input type="range" id="ev-k" min="0" max="150" step="1" value="0" aria-label="Waves added back, from 0 to 150, strongest first"></div>  <p class="ev-out" id="ev-build-out" role="status" aria-live="polite"></p>
+  </div>
+  <div class="tx">
+    <p>Try every rhythm that fits and you have the Fourier transform: a list of waves, each with a rhythm, a height and a place in its cycle. Add them all up and the trace is back, to the last digit. The bars are the waves of the green trace, one for every 6 beats a minute, and the slider adds them strongest first.</p>
+    <p>The strongest is the heartbeat. The next three, at the far left, are slow drift, and the small group near 108 is the heartbeat again at twice the rate, because a pulse is not a perfect wave. The noise has no rhythm of its own, so it is shared out over all 150 bars and each gets very little.</p>
+    <p>Fourier wrote his series for something that repeats for ever. I have 301 numbers, so the computer pretends that the ten seconds repeat for ever, and only the rhythms that fit into them a whole number of times are allowed. That is the discrete Fourier transform.</p>
+  </div>
+  <aside class="nt"><p>The tallest bar reads 53.8 beats a minute because ten seconds only allows steps of 6. My heart-rate reader works on the pulse wave and settles between the bars, at 52.7. In one line: <code>trace(t) = average + Σ height<sub>k</sub> · cos(2πkt/T + start<sub>k</sub>)</code>, with T the ten seconds and k from 1 to 150.</p></aside>
+</section>
+
+<section class="sh ev-lb ev-band">
+  <figure class="fg bleed ev-wide"><canvas id="ev-band" tabindex="0" role="application" aria-label="Top: the green trace, thin, and the same trace with the kept waves multiplied and added back, thick, on a scale from 80 to 132 grey levels. Bottom: the first 40 waves as bars from 6 to 240 beats a minute. The bars inside the kept band are filled; the others are dropped. Three sliders set where the band starts and ends and the gain, and dragging on the bars moves the nearest edge of the band."></canvas></figure>
+  <h2 class="hd">Keeping some of the waves</h2>
+  <div class="ev-kit">
+    <div class="ev-ctl"><label for="ev-from"><span>Keep from</span><output id="ev-from-out" for="ev-from" aria-live="off">42</output></label><input type="range" id="ev-from" min="0" max="234" step="6" value="42" aria-label="Lowest rhythm kept, beats a minute"></div>
+    <div class="ev-ctl"><label for="ev-to"><span>Keep up to</span><output id="ev-to-out" for="ev-to" aria-live="off">66</output></label><input type="range" id="ev-to" min="6" max="240" step="6" value="66" aria-label="Highest rhythm kept, beats a minute"></div>
+    <div class="ev-ctl"><label for="ev-gain"><span>Times</span><output id="ev-gain-out" for="ev-gain" aria-live="off">40</output></label><input type="range" id="ev-gain" min="1" max="50" step="1" value="40" aria-label="Gain, from 1 to 50 times"></div>
+    <p class="ev-out" id="ev-band-out" role="status" aria-live="polite"></p>
+  </div>
+  <div class="tx">
+    <p>A band-pass keeps the waves between two rhythms and sets the others to zero. The default here keeps 42 to 66 beats a minute, the heart and not much else.</p>
+    <p>Multiply what is left and add it back to the original: that is the magnification. At times 40 the heartbeat swings by more than 50 grey levels, in a clip where it moved by about one. Widen the band to the left and the slow drift is magnified too.</p>
+  </div>
+  <aside class="nt"><p>This is the sharp cut my offline mode uses. The live mode uses a smoother filter that works one frame at a time.</p></aside>
+</section>
+
+<section class="sh solid ev-lb ev-edge">
+  <figure class="fg bleed ev-wide"><canvas id="ev-edge" tabindex="0" role="application" aria-label="One brightness edge, black on the left and white on the right, drawn over 160 pixels. A thin line shows it as filmed. A dotted line shows where it should be after a small movement multiplied by the gain. A dashed line is the linear magnification, which digs a trench beside the edge at high gain instead of moving it. A thick line is the phase magnification, which slides the edge to about the right place. Two sliders set the movement and the gain."></canvas></figure>
+  <h2 class="hd">A small movement is a brightness change</h2>
+  <div class="ev-kit">
+    <div class="ev-ctl"><label for="ev-move"><span>Edge moves</span><output id="ev-move-out" for="ev-move" aria-live="off">0.25 px</output></label><input type="range" id="ev-move" min="1" max="20" step="1" value="5" aria-label="How far the edge really moves, in pixels"></div>
+    <div class="ev-ctl"><label for="ev-egain"><span>Times</span><output id="ev-egain-out" for="ev-egain" aria-live="off">1</output></label><input type="range" id="ev-egain" min="1" max="60" step="1" value="1" aria-label="Gain, from 1 to 60 times"></div>
+    <p class="ev-out" id="ev-edge-out" role="status" aria-live="polite"></p>
+  </div>
+  <div class="tx">
+    <p>Look at one pixel next to an edge. When the edge slides a little, the pixel gets brighter or darker by the distance moved times how steep the edge is. Multiply that change by 20 and add it back, and the edge looks about 20 times as far along. For tiny movements that is true.</p>
+    <p>Raise the gain and it stops being true. A pixel only knows how steep the edge is where it stands, so far from the edge there is nothing to multiply, and close to it the brightness goes below black and leaves a trench.</p>
+    <p>The other way is to build the edge itself out of small waves, some fine and some wide. When the edge moves, each of them moves along in its cycle, and that place in the cycle is the phase. Multiply the change of phase and the wave travels, with its height untouched. A fine wave can only go half a cycle before it is confused with its neighbour, so past that it fades and the wide ones carry the edge, which is why it arrives a little short and softer. The pyramid I use to measure it is called Riesz (Wadhwa and colleagues, 2014).</p>
+  </div>
+  <aside class="nt"><p>One edge, drawn for this page, with both methods computed here in one dimension. For those who want it: <code>I(x + d) ≈ I(x) + d·I′(x)</code>. The magnified picture, I plus α d I′, only matches the moved edge while α d is small next to the edge's width.</p></aside>
+</section>
+
+<section class="sh flip ev-slice">
+  <h2 class="hd">One row of pixels through twelve seconds</h2>
+  <div class="ev-strips">
+    <figure class="ev-strip"><p class="ev-lab">[as filmed]</p><img class="grey" src="../../media/stories/eulerian/slice-orig.jpg" width="1440" height="240" alt="A slice through twelve seconds of the test clip, grey. One row of pixels across a bright bar from every frame, side by side. The two edges of the bar are straight."></figure>
+    <figure class="ev-strip"><p class="ev-lab">[linear, gain 20]</p><img class="grey" src="../../media/stories/eulerian/slice-linear.jpg" width="1440" height="240" alt="The same slice after linear motion magnification at gain 20. The edges of the bar flicker white and black in step, about 18 times, with no clear movement."></figure>
+    <figure class="ev-strip"><p class="ev-lab">[phase, gain 20]</p><img class="grey" src="../../media/stories/eulerian/slice-phase.jpg" width="1440" height="240" alt="The same slice after phase motion magnification at gain 20. Both edges of the bar swing from side to side in a regular wave, about 18 swings, with faint smears running away from the edges."></figure>
+    <p class="ev-sec" aria-hidden="true"><i></i><span>[1 s]</span></p>
+  </div>
+  <div class="tx">
+    <p>Now the real thing, on the test clip my project makes for itself: a bar that sways by a quarter of a pixel, 1.5 times a second, under camera noise. One row of pixels across the bar from every frame, side by side, time to the right.</p>
+    <p>In the top strip the edges are straight. With linear, times 20, they flicker white and black. With phase they swing, and smear a little on the way.</p>
+  </div>
+  <aside class="nt"><p>Row 180, columns 450 to 510 of a clip made by my synth command, four times bigger both ways: no video of anyone. Peak to peak, where the left edge crosses half height: film 0.4 pixels, linear 5.4, phase 12.3. Perfect would be 10.5; the edge changes shape on the way, so where it crosses half height is not exactly how far it went.</p></aside>
+</section>
+
+<section class="sh ev-lb ev-limits">
+  <figure class="fg bleed ev-wide"><canvas id="ev-limits" tabindex="0" role="img" aria-label="Top: the green trace as the camera would record it, as dots, for the seconds and frames a second chosen. Bottom: its spectrum from 0 to 120 beats a minute. One peak at the heartbeat, about 53, and with the second rhythm switched on a second peak 9 beats a minute faster. With few seconds the peaks widen and merge; with few frames a second the right part of the spectrum is a mirror image of the left, marking what the camera cannot tell apart."></canvas></figure>
+  <h2 class="hd">How long to film, how fast</h2>
+  <div class="ev-kit">
+    <div class="ctl" role="group" aria-label="Seconds filmed" id="ev-secs"><span class="ev-lbl">Seconds filmed</span><button type="button" data-v="3" aria-pressed="false">3</button><button type="button" data-v="5" aria-pressed="false">5</button><button type="button" data-v="7" aria-pressed="false">7</button><button type="button" data-v="10" aria-pressed="true">10</button></div>
+    <div class="ctl" role="group" aria-label="Frames a second" id="ev-fps"><span class="ev-lbl">Frames a second</span><button type="button" data-v="30" aria-pressed="true">30</button><button type="button" data-v="10" aria-pressed="false">10</button><button type="button" data-v="3" aria-pressed="false">3</button><button type="button" data-v="1.5" aria-pressed="false">1.5</button></div>
+    <div class="ctl" role="group" aria-label="Second rhythm"><button type="button" id="ev-two" aria-pressed="false">Add a second rhythm</button></div>
+    <p class="ev-out" id="ev-limits-out" role="status" aria-live="polite"></p>
+  </div>
+  <div class="tx">
+    <p>Film for ten seconds and the waves are 6 beats a minute apart; film for five and they are 12 apart. Two rhythms about that close, or closer, run together. The button adds a second rhythm, 9 beats a minute faster than the heart.</p>
+    <p>Film at 30 frames a second and you can tell rhythms apart up to 900 beats a minute. A wave needs two frames for each beat, one up and one down. At 1.5 frames a second, 90 a minute, the limit is 45, and a heart at 53 reads as 90 minus 53, about 37.</p>
+  </div>
+</section>
+
+<section class="sh flip ev-lb ev-recipe">
+  <figure class="fg bleed ev-wide ev-rfig"><canvas id="ev-recipe" role="img" aria-label="The same green trace taken through the recipe, five drawings from top to bottom on one time axis: the list of values; its waves as bars; the waves inside the band kept; the kept waves multiplied by 40; and the result, the original with that added back."></canvas></figure>
+  <h2 class="hd">The recipe, colour first and then movement</h2>
+  <ol class="ev-steps">
+    <li>Read every frame and note the frames a second. Split each one into brightness and two colour differences, as numbers from 0 to 1. <span>[YIQ, a 3 by 3 matrix]</span></li>
+    <li>Blur and halve it four times. One value is left for every 16 by 16 pixels, and most of the noise is gone. <span>[cv2.pyrDown, four times]</span></li>
+    <li>Take each of those values through time and find its waves. Wave number k beats k times in the whole clip, which is 60 k divided by the seconds, in beats a minute. <span>[numpy.fft.rfft]</span></li>
+    <li>Set every wave outside the band to zero and turn the rest back into a list. My code keeps 9 beats a minute either side of the pulse it has read, or 48 to 120 when it cannot read one. <span>[numpy.fft.irfft]</span></li>
+    <li>Multiply by 50 and hold the result softly within 0.12 either way. <span>[0.12 * numpy.tanh(x / 0.12)]</span></li>
+    <li>Enlarge it to the size of the frame, add it to the frame, convert back and write the video. <span>[cv2.resize]</span></li>
+  </ol>
+  <ol class="ev-steps ev-more">
+    <li>For movement, take the brightness only and cut it into layers of detail: the frame minus a blurred copy, then the same again on the copy at half the size. <span>[Laplacian pyramid]</span></li>
+    <li>In every layer, subtract the right neighbour of each pixel from the left one and halve it, and do the same up and down. These are the layer a quarter of a cycle later, and with them every pixel has a phase. <span>[Riesz transform]</span></li>
+    <li>Write down how much the phase changes from frame to frame, add the changes up, and keep 24 to 180 a minute. <span>[steps 3 and 4 again]</span></li>
+    <li>Smooth it, trusting strong edges more, multiply by 20 and turn each layer by that much. Fade a layer where the turn passes half a cycle, then add the layers up again.</li>
+  </ol>
+  <aside class="nt"><p>This is the version for a finished clip. The live one swaps the waves for a filter that needs only one frame at a time. The drawing uses 42 to 66 and times 40, as in the drawing with the band.</p></aside>
+</section>
+
+<section class="sh ev-blobs">
+  <figure class="fg bleed ev-wide ev-bfig">
+    <canvas id="ev-blobs" role="img" aria-label="Two printed bands of dots, time running to the right over 10 seconds. The upper band, in blue, is a column of blocks down the edge of the face. The lower band, in ink, is a column of blocks down the forehead. The size of a dot is the colour the magnifier adds there, as a share of the limit of 30.6 grey levels. With plain gain 50 the blue band is thick blots from edge to edge once the head sways. With the pulse-coherent version at gain 80 the blue band is almost empty and the forehead band keeps beating. One line marks the nod at 7 seconds."></canvas>
+  </figure>
+  <h2 class="hd">Head movement turned into colour</h2>
+  <div class="ctl" id="ev-mode" role="group" aria-label="Which magnifier"><button type="button" aria-pressed="true" data-m="plain">Plain, gain 50</button><button type="button" aria-pressed="false" data-m="coh">Pulse-coherent, gain 80</button><button type="button" id="ev-bplay">Pause</button></div>
+  <div class="tx">
+    <p>My first live test on myself came out as blotches of colour. The filter only knows how often something repeats, and a head moving about once a second repeats at the speed of a pulse, only far stronger. So I added a sway and a nod to the still face clip, with a script, to have the problem without my head.</p>
+  </div>
+  <div class="tx r">
+    <p>The fix came on 5 October. A method called POS (Wang and colleagues, 2017) mixes red, green and blue into the face's own pulse wave. Every pixel adds back only what follows that wave. Hair and background fade out, and about 70 per cent of the pulse stays.</p>
+  </div>
+</section>
+
+
+
+<section class="sh flip ev-led">
+  <figure class="fg ev-art" aria-hidden="true"><img class="lt" src="../../media/art/eulerian.webp?v=6b2c1457" alt="" width="1400" height="1447"><img class="dk" src="../../media/art/eulerian-dark.webp?v=6b2c1462" alt="" width="1400" height="1447"></figure>
+  <h2 class="hd">Not yet on my own webcam</h2>
+  <div class="tx">
+    <p>Everything above ran on files. The only live picture of myself I have seen came from the old colour mode, the one with the blotches. I have not watched the pulse or phase version on my own face, nor tried a network stream.</p>
+    <p>Next I want to film my own hand and use that instead of the test clip. After that, somebody walking through the frame should not smear, the keys should become sliders in a browser, and a mask of the skin should replace the three rectangles.</p>
+  </div>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="../">All projects</a></p>
+<ol class="refs"><li>Face clip: from the project page of Wu, Rubinstein, Shih, Guttag, Durand and Freeman, Eulerian Video Magnification for Revealing Subtle Changes in the World, ACM Transactions on Graphics (SIGGRAPH 2012), people.csail.mit.edu/mrub/evm. This page shows numbers computed from it and no picture.</li><li>Heart rate: POS, Wang, den Brinker, Stuijk and de Haan, 2017. Phase motion: the Riesz pyramid, Wadhwa, Rubinstein, Durand and Freeman, ICCP 2014.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
+  <h2 class="sub">Comments</h2>
+  <p class="meta">Sign in with GitHub to leave a comment or react.</p>
+  <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
+    data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/eulerian"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
+    data-loading="lazy" crossorigin="anonymous" async></script>
+</section>
+</div>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
+</main>
+<footer class="foot">
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
+  <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
+  <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
+</footer>
+<link rel="stylesheet" href="../../assets/lenis.css">
+<script src="../../assets/lenis.min.js" defer></script>
+<script src="../../assets/smooth-scroll.js" defer></script>
+<script src="../../motion.js"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/eulerian.js?v=6b2cb139" defer></script></body>
+</html>

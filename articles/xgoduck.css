@@ -1,0 +1,217 @@
+/* xgoduck: only what the shared kit (article.css) does not do. */
+.art-xgoduck .sh { overflow: clip; }
+.art-xgoduck canvas { display: block; width: 100%; touch-action: pan-y; }
+.art-xgoduck input[type="range"] { width: 100%; min-height: 44px; accent-color: var(--ink); cursor: pointer; margin: 0; touch-action: pan-y; }
+.art-xgoduck input:focus-visible, .art-xgoduck canvas:focus-visible, .art-xgoduck button:focus-visible { outline: 3px solid var(--spot); outline-offset: 3px; }
+.art-xgoduck label { font: 400 13px/1.3 var(--mono); display: block; }
+.xd-out, .xd-read { margin: 12px 0 0; font: 400 14px/1.5 var(--mono); min-height: 3em; }
+.art-xgoduck .ctl button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+/* why: the poster, enormous, cut to the head, the back and the green frame */
+.xd-why { min-height: clamp(720px, 70vw, 1020px); grid-template-rows: auto 1fr auto; }
+.xd-why > :not(.xd-poster) { position: relative; z-index: 1; }
+.xd-poster { position: absolute; top: 0; bottom: 0; right: 0; left: 50%; margin: 0; container-type: size; overflow: hidden; grid-area: auto; }
+.xd-poster img { position: absolute; width: 184cqw; max-width: none; height: auto; left: -22.3cqw; top: calc(50cqh - 95.3cqw); }
+.xd-why .hd { grid-column: 1 / 7; grid-row: 1; margin-bottom: 36px; }
+.xd-why .tx { grid-column: 1 / 6; grid-row: 2; max-width: none; }
+.xd-why .nt { grid-column: 1 / 5; grid-row: 3; margin-top: 40px; }
+
+/* every drawing of the duck has a still print under it: the page stands if the model file is taken away */
+.xd-fig { position: relative; }
+.xd-still { position: absolute; top: 0; left: 0; right: 0; height: var(--h, 100%); background: var(--ink); -webkit-mask: var(--still) center / contain no-repeat; mask: var(--still) center / contain no-repeat; pointer-events: none; }
+.xd-live .xd-still { display: none; }
+.xd-fig canvas { height: var(--h); }
+/* one switch: without duck.json the page keeps the still prints and drops every control and sentence that needs the model; xgoduck.js adds .xd-model when the file loaded */
+.art-xgoduck:not(.xd-model) :is(.xd-needs, .xd-tune, .xd-m) { display: none; }
+.art-xgoduck.xd-model .xd-n { display: none; }
+.art-xgoduck:not(.xd-model) .xd-fig canvas { visibility: hidden; }
+.xd-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; padding: 0; }
+.xd-fig figcaption { margin-top: 10px; }
+.xd-tape figcaption { margin-inline: var(--edge); color: var(--ink); }
+
+/* the lab: the duck is the sheet */
+.xd-lab { grid-template-rows: auto auto auto; }
+.xd-lab .hd { grid-column: 1 / -1; grid-row: 1; }
+.xd-side { grid-column: 1 / 6; grid-row: 2; min-width: 0; }
+.xd-side .tx { max-width: none; margin-bottom: 20px; }
+.xd-labfig { --h: clamp(560px, min(70vw, 88vh), 940px); grid-column: 6 / -1; grid-row: 2 / span 2; margin-right: calc(var(--edge) * -1); }
+.xd-labfig canvas { touch-action: pan-y; cursor: grab; }
+.xd-joints { list-style: none; margin: 18px 0 14px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 22px; border-top: 1px solid var(--ink); }
+.xd-joints li { border-bottom: 1px solid var(--line-2); }
+.xd-joints li:first-child { grid-column: 1 / -1; }
+.xd-joints button { all: unset; box-sizing: border-box; width: 100%; min-height: 44px; display: flex; align-items: center; padding: 8px 0; cursor: pointer; font: 400 16px/1.2 var(--body); color: var(--ink); }
+.xd-joints button[aria-pressed="true"] { font-weight: 600; text-decoration: underline; text-decoration-color: var(--spot); text-decoration-thickness: 4px; text-underline-offset: 5px; }
+.xd-joints button:hover { color: var(--on-red) !important; }
+.xd-joints button:focus-visible { outline: 3px solid var(--spot); outline-offset: 2px; }
+.xd-slide { margin-top: 22px; }
+.xd-slide .xd-read { min-height: 2.6em; }
+
+/* the swap: the heading is the object, the board is printed at 14 px to the millimetre */
+.xd-swap { grid-template-rows: auto auto; }
+.xd-swap .hd { grid-column: 1 / -1; font-size: clamp(46px, 9.2vw, 168px); line-height: .84; margin-bottom: clamp(24px, 4vh, 48px); }
+.xd-swap .hd s { text-decoration-color: var(--spot); text-decoration-thickness: .09em; color: var(--ink-3); }
+.xd-swap .tx { grid-column: 1 / 5; grid-row: 2; max-width: none; align-self: start; }
+.xd-pifig { grid-column: 5 / -1; grid-row: 2; margin-right: calc(var(--edge) * -1); }
+.xd-pifig canvas { height: clamp(420px, 47vw, 700px); }
+
+/* the head: a cut through the shell, across the sheet */
+.xd-head .hd { grid-column: 1 / -1; font-size: clamp(54px, 9vw, 160px); line-height: .84; }
+.xd-head .tx { grid-column: 1 / -1; max-width: none; columns: 2 26em; column-gap: clamp(28px, 5vw, 90px); margin-bottom: clamp(30px, 6vh, 70px); }
+.xd-head .tx p { break-inside: avoid; }
+.xd-shell { margin-bottom: -20px; }
+.xd-shell canvas { height: auto; aspect-ratio: 206 / 92; }
+.xd-shell .xd-still { height: auto; aspect-ratio: 206 / 92; }
+.xd-key { grid-column: 1 / -1; margin: 28px 0 0; padding: 0 var(--edge) 0 calc(var(--edge) + 1.8em); font: 400 14px/1.5 var(--mono); }
+.xd-key[hidden] { display: none; }
+
+/* the calibration page: one big duck and the number behind it */
+.xd-zero .hd { grid-column: 1 / -1; }
+.xd-zero .tx { grid-column: 1 / 5; grid-row: 2; max-width: none; align-self: start; }
+.xd-zctl { grid-column: 1 / 5; grid-row: 3; margin-top: 28px; }
+.xd-zctl .xd-out { margin: 12px 0 0; }
+.xd-zerofig { --h: clamp(520px, min(58vw, 86vh), 820px); grid-column: 5 / -1; grid-row: 2 / span 2; margin-right: calc(var(--edge) * -1); }
+.xd-zerofig figcaption { margin-right: var(--edge); max-width: 52ch; }
+
+/* the legs: a replay of what the servos reported */
+.xd-legs .hd { grid-column: 1 / -1; }
+.xd-legfig { --h: clamp(560px, 54vw, 800px); grid-column: 1 / 8; grid-row: 2; margin-left: calc(var(--edge) * -1); }
+.xd-legfig canvas { touch-action: pan-y; }
+.xd-lside { grid-column: 8 / -1; grid-row: 2; min-width: 0; }
+.xd-lside .tx { max-width: none; margin-bottom: 26px; }
+.xd-trans { display: grid; grid-template-columns: auto minmax(0, 1fr) 5em; gap: 14px; align-items: center; margin: 12px var(--edge) 0 var(--edge); }
+.xd-trans .xd-play { min-height: 44px; min-width: 84px; border: 1.5px solid var(--ink); border-radius: 0; background: none; color: var(--ink); cursor: pointer; font: 600 15px/1 var(--cond); }
+.xd-trans .xd-play[aria-pressed="true"], .xd-trans .xd-play:hover { background: var(--ink); color: var(--bg); }
+#xd-clock { font: 400 14px/1 var(--mono); text-align: right; }
+.xd-err { margin: 14px 0 0; display: grid; gap: 4px; font: 400 14px/1.2 var(--mono); }
+.xd-err > div { display: grid; grid-template-columns: 8.4em minmax(0, 1fr) 3.8em; gap: 10px; align-items: center; min-height: 24px; }
+.xd-err .bar { display: block; height: 12px; background: repeating-linear-gradient(135deg, var(--ink) 0 1.5px, transparent 1.5px 5px); }
+.xd-err .hot .bar { height: 16px; background: var(--spot); }
+.xd-err b { font-weight: 400; text-align: right; }
+.xd-err p { margin: 4px 0 0; color: var(--ink-2); }
+
+/* the timing: one number, one slot, the feet at its edge */
+.xd-loop { grid-template-rows: auto auto auto; }
+.xd-loop .big { grid-row: 1; margin-bottom: clamp(30px, 5vh, 60px); }
+.xd-loop .big small { max-width: 30ch; margin-top: .6em; }
+.xd-loop .tx { grid-column: 1 / 7; grid-row: 2; max-width: none; }
+.xd-tune { grid-column: 8 / -1; grid-row: 2; min-width: 0; }
+.xd-tune input[type="range"] { accent-color: var(--ink); }
+.xd-tune .ctl { margin: 8px 0 0; }
+.art-xgoduck .solid .ctl button, .art-xgoduck .solid .ctl button:hover { border-color: var(--ink); }
+.xd-tape { --h: clamp(430px, 40vw, 560px); grid-row: 3; margin-top: clamp(40px, 7vh, 80px); margin-bottom: -50px; }
+
+/* the ladder: leaning, rails in the spot ink, the duck at its foot */
+.xd-ladder .hd { grid-column: 1 / -1; font-size: clamp(48px, 8vw, 150px); line-height: .86; }
+.xd-ladfig { --h: clamp(900px, 84vw, 1200px); grid-column: 1 / 9; grid-row: 2 / span 2; margin: 0 calc(var(--col) * -1) calc(var(--edge) * -1) calc(var(--edge) * -1); }
+.xd-ladder .tx { grid-column: 9 / -1; grid-row: 2; align-self: end; max-width: none; }
+.xd-ladder .tx p + p { margin-top: 1em; }
+
+/* one view per sheet: the duck starts at the top of its sheet and is never taller than the window */
+@media (min-width: 861px) {
+  .xd-lab, .xd-zero, .xd-legs { --pad: 84px; padding-block: var(--pad) 72px; }
+  .xd-lab .hd { grid-column: 1 / 6; margin-bottom: 28px; }
+  .xd-lab { grid-template-rows: auto 1fr; }
+  .xd-side { grid-row: 2; }
+  .xd-labfig { --h: clamp(560px, calc(100vh - 80px), 940px); grid-row: 1 / span 2; margin-top: -30px; position: sticky; top: 64px; }
+  .xd-slide { margin-top: 16px; } .xd-joints { margin-top: 0; }
+  .xd-zero { grid-template-rows: auto auto 1fr; }
+  .xd-zero .hd { grid-column: 1 / 5; }
+  .xd-zero .tx { grid-row: 2 / span 2; }
+  .xd-zerofig { --h: clamp(480px, calc(100vh - 240px), 800px); grid-row: 1 / span 2; }
+  .xd-zctl { grid-column: 5 / -1; grid-row: 3; margin-top: 18px; display: flex; gap: 0 24px; align-items: center; }
+  .xd-zctl .ctl { flex: none; margin: 0; } .xd-zctl .xd-out { margin: 0; }
+  .xd-legs { grid-template-rows: auto 1fr; }
+  .xd-legs .hd { grid-column: 8 / -1; margin-bottom: 28px; }
+  .xd-legfig { --h: clamp(480px, calc(100vh - 190px), 800px); grid-row: 1 / span 2; margin-top: -30px; }
+  .xd-lside { grid-row: 2; }
+  .xd-head .hd { margin-bottom: 28px; }
+  .xd-head .tx { grid-column: 1 / 5; grid-row: 2; columns: auto; margin: 0; align-self: start; }
+  .xd-shell { grid-column: 5 / -1; grid-row: 2; margin: 0 calc(var(--edge) * -1) 0 0; }
+  .xd-shell canvas, .xd-shell .xd-still { aspect-ratio: 170 / 106; }
+  .xd-loop { grid-template-rows: auto auto 1fr; padding-block: 84px 0; }
+  .xd-loop > :not(.xd-tape) { position: relative; z-index: 1; }
+  .xd-loop .big { grid-column: 6 / -1; grid-row: 1; margin-bottom: 26px; font-size: clamp(64px, 12vw, 200px); }
+  .xd-loop .big small { max-width: none; }
+  .xd-loop .tx { grid-column: 6 / -1; grid-row: 2; }
+  .xd-tune { grid-column: 6 / -1; grid-row: 3; align-self: start; margin-top: 22px; max-width: 62ch; }
+  .xd-tune .xd-out { min-height: 1.5em; }
+  .xd-tape { --h: clamp(700px, calc(100vh - 130px), 900px); grid-row: 1 / span 3; margin-block: -30px 0; padding-bottom: 28px; }
+  .xd-ladfig { --h: clamp(820px, 66vw, 960px); grid-column: 1 / -1; grid-row: 2; margin: 0 calc(var(--edge) * -1); }
+  .xd-ladder .tx { grid-column: 9 / -1; grid-row: 2; align-self: end; margin-bottom: 76px; position: relative; z-index: 1; }
+}
+@media (max-width: 1100px) {
+  .xd-ladder .tx { grid-column: 1 / 8; grid-row: 3; margin: 40px 0 0; }
+}
+@media (max-width: 860px) {
+  .xd-why { min-height: 0; grid-template-rows: none; }
+  .xd-why .hd, .xd-why .tx, .xd-why .nt { grid-row: auto; }
+  .xd-poster { position: relative; left: auto; right: auto; height: min(118vw, 640px); margin: 0 calc(var(--edge) * -1) 28px; order: -1; }
+  .xd-poster img { width: 150cqw; left: -8.8cqw; top: calc(50cqh - 77.7cqw); }
+  .xd-lside { display: flex; flex-direction: column; }
+  .xd-lside .tx { order: 9; margin-top: 28px; }
+  .xd-lab .hd, .xd-side, .xd-labfig, .xd-swap .tx, .xd-pifig, .xd-zero .tx, .xd-zctl, .xd-zerofig, .xd-legfig, .xd-lside, .xd-loop .tx, .xd-tune, .xd-tape, .xd-ladfig, .xd-ladder .tx { grid-row: auto; }
+  .xd-labfig, .xd-pifig, .xd-zerofig, .xd-legfig, .xd-ladfig { margin-inline: calc(var(--edge) * -1); }
+  .xd-lab .hd { order: -3; }
+  .xd-side, .xd-side > .xd-needs { display: contents; }
+  .xd-slide, .xd-lab .ctl, .xd-joints, .xd-zctl, .xd-zerofig, .xd-lside, .xd-tune, .xd-side .tx { grid-column: 1 / -1; }
+  .xd-labfig { order: -2; --h: min(112vw, 520px); margin-top: 0; }
+  .xd-slide { order: -1; margin-top: 14px; }
+  .xd-lab .ctl { order: 0; margin-top: 18px; }
+  .xd-joints { order: 1; }
+  .xd-side .tx { order: 2; margin-top: 28px; }
+  .xd-pifig { order: -1; margin-bottom: 20px; } .xd-pifig canvas { height: 76vw; min-height: 300px; }
+  .xd-swap .hd { order: -2; }
+  .xd-zero .tx { order: 0; }
+  .xd-zctl { order: 1; margin-top: 24px; } .xd-zerofig { order: 2; --h: min(104vw, 420px); margin-top: 14px; } .xd-zerofig figcaption { margin-inline: var(--edge); }
+  .xd-legfig { --h: min(116vw, 520px); margin-bottom: 20px; }
+  .xd-err > div { grid-template-columns: 7.6em minmax(0, 1fr) 3.6em; }
+  .xd-tape { margin-top: 36px; margin-bottom: -50px; --h: 118vw; } 
+  .xd-tune { margin-top: 28px; }
+  .xd-ladfig { --h: 900px; order: 2; margin-bottom: 28px; }
+  .xd-ladder .tx { order: 3; margin-top: 0; }
+  .xd-head .tx { columns: 1; }
+  .xd-shell canvas, .xd-shell .xd-still { aspect-ratio: 142 / 96; }
+  .xd-poster, .xd-pifig, .xd-labfig { z-index: 0; }
+}
+
+/* the real one: a photograph printed in dots, in the colours it has. The beak opens while it is pressed */
+.xd-real { align-content: start; grid-template-rows: auto 1fr; }
+.xd-real .hd { grid-column: 1 / 7; grid-row: 1; margin-bottom: 28px; position: relative; z-index: 3; }
+.xd-real .tx { grid-column: 1 / 5; grid-row: 2; align-self: start; position: relative; z-index: 3; }
+.xd-beakfig { --h: min(clamp(540px, calc(100vh - 110px), 900px), 66vw); --w: calc(var(--h) * 0.562); grid-column: 6 / -1; grid-row: 1 / span 2; width: var(--w); margin: 0; justify-self: start; position: relative; }
+.xd-beak { all: unset; box-sizing: border-box; display: block; position: relative; z-index: 1; width: var(--w); height: var(--h); cursor: pointer; touch-action: pan-y; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.xd-beak:hover, .xd-beak:active { background: none; }
+.xd-beak img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.xd-beak .wide, .xd-beak.open .shut { visibility: hidden; } .xd-beak.open .wide { visibility: visible; }
+.xd-beak:focus-visible { outline: 3px solid var(--spot); outline-offset: 6px; }
+.xd-frame { position: absolute; z-index: 0; left: -20%; width: 118%; top: 13%; height: 56%; border: clamp(12px, 1.3vw, 20px) solid var(--spot); pointer-events: none; }
+.xd-frame.front { z-index: 2; clip-path: polygon(0 78%, 100% 78%, 100% 100%, 0 100%); }
+.xd-tag { position: absolute; z-index: 3; left: calc(100% + 22px); width: 11em; font: 400 13px/1.35 var(--mono); color: var(--ink); }
+.xd-tag::before { content: ""; position: absolute; right: calc(100% + 4px); top: .62em; width: var(--lw); height: 1px; background: var(--ink); }
+.xd-tag::after { content: ""; position: absolute; right: calc(100% + 4px + var(--lw) - 3px); top: calc(.62em - 3px); width: 7px; height: 7px; background: var(--ink); }
+.xd-tag.eye { top: 17.2%; --lw: calc(var(--w) * .419 + 18px); }
+.xd-tag.jaw { top: 33%; --lw: calc(var(--w) * .12 + 18px); }
+.xd-hint { margin-top: 14px; max-width: 30ch; }
+@media (max-width: 1100px) and (min-width: 861px) { .xd-real .tx { grid-column: 1 / 6; } .xd-beakfig { grid-column: 6 / -1; margin-left: 24px; } .xd-frame { left: -4%; width: 110%; } }
+@media (max-width: 860px) {
+  .xd-real .hd { grid-row: auto; } .xd-real .tx { grid-row: auto; }
+  .xd-beakfig { --h: min(118vw, 600px); grid-row: auto; margin: 28px 0 0; justify-self: center; }
+  .xd-frame { left: -20%; width: 130%; }
+  .xd-tag { position: static; width: auto; margin-top: 10px; display: block; } .xd-tag::before, .xd-tag::after { display: none; }
+  .xd-tag.eye { margin-top: 20px; }
+}
+
+/* the Pi in its shell: the photograph printed in grey dots, wires dissolving upward, below the cut and the text */
+.xd-pishot { margin-top: clamp(28px, 5vh, 56px); margin-left: calc(var(--edge) * -1); }
+.xd-pishot img { width: 100%; height: auto; }
+.xd-pishot figcaption { margin-left: var(--edge); }
+@media (min-width: 861px) { .xd-pishot { grid-column: 1 / 6; grid-row: 3; position: relative; z-index: 1; } .xd-head .xd-shell { grid-row: 2 / span 2; align-self: start; } }
+@media (max-width: 860px) { .xd-pishot { margin-right: calc(var(--edge) * -1); margin-top: 32px; } }
+
+/* two paper sheets in a row: the second needs its own headroom */
+.art #real { padding-top: 96px; }
+/* the still ladder on a phone: its left part, large, instead of the whole print, tiny */
+@media (max-width: 860px) {
+  .art:not(.xd-model) .xd-ladfig { --h: 640px; }
+  .art:not(.xd-model) .xd-ladfig .xd-still { -webkit-mask-size: auto 100%; mask-size: auto 100%; -webkit-mask-position: left; mask-position: left; }
+}

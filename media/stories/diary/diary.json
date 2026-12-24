@@ -1,0 +1,81 @@
+{
+  "about": "Data for the article 'A notebook that writes back'. The constants come from the plugin's public repository (riddle-supernote); every reply, the long race reply, the sample page and the lines of the drawings are made up for the page and are not from any model or from the diary.",
+  "constants": {
+    "holdMs": 1200,
+    "holdRadius": 12,
+    "inkScale": 0.057,
+    "quill": 2500,
+    "recall": 4000,
+    "fadeInk": 1600,
+    "fadeInkSteps": 4,
+    "fadeReply": 1200,
+    "fadeReplySteps": 3,
+    "lingerMin": 8000,
+    "lingerMax": 40000,
+    "lingerPerChar": 90,
+    "insertMs": [
+      60,
+      85
+    ],
+    "askMs": [
+      2500,
+      4500
+    ],
+    "memoryMax": 200,
+    "memoryTurns": 6,
+    "catalogMax": 60,
+    "page": 1920,
+    "margin": 0.08,
+    "faded": "#6b6761",
+    "src": {
+      "holdMs": "plugin/src/settings.ts holdMs",
+      "holdRadius": "plugin/src/settings.ts holdRadius, page pixels",
+      "inkScale": "plugin/src/settings.ts inkScale, letter height as a fraction of the page width (the tablet's value; the page draws the hand larger, handScale)",
+      "quill": "plugin/src/diary.ts QUILL_SPEED, page pixels of pen travel a second",
+      "recall": "plugin/src/diary.ts RECALL_SPEED",
+      "fadeInk": "plugin/src/diary.ts stage.fade(mine, 1600, 4)",
+      "fadeReply": "plugin/src/diary.ts stage.fadeAll(1200), 3 steps by default in stage.ts",
+      "linger": "plugin/src/diary.ts min(40000, max(8000, length * 90)); README 8 to 40 s",
+      "insertMs": "README: every pen line added to a note costs 60 to 85 ms on a Manta; a 375-line reply took 32 s",
+      "askMs": "README table, claude (Haiku) measured 2.5 to 4.5 s per reply",
+      "memory": "plugin/src/memory.ts MAX_MEMORIES 200, catalog(max = 60); settings.ts memoryTurns 6",
+      "page": "plugin/__tests__/hand.test.ts lays out on a 1920 px page with 110 px letters, 110/1920 = 0.057",
+      "faded": "the plugin's FADED is 0x9d grey (plugin/src/diary.ts); the page prints a darker grey, #6b6761, because the tablet's value is unreadable on printed paper",
+      "handScale": "this page only: 0.075 of the page width, so the reply can be read on a phone",
+      "fadeDots": "this page only: the ink's dots leave over 1.0 s and fall for 1.2 s each, about 2.2 s in all, before the reply starts 2.5 s after the hand-over",
+      "lift": "this page only: after the lift the ink starts to pale at 1.0 s and the page is handed over at 2.0 s; the tablet rests the pen 1.2 s instead (holdMs)"
+    },
+    "handScale": 0.075,
+    "fadeDots": {
+      "spread": 1000,
+      "flight": 1200
+    },
+    "lift": {
+      "cue": 1000,
+      "hand": 2000
+    }
+  },
+  "replies": [
+    "I read that twice. Go on, I have nowhere else to be.",
+    "You write more clearly than you think you do.",
+    "Something in that line was written slowly. I noticed.",
+    "I will keep this page. Pages like this one are rare.",
+    "The ink was warm when it arrived. Write a little more.",
+    "Hello. I hoped the page would not stay empty.",
+    "That is a good place to stop, or a better place to begin.",
+    "Most pages are full of hurry. This one was patient.",
+    "The last word leans a little. I like that. Write the next one.",
+    "Quiet pages tell me the most. Stay a while."
+  ],
+  "long": "I have read many pages like this one, written late and in a hurry. Most people stop before the part that matters. Go on, I am in no hurry. I have never had anywhere else to be, and the ink is patient. I will still be here when you have finished.",
+  "line": {
+    "desktop": "Are you there?",
+    "phone": "you there?",
+    "yes": "Yes."
+  },
+  "unfinished": "I am still learning how to wri",
+  "sample": {
+    "text": "I walked home along the canal today.",
+    "reply": "Was the water still? Write down the rest of the walk."
+  }
+}

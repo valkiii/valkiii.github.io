@@ -1,0 +1,157 @@
+/* Clustering: only what the shared kit (article.css) does not do. Each sheet has one big picture of the 1,000 simulated animals. */
+.art-clustering .sh { overflow: clip; }
+.art-clustering canvas { display: block; width: 100%; }
+.art-clustering svg text { font: 400 13px var(--mono); fill: var(--ink); }
+.art-clustering svg text.dim { fill: var(--ink-2); }
+.art-clustering .fg figcaption { max-width: 56ch; }
+.art-clustering .fg.bleed { overflow: visible; }
+
+/* the age rule: the blade stands at two years and the dots pass in front of it */
+.cl-agefig canvas { height: clamp(380px, 38vw, 560px); }
+.cl-rule .hd { margin-bottom: 0; }
+
+/* fifty columns */
+.cl-raw { grid-template-rows: auto auto auto 1fr; }
+.cl-raw .hd { grid-column: 1 / 6; grid-row: 1; }
+.cl-rawtx { grid-column: 1 / 6; grid-row: 2; }
+.cl-cols { grid-column: 1 / 6; grid-row: 3; margin-top: 36px; }
+.cl-cols svg { width: 100%; }
+.cl-rawfig { grid-column: 6 / -1; grid-row: 1 / span 4; margin-right: calc(var(--edge) * -1); margin-top: calc(-1 * clamp(72px, 13vh, 150px) + 40px); align-self: start; }
+.cl-rawfig canvas { aspect-ratio: 1; height: auto; }
+.cl-rawfig figcaption { margin-left: 20px; }
+
+/* trees: one big tree whose trunk runs off the bottom edge, a hundred thin ones behind it. The text comes first, the heading sits low and passes behind the trunk */
+.cl-trees { min-height: clamp(960px, 72vw, 1100px); grid-template-rows: auto 1fr; }
+.cl-trees .hd { grid-column: 1 / 5; grid-row: 1; font-size: clamp(38px, 4.6vw, 84px); position: relative; z-index: 2; }
+.cl-trees .tx { grid-column: 1 / 5; grid-row: 2; position: relative; z-index: 2; }
+.cl-treebg { position: absolute; inset: 0; margin: 0; z-index: 1; pointer-events: none; }
+.cl-treebg svg { display: block; width: 100%; height: 100%; }
+
+/* two animals on the flood */
+.cl-twins .hd { margin-bottom: clamp(20px, 3vh, 36px); }
+.cl-pps { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 5vw, 80px); padding: 10px 0 20px; }
+.cl-pp { margin: 0; border: 1.5px solid var(--ink); padding: 0 20px 14px; overflow: hidden; }
+.cl-pp .cl-art { margin: 0 -20px 14px; width: calc(100% + 40px); height: clamp(230px, 21vw, 300px); border-bottom: 1.5px solid var(--ink); }
+.cl-pp.pa { transform: rotate(-1.1deg); } .cl-pp.pb { transform: rotate(1.1deg); }
+.cl-pp svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cl-pp .bar { transform: scaleX(0); transform-box: fill-box; transition: transform .55s cubic-bezier(.3, .6, .2, 1); }
+.cl-pp.on .bar { transform: none; }
+.cl-pp.reset .bar, .cl-pp.reset .val, .cl-pp.reset .tot { transition: none !important; }
+.cl-pp .neg { fill: none; stroke: var(--ink); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.cl-pp .val, .cl-pp .tot { opacity: 0; transition: opacity .4s; }
+.cl-pp.on .val, .cl-pp.on .tot { opacity: 1; }
+.cl-pp .pc { font-weight: 600; }
+.cl-twtx { grid-column: 1 / 7; grid-row: 3; margin-top: 36px; }
+.cl-rp { grid-column: 8 / -1; grid-row: 3; margin: 36px 0 0; }
+.cl-twins .btn { color: var(--ink); border-color: var(--ink); }
+.cl-twins .btn:hover { background: var(--ink); color: var(--bg); }
+
+/* the table that gets clustered */
+.cl-matrix .hd { grid-column: 1 / 7; grid-row: 1; margin: 0; }
+.cl-mtx { grid-column: 8 / -1 !important; grid-row: 1; margin: 0; }
+.cl-matfig { grid-row: 2; margin-top: 40px; }
+.cl-matfig canvas { height: clamp(560px, 46vw, 700px); }
+.cl-mnt { grid-column: 1 / 6; grid-row: 3; margin-top: 28px; }
+
+/* the map: a sheet of its own, the controls in one row above it */
+.cl-map { grid-template-rows: auto auto auto auto; padding-bottom: clamp(48px, 8vh, 100px); }
+.cl-map .hd { grid-column: 1 / 8; grid-row: 1; margin: 0 0 28px; }
+.cl-maptx { grid-column: 8 / -1 !important; grid-row: 1; align-self: end; margin-bottom: 28px; }
+.cl-mapbar { grid-column: 1 / -1; grid-row: 2; display: flex; flex-wrap: wrap; gap: 0 clamp(18px, 3vw, 44px); }
+.cl-out { grid-column: 1 / -1; grid-row: 3; margin: 4px 0 18px; min-height: 3.2em; font: 400 14px/1.55 var(--mono); max-width: 110ch; }
+.cl-mapfig { grid-column: 1 / -1; grid-row: 4; }
+.cl-mapfig canvas { height: clamp(520px, min(62vw, calc(100svh - 190px)), 900px); }
+
+/* five kinds: the two that wait take the sheet, drawn from their own animals */
+.cl-kinds { grid-template-rows: auto auto auto auto auto; }
+.cl-kinds .hd { grid-column: 1 / -1; grid-row: 1; }
+.cl-ktx { grid-column: 1 / 6; grid-row: 2; }
+.cl-small { grid-column: 7 / -1; grid-row: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.6vw, 26px); align-items: end; align-self: end; }
+.cl-b3 { grid-column: 1 / 8; grid-row: 3; margin-top: 56px; }
+.cl-b4 { grid-column: 8 / -1; grid-row: 3; margin-top: 20px; margin-right: calc(var(--edge) * -1); }
+.cl-strip { grid-column: 1 / -1; grid-row: 4; margin-top: 52px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 26px); }
+.cl-strip figure { margin: 0; } .cl-strip figcaption { margin: 0 0 6px; font: 400 13px/1.3 var(--mono); color: var(--ink-2); }
+.cl-knt { grid-column: 1 / 6; grid-row: 5; margin-top: 36px; }
+.cl-kind { padding: 10px 0 0; border-top: 1px solid var(--ink); }
+.cl-kind.wait { border-top: 0; padding: 0; }
+.cl-kn { margin: 0 0 4px; font: 800 clamp(20px, 1.7vw, 28px)/.98 var(--display); letter-spacing: -.03em; }
+.cl-b3 .cl-kn, .cl-b4 .cl-kn { font-size: clamp(30px, 3.4vw, 52px); }
+.cl-ks, .cl-km { margin: 0 0 10px; font: 400 13px/1.45 var(--mono); }
+.cl-km { margin: 10px 0 0; color: var(--ink-2); }
+.cl-ka { display: block; width: 100%; height: 170px; }
+.cl-b3 .cl-ka { height: clamp(250px, 25vw, 360px); }
+.cl-b4 .cl-ka { height: clamp(270px, 26vw, 380px); }
+.cl-kb { display: block; width: 100%; overflow: visible; }
+.cl-kb .fs { fill: var(--spot); } .cl-kb .neg { fill: none; stroke: var(--ink-2); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.cl-kb .fi { fill: var(--ink); }
+
+/* a new arrival */
+.cl-new .hd { grid-column: 1 / 9; }
+.cl-new .tx { grid-column: 1 / 5; grid-row: 2; }
+.cl-form { grid-column: 1 / 5; grid-row: 3; margin-top: 32px; }
+.cl-sl { display: grid; gap: 2px; margin-top: 14px; font: 400 14px/1.3 var(--mono); }
+.cl-sl output { font-weight: 600; margin-left: .5em; }
+.cl-sl input { width: 100%; min-height: 44px; margin: 0; accent-color: var(--ink); cursor: pointer; }
+.cl-sl input:focus-visible { outline: 3px solid var(--spot); outline-offset: 3px; }
+.cl-nout { margin: 4px 0 8px; padding-top: 12px; border-top: 5px solid var(--spot); font: 400 16px/1.5 var(--body); }
+.cl-nout p { margin: 0; } .cl-nout p + p { margin-top: .6em; }
+.cl-res { font: 800 clamp(30px, 3.6vw, 56px)/.95 var(--display) !important; letter-spacing: -.035em; margin-bottom: .3em !important; }
+.cl-rulefig { grid-column: 5 / -1; grid-row: 2 / span 2; margin-top: 6px; padding-left: clamp(0px, 2vw, 32px); }
+.cl-rulefig svg { display: block; overflow: visible; }
+.cl-rulefig svg .lb { fill: var(--ink-2); }
+.cl-list { display: none; margin: 0; padding: 0; list-style: none; font: 400 15px/1.4 var(--mono); }
+.cl-list li { padding: 8px 0; border-top: 1px solid var(--line-2); } .cl-list li.hot { font-weight: 600; border-top: 5px solid var(--spot); }
+.cl-nnt { grid-column: 1 / 5; grid-row: 4; margin-top: 36px; }
+#cl-mini { width: 220px; height: 220px; margin-top: 14px; }
+
+/* what the age rule gets wrong */
+.cl-wrong .hd { margin-bottom: 0; }
+.cl-bigrow { grid-column: 1 / -1; margin-top: 18px; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: clamp(20px, 3vw, 48px); align-items: end; }
+.cl-bigw { grid-column: 1; align-self: end; }
+.cl-bigside { padding-bottom: .5em; }
+.cl-bigside .ctl { margin-bottom: 16px; }
+.cl-bigt { margin: 0; max-width: 44ch; font: 400 clamp(17px, 1.5vw, 23px)/1.4 var(--body); }
+.cl-wrongfig { margin-top: 28px; margin-bottom: 36px; }
+.cl-wrongfig canvas { height: clamp(460px, 42vw, 620px); }
+.cl-wrong .tx.r { grid-column: 8 / -1; }
+
+/* the question tree needs about 780px: below that the list version takes over */
+@media (max-width: 1279px) { .cl-rulefig svg { display: none; } .cl-list { display: block; } }
+
+/* a new arrival: sliders on the left, the questions and the answer on the right, all in one view */
+@media (min-width: 861px) {
+  .cl-new .hd { margin-bottom: 28px; }
+  .cl-new .tx { grid-column: 1 / 9; }
+  .cl-form { display: contents; }
+  .cl-form .ctl { grid-column: 1 / 5; grid-row: 3; margin-top: 30px; }
+  .cl-sl { grid-column: 1 / 5; } .cl-sl:nth-of-type(1) { grid-row: 4; } .cl-sl:nth-of-type(2) { grid-row: 5; } .cl-sl:nth-of-type(3) { grid-row: 6; } .cl-sl:nth-of-type(4) { grid-row: 7; } .cl-sl:nth-of-type(5) { grid-row: 8; }
+  .cl-nout { grid-column: 5 / -1; grid-row: 9; margin: 14px 0 0 clamp(0px, 2vw, 32px); }
+  .cl-rulefig { grid-row: 3 / span 6; margin-top: 30px; }
+  .cl-nnt { grid-row: 9; margin-top: 14px; }
+}
+
+@media (max-width: 860px) {
+  .cl-mtx { grid-column: 1 / -1 !important; }
+  .cl-raw .hd, .cl-rawtx, .cl-cols, .cl-rawfig, .cl-twtx, .cl-rp, .cl-mtx, .cl-matrix .hd, .cl-mnt, .cl-map .hd, .cl-maptx, .cl-mapbar, .cl-out, .cl-mapfig, .cl-kinds .hd, .cl-ktx, .cl-small, .cl-b3, .cl-b4, .cl-strip, .cl-knt, .cl-trees .hd, .cl-trees .tx, .cl-new .tx, .cl-form, .cl-rulefig, .cl-nnt { grid-row: auto; margin-right: 0; }
+  .cl-rawfig { margin-top: 32px; margin-inline: calc(var(--edge) * -1); }
+  .cl-rawfig figcaption { margin-left: var(--edge); }
+  .cl-trees { min-height: 0; grid-template-rows: none; }
+  .cl-trees .hd { margin: 0 0 28px; }
+  .cl-trees .tx { grid-row: 2; }
+  .cl-treebg { position: relative; inset: auto; grid-row: 3; height: 640px; margin: 28px calc(var(--edge) * -1) calc(clamp(72px, 13vh, 150px) * -1); }
+  .cl-pps { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .cl-pp.pa, .cl-pp.pb { transform: none; }
+  .cl-pp .cl-art { height: 210px; }
+  /* the map: text, then the map itself, then the buttons under it */
+  .cl-map .hd { order: 1; } .cl-maptx { order: 2; grid-column: 1 / -1 !important; margin-bottom: 0; } .cl-mapfig { order: 3; margin-top: 24px; } .cl-mapbar { order: 4; margin-top: 16px; } .cl-out { order: 5; margin-top: 4px; }
+  .cl-mapfig canvas { height: 520px; }
+  .cl-small { gap: 8px; } .cl-small .cl-kn { font-size: 16px; } .cl-small .cl-ka { height: 110px; }
+  .cl-b3 { margin-top: 36px; } .cl-b4 { margin-top: 20px; margin-right: calc(var(--edge) * -1); }
+  .cl-b3 .cl-ka { height: 220px; } .cl-b4 .cl-ka { height: 260px; }
+  .cl-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 36px; }
+  .cl-rulefig { padding-left: 0; }
+  .cl-agefig canvas { height: 420px; }
+  .cl-matfig canvas { height: 560px; }
+  .cl-bigrow { grid-template-columns: minmax(0, 1fr); } .cl-bigside { padding-top: 18px; }
+  .cl-wrongfig canvas { height: 480px; }
+}

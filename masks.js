@@ -70,17 +70,26 @@
   // a bright ridge on x-ray). Points sit on 26 lines across each band, as in a stippled engraving.
   function ribbon(N, seed) {
     const r = rngOf(seed), P = new Float32Array(N * 4), TAU = Math.PI * 2;
-    const bands = [{ R: .55, a: .2, ph: 0, tw: 5, w: .12, z: .2 }, { R: .6, a: .16, ph: 1.9, tw: -4, w: .1, z: .24 }, { R: .5, a: .23, ph: 3.8, tw: 6, w: .085, z: .16 }];
+    // five bands that disagree: each has its own size, centre, tilt and rhythm, its lines fan out and fray in places, and
+    // one line in six has come loose and wanders off on its own
+    const bands = [
+      { R: .56, a: .2, f: 7, ph: 0, tw: 5, w: .13, z: .22, ox: .02, oy: -.03, tx: .1, ty: .2 }, { R: .62, a: .15, f: 5, ph: 1.9, tw: -4, w: .11, z: .26, ox: -.05, oy: .02, tx: -.3, ty: .1 },
+      { R: .47, a: .27, f: 8, ph: 3.8, tw: 6, w: .1, z: .18, ox: .04, oy: .05, tx: .25, ty: -.35 }, { R: .68, a: .13, f: 4, ph: 5.1, tw: -7, w: .07, z: .34, ox: .03, oy: .02, tx: -.15, ty: .5 },
+      { R: .4, a: .34, f: 6, ph: 2.7, tw: 3, w: .075, z: .3, ox: -.04, oy: -.05, tx: .45, ty: .25 }];
+    const share = [.36, .65, .86, .95, 1], LINES = 17;
+    const loose = bands.map(() => Array.from({ length: LINES }, () => ({ on: r() < .17, a: .05 + .13 * r(), f: 2 + Math.floor(r() * 5), ph: r() * TAU, z: r() - .5 })));
     for (let n = 0; n < N; n++) {
-      const b = bands[n % 3], u = r() * TAU;
-      const v = ((Math.floor(r() * 26) + .5) / 26 - .5) * 2 + (r() - .5) * .01;  // striation lines across the band
-      const R = b.R * (1 + b.a * Math.sin(7 * u + b.ph) + .05 * Math.sin(3 * u + 2 * b.ph));
-      const cx = R * Math.cos(u), cy = R * Math.sin(u), cz = b.z * Math.sin(5 * u + b.ph);
-      const th = b.tw * u / 2 + 1.1 * Math.sin(7 * u + b.ph * 1.3);  // the band twists as it goes round
-      const w = b.w * (1 + .35 * Math.sin(7 * u + b.ph + 1));
-      const k = v * w * Math.cos(th), h = v * w * Math.sin(th);
-      P[4 * n] = cx + k * Math.cos(u); P[4 * n + 1] = cy + k * Math.sin(u); P[4 * n + 2] = cz + h;
-      P[4 * n + 3] = .62 + .3 * (1 - Math.pow(Math.abs(v), 6)) + .08 * r();  // band edges a touch fainter
+      const pick = r(), q = share.findIndex(s => pick <= s), b = bands[q], u = r() * TAU, line = Math.floor(r() * LINES), L = loose[q][line];
+      const v = ((line + .5) / LINES - .5) * 2 + (r() - .5) * .02;
+      const R = b.R * (1 + b.a * Math.sin(b.f * u + b.ph) + .09 * Math.sin(3 * u + 2 * b.ph) + .035 * Math.sin(11 * u + 5 * b.ph) + .07 * Math.sin(2 * u + b.ph * 3));
+      const th = b.tw * u / 2 + 1.2 * Math.sin(b.f * u + b.ph * 1.3) + .7 * Math.sin(3 * u + b.ph);  // the band twists as it goes round
+      const fray = Math.pow(Math.max(0, Math.sin(2 * u + b.ph * 1.7)), 3);                             // here it opens like an old rope
+      const w = b.w * (1 + .45 * Math.sin(b.f * u + b.ph + 1) + .9 * fray), wob = fray * .035 * Math.sin((9 + line % 5) * u + line * 2.4);
+      const off = L.on ? L.a * Math.sin(L.f * u + L.ph) : 0, k = v * w * Math.cos(th) + wob + off, h = v * w * Math.sin(th) + (L.on ? L.z * .3 : 0);
+      const x = R * Math.cos(u) + k * Math.cos(u) + b.ox, y = R * Math.sin(u) + k * Math.sin(u) + b.oy, z = b.z * Math.sin((b.f - 2) * u + b.ph) + h;
+      const dust = r() < .025 ? .1 * Math.pow(r(), .5) : .003;                                          // a little of it has shaken off
+      P[4 * n] = x + (r() - .5) * dust * 2; P[4 * n + 1] = y + (r() - .5) * dust * 2; P[4 * n + 2] = z + b.tx * x * .5 + b.ty * y * .5;
+      P[4 * n + 3] = (L.on ? .6 : .68) + .3 * (1 - Math.pow(Math.abs(v), 6)) * (1 - .4 * fray) + .08 * r();
     }
     return finish(P, N, [0, 0]);
   }

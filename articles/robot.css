@@ -1,0 +1,159 @@
+/* Robot arm: only what the kit (article.css) does not do. Spot ink is green. */
+.art-robot [hidden] { display: none !important; }
+.art-robot .sh { overflow: clip; }
+.art-robot .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.art-robot code { font-size: max(13px, .88em); }
+.art-robot .fg svg { overflow: visible; }
+.art-robot .fg svg text { font: 400 13px var(--mono); fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+.art-robot svg text.nh { paint-order: normal; stroke: none; }
+.art-robot .fg figcaption { font-size: 13px; }
+
+/* sheet 1: the wife. Quote as type, a puck as the object, a green frame in front of and behind it */
+.rb-wife { align-content: start; min-height: 940px; }
+.rb-wife .hd { grid-column: 1 / 8; grid-row: 1; margin-bottom: clamp(24px, 4vh, 44px); position: relative; z-index: 3; }
+.rb-q { grid-column: 1 / 8; grid-row: 2; margin: 0 0 clamp(28px, 5vh, 56px); font: 600 clamp(24px, 2.6vw, 42px)/1.08 var(--display); letter-spacing: -.02em; position: relative; z-index: 3; }
+.rb-q span { display: block; margin-top: .15em; font: 800 clamp(46px, 6.4vw, 118px)/.88 var(--display); letter-spacing: -.045em; }
+.rb-wife .tx { grid-row: 3; grid-column: 1 / 6; position: relative; z-index: 3; }
+.rb-puck { grid-column: 6 / -1; grid-row: 1 / 4; position: relative; align-self: stretch; margin-right: calc(var(--edge) * -.6); min-height: 560px; }
+.rb-puck canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; }
+.rb-frame { position: absolute; z-index: 0; left: 8%; top: 31%; width: 54%; aspect-ratio: 1; border: clamp(12px, 1.3vw, 20px) solid var(--spot); pointer-events: none; }
+.rb-frame.front { z-index: 2; clip-path: polygon(0 66%, 100% 66%, 100% 100%, 0 100%); }
+@media (max-width: 860px) {
+  .rb-wife { min-height: 0; }
+  .rb-puck { grid-row: auto; min-height: 0; aspect-ratio: 1 / 1; margin: 28px calc(var(--edge) * -.4) 0; }
+  .rb-wife .tx { grid-row: auto; }
+}
+
+/* sheet 2: the eyes. The drawn picture bleeds off the left edge, the flat board and the grid sit beside it */
+.rb-eyes { align-content: start; }
+.rb-eyes .hd { grid-row: 1; grid-column: 1 / 11; }
+.rb-photo { grid-column: 1 / 9; grid-row: 2 / 4; margin-left: calc(var(--edge) * -1); }
+.rb-photo figcaption { margin-left: var(--edge); }
+.rb-photo canvas { background: #16171a; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+.rb-warp { grid-column: 9 / 12; grid-row: 2; align-self: start; margin-left: 18px; }
+.rb-grid { grid-column: 9 / 12; grid-row: 3; align-self: end; margin-left: 18px; }
+.rb-warp canvas { width: 100%; aspect-ratio: 700 / 600; background: #16171a; }
+.rb-grid canvas { width: 100%; aspect-ratio: 700 / 600; }
+.rb-eyes .tx { grid-row: 4; grid-column: 1 / 7; margin-top: clamp(28px, 5vh, 56px); }
+.rb-ctl { grid-row: 4; grid-column: 8 / -1; margin-top: clamp(28px, 5vh, 56px); }
+.rb-eyes .nt { grid-row: 5; grid-column: 8 / -1; margin-top: 28px; }
+.rb-say { margin: 14px 0 0; font: 400 14px/1.5 var(--mono); color: var(--ink-2); min-height: 4.5em; }
+.rb-eyes .ctl, .rb-float .ctl { margin: 0; }
+@media (max-width: 860px) { .rb-photo { margin-right: calc(var(--edge) * -1); } .rb-warp, .rb-grid { margin-left: 0; } .rb-eyes > * { grid-row: auto !important; grid-column: 1 / -1 !important; } .rb-photo { margin-left: calc(var(--edge) * -1); } .rb-warp { margin-top: 24px; } }
+
+/* sheet 3: the flood. One column of the board bleeds off the top and the bottom; the heading sits across its gap */
+.rb-float { align-content: start; min-height: 1100px; grid-template-rows: 28vh auto auto 1fr; }
+.rb-colfig { position: absolute; grid-area: auto; left: 14%; width: min(25%, 350px); top: 0; bottom: 0; margin: 0; z-index: 0; }
+.rb-colfig canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.rb-float .hd { grid-column: 7 / -1; grid-row: 2; position: relative; z-index: 1; margin-bottom: clamp(20px, 3vh, 36px); align-self: end; }
+.rb-float .tx { grid-column: 7 / 12; grid-row: 3; position: relative; z-index: 1; }
+.rb-ctl2 { grid-column: 7 / 12; grid-row: 4; margin-top: 28px; position: relative; z-index: 1; }
+.rb-float .rb-say { color: var(--ink); min-height: 6em; }
+@media (max-width: 860px) {
+  .rb-float { min-height: 0; grid-template-rows: none; }
+  .rb-colfig { position: relative; left: auto; width: 190px; height: 640px; grid-column: 1 / -1; margin: calc(clamp(72px, 13vh, 150px) * -1) auto 0; }
+  .rb-float .hd, .rb-float .tx, .rb-ctl2 { grid-column: 1 / -1; grid-row: auto; margin-top: 28px; }
+}
+
+/* sheet 4: the taught cells. The board is the object, the gripper comes in over the chosen cell */
+.rb-cells { align-content: start; }
+.rb-cellfig { grid-column: 1 / 8; grid-row: 1 / 4; margin-left: calc(var(--edge) * -.4); }
+.rb-cellfig svg { width: 100%; height: auto; aspect-ratio: var(--ar, 1); overflow: hidden !important; }
+.rb-cells .hd { grid-column: 8 / -1; grid-row: 1; }
+.rb-cells .tx { grid-column: 8 / -1; grid-row: 2; }
+.rb-cells .nt { grid-column: 8 / -1; grid-row: 3; margin-top: 32px; align-self: start; }
+.rb-cell { cursor: pointer; }
+.rb-cell .hit { fill: transparent; }
+.rb-cell:hover .hit, .rb-cell.sel .hit { fill: var(--line); }
+.rb-cell:focus-visible { outline: none; } .rb-cell:focus-visible .hit { stroke: var(--spot); stroke-width: 6px; }
+.rb-hand { transition: transform .7s cubic-bezier(.3, .7, .2, 1); pointer-events: none; }
+.rb-cells #rb-cell-say { min-height: 5em; }
+@media (max-width: 860px) { .rb-cellfig, .rb-cells .hd, .rb-cells .tx, .rb-cells .nt { grid-row: auto; grid-column: 1 / -1; } .rb-cellfig { margin: 0 calc(var(--edge) * -1) 0 0; } .rb-cells .hd { margin-top: 32px; } }
+@media (prefers-reduced-motion: reduce) { .rb-hand { transition: none; } }
+
+/* sheet 5: the mat in the camera's view. One big canvas, the words beside it */
+.rb-mm { align-content: start; }
+.rb-mm .hd { grid-column: 1 / 5; grid-row: 1; }
+.rb-matfig { grid-column: 5 / -1; grid-row: 1 / 4; margin-right: calc(var(--edge) * -1); margin-bottom: 28px; }
+.rb-matfig canvas { width: 100%; height: auto; aspect-ratio: 4 / 3; touch-action: none; cursor: crosshair; }
+.rb-mm .tx { grid-column: 1 / 5; grid-row: 2; }
+.rb-mm .nt { grid-column: 5 / 10; grid-row: 4; }
+#rb-mm-say { min-height: 3em; }
+.art-robot .rb-matfig canvas:focus-visible { outline: 3px solid var(--spot) !important; outline-offset: -3px; }
+@media (max-width: 860px) { .rb-mm > * { grid-row: auto !important; grid-column: 1 / -1 !important; } .rb-matfig { margin: 24px calc(var(--edge) * -1) 0; } .rb-mm .tx { margin-top: 28px; } .rb-mm .nt { margin-top: 28px; } }
+
+/* sheet 6: the arm. One big side view, the table seen from above inset on its empty right */
+.rb-ik { align-content: start; }
+.rb-ik .hd { grid-column: 1 / 9; grid-row: 1; }
+.rb-ik .tx { grid-column: 1 / 7; grid-row: 2; }
+.rb-ik .nt { grid-column: 9 / -1; grid-row: 2; align-self: start; }
+.rb-side { grid-row: 3; position: relative; margin-top: clamp(24px, 4vh, 48px); }
+.rb-side > svg { display: block; width: min(100%, calc(94vh * 520 / 340)); margin: 0 auto; height: auto; aspect-ratio: 520 / 340; touch-action: pan-y; cursor: crosshair; overflow: hidden !important; }
+.rb-grab { position: absolute; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; touch-action: none; z-index: 2; left: 0; top: 0; }
+.rb-side { display: flow-root; }
+.rb-top { float: right; width: 340px; margin: 18px var(--edge) 0 0; }
+.rb-top svg { width: 100%; height: auto; aspect-ratio: 480 / 410; touch-action: pan-y; cursor: crosshair; overflow: hidden !important; }
+.rb-top figcaption { margin: 6px 0 0 !important; font-size: 13px; }
+.rb-ghost { fill: none; stroke: var(--ink); stroke-opacity: .38; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.rb-lead { stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; fill: none; }
+.rb-ik-ctl { grid-row: 4; grid-column: 1 / -1; margin-top: 14px; }
+.rb-read { margin: 0; font: 400 14px/1.5 var(--mono); color: var(--ink-2); min-height: 3em; max-width: 90ch; }
+.rb-ik-ctl .ctl { margin-bottom: 10px; }
+.art-robot .rb-side svg:focus-visible, .art-robot .rb-top svg:focus-visible { outline: 3px solid var(--spot) !important; outline-offset: -3px; }
+@media (max-width: 860px) {
+  .rb-ik > * { grid-row: auto !important; } .rb-ik .hd, .rb-ik .tx, .rb-ik .nt { grid-column: 1 / -1; }
+  .rb-ik .hd { order: 1; } .rb-side { order: 2; margin-top: 8px; } .rb-ik .nt { order: 1; } .rb-ik-ctl { order: 3; } .rb-ik .tx { order: 4; }
+  .rb-side > svg { width: 100%; } .rb-top { float: none; width: 100%; margin: 18px 0 0; } .art-robot .rb-top figcaption { margin-inline: var(--edge) !important; }
+}
+@media (min-width: 861px) and (max-width: 1180px) { .rb-top { width: 300px; } }
+
+/* sheet 7: the fit, on the mat itself, the big number behind it */
+.rb-fit { align-content: start; }
+.rb-fit .big { grid-column: 1 / -1; grid-row: 1; align-self: start; font-size: clamp(80px, 17vw, 300px); position: relative; z-index: 0; }
+.rb-fit .big small { position: absolute; right: 0; top: .12em; margin: 0; width: 22ch; max-width: none; z-index: 2; }
+.rb-matflat { grid-row: 1 / 3; align-self: end; margin-top: clamp(100px, 15.5vw, 300px); position: relative; z-index: 1; }
+.rb-matflat canvas { width: 100%; height: auto; aspect-ratio: 294 / 162; }
+.rb-fit .tx { grid-column: 1 / 8; grid-row: 3; margin-top: clamp(36px, 6vh, 72px); max-width: none; columns: 1; }
+.rb-fit .tx .hd { grid-column: auto; margin-bottom: 22px; }
+@media (min-width: 1100px) { .rb-fit .tx { grid-column: 1 / 12; columns: 2; column-gap: calc(var(--col) * 2); } .rb-fit .tx .hd { column-span: all; } .rb-fit .tx p { break-inside: avoid-column; } }
+@media (max-width: 860px) { .rb-fit .big { font-size: 24vw; } .rb-fit .big small { position: static; width: auto; margin-top: 16px; } .rb-matflat, .rb-fit .tx { grid-row: auto; } .rb-matflat { margin-top: 28px; } .rb-fit .tx { grid-column: 1 / -1; } }
+
+/* sheet 8: where it stands. Three words as the object, the last line and the token on empty paper */
+.rb-state { isolation: isolate; align-content: start; }
+.rb-state .hd { grid-column: 1 / -1; margin-bottom: clamp(28px, 5vh, 56px); }
+.rb-row { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col); padding: clamp(18px, 3vh, 32px) 0; border-top: 1.5px solid var(--ink); align-items: start; position: relative; }
+.rb-w { grid-column: 1 / 6; margin: 0; font: 800 clamp(48px, 8.4vw, 150px)/.85 var(--display); letter-spacing: -.05em; position: relative; }
+.rb-row .tx { grid-column: 6 / -1; margin: 0; padding: 0; list-style: none; max-width: 60ch; }
+.rb-row .tx li + li { margin-top: .9em; }
+.rb-row:nth-of-type(1) .rb-w::before { content: ""; position: absolute; z-index: -1; left: -.04em; right: -.06em; bottom: .02em; height: .3em; background: var(--spot); }
+.rb-row:nth-of-type(2) .rb-w { color: transparent; -webkit-text-stroke: 2px var(--ink); }
+.rb-row:nth-of-type(3) .rb-w { color: var(--ink-3); }
+.rb-state .nt { grid-column: 6 / 11; margin-top: 36px; }
+.rb-last { grid-column: 1 / 8; margin: clamp(80px, 16vh, 200px) 0 0; font: 800 clamp(44px, 7vw, 124px)/.88 var(--display); letter-spacing: -.045em; text-wrap: balance; }
+.rb-token { grid-column: 8 / -1; -webkit-mask-image: linear-gradient(to right, transparent, #000 9%); mask-image: linear-gradient(to right, transparent, #000 9%); align-self: end; justify-self: end; width: min(100%, 520px); height: auto; margin-top: clamp(80px, 16vh, 200px); }
+@media (max-width: 860px) { .rb-row { display: block; } .rb-w { font-size: 17vw; margin-bottom: 14px; } .rb-state .nt, .rb-last, .rb-token { grid-column: 1 / -1; } .rb-token { justify-self: start; margin-top: 36px; width: 70%; } }
+
+/* 1024 cover: the lead must not lie on the arm */
+@media (max-width: 1180px) and (min-width: 861px) { .art-robot .cv-foot .lead { max-width: 24ch; } }
+
+/* the photographs. A short film on a dark sheet, its top and sides faded out so that only the table and the arm's hand stay */
+.rb-clip { align-content: start; }
+.rb-clip .hd { grid-column: 9 / -1; grid-row: 1; margin-bottom: 24px; }
+.rb-clip .tx { grid-column: 9 / -1; grid-row: 2; align-self: start; }
+.rb-clipfig { grid-column: 1 / 9; grid-row: 1 / span 3; margin-left: calc(var(--edge) * -1); max-width: calc((100vh - 190px) * 864 / 804 + var(--edge)); }
+.rb-clipbox { position: relative; aspect-ratio: 864 / 804; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 42%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to bottom, transparent 0, #000 42%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); mask-composite: intersect; }
+.rb-clipbox video { width: 100%; height: 100%; object-fit: cover; background: transparent; }
+.rb-clipctl { margin: 14px 0 0 var(--edge); }
+.rb-clipfig figcaption { margin-left: var(--edge); }
+@media (max-width: 860px) { .rb-clipfig { grid-row: auto; margin: 0 calc(var(--edge) * -1); max-width: none; } .rb-clip .hd, .rb-clip .tx { grid-row: auto; } .rb-clip .tx { margin-top: 28px; } .rb-clipctl { margin-left: var(--edge); } }
+
+/* the arm as it stood, cut out and printed in dots; a green frame passes behind it and in front of its middle */
+.rb-built { align-content: start; min-height: clamp(760px, 100vh, 1000px); }
+.rb-armfig { --h: min(clamp(520px, calc(100vh - 200px), 900px), 150vw); --w: calc(var(--h) * .402); grid-column: 1 / 6; grid-row: 1 / span 3; width: var(--w); margin-left: clamp(0px, 3vw, 60px); position: relative; }
+.rb-armshot { position: relative; z-index: 1; display: block; width: var(--w); height: var(--h); }
+.rb-aframe { position: absolute; z-index: 0; left: -48%; width: 196%; top: 34%; height: 30%; border: clamp(12px, 1.3vw, 20px) solid var(--spot); pointer-events: none; }
+.rb-aframe.front { z-index: 2; clip-path: polygon(0 62%, 100% 62%, 100% 100%, 0 100%); }
+.rb-built .hd { grid-column: 6 / -1; grid-row: 1; align-self: end; margin-bottom: 28px; position: relative; z-index: 3; font-size: clamp(40px, 6.4vw, 118px); }
+.rb-built .tx { grid-column: 6 / 11; grid-row: 2; align-self: start; position: relative; z-index: 3; }
+@media (max-width: 860px) { .rb-built { min-height: 0; } .rb-armfig { --h: min(130vw, 640px); grid-row: auto; margin: 0 auto; } .rb-aframe { left: -30%; width: 160%; } .rb-built .hd, .rb-built .tx { grid-row: auto; } .rb-built .hd { margin-top: 28px; } }

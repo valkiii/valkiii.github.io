@@ -1,0 +1,94 @@
+/* Precog: only what the shared kit (article.css) does not do. Each sheet is one big picture and the words sit on it. */
+.art-precog .sh { overflow: clip; }
+.art-precog .sh > :not(.pc-stage) { position: relative; z-index: 1; }
+.art-precog canvas { display: block; width: 100%; }
+.art-precog .cv-art img { position: relative; z-index: 1; }
+.art-precog .fg figcaption { max-width: 56ch; }
+.art-precog .big { color: var(--ink); }
+.art-precog { --pc-black: #0b0a09; --pc-white: #ece6da; }   /* a black that stays black on both papers */
+
+.pc-out { margin: 14px 0 0; font: 400 14px/1.5 var(--mono); color: var(--ink); min-height: 1.5em; }
+.pc-sliders { display: flex; flex-wrap: wrap; gap: 6px 36px; margin-top: 16px; }
+.pc-sliders label, .pc-range { display: grid; gap: 4px; font: 400 13px/1.3 var(--mono); }
+.pc-sliders input[type="range"], .pc-range input { width: min(320px, 100%); min-height: 44px; accent-color: var(--ink); cursor: pointer; margin: 0; }
+.pc-range { margin-left: 8px; }
+.pc-range input { width: min(240px, 60vw); min-height: 32px; }
+.art-precog .ctl button:focus-visible, .art-precog input:focus-visible { outline: 3px solid var(--spot); outline-offset: 3px; }
+.art-precog .pc-stage { margin: 0; z-index: 0; }
+.art-precog .pc-stage canvas { height: 100%; }
+
+/* what it does: heading and the sentence that says it, then the hand bigger than the sheet's left and bottom edges */
+.pc-takes { --stage: clamp(760px, 62vw, 980px); grid-template-rows: auto var(--stage) auto auto; }
+.art-precog .pc-takes > .pc-stage { position: relative; height: var(--stage); grid-row: 2 !important; grid-column: 1 / -1 !important; margin: -60px calc(var(--edge) * -1) 24px; }
+.pc-takes .hd { grid-row: 1; grid-column: 1 / 7; margin: 0; }
+.pc-takes .pc-lead { grid-row: 1; grid-column: 8 / -1; margin: 0; max-width: none; }
+.pc-bar { grid-row: 3; grid-column: 1 / -1; }
+.pc-bar .ctl { margin: 0; align-items: center; }
+.pc-bar .pc-out { margin-top: 12px; }
+.pc-takes .tx:not(.pc-lead) { grid-row: 4; margin-top: 32px; } .pc-takes .nt { grid-row: 4; margin-top: 32px; }
+
+/* try it */
+.pc-livefig canvas#pc-live { aspect-ratio: 1.28; cursor: crosshair; touch-action: pan-y; background: none; }
+.pc-livefig canvas#pc-bars { height: 132px; margin-bottom: 8px; }
+.pc-livefig canvas:focus-visible { outline-offset: -4px; }
+.pc-livefig .ctl { margin: 14px 0 0; }
+
+/* pinch: the hand is drawn over the big number */
+.pc-pinchfig canvas { aspect-ratio: 1 / 1.1; touch-action: pan-y; cursor: grab; }
+.pc-pinchfig .pc-sliders, .pc-pinchfig .pc-out { margin-inline: 0; }
+.pc-pinchfig canvas:focus-visible { outline-offset: -4px; }
+.pc-unit { margin: 0; font: 400 clamp(17px, 1.5vw, 22px)/1.4 var(--body); max-width: 20ch; }
+.pc-tenfig canvas { aspect-ratio: 1440 / 640; }
+.pc-tenfig .pc-sliders, .pc-tenfig .pc-out { margin-inline: var(--edge); }
+.pc-dockfig canvas { height: clamp(560px, 50vw, 724px); }
+.pc-dockfig .ctl { margin: 16px var(--edge) 0; } .pc-dockfig .pc-out { margin-inline: var(--edge); }
+
+/* the 32 hands are the sheet */
+.art-precog .pc-dtw > .pc-stage { position: absolute; inset: 0; height: auto; z-index: 2; pointer-events: none; grid-area: auto !important; }
+
+/* the black frame */
+.pc-broke { padding-top: 0 !important; }
+:root:not([data-theme="light"]) .pc-broke { background: var(--bg); --bg: #CBC1B1; --bg-2: #C2B7A6; --ink: #231F1C; --ink-hi: #1C1916; --ink-2: #342F2A; --ink-3: #554E46; --line-2: rgba(35, 31, 28, .38); --spot: var(--spot-light); }   /* light paper in both themes, so the frame reads black */
+.pc-cam { grid-column: 1 / -1; position: relative; margin-inline: calc(var(--edge) * -1); height: clamp(500px, 48.6vw, 700px); container-type: inline-size; z-index: 1; }
+.pc-blk { position: absolute; left: 36%; right: -40%; top: 0; bottom: 0; background: var(--pc-black); border: 1px solid var(--ink); }
+.pc-cam canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; }
+.pc-h { position: absolute; left: var(--edge); top: 8%; width: 60cqw; margin: 0 !important; z-index: 3; clip-path: inset(0 calc(24cqw + var(--edge)) 0 0); }   /* the dark copy stops at the frame, the light copy takes over */
+.pc-hin { position: absolute; left: 36%; right: 0; top: 0; bottom: 0; overflow: hidden; z-index: 4; color: var(--pc-white); pointer-events: none; }
+.pc-hin .pc-h { left: calc(var(--edge) - 36cqw); color: var(--pc-white); clip-path: none; }
+.pc-lb { position: absolute; bottom: 18px; z-index: 3; font: 400 13px/1.3 var(--mono); }
+.pc-lb.a { left: calc(36cqw + 18px); color: var(--pc-white); } .pc-lb.b { left: var(--edge); color: var(--ink); }
+.pc-cap { grid-column: 1 / -1; margin: 12px 0 0; font: 400 13px/1.5 var(--mono); color: var(--ink-2); }
+.pc-broke .tx { margin-top: 56px; }
+
+/* not yet */
+.art-precog .pc-ledger > .pc-stage { position: absolute; inset: 0; height: auto; grid-area: auto !important; }
+
+@media (min-width: 861px) {
+  .pc-live .hd { grid-column: 1 / 5; grid-row: 1; margin-bottom: 28px; } .pc-live .tx { grid-column: 1 / 5; grid-row: 2; max-width: none; } .pc-live .nt { grid-column: 1 / 5; grid-row: 3; margin-top: 32px; }
+  .pc-live .pc-livefig { grid-column: 5 / -1; grid-row: 1 / span 3; margin-right: calc(var(--edge) * -1); margin-left: 24px; }
+  .pc-pinch .hd { grid-row: 1; grid-column: 1 / 5; align-self: start; margin: 0; }
+  .pc-pinch .pc-unit { grid-row: 1; grid-column: 5 / 9; align-self: start; margin-top: clamp(120px, 15.5vw, 250px); }
+  .pc-pinch .big { grid-row: 1; grid-column: 5 / -1; align-self: start; }
+  .pc-pinch .tx { grid-row: 1; grid-column: 1 / 5; align-self: end; max-width: none; }
+  .pc-pinch .pc-pinchfig { grid-row: 1; grid-column: 5 / -1; margin-right: calc(var(--edge) * -1); z-index: 2; }
+  .pc-pinch .nt { grid-row: 2; grid-column: 1 / 5; margin-top: 32px; }
+  .pc-ten .hd { grid-row: 1; grid-column: 1 / 9; } .pc-ten .pc-tenfig { grid-row: 2; margin-bottom: clamp(28px, 5vh, 60px); }
+  .pc-ten .tx { grid-row: 3; grid-column: 1 / 6; max-width: none; } .pc-ten .tx.r { grid-column: 6 / 11; grid-row: 3; } .pc-ten .nt { grid-row: 3; grid-column: 11 / -1; }
+  .pc-dock .hd { grid-row: 1; } .pc-dock .pc-dockfig { grid-row: 2; margin-bottom: clamp(28px, 5vh, 60px); } .pc-dock .tx { grid-row: 3; grid-column: 1 / 7; max-width: none; } .pc-dock .nt { grid-row: 3; grid-column: 9 / -1; }
+  .pc-dtw .hd { grid-row: 1; grid-column: 1 / 10; } .pc-dtw .tx { grid-row: 2; grid-column: 1 / 7; max-width: none; } .pc-dtw .nt { grid-row: 2; grid-column: 9 / -1; }
+  .pc-ledger .hd { grid-row: 1; grid-column: 1 / 7; } .pc-ledger .tx { grid-row: 2; grid-column: 1 / 6; max-width: none; } .pc-ledger .nt { grid-row: 3; grid-column: 1 / 5; margin-top: 32px; }
+}
+@media (min-width: 861px) and (max-width: 1199px) { .pc-pinch .pc-unit { grid-column: 5 / 7; max-width: none; font-size: 16px; } }
+@media (max-width: 860px) {
+  .pc-takes { --stage: 640px; grid-template-rows: auto auto var(--stage) auto auto auto; }
+  .art-precog .pc-takes > .pc-stage { grid-row: 3 !important; margin: 0 calc(var(--edge) * -1); }
+  .pc-takes .hd { grid-row: 1; grid-column: 1 / -1; } .pc-takes .pc-lead { grid-row: 2; grid-column: 1 / -1; margin-top: 20px; } .pc-bar { grid-row: 4; margin-top: 20px; } .pc-takes .tx:not(.pc-lead) { grid-row: 5; } .pc-takes .nt { grid-row: 6; }
+  .pc-livefig canvas#pc-live { aspect-ratio: .8; } .pc-livefig canvas#pc-bars { height: 118px; }
+  .pc-live .hd { margin-top: 28px; }
+  .pc-pinchfig canvas { aspect-ratio: .56; } .pc-pinch .hd { grid-row: 1; } .pc-pinch .big { grid-row: 2; margin-top: 20px; } .pc-pinch .pc-unit { grid-row: 3; } .pc-pinch .pc-pinchfig { grid-row: 4; margin-top: 0; z-index: 2; } .pc-pinch .tx { grid-row: 5; } .pc-pinch .nt { grid-row: 6; } .pc-pinch .big { font-size: 38vw; }
+  .pc-tenfig canvas { aspect-ratio: auto; height: 600px; }
+  .pc-dockfig canvas { height: 600px; }
+  .art-precog .pc-dtw > .pc-stage { position: static; height: auto; pointer-events: auto; grid-area: 2 / 1 / 3 / -1 !important; margin-top: 28px; } .pc-dtw .hd { grid-row: 1; } .pc-dtw .pc-stage canvas { height: auto; aspect-ratio: 1 / 3.5; } .pc-dtw .tx { grid-row: 3; } .pc-dtw .nt { grid-row: 4; }
+  .pc-cam { height: 560px; } .pc-blk { left: 44%; } .pc-hin { left: 44%; } .pc-hin .pc-h { left: calc(var(--edge) - 44cqw); } .pc-lb.a { left: calc(44cqw + 14px); } .pc-lb.b { display: none; } .pc-h { width: 74cqw; clip-path: inset(0 calc(30cqw + var(--edge)) 0 0); }
+  .art-precog .pc-ledger > .pc-stage { position: static; height: 580px; grid-area: 2 / 1 / 3 / -1 !important; margin-top: 32px; } .pc-ledger .hd { grid-row: 1; } .pc-ledger .tx { grid-row: 3; } .pc-ledger .nt { grid-row: 4; }
+}

@@ -1,4 +1,170 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
-<meta http-equiv="refresh" content="0; url=../../showcase/claudesphere/"><link rel="canonical" href="../../showcase/claudesphere/"></head>
-<body><p><a href="../../showcase/claudesphere/">Continue to the full story →</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Every prompt I sent, as a sphere · Valerio Ciotti</title>
+<meta name="description" content="Turns Claude Code session transcripts into a sphere of dots, one per prompt, that can also live on the desktop as a wallpaper. A masked public version is on GitHub.">
+<meta name="theme-color" content="#CBC1B1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
+<script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
+(function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/claudesphere.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/claudesphere/"><meta property="og:title" content="Every prompt I sent, as a sphere · Valerio Ciotti"><meta property="og:description" content="Turns Claude Code session transcripts into a sphere of dots, one per prompt, that can also live on the desktop as a wallpaper. A masked public version is on GitHub."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-claudesphere.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/claudesphere/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Every prompt I sent, as a sphere · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-claudesphere.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<body class=" vc" data-variant="vc">
+<div class="grain" aria-hidden="true"></div>
+<svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<p class="margin-text" aria-hidden="true">VALERIO CIOTTI — DATA SCIENTIST · NETWORK SCIENTIST · TINKERER — PROJECTS — FIG.32</p><header class="top">
+<a class="brand" href="../../">Valerio<i aria-hidden="true"> / </i><span class="sr-gap"> </span>Ciotti</a>
+  <nav aria-label="Sections">
+<a href="../../">Orbit</a><a href="../" aria-current="page">Portfolio</a><a href="../../writing/">Writing</a><a href="../../research/">Research</a><a href="../../study-group/">Study group</a><a href="../../about/">About</a>  </nav>
+  <button class="mode" type="button" aria-label="Switch between paper and x-ray"><span data-m="light">Paper</span> / <span data-m="dark">X-ray</span></button>
+</header>
+<script>
+(function () {
+  var b = document.querySelector(".mode"), root = document.documentElement;
+  function mark() { b.querySelectorAll("span").forEach(function (s) { s.toggleAttribute("data-on", s.dataset.m === root.dataset.theme); }); b.setAttribute("aria-pressed", root.dataset.theme === "dark"); }
+  b.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mono-theme", root.dataset.theme); } catch (e) {}
+    mark(); document.dispatchEvent(new CustomEvent("themechange"));
+  });
+  mark();
+})();
+</script>
+<main>
+<style>.art { --spot-light: #5A3F7B; --spot-dark: #A288C8; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-claudesphere ink-purple">
+<header class="cv" data-demo="../../media/stories/claudesphere/demo.json">
+  <p class="cv-top"><b>claudesphere // Prompts</b><span>Prototype, November 2026</span></p>
+  <h1>Every prompt I sent, as a sphere</h1>
+  <figure class="cv-art" style="--ar: 1.049" data-lens-home="703 56 448 488"><img class="lt" src="../../media/art/claudesphere.webp?v=6b2c1405" alt="A sphere made of thousands of dots, denser at its core, with a purple ring around it" width="1400" height="1335"><img class="dk" src="../../media/art/claudesphere-dark.webp?v=6b2c140f" alt="A sphere made of thousands of dots, denser at its core, with a purple ring around it" width="1400" height="1335"></figure>
+
+  <div class="cv-foot"><p class="lead">Turns Claude Code session transcripts into a sphere of dots, one per prompt, that can also live on the desktop as a wallpaper. A masked public version is on GitHub.</p><dl><div><dt>Prompts in the public demo</dt><dd class="n">1,266</dd></div><div><dt>Status</dt><dd>prototype, wallpaper app not in the public repo</dd></div></dl></div>
+</header>
+
+<section class="sh cs-why">
+  <figure class="fg cs-core" aria-hidden="true"><img class="lt print" src="../../media/art/claudesphere.webp?v=6b2c1405" alt="" width="1400" height="1335" loading="lazy"><img class="dk print" src="../../media/art/claudesphere-dark.webp?v=6b2c140f" alt="" width="1400" height="1335" loading="lazy"></figure>
+  <h2 class="hd">A log nobody reads</h2>
+  <div class="tx">
+    <p>I work with Claude Code most days. It is a program I type requests to, and it does the work in my files; each request is a prompt. After a while I noticed that all of that work had become invisible. Every session ends up as a long log file, and nobody reads a log. I wanted something to look at instead.</p>
+    <p>So every prompt I send is now one dot. The dots sit on a sphere that turns slowly, the first day at the centre and today at the surface, and my projects grow outward from the middle like rays. It is a picture of a working relationship, drawn from the things I actually said. I also run it as a wallpaper behind my desktop icons, so the months of work are something I see every day, and I do not have to open anything.</p>
+  </div>
+  <aside class="nt"><p>Every sphere here is drawn from the demo that ships with the code: 1,266 invented prompts. Mine is built from my real prompts and stays private. These are printed in ink, without the lines between prompts.</p></aside>
+</section>
+
+<section class="sh flip cs-dot">
+  <h2 class="hd">One line of the log, one dot</h2>
+  <div class="cs-left">
+    <div class="tx">
+      <p>Each conversation with Claude Code is a session, saved as a file with a line for every event, so the data was already on my disk. A small script keeps two kinds of line: the prompts I typed, and the tool calls, which are Claude opening a file, changing one or running a command. Claude Code deletes old sessions after a while, so the script keeps its own archive and the sphere keeps growing. Press the button to watch it read eleven lines I made up.</p>
+    </div>
+    <div class="ctl" role="group" aria-label="Reader"><button type="button" id="cs-dot-play">Read a session</button><button type="button" id="cs-dot-step">Next line</button></div>
+    <ol class="cs-log" id="cs-log" aria-label="Eleven invented lines of a transcript, with what the reader does with each"></ol>
+    <p class="cs-out" id="cs-dot-out" role="status" aria-live="polite"></p>
+    <div class="tx cs-t2">
+      <p>It skips the rest: results coming back from tools, system notices, and the helpers Claude starts in the background. An interruption is not a prompt either, but the prompt before it gets a flag. A prompt starting with “no”, “wrong” or “again” gets a correction flag, and thanks get a praise flag. Those are guesses from the wording.</p>
+    </div>
+  </div>
+  <figure class="fg cs-dotfig"><canvas id="cs-dot" role="img" aria-label="A line from the centre to the surface of a sphere with up to three large stippled discs on it, one for each prompt the reader has kept. The first prompt has 10 words and 3 tool calls and no flag. The second has 8 words and 1 tool call, a purple ring for a correction and a dashed ring for an interrupt. The third has 5 words, no tool calls and a purple square for praise."></canvas></figure>
+  <aside class="nt"><p>The log lines are invented, the sorting is the real one. The more work a prompt set off, the bigger its dot, so a short prompt can be a big one. If I only typed “continue”, the dot goes where the conversation already was.</p></aside>
+</section>
+
+<section class="sh cs-depth">
+  <h2 class="hd">Depth is time</h2>
+  <figure class="fg cs-depthfig"><canvas id="cs-depth" tabindex="0" role="application" aria-label="The demo sphere in grainy ink, turning slowly, cropped by the right edge. Drag it or use the arrow keys to turn it. The slider cuts it at a day: newer prompts come away and are left as pale dots, and a purple skin marks the layer under the cut." aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown"></canvas></figure>
+  <div class="tx">
+    <p>The first day sits near the centre and the last one at the surface, with a little random shake so the dots do not hide each other. The oldest work ends up in the middle. Turn it with the pointer or the arrow keys. The slider peels the newest days off: a purple skin marks the layer just under the knife, and the pale dots are what has come away.</p>
+    <p>The days are the demo's: 91 made-up days, so the middle of this sphere is not my first day.</p>
+  </div>
+  <div class="cs-peel">
+    <label for="cs-peel">Peel back to day</label>
+    <input type="range" id="cs-peel" min="0" max="90" value="90" aria-describedby="cs-peel-out">
+    <div class="ctl"><button type="button" id="cs-grow">Grow from the centre</button></div>
+    <p class="cs-out" id="cs-peel-out" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="sh flip cs-rays">
+  <h2 class="hd">Projects grow outward as rays</h2>
+  <figure class="fg cs-raysfig"><canvas id="cs-rays" role="img" aria-label="One ray of dots, the biggest project of the demo, grows from a point at the bottom left to the top right as a stippled cone with its 131 prompts as large dots. Two thinner rays from the same point lean towards the lower right, with 23 and 8 prompts. A purple ring passes behind the lower half of the cones and in front of the upper half."></canvas></figure>
+  <div class="tx">
+    <p>Every project gets its own direction, close to others on the same theme, and the program keeps nudging them apart. The more prompts a project has, the wider its ray. This is the biggest project in the demo, with its 131 prompts, and the two slivers beside it are the 21st and the 41st biggest, with 23 and 8. Merging a project into one big blob would have been simpler. I turned that down: every single dot stays.</p>
+  </div>
+  <aside class="nt"><p>The ray is Project 14 of the demo. The grain is my drawing of the room it takes up.</p></aside>
+</section>
+
+<section class="sh solid cs-mask">
+  <h2 class="hd">What masking does to a prompt</h2>
+  <p class="cs-text" id="cs-mask" aria-live="polite"></p>
+  <div class="cs-step">
+    <label for="cs-mask-step">Rules applied</label>
+    <input type="range" id="cs-mask-step" min="0" max="12" value="11" aria-describedby="cs-mask-name">
+    <button type="button" class="btn" id="cs-mask-words" aria-pressed="false">Add Sam to the words to hide</button>
+    <p class="cs-name" id="cs-mask-name"></p><p class="cs-pat" id="cs-mask-out" role="status"></p>
+  </div>
+  <div class="tx">
+    <p>The public version keeps no prompt text unless you switch it on. If you do, every prompt goes through nine rules, twice, and is cut to 110 characters. Slide through them on a prompt I invented for this page.</p>
+    <p>Masking is pattern matching, and it misses things. Here the name Sam survives all nine rules until I add it to the list of words to hide. The rule for secrets hides the word after “token”, which here is “is”. The key itself is caught one rule later, because it is long.</p>
+  </div>
+  <aside class="nt"><p>The prompt is invented, and the address, the email and the number are reserved example values.</p></aside>
+</section>
+
+<section class="sh flip cs-wall">
+  <figure class="fg cs-wallfig"><canvas id="cs-wall" role="img" aria-label="A drawing of a Mac desktop. A huge sphere of dots turns behind a flat menu bar with the app's circle-in-circle symbol and behind three folder outlines. One session of the demo is joined by a purple line through its dots. A window on the left holds the text."></canvas></figure>
+  <div class="cs-win">
+    <div class="cs-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="cs-wbody">
+      <h2 class="hd s">The sphere behind my icons</h2>
+      <div class="tx">
+        <p>The wallpaper is a small Mac menu bar app. It opens a borderless window on every screen, at the level of the desktop picture, with the same page inside and the panels hidden. The window ignores the mouse, so clicks go straight through to the desktop. Every nine seconds it picks a bright dot at the front and lights the rest of its session, the purple line here.</p>
+        <p>At first it ate my battery, so it now draws far less. It never shows the text of a prompt, because people see my desktop when I share my screen. It picks up new prompts every six hours, as long as it is running. The app is not in the public repository.</p>
+      </div>
+      <p class="cs-fine">The desktop is a drawing. The sphere and the line are the demo's.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sh cs-not">
+  <h2 class="hd">The empty outer shell</h2>
+  <div class="tx">
+    <p>The dots on the outer shell are not prompts, they only mark the surface. The purple ones just under it are the prompts of the demo's last day. On my own sphere, tomorrow's will take the surface and push today's a little inward.</p>
+  </div>
+  <figure class="fg bleed cs-shellfig"><canvas id="cs-shell" role="img" aria-label="The outer shell of the sphere, a skin of fine grain, turning slowly and cut by the bottom edge of the page. Just under it sit the purple dots of the last day of the demo."></canvas></figure>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="https://github.com/valkiii/claudesphere" target="_blank" rel="noopener">Code on GitHub</a><a class="btn" href="../">All projects</a></p>
+<ol class="refs"><li>All the spheres are drawn from the demo in the public repository.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
+  <h2 class="sub">Comments</h2>
+  <p class="meta">Sign in with GitHub to leave a comment or react.</p>
+  <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
+    data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/claudesphere"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
+    data-loading="lazy" crossorigin="anonymous" async></script>
+</section>
+</div>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
+</main>
+<footer class="foot">
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
+  <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
+  <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
+</footer>
+<link rel="stylesheet" href="../../assets/lenis.css">
+<script src="../../assets/lenis.min.js" defer></script>
+<script src="../../assets/smooth-scroll.js" defer></script>
+<script src="../../motion.js"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/claudesphere.js?v=6b2cb139" defer></script></body>
+</html>

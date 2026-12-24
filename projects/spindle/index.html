@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b296f02">
-<link rel="stylesheet" href="../../plex.css?v=6b296f02">
-<link rel="stylesheet" href="../../vb.css?v=6b296f02">
-<link rel="stylesheet" href="../../vc.css?v=6b296f02">
-<link rel="canonical" href="https://valkiii.github.io/projects/spindle/"><meta property="og:title" content="The record sleeve, back on my desk · Valerio Ciotti"><meta property="og:description" content="A native macOS album-art widget for Spotify and Apple Music, with hover controls and a mini player that lives around the notch."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-spindle.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/spindle/"><meta property="og:type" content="website"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The record sleeve, back on my desk · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-spindle.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/spindle.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/spindle/"><meta property="og:title" content="The record sleeve, back on my desk · Valerio Ciotti"><meta property="og:description" content="A native macOS album-art widget for Spotify and Apple Music, with hover controls and a mini player that lives around the notch."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-spindle.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/spindle/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The record sleeve, back on my desk · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-spindle.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -36,81 +36,146 @@
 })();
 </script>
 <main>
-<article class="story" style="--c: var(--uc-tools)">
-  <header class="poster" style="--n: 7; --spot: var(--k-teal)">
-<img class="ps-img" src="../../media/covers/poster-spindle.jpg" alt="" aria-hidden="true">    <p class="ps-name" aria-hidden="true"><span>S</span><span>P</span><span>I</span><span>N</span><span>D</span><span>L</span><span>E</span></p>
-    <p class="ps-edge" aria-hidden="true">SPINDLE 2026</p>
-    <div class="ps-left">
-      <p class="ps-date"><b>2026</b><span>SEP</span></p>
-      <hr>
-      <ul class="ps-list"><li>Tools</li><li>In progress</li></ul>
-      <p class="ps-tag">A native macOS album-art widget for Spotify and Apple Music, with hover controls and a mini player that lives around the notch.</p>
+<style>.art { --spot-light: #1A6570; --spot-dark: #4FA6B0; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-spindle ink-teal">
+<header class="cv" data-data="../../media/stories/spindle/spindle.json" style="--board: url('../../media/stories/spindle/cardboard.webp')">
+  <p class="cv-top"><b>Spindle // Record sleeve</b><span>In progress, since September 2026</span></p>
+  <h1>The record sleeve, back on my desk</h1>
+  <figure class="cv-art" style="--ar: 1.101" data-lens-home="913 37 452 476"><img class="lt" src="../../media/art/spindle.webp?v=6b2c1495" alt="A record half out of its cardboard sleeve, with a teal ring around the label" width="1400" height="1271"><img class="dk" src="../../media/art/spindle-dark.webp?v=6b2c149a" alt="A record half out of its cardboard sleeve, with a teal ring around the label" width="1400" height="1271"></figure>
+
+  <div class="cv-foot"><p class="lead">A native macOS album-art widget for Spotify and Apple Music, with hover controls and a mini player that lives around the notch.</p><dl><div><dt>Asks what is playing</dt><dd class="n">every second</dd></div></dl></div>
+</header>
+
+<section class="sh sp-why">
+  <figure class="fg sp-recfig"><canvas id="sp-rec" role="img" aria-label="A huge black record with a teal label, half out of a cardboard sleeve with a teal ring across both. Drag the record, or use the slider on the sleeve, to pull it further out; once it is out it turns at 33 and a third revolutions a minute."></canvas></figure>
+  <div class="sp-sleeve" style="--board: url('../../media/stories/spindle/cardboard.webp')">
+    <svg class="sp-ring" id="sp-ring" aria-hidden="true"><circle class="sp"/></svg>
+    <h2 class="hd s">The sleeve was the part you held</h2>
+    <div class="tx">
+      <p>Album art used to be something you held while the music played. On a Mac the closest thing is a small widget that shows the cover of whatever is playing. The good ones exist, and they are good, but they cost a little more than I think such a small utility should.</p>
+      <p>So I wrote my own. It is called Spindle and it puts the cover back on my desk, or at least on my desktop. It works with Spotify and with Apple Music.</p>
     </div>
-    <div class="ps-right">
-      <hr>
-      <p class="kicker"><a href="../../">Orbit</a> · Spindle</p>
-      <h1 class="ps-title">The record sleeve, back on my desk<i class="stop" aria-hidden="true"></i></h1>
-      <p class="ps-stack">Swift / SwiftUI / AppKit / AppleScript</p>
+    <div class="sp-pull"><label for="sp-pull">Pull the record out</label><input type="range" id="sp-pull" min="0" max="100" value="50"></div>
+  </div>
+  <aside class="nt"><p>The sleeves on this page were drawn for it, with songs and names that are made up.</p></aside>
+</section>
+
+<section class="sh flip sp-tile">
+  <h2 class="hd">Point at the cover and the buttons appear</h2>
+  <div class="tx">
+    <p>Spindle puts the album art on the desktop as a tile. Most of the time it is only the cover. Hover over it and the controls appear over the lower part, with the title and the artist. Drag the bar to go back to the bit you like. Move away and you have the picture again.</p>
+    <p>It comes in three sizes. It can stay on top of everything or lie behind the windows, on the desktop, and you can make it translucent if it distracts you. With nothing playing it says so, and offers to open your player.</p>
+  </div>
+  <figure class="fg sp-tilefig">
+    <div class="sp-tstage">
+      <img class="sp-rimg" id="sp-rimg" src="../../media/stories/spindle/disc.webp" alt="" width="1200" height="1200"><canvas class="sp-rlab" id="sp-rlab" aria-hidden="true"></canvas>
+      <div class="sp-card" id="sp-card" tabindex="0" aria-label="Desktop tile. Hover or focus it to show the controls.">
+        <canvas id="sp-cover" aria-hidden="true"></canvas>
+        <div class="sp-ov">
+          <p class="sp-t" id="sp-t"></p><p class="sp-a" id="sp-a"></p>
+          <input type="range" class="sp-seek" id="sp-seek" min="0" max="1000" value="0" aria-label="Position in the song">
+          <p class="sp-times"><span id="sp-el">0:00</span><span id="sp-rem">-0:00</span></p>
+          <div class="sp-btns">
+            <button type="button" id="sp-prev" aria-label="Previous"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 8 L14 3 V13 Z M2 3 H4 V13 H2 Z" class="fi"/></svg></button>
+            <button type="button" id="sp-play" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="sp-play-g" class="fi"/></svg></button>
+            <button type="button" id="sp-next" aria-label="Next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 8 L2 3 V13 Z M12 3 H14 V13 H12 Z" class="fi"/></svg></button>
+          </div>
+        </div>
+      </div>
     </div>
-  </header>
-  <section class="scrolly">
-  <div class="stage" aria-hidden="true">
-<figure class="frame on" data-f="0"><img src="../../media/stories/spindle/cover.jpg" alt="The tile on the desktop and the player around the notch." loading="lazy"><figcaption>The tile on the desktop and the player around the notch.</figcaption></figure><figure class="frame" data-f="1"><img src="../../media/covers/spindle.jpg" alt="" loading="lazy"></figure>  </div>
-  <div class="beats">
-    <div class="beat on" data-f="0">
-<figure class="inline"><img src="../../media/stories/spindle/cover.jpg" alt="The tile on the desktop and the player around the notch." loading="lazy"><figcaption>The tile on the desktop and the player around the notch.</figcaption></figure>      <div class="prose"><p>Album art used to be something you held while the music played. On a Mac the closest thing is a small widget that shows the cover of whatever is playing. The good ones exist, and they are good, but they cost a little more than I think such a small utility should.</p>
-<p>So I wrote my own. Spindle puts the album art on the desktop as a tile. Hover over it and the controls appear. A second mini player sits around the notch at the top of the screen and expands when the pointer comes near.</p></div>
+    <div class="ctl" role="group" aria-label="Tile settings">
+      <button type="button" data-side="200" aria-pressed="false">Small</button><button type="button" data-side="280" aria-pressed="false">Medium</button><button type="button" data-side="380" aria-pressed="true">Large</button><button type="button" id="sp-always" aria-pressed="false">Always show the info</button>
     </div>
-    <div class="beat" data-f="1">
-<figure class="inline"><img src="../../media/covers/spindle.jpg" alt="" loading="lazy"></figure>      <div class="prose"><p>There are no API keys and no logins. Every second, a short AppleScript asks Spotify or Music what is playing, and the answer is all Spindle needs.</p>
-<p>The most useful lesson was a dull one. Swift swallows AppleScript syntax errors into vague failures at runtime, so I now test every script on its own in the terminal before it goes anywhere near the app.</p>
-<p>Spindle comes with a seven-day trial and a licence check that works offline, at a lower price than the widgets that inspired it.</p></div>
+  </figure>
+  <aside class="nt"><p>In the app the corners are rounded and the band fades to black.</p></aside>
+</section>
+
+<section class="sh sp-notch sp-screen">
+  <figure class="fg bleed sp-nfig">
+    <div class="sp-nstage" id="sp-nstage">
+      <svg class="sp-nring" aria-hidden="true"><circle class="sp"/></svg>
+      <div class="sp-mbar" aria-hidden="true"></div>
+      <div class="sp-nwin" id="sp-nwin"><div class="sp-hit" id="sp-hit" tabindex="0" role="group" aria-label="Notch player. It opens when the pointer is over it or when it has keyboard focus.">
+        <svg class="sp-nsvg" aria-hidden="true"><path id="sp-npath" class="fi"/></svg>
+        <div class="sp-clip" id="sp-clip"><div class="sp-ncl" id="sp-ncl"><span class="sp-nl"><canvas id="sp-ncv" aria-hidden="true"></canvas><svg id="sp-nwarn" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2 L19 18 H1 Z" class="sp-tri"/><path d="M10 8 V13 M10 15 V16" class="sp-tri2"/></svg></span><span class="sp-nm"></span><span class="sp-nr"><canvas id="sp-neq" aria-hidden="true"></canvas></span></div>
+        <div class="sp-nop" id="sp-nop">
+          <canvas id="sp-nart" aria-hidden="true"></canvas>
+          <div class="sp-nbody" id="sp-nbody">
+            <p class="sp-nt" id="sp-nt"></p><p class="sp-na" id="sp-na"></p>
+            <div class="sp-nbar"><i id="sp-nfill"></i></div>
+            <p class="sp-ntimes"><span id="sp-nel">0:00</span><span id="sp-nrem">-0:00</span></p>
+            <div class="sp-nbtns"><button type="button" id="sp-nprev" aria-label="Previous"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 8 L14 3 V13 Z M2 3 H4 V13 H2 Z" class="fi"/></svg></button><button type="button" id="sp-nplay" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="sp-nplay-g" class="fi"/></svg></button><button type="button" id="sp-nnext" aria-label="Next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 8 L2 3 V13 Z M12 3 H14 V13 H12 Z" class="fi"/></svg></button></div>
+          </div>
+          <p class="sp-nmsg" id="sp-nmsg"></p>
+        </div></div>
+      </div></div>
+      <div class="sp-nside">
+        <div class="ctl" role="group" aria-label="What the player says"><button type="button" data-st="playing" aria-pressed="true">Playing</button><button type="button" data-st="paused" aria-pressed="false">Paused</button><button type="button" data-st="permission" aria-pressed="false">Says no</button><button type="button" id="sp-pin" aria-pressed="false">Keep it open</button></div>
+      </div>
     </div>
+  </figure>
+  <h2 class="hd">A second player, around the notch</h2>
+  <div class="tx">
+    <p>Recent Mac laptops have a notch in the top edge of the screen, where the camera is. A second mini player can live there. You switch it on from the menu.</p>
+    <p>While it is closed all you see is two small black ears, one with the cover and one with four bars that dance while the music plays. Point at it and it opens. Move away and it waits a quarter of a second before it closes, in case you only brushed the edge. On a Mac without a notch, Spindle draws one.</p>
   </div>
 </section>
 
-  <section class="wrap coda" data-reveal>
-    <p class="actions">
-    </p>
-    <p class="madewith">Made with Swift, SwiftUI, AppKit, AppleScript.</p>
-  </section>
-  <div class="wrap"><section class="comments" aria-label="Comments">
+<section class="sh flip sp-sec">
+  <figure class="fg sp-gfig"><canvas id="sp-gv" role="img" aria-label="A huge record cropped by the left and bottom edges of the sheet, with a thin tone arm lying across it. The needle sits on a teal line of the groove and a teal tick flashes on it once a second. Drag it, or use the slider, to move the needle through the song."></canvas></figure>
+  <h2 class="hd s">Every second, the same question</h2>
+  <div class="sp-say" id="sp-say" role="status" aria-live="off">
+    <p class="sp-st" id="sp-st">playing</p><p class="sp-ti" id="sp-ti"></p><p class="sp-ar" id="sp-ar"></p><p class="sp-tm" id="sp-tm"></p><p class="sp-cv" id="sp-cv"></p>
+  </div>
+  <div class="sp-gctl"><label for="sp-gs">Second of the song</label><input type="range" id="sp-gs" min="0" max="211" value="94"><div class="ctl"><button type="button" id="sp-gplay">Play it fast</button><span class="sp-seg" role="group" aria-label="Which player answers"><button type="button" data-src="spotify" aria-pressed="true">Spotify</button><button type="button" data-src="music" aria-pressed="false">Apple Music</button></span></div></div>
+  <div class="tx">
+    <p>There are no API keys and no logins. Every second, a short AppleScript asks Spotify or Music what is playing, and the answer is all Spindle needs. For a song of three and a half minutes that makes about two hundred questions. AppleScript is the old way for one Mac program to talk to another. Move the needle and see what comes back.</p>
+    <p>Between two answers Spindle counts by itself, so the bar moves smoothly. If one answer goes wrong it keeps the cover up and asks again. Spotify sends the address of the cover, and Spindle downloads it once for each song. Apple Music hands over the picture itself.</p>
+  </div>
+</section>
+
+<section class="sh sp-err">
+  <div class="sp-eobj" style="--board: url('../../media/stories/spindle/cardboard.webp')" aria-hidden="true"><img class="sp-edisc" src="../../media/stories/spindle/disc.webp" alt="" width="1200" height="1200" loading="lazy"><svg class="sp-elab" viewBox="-1 -1 2 2"><circle r=".355" class="fs"/><circle r=".03" class="sp-hole"/></svg></div>
+  <h2 class="hd sp-bigerr">Couldn't talk to your music app</h2>
+  <p class="sp-eg">[and under it, for instance: No response]</p>
+  <div class="tx">
+    <p>The most useful lesson was a dull one. Swift swallows AppleScript syntax errors into vague failures at runtime, so I now test every script on its own in the terminal before it goes anywhere near the app.</p>
+    <p>The sentence above is what Spindle says when a script fails. Under it goes whatever AppleScript had to say, and sometimes that is only a number. The first time it asks your player anything, macOS wants your permission. If you say no, Spindle tells you where to change your mind.</p>
+  </div>
+</section>
+
+<section class="sh solid sp-cost">
+  <h2 class="hd sp-quote">They cost a little more than I think such a small utility should</h2>
+  <div class="tx">
+    <p>Spindle comes with a seven-day trial and a licence check that works offline, at a lower price than the widgets that inspired it.</p>
+    <p>It is still in progress, and it plays along with both Spotify and Apple Music on my desk.</p>
+  </div>
+  <div class="sp-board" id="sp-board" style="--board: url('../../media/stories/spindle/cardboard.webp')" aria-hidden="true"><img class="sp-bdisc" src="../../media/stories/spindle/disc.webp" alt="" width="1200" height="1200" loading="lazy"></div>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="../">All projects</a></p>
+<ol class="refs"><li>The songs, names and sleeves on this page are made up. The sizes, times and messages are taken from the code of Spindle.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
   <h2 class="sub">Comments</h2>
   <p class="meta">Sign in with GitHub to leave a comment or react.</p>
   <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
     data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/spindle"
-    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="transparent_dark" data-lang="en"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
     data-loading="lazy" crossorigin="anonymous" async></script>
 </section>
 </div>
-<section class="wrap block"><h2 class="sub">In the same orbit</h2><div class="rows"><a class="row" href="../../showcase/claudesphere/" style="--c: var(--uc-data)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/poster-claudesphere.jpg" alt="" loading="lazy"></span>
-  <span class="txt">
-    <span class="q">Every prompt I sent, as a sphere</span>
-    <span class="meta"><span class="nm">claudesphere</span> · Nov 2026 · prototype</span>
-  </span>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-<a class="row" href="../../showcase/precog/" style="--c: var(--uc-vision)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/poster-precog.jpg" alt="" loading="lazy"></span>
-  <span class="txt">
-    <span class="q">Conducting my desktop with bare hands</span>
-    <span class="meta"><span class="nm">Precog</span> · Oct 2026 · prototype</span>
-  </span>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-<a class="row" href="../diary/" style="--c: var(--uc-tools)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/poster-diary.jpg" alt="" loading="lazy"></span>
-  <span class="txt">
-    <span class="q">A notebook that writes back</span>
-    <span class="meta"><span class="nm">The Diary</span> · Oct 2026 · prototype</span>
-  </span>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-</div></section></article>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
 </main>
 <footer class="foot">
-  <p class="big-sign">Imagine, try, solve.</p>
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
   <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
   <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
 </footer>
@@ -118,6 +183,5 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../print.js?v=6b296f02"></script>
-</body>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/spindle.js?v=6b2cb139" defer></script></body>
 </html>

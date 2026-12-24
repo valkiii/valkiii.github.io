@@ -1,0 +1,203 @@
+/* Heartbeat: page-specific pieces on top of the article kit. Colours only through the kit variables. */
+.art-heartbeat .hb-f { min-width: 0; }
+.art-heartbeat .hb-f .mount { width: 100%; }
+.art-heartbeat .hb-f .mount svg { overflow: visible; }
+.art-heartbeat sub, .art-heartbeat sup { font-size: 13px; line-height: 0; }
+
+/* labels inside the drawings: mono, with a halo in the ground colour so bars behind them do not eat the letters */
+.art-heartbeat svg text.t { font: 400 13px var(--mono); fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; }
+.art-heartbeat .fg svg text.ti { font: 400 14px var(--mono); fill: var(--bg); }
+.art-heartbeat svg .hb-barline { stroke: var(--ink); stroke-opacity: .3; }
+.art-heartbeat svg .hb-seen { stroke: var(--spot); stroke-opacity: .6; }
+.art-heartbeat svg .hb-sight { stroke: var(--spot); stroke-opacity: .5; stroke-width: 1; fill: none; }
+.art-heartbeat svg .hb-chord { stroke: var(--ink); stroke-opacity: .6; stroke-width: .8; fill: none; }
+.art-heartbeat svg .hb-link { stroke: var(--ink); stroke-opacity: .2; stroke-width: .8; fill: none; }
+.art-heartbeat svg .hb-link.front { stroke-opacity: .55; stroke-width: 1; }
+.art-heartbeat svg .hb-area { fill: var(--ink); fill-opacity: .82; }
+.art-heartbeat svg .hb-dot { fill: var(--ink); }
+.art-heartbeat svg .hb-tower { fill: var(--ink); }
+.art-heartbeat svg .hb-tower.soft { fill: var(--ink-3); }
+.art-heartbeat svg .hb-block { fill: var(--spot); }
+.art-heartbeat svg .hb-sea { fill: var(--ink); fill-opacity: .08; }
+.art-heartbeat svg .hb-beach { fill: var(--ink); fill-opacity: .22; }
+.art-heartbeat svg .hb-marsh { fill: var(--ink); fill-opacity: .12; stroke: var(--ink); stroke-opacity: .3; stroke-width: .6; }
+.art-heartbeat svg .hb-wood { fill: var(--ink); fill-opacity: .16; }
+.art-heartbeat svg .hb-roads { fill: none; stroke: var(--ink); stroke-opacity: .3; stroke-width: .6; }
+.art-heartbeat svg .hb-bld { fill: var(--ink); fill-opacity: .45; }
+.art-heartbeat svg .hb-paper { fill: var(--bg); }
+.art-heartbeat svg .hb-glass { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+
+/* sheet 1: the run. Text on top, the trace low, the frame of the gap runs through both */
+.hb-run { min-height: 1180px; align-content: start; }
+.hb-run .hd, .hb-run .tx, .hb-run .nt { position: relative; z-index: 2; }
+.hb-run .tx { grid-column: 1 / 9; columns: 2; column-gap: 40px; max-width: none; }
+.hb-run .tx p { break-inside: auto; }
+.hb-run .nt { position: absolute; grid-column: 1 / -1; grid-row: 1; justify-self: end; right: var(--edge); top: 112px; width: calc(25% - var(--edge)); }
+.hb-run .fg { position: absolute; left: 0; right: 0; bottom: 36px; margin: 0; z-index: 1; pointer-events: none; }
+.hb-run .fg figcaption { margin: 8px var(--edge) 0; }
+
+/* sheet 2: the rule. Tower C stands in front of the heading */
+.hb-rule .hd { position: relative; z-index: 0; grid-column: 1 / 11; }
+.hb-rule .fg.w8 { grid-column: 1 / 9; grid-row: 2 / span 2; position: relative; z-index: 1; margin-top: calc(-1 * clamp(70px, 8.6vw, 124px)); }
+.hb-rule .tx.r { grid-column: 9 / -1; grid-row: 2; }
+.hb-rule .hb-rulenote { grid-column: 9 / -1; grid-row: 3; margin-top: 32px; align-self: start; }
+.art-heartbeat code { font-size: max(13px, .88em); }
+.hb-rule .ctl { margin: 14px 0 0; }
+.hb-rule .fg figcaption { font-size: 15px; color: var(--ink); }
+
+/* sheet 3: the street */
+.hb-street .hd.s { grid-column: 1 / 8; }
+.hb-street .tx.m { grid-column: 1 / 8; }
+.hb-street .nt { grid-column: 9 / -1; grid-row: 2; align-self: end; }
+.hb-live { grid-column: 1 / -1; margin: clamp(32px, 6vh, 64px) calc(var(--edge) * -1) 0; padding: 0 var(--edge); }
+.hb-live canvas { display: block; width: 100%; height: clamp(420px, 58vh, 600px); touch-action: pan-y; cursor: pointer; }
+.hb-cap, .hb-info { margin: 14px 0 0; font: 400 14px/1.5 var(--mono); color: var(--ink-2); min-height: 1.5em; }
+.hb-live .ctl { margin-bottom: 8px; }
+
+/* sheet 4: the hub. 124 is cropped at the left edge and the fan crosses it */
+.hb-hub .big { position: relative; z-index: 0; grid-row: 1; font-size: 46vw; line-height: .74; margin-left: -4vw; }
+.hb-hub .big small { position: absolute; right: var(--edge); top: 6px; width: 20ch; margin: 0; font: 400 clamp(17px, 1.5vw, 23px)/1.4 var(--body); letter-spacing: 0; }
+.hb-hub .fg.bleed { grid-row: 1; position: relative; z-index: 1; align-self: start; pointer-events: none; }
+.hb-hub .fg figcaption { position: absolute; left: var(--edge); top: 100%; margin: 22px 0 0; max-width: 32ch; }
+.hb-hub .tx.r { grid-column: 7 / -1; grid-row: 2; margin-top: clamp(24px, 5vh, 56px); }
+
+/* the graph on its own map: one big canvas, the text sits on its empty upper left */
+.hb-map { align-content: start; }
+.hb-map .hd { grid-column: 1 / 8; position: relative; z-index: 2; }
+.hb-map .tx { grid-column: 1 / 6; grid-row: 2; position: relative; z-index: 2; }
+.hb-mapctl { grid-column: 9 / -1; grid-row: 1; position: relative; z-index: 2; align-self: start; display: flex; flex-direction: column; gap: 18px; }
+.hb-mapctl .ctl { margin: 0; }
+.hb-lift { display: flex; align-items: center; gap: 14px; font: 400 15px/1 var(--mono); }
+.hb-lift input { flex: 1; min-width: 0; accent-color: var(--spot); height: 28px; }
+.hb-lift input:focus-visible { outline: 3px solid var(--spot); outline-offset: 3px; }
+.hb-lift output { min-width: 3ch; text-align: right; }
+.hb-iso { grid-column: 1 / -1; grid-row: 3; display: block; width: calc(100% + 2 * var(--edge)); margin: -240px calc(var(--edge) * -1) 0; height: clamp(960px, 78vw, 1180px); touch-action: pan-y; cursor: crosshair; position: relative; z-index: 1; }
+.hb-iso:focus-visible { outline: 3px solid var(--spot); outline-offset: -3px; }
+.hb-map .hb-info { grid-column: 1 / 9; grid-row: 4; margin-top: 4px; }
+.hb-map .hb-credit { grid-column: 1 / 9; grid-row: 5; }
+
+/* sheet 5: the replay. Controls above the graph, everything inside 850px */
+.hb-live-sheet .hd { grid-column: 1 / 7; }
+.hb-live-sheet .tx.r { grid-column: 7 / -1; grid-row: 1 / span 2; }
+.hb-live-sheet .hb-ecgnote { grid-column: 1 / 6; grid-row: 2; align-self: end; }
+.hb-mon { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col); row-gap: 10px; margin-top: clamp(28px, 5vh, 52px); }
+.hb-ctls { grid-column: 1 / -1; grid-row: 1; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.hb-ctls .ctl { margin: 0; }
+.hb-read { grid-column: 1 / 5; grid-row: 2 / span 2; display: flex; flex-direction: column; gap: 6px; align-self: stretch; padding-top: 14px; }
+.hb-bpm { margin: 0; font: 800 clamp(110px, 14vw, 230px)/.8 var(--display); letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+.hb-bpm small { font: 400 15px/1 var(--mono); letter-spacing: 0; margin-left: .7em; }
+.hb-clock { margin: 0; font: 400 15px/1.35 var(--mono); color: var(--ink-2); }
+.hb-heartc { display: block; width: clamp(170px, 17vw, 260px); height: clamp(170px, 17vw, 260px); margin-top: auto; }
+.hb-net { grid-column: 5 / -1; grid-row: 2; display: block; width: 100%; height: clamp(360px, calc(100svh - 372px), 560px); touch-action: pan-y; cursor: crosshair; }
+.hb-info { grid-column: 5 / -1; grid-row: 3; margin: 0; }
+.hb-ecg { grid-column: 1 / -1; grid-row: 4; display: block; width: 100%; height: 64px; border-top: 1px solid var(--ink); }
+.hb-strip { grid-column: 1 / -1; grid-row: 5; display: block; width: 100%; height: 110px; touch-action: pan-y; cursor: ew-resize; border-bottom: 1px solid var(--ink); }
+.hb-legend { margin: 0; display: flex; align-items: center; gap: 10px; font: 400 13px/1 var(--mono); color: var(--ink-2); }
+.hb-sw { display: flex; height: 14px; width: min(200px, 40vw); }
+.hb-sw i { flex: 1; display: block; }
+.hb-mon canvas:focus-visible { outline: 3px solid var(--spot); outline-offset: 3px; }
+
+/* sheet 6: every reading as a bar, sorted by what it sees. The bars run along the foot of the sheet */
+.hb-deg { min-height: 1060px; }
+.hb-deg .big.hb-pct { grid-column: 1 / 8; grid-row: 1; font-size: 20vw; position: relative; z-index: 2; }
+.hb-deg .big.hb-pct small { margin-top: 1.2em; max-width: 24ch; }
+.hb-deg .hb-degtx { grid-column: 1 / 6; grid-row: 2; margin-top: 36px; position: relative; z-index: 2; }
+.hb-deg .fg.r4 { grid-column: 7 / 11; grid-row: 1 / span 2; position: relative; z-index: 2; }
+.hb-deg .fg.r4 figcaption { font-size: 13px; }
+.hb-deg .hd { position: absolute; right: var(--edge); bottom: 68px; margin: 0; z-index: auto; text-align: right; font-size: clamp(44px, 6.2vw, 100px); grid-column: auto; }
+.hb-deg .hd .f { position: relative; z-index: 3; }
+.hb-deg .hb-bars { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; z-index: 1; pointer-events: none; }
+
+/* sheet 7: the network, one drawing, bleeding off the right edge */
+.hb-comm .hd { grid-column: 1 / 4; font-size: clamp(34px, 3.8vw, 60px); position: relative; z-index: 2; }
+.hb-comm .tx { grid-column: 1 / 4; grid-row: 2; position: relative; z-index: 2; }
+.hb-comm .nt { grid-column: 1 / 4; grid-row: 3; align-self: start; margin-top: 28px; position: relative; z-index: 2; }
+.hb-comm .hb-netfig { grid-column: 4 / -1; grid-row: 1 / span 4; margin-right: calc(var(--edge) * -1); overflow: hidden; z-index: 1; }
+.hb-comm .hb-ribbon { grid-column: 1 / -1; grid-row: 5; margin-top: 18px; }
+.hb-comm .hb-ribbon figcaption { margin-top: 6px; }
+
+/* three runs, three networks, at poster scale */
+.hb-three .hd { grid-column: 1 / 9; }
+.hb-three .tx { grid-column: 1 / 6; grid-row: 2; }
+.hb-r3 { margin: 0; position: relative; min-width: 0; grid-row: 3; margin-top: 90px; }
+.hb-r3:nth-of-type(1) { grid-column: 1 / 5; } .hb-r3:nth-of-type(2) { grid-column: 5 / 9; } .hb-r3:nth-of-type(3) { grid-column: 9 / 13; }
+.hb-r3 .big { position: absolute; top: -.18em; left: -.04em; margin: 0; font-size: clamp(150px, 19vw, 320px); line-height: .8; z-index: 0; grid-column: auto; }
+.hb-r3 .mount { position: relative; z-index: 1; margin-top: clamp(100px, 12.4vw, 206px); }
+.hb-r3 figcaption { font: 400 14px/1.4 var(--mono); margin-top: 6px; }
+
+/* sheet 8: the heart on the spot ink */
+.hb-heart .hd { grid-column: 1 / 11; }
+.hb-heart .fg.w8 { grid-column: 1 / 8; grid-row: 2 / span 2; }
+.hb-heart .tx.r { grid-column: 8 / -1; grid-row: 2; }
+.hb-heart .hb-heartnt { grid-column: 8 / -1; grid-row: 3; align-self: end; margin-top: 28px; }
+.hb-heart .ctl { margin-bottom: 18px; }
+.solid a { text-decoration-color: var(--ink); }
+
+/* sheet 9: the first picture, printed grey and cropped, with 30 MB across it */
+.hb-made .hd { grid-column: 1 / 11; }
+.hb-made .hb-madetx { grid-column: 1 / 5; grid-row: 2; }
+.hb-made .hb-print { grid-column: 5 / -1; grid-row: 2 / span 4; margin-right: calc(var(--edge) * -1); margin-left: 4%; }
+.hb-print .pr { overflow: hidden; aspect-ratio: 5 / 4; background: var(--ink); -webkit-mask: var(--pr) 14% 0 / 128% auto no-repeat; mask: var(--pr) 14% 0 / 128% auto no-repeat; }
+.hb-print img { opacity: 0; width: 128%; max-width: none; height: auto; margin-left: -4%; image-rendering: auto; }
+.hb-print figcaption { max-width: 40ch; }
+.hb-30, .hb-sm { margin: 0; position: relative; z-index: 2; }
+.hb-30 b, .hb-sm b { display: block; font-family: var(--display); font-weight: 800; letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+.hb-30 { grid-column: 1 / 10; grid-row: 4; align-self: center; }
+.hb-30 b { font-size: clamp(100px, 21vw, 330px); line-height: .8; }
+.hb-sm { grid-column: 1 / 5; margin-top: 30px; }
+.hb-sm b { font-size: clamp(40px, 4.4vw, 70px); line-height: .9; }
+.hb-sm:nth-of-type(2) { grid-row: 5; } .hb-sm:nth-of-type(3) { grid-row: 6; }
+.hb-30 span, .hb-sm span { display: block; margin-top: 6px; max-width: 34ch; font: 400 14px/1.4 var(--mono); color: var(--ink-2); }
+.hb-30 span { color: var(--ink); }
+.hb-made .hb-madetx2 { grid-column: 5 / 11; grid-row: 6; margin-top: 44px; }
+.art-heartbeat .end .refs { grid-column: 1 / 9; }
+
+@media (min-width: 861px) { .hb-run .fg, .hb-deg .hb-bars { grid-column: auto; grid-row: auto; } }
+@media (min-width: 861px) and (max-width: 1250px) {
+  .hb-run .tx { columns: 2; grid-column: 1 / 9; }
+  .hb-run .nt { width: 22%; }
+  .hb-run { min-height: 1180px; }
+  .hb-run .hd { grid-column: 1 / 9; }
+  .hb-hub .big small { top: 56px; }
+  .hb-print { display: flex; flex-direction: column-reverse; } .hb-print figcaption { margin: 0 var(--edge) 12px 0; }
+}
+@media (max-width: 860px) {
+  .hb-map .tx, .hb-mapctl, .hb-map .hb-info, .hb-map .hb-credit, .hb-three .tx, .hb-three .hd { grid-column: 1 / -1; grid-row: auto; }
+  .hb-iso { grid-row: auto; margin: 12px calc(var(--edge) * -1) 0; height: 800px; }
+  .hb-mapctl { margin-top: 28px; }
+  .hb-r3 { grid-row: auto !important; grid-column: 1 / -1 !important; margin-top: 36px; }
+  .hb-r3 .big { font-size: 40vw; }
+  .hb-r3 .mount { margin-top: 34vw; }
+  .hb-run, .hb-deg { min-height: 0; }
+  .hb-run .tx { columns: 1; }
+  .hb-run .nt { position: relative; right: auto; top: auto; width: auto; }
+  .hb-run .fg { position: static; margin: 36px calc(var(--edge) * -1) 0; pointer-events: auto; }
+  .hb-run .hd, .hb-run .tx, .hb-run .nt, .hb-deg .hd, .hb-deg .big.hb-pct, .hb-deg .hb-degtx, .hb-deg .fg.r4, .hb-comm > *, .hb-made > * { grid-row: auto !important; }
+  .hb-rule .fg.w8 { margin-top: 28px; }
+  .hb-rule .fg.w8, .hb-rule .tx.r, .hb-rule .hb-rulenote, .hb-heart .fg.w8, .hb-heart .tx.r, .hb-heart .hb-heartnt, .hb-live-sheet .tx.r, .hb-live-sheet .hb-ecgnote, .hb-hub .tx.r, .hb-street .nt, .hb-run .nt { grid-column: 1 / -1; grid-row: auto; }
+  .hb-live-sheet .hd { grid-column: 1 / -1; }
+  .hb-hub .big { font-size: 38vw; margin-left: -4vw; }
+  .hb-hub .big small { position: static; width: auto; margin: 14px 0 0 4vw; }
+  .hb-hub .fg.bleed { grid-row: auto; margin-top: 18px; pointer-events: auto; }
+  .hb-hub .fg figcaption { position: static; background: none; padding: 0; margin: 12px var(--edge) 0; }
+  .hb-mon > * { grid-column: 1 / -1; grid-row: auto; }
+  .hb-read { flex-direction: row; flex-wrap: wrap; align-items: flex-end; gap: 6px 18px; }
+  .hb-bpm { font-size: clamp(96px, 30vw, 150px); }
+  .hb-heartc { width: 150px; height: 150px; margin: 0 0 0 auto; }
+  .hb-net { height: 420px; }
+  .hb-live canvas { height: 520px; }
+  .hb-strip { height: 110px; }
+  .hb-deg .hd { position: static; text-align: left; font-size: clamp(38px, 11vw, 64px); order: -2; margin-bottom: 36px; }
+  .hb-deg .big.hb-pct, .hb-deg .hb-bars { order: -1; }
+  .hb-deg .big.hb-pct { font-size: 34vw; }
+  .hb-deg .hb-bars { position: static; margin: 36px calc(var(--edge) * -1) 0; pointer-events: auto; }
+  .hb-deg .fg.r4 { margin-top: 28px; }
+  .hb-comm .hd, .hb-comm .tx, .hb-comm .nt, .hb-comm .hb-netfig, .hb-comm .hb-ribbon { grid-column: 1 / -1; }
+  .hb-comm .hb-netfig { margin-right: calc(var(--edge) * -1); margin-left: calc(var(--edge) * -1); margin-top: 28px; }
+  .hb-made .hb-print { margin: 28px calc(var(--edge) * -1) 0; }
+  .hb-print { display: flex; flex-direction: column-reverse; }
+  .hb-print figcaption { margin: 0 var(--edge) 12px; }
+  .hb-30 b { font-size: 30vw; }
+  .hb-30 { margin-top: -20vw; }
+  .hb-rule .hb-rulenote, .hb-deg .hb-degnt { margin-top: 28px; }
+}

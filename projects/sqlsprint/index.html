@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Back at the keyboard, one query at a time · Valerio Ciotti</title>
-<meta name="description" content="A seven-day SQL course I built for myself to get hands-on again, and to test how well a learning path can be tailored to one person. A real SQLite engine runs in the browser, with graded exercises.">
+<meta name="description" content="A seven-day SQL course I built for myself to get hands-on again. A real SQLite engine runs in the browser, with graded exercises.">
 <meta name="theme-color" content="#CBC1B1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b296f02">
-<link rel="stylesheet" href="../../plex.css?v=6b296f02">
-<link rel="stylesheet" href="../../vb.css?v=6b296f02">
-<link rel="stylesheet" href="../../vc.css?v=6b296f02">
-<link rel="canonical" href="https://valkiii.github.io/projects/sqlsprint/"><meta property="og:title" content="Back at the keyboard, one query at a time · Valerio Ciotti"><meta property="og:description" content="A seven-day SQL course I built for myself to get hands-on again, and to test how well a learning path can be tailored to one person. A real SQLite engine runs in the browser, with graded exercises."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-sqlsprint.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/sqlsprint/"><meta property="og:type" content="website"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Back at the keyboard, one query at a time · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-sqlsprint.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/sqlsprint.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/sqlsprint/"><meta property="og:title" content="Back at the keyboard, one query at a time · Valerio Ciotti"><meta property="og:description" content="A seven-day SQL course I built for myself to get hands-on again. A real SQLite engine runs in the browser, with graded exercises."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-sqlsprint.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/sqlsprint/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Back at the keyboard, one query at a time · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-sqlsprint.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -36,88 +36,139 @@
 })();
 </script>
 <main>
-<article class="story" style="--c: var(--uc-teach)">
-  <header class="poster" style="--n: 9; --spot: var(--k-wine)">
-<img class="ps-img" src="../../media/covers/poster-sqlsprint.jpg" alt="" aria-hidden="true">    <p class="ps-name" aria-hidden="true"><span>S</span><span>Q</span><span>L</span><span>S</span><span>P</span><span>R</span><span>I</span><span>N</span><span>T</span></p>
-    <p class="ps-edge" aria-hidden="true">SQL SPRINT 2026</p>
-    <div class="ps-left">
-      <p class="ps-date"><b>2026</b><span>OCT</span></p>
-      <hr>
-      <ul class="ps-list"><li>Teaching</li><li>Shipped</li></ul>
-      <p class="ps-tag">A seven-day SQL course I built for myself to get hands-on again, and to test how well a learning path can be tailored to one person. A real SQLite engine runs in the browser, with graded exercises.</p>
-    </div>
-    <div class="ps-right">
-      <hr>
-      <p class="kicker"><a href="../../">Orbit</a> · SQL Sprint</p>
-      <h1 class="ps-title">Back at the keyboard, one query at a time<i class="stop" aria-hidden="true"></i></h1>
-      <p class="ps-stack">sql.js (SQLite in WebAssembly) / JavaScript</p>
-    </div>
-  </header>
-  <section class="scrolly">
-  <div class="stage" aria-hidden="true">
-<figure class="frame on" data-f="0"><img src="../../media/covers/sqlsprint.jpg" alt="" loading="lazy"></figure><figure class="frame" data-f="1"><img src="../../media/stories/sqlsprint/keys.jpg" alt="Back at the keyboard. Every example in the course is editable and runs on the spot." loading="lazy"><figcaption>Back at the keyboard. Every example in the course is editable and runs on the spot.</figcaption></figure><figure class="frame" data-f="2"><img src="../../media/stories/sqlsprint/keys.jpg" alt="" loading="lazy"></figure><figure class="frame" data-f="3"><img src="../../media/covers/sqlsprint.jpg" alt="" loading="lazy"></figure>  </div>
-  <div class="beats">
-    <div class="beat on" data-f="0">
-<figure class="inline"><img src="../../media/covers/sqlsprint.jpg" alt="" loading="lazy"></figure>      <div class="prose"><p>Leading a team means I review far more queries than I write. One autumn I noticed that the window functions I used to type without thinking now made me pause. I wanted to get my hands dirty again.</p>
-<p>I also wanted to try something I had been curious about for a while: can a course be cut to fit one learner? Not a generic tutorial, but a path built around what I already know, what I had forgotten and the time I actually had in a week.</p></div>
-    </div>
-    <div class="beat" data-f="1">
-<figure class="inline"><img src="../../media/stories/sqlsprint/keys.jpg" alt="Back at the keyboard. Every example in the course is editable and runs on the spot." loading="lazy"><figcaption>Back at the keyboard. Every example in the course is editable and runs on the spot.</figcaption></figure>      <div class="prose"><p>The result is seven days, from foundations to window functions and product metrics: retention, funnels, A/B readouts and churn. Each day is a short lesson and a handful of exercises against a realistic dataset of users, subscriptions and bank transactions.</p>
-<p>A real SQLite engine runs in the page, compiled to WebAssembly, so every example can be edited and run. Nothing is installed and nothing leaves the browser.</p></div>
-    </div>
-    <div class="beat" data-f="2">
-<figure class="inline"><img src="../../media/stories/sqlsprint/keys.jpg" alt="" loading="lazy"></figure>      <div class="prose"><p>The part that taught me the most was the feedback. "Check answer" compares your output with the solution and tells you what is off: the row count, the order, the rounding, an accidental integer division. Being told why an answer is wrong teaches more than seeing the right one.</p>
-<p>The last day pulls everything together in two timed sessions, forty-five minutes each, with no hints. Forty-nine graded exercises in all, plus a short quiz on concepts.</p></div>
-    </div>
-    <div class="beat" data-f="3">
-<figure class="inline"><img src="../../media/covers/sqlsprint.jpg" alt="" loading="lazy"></figure>      <div class="prose"><p>It worked on both counts. My SQL is fluent again, and building a course for a single learner showed me how much of the value is in choosing the order of things and in the quality of the feedback, not in the amount of material.</p>
-<p>Other people asked for it, so it now also sells as an offline course.</p></div>
-    </div>
+<style>.art { --spot-light: #983B5D; --spot-dark: #D46A90; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-sqlsprint ink-wine">
+<header class="cv" data-src="../../media/stories/sqlsprint/sqlsprint.json" data-worker="../../articles/sqlsprint-worker.js?v=6b2cb139" data-sqljs="../../media/stories/sqlsprint/sql-wasm.js" data-wasm="../../media/stories/sqlsprint/sql-wasm.wasm" data-rows="../../media/stories/sqlsprint/sqlsprint-rows.json" data-art="../../media/art/sqlsprint.webp?v=6b2c14a2" data-art-dark="../../media/art/sqlsprint-dark.webp?v=6b2c14ac">
+  <p class="cv-top"><b>SQL Sprint // One query</b><span>Shipped, October 2026</span></p>
+  <h1>Back at the keyboard, one query at a time</h1>
+  <figure class="cv-art" style="--ar: 0.877" data-lens-home="839 285 475 493"><img class="lt" src="../../media/art/sqlsprint.webp?v=6b2c14a2" alt="Eleven black keyboard keys, the one with a semicolon inside a wine-red frame" width="1400" height="1596"><img class="dk" src="../../media/art/sqlsprint-dark.webp?v=6b2c14ac" alt="Eleven black keyboard keys, the one with a semicolon inside a wine-red frame" width="1400" height="1596"></figure>
+
+  <div class="cv-foot"><p class="lead">A seven-day SQL course I built for myself to get hands-on again. A real SQLite engine runs in the browser, with graded exercises.</p><dl><div><dt>Graded exercises</dt><dd class="n">49</dd></div><div><dt>Status</dt><dd>shipped</dd></div></dl></div>
+</header>
+
+<section class="sh sq-why">
+  <figure class="fg sq-core" aria-hidden="true"><img class="lt print" src="../../media/art/sqlsprint.webp?v=6b2c14a2" alt="" width="1400" height="1596" loading="lazy"><img class="dk print" src="../../media/art/sqlsprint-dark.webp?v=6b2c14ac" alt="" width="1400" height="1596" loading="lazy"></figure>
+  <h2 class="hd">More reading than writing</h2>
+  <div class="tx">
+    <p>I lead a team, which means I read far more queries than I write. A query is a sentence you send to a database: which columns you want, from which table, keeping which rows. One autumn I noticed that the window functions I used to type without thinking now made me pause. A window function is a kind of calculation, and there is one further down. I wanted to get my hands dirty again.</p>
+    <p>I also wanted to see whether I could make a simple course to refresh my memory. So I built one for myself. It takes seven days.</p>
+  </div>
+  <aside class="nt"><p>The people further down are invented: 400 users of a money app that does not exist.</p></aside>
+</section>
+
+<section class="sh flip sq-key">
+  <h2 class="hd">Press the semicolon</h2>
+  <div class="sq-keywrap"><div class="sq-keyart">
+<img class="lt" src="../../media/art/sqlsprint.webp?v=6b2c14a2" alt="" width="1400" height="1596" loading="lazy"><img class="lt cap" src="../../media/art/sqlsprint.webp?v=6b2c14a2" alt="" width="1400" height="1596" loading="lazy"><img class="dk" src="../../media/art/sqlsprint-dark.webp?v=6b2c14ac" alt="" width="1400" height="1596" loading="lazy"><img class="dk cap" src="../../media/art/sqlsprint-dark.webp?v=6b2c14ac" alt="" width="1400" height="1596" loading="lazy">    <button type="button" class="sq-keybtn" id="sq-run" aria-label="Run the query" aria-keyshortcuts="Control+Enter Meta+Enter"></button>
+    <p class="sq-keylab" aria-hidden="true">[ ; ends a query, and runs it ]</p>
+  </div></div>
+  <div class="tx">
+    <p>Here is a table called <code>users</code>, with 400 rows, one for each person who signed up to the invented app. A query puts a question to a table, and the semicolon marks where the question ends. Pick one, change it if you like, then press the key.</p>
+    <p>The engine that answers is SQLite, a real database, compiled to run inside the page. It is not downloaded until you press: about 1 MB, once, from this site. A query that runs for more than five seconds is stopped. Nothing you type leaves your browser.</p>
+  </div>
+  <div class="sq-ed">
+    <div class="sq-pre" id="sq-pre" role="group" aria-label="Queries to start from"></div>
+    <label for="sq-q">The query</label>
+    <textarea id="sq-q" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="sq-stat"></textarea>
+    <div class="ctl"><button type="button" id="sq-stop" hidden>Stop</button><button type="button" id="sq-reset" hidden>Reset the tables</button></div>
+  </div>
+  <div class="sq-res">
+    <div class="sq-tab" id="sq-tab" role="region" aria-label="Result of the query" tabindex="0"></div>
+    <p class="sq-stat" id="sq-stat" role="status">Nothing has run yet.</p>
   </div>
 </section>
 
-  <section class="wrap coda" data-reveal>
-    <p class="actions">
-    </p>
-    <p class="madewith">Made with sql.js (SQLite in WebAssembly), JavaScript.</p>
-  </section>
-  <div class="wrap"><section class="comments" aria-label="Comments">
+<section class="sh sq-days" style="--lt: url(../../media/art/sqlsprint.webp?v=6b2c14a2); --dk: url(../../media/art/sqlsprint-dark.webp?v=6b2c14ac)">
+  <h2 class="hd">Seven days, 49 exercises</h2>
+  <div class="tx">
+    <p>The course has six lesson days, from reading one table to retention and A/B tests, where two groups of people see two versions of the same thing. Day 7 is not a lesson. It is two timed sessions of 45 minutes with five questions each. Hints are allowed there and are counted on a scorecard.</p>
+    <p>Each key is a day, with one pixel for every graded exercise: 39 on the six lesson days and 10 in the two sessions make 49.</p>
+  </div>
+  <div class="sq-dp" id="sq-dp"></div>
+  <div class="sq-keys" id="sq-keys" role="group" aria-label="The seven days. Each key shows the day, its hours and one pixel per graded exercise."><i class="sq-frame" id="sq-frame" aria-hidden="true"></i></div>
+</section>
+
+<section class="sh flip sq-win">
+  <h2 class="hd">A window slides over the rows</h2>
+  <figure class="fg sq-winfig"><canvas id="sq-win" role="img" aria-label="Thirty rows of September spending, one per day, each with a hatched bar and its amount. A wine frame seven rows tall, the day and the six before it, slides down the rows. The column on the right shows the average of what the frame holds, filled in down to the frame's last row."></canvas></figure>
+  <div class="tx r">
+    <p>This is the kind of calculation that made me pause. Group a month of spending and you get one number, and the days are gone. A window function keeps every row and adds a column, worked out from a frame of neighbouring rows that slides down the table.</p>
+    <p>The rows are September's daily spending in the invented app. The frame is seven rows tall, the day and the six before it, and the right-hand column averages whatever the frame holds. The first six days have fewer rows to look at, so their frame is shorter.</p>
+  </div>
+  <div class="sq-ctl">
+    <label for="sq-end">Frame ends at row</label>
+    <input type="range" id="sq-end" min="1" max="30" value="14" aria-describedby="sq-winout">
+    <div class="ctl"><button type="button" id="sq-slide">Slide it</button></div>
+    <p class="sq-read" id="sq-winout"></p>
+    <p class="sr" id="sq-winlive" role="status"></p>
+  </div>
+  <aside class="nt"><p>This is an example from day 5 of the course.</p></aside>
+</section>
+
+<section class="sh solid sq-wrong">
+  <h2 class="hd">One question, four wrong answers</h2>
+  <div class="tx">
+    <p>The exercise: for August, give each spending category its total and its share of all spending as a percentage with one decimal, biggest first. The course checks an answer by running it and comparing what comes out with what the reference answer produces. It never reads the SQL. It tells you what is off: the number of columns, the row count, the order, the rounding, an accidental integer division.</p>
+    <p>The part that taught me the most was the feedback. Being told why an answer is wrong teaches more than seeing the right one. Here are four wrong answers, made up for this page. Pick one and see what it says.</p>
+    <p>The second one shows its limit. It forgets to group, and the checker goes looking for a join that is not there. It only sees too few rows, so it says the same sentence every time. The fourth rounds 31.3 per cent to 31, and the checker guesses that somebody divided whole numbers and lost the decimals. Nobody did.</p>
+  </div>
+  <div class="sq-qs">
+    <div class="sq-tabs" id="sq-tabs" role="group" aria-label="Pick an answer"></div>
+    <pre class="sq-code" id="sq-code" aria-label="The query"></pre>
+  </div>
+  <p class="sq-say" id="sq-say"></p>
+  <aside class="nt"><p>Column names are never compared, only how many columns there are. Two numbers count as equal when they differ by about 0.005 or less.</p></aside>
+</section>
+
+<section class="sh sq-ret" data-art="../../media/art/sqlsprint.webp?v=6b2c14a2">
+  <h2 class="hd">Who came back on day 30</h2>
+  <div class="tx">
+    <p>How many of the people who sign up come back? That number is called retention. Each printed pixel of this key is one of the 400 invented users. If a user opened the app on the day you choose, counted from signing up, the pixel stays in the key. Otherwise it breaks off and hangs above it. On day 0 everyone is there, on day 1 it is 147 people, on day 30 it is 133 and on day 90 it is 70.</p>
+    <p>Ask it another way and the answer changes a lot: 365 of the 400 opened the app at least once in the calendar month after they signed up, which is 91 per cent.</p>
+  </div>
+  <div class="sq-rc">
+    <label for="sq-day">Days after signing up</label>
+    <input type="range" id="sq-day" min="0" max="90" value="30" aria-describedby="sq-dayout">
+    <div class="ctl"><button type="button" id="sq-play">Play 90 days</button></div>
+    <p class="sq-big" id="sq-dayout"></p>
+    <p class="sr" id="sq-daylive" role="status"></p>
+  </div>
+  <figure class="fg sq-grid"><canvas id="sq-people" role="img" aria-label="The top of a keyboard key printed in pixels, 20 by 20 cells, one cell per invented user. Cells of users who opened the app on the chosen day after signing up stay in the key. The others lift off and hang above it."></canvas></figure>
+  <figure class="fg sq-curvefig"><canvas id="sq-curve" role="img" aria-label="A stippled curve of the share of the 400 users who opened the app on each day from 0 to 90 after signing up. It starts at 100 per cent on day 0, drops to 37 per cent on day 1, hovers around a third until day 30 and slopes down to 17.5 per cent on day 90."></canvas></figure>
+  <aside class="nt"><p>A funnel counts steps instead of days. In the same data, 316 people saw the paywall and 157 of them subscribed within seven days of their first look, 49.7 per cent.</p></aside>
+</section>
+
+<section class="sh sq-end2">
+  <figure class="fg sq-endkey" aria-hidden="true"><div class="k"><img class="lt" src="../../media/art/sqlsprint.webp?v=6b2c14a2" alt="" width="1400" height="1596" loading="lazy"><img class="dk" src="../../media/art/sqlsprint-dark.webp?v=6b2c14ac" alt="" width="1400" height="1596" loading="lazy"></div></figure>
+  <h2 class="hd">One learner, one week</h2>
+  <div class="tx">
+    <p>My SQL is fluent again. Building it showed me how much of its value is in choosing the order of things and in the quality of the feedback.</p>
+  </div>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="../">All projects</a></p>
+<ol class="refs"><li>The practice data is invented. No real person, bank or app is in it.</li><li>The database engine is sql.js, under the <a href="../../media/stories/sqlsprint/sqljs-LICENSE.txt">MIT licence</a>. It is served from this site and loaded only when you press the key.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
   <h2 class="sub">Comments</h2>
   <p class="meta">Sign in with GitHub to leave a comment or react.</p>
   <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
     data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/sqlsprint"
-    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="transparent_dark" data-lang="en"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
     data-loading="lazy" crossorigin="anonymous" async></script>
 </section>
 </div>
-<section class="wrap block"><h2 class="sub">In the same orbit</h2><div class="rows"><a class="row" href="../../study-group/" style="--c: var(--uc-teach)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/poster-studygroup.jpg" alt="" loading="lazy"></span>
-  <span class="txt">
-    <span class="q">Six papers, seventy minutes, every two weeks</span>
-    <span class="meta"><span class="nm">Paper Study Group</span> · Nov 2026 · running</span>
-  </span>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-<a class="row" href="../retro/" style="--c: var(--uc-tools)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/poster-retro.jpg" alt="" loading="lazy"></span>
-  <span class="txt">
-    <span class="q">One prompt, one retro</span>
-    <span class="meta"><span class="nm">Team retro</span> · Sep 2026 · prototype</span>
-  </span>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-<a class="row" href="../../writing/hunting-unicorns-with-network-analysis/" style="--c: var(--uc-data)" data-reveal>
-  <span class="thumb"><img src="../../media/covers/poster-pydata.jpg" alt="" loading="lazy"></span>
-  <span class="txt">
-    <span class="q">Hunting unicorns with network analysis</span>
-    <span class="meta"><span class="nm">PyData Amsterdam 2024</span> · Sep 2024 · talk</span>
-  </span>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-</div></section></article>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
 </main>
 <footer class="foot">
-  <p class="big-sign">Imagine, try, solve.</p>
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
   <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
   <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
 </footer>
@@ -125,6 +176,5 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../print.js?v=6b296f02"></script>
-</body>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/sqlsprint.js?v=6b2cb139" defer></script></body>
 </html>

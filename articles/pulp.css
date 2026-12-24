@@ -1,0 +1,100 @@
+/* PULP: only what the shared kit (article.css) does not do. The ochre blade crosses the rules, hand, physics and honesty sheets. */
+.art-pulp .sh { overflow: clip; }
+.art-pulp .sh > :not(.slash) { position: relative; z-index: 1; }
+.art-pulp .sh .slash { position: absolute; z-index: 0; left: var(--l); top: var(--t); width: var(--w); height: var(--h); background: var(--spot); transform: translate(-50%, -50%) rotate(var(--a)); pointer-events: none; }
+.art-pulp .sh.solid .slash { background: var(--ink); }
+.art-pulp .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.art-pulp .onspot { --on: var(--ink); }
+:root:not([data-theme="light"]) .art-pulp .onspot { --on: var(--bg); }   /* soot on ochre, whichever paper */
+
+/* drawings: the viewBoxes are drawn small and scale up, so label sizes are set per breakpoint */
+.art-pulp .fg svg { overflow: visible; }
+.art-pulp .fg svg text { font-size: 15px; }
+.art-pulp .fg svg text.dn { font-size: 15px; }
+.art-pulp .p-skel svg text { font-size: 19px; }
+.art-pulp .only-tall { display: none; }
+.art-pulp .fg canvas { aspect-ratio: auto; }
+@media (min-width: 861px) {
+  .art-pulp .fg svg text { font-size: 10px; } .art-pulp .fg svg text.dn { font-size: 10px; }
+  .art-pulp .fg svg.wide text { font-size: 12px; } .art-pulp .fg svg.wide text.dn { font-size: 12px; }
+  .art-pulp .p-skel svg text { font-size: 11px; }
+}
+@media (max-width: 860px) {
+  .art-pulp .only-wide { display: none; } .art-pulp .only-tall { display: block; }
+  .art-pulp .sh .slash { left: 98% !important; top: 90px !important; width: 18px; height: 260px; }
+  .p-zone .hd { margin-top: 36px; } .p-hand .p-col .tx { margin-top: 28px; } .p-hand .p-col .hd { margin-bottom: 0; }
+}
+
+/* the playable cut */
+.art-pulp [hidden] { display: none !important; }
+.art-pulp .p-cut { --stage: 760px; grid-template-rows: var(--stage) auto auto; }
+.art-pulp .p-cut > .p-stage { position: absolute; inset: 0 0 auto 0; height: var(--stage); margin: 0; z-index: 0; grid-area: auto !important; }
+.art-pulp .p-cut .hd { align-self: start; margin: 0; }
+.art-pulp .p-stage canvas { width: 100%; height: 100%; touch-action: pan-y; cursor: crosshair; }
+.art-pulp .p-stage canvas:focus-visible { outline-offset: -4px; }
+.art-pulp .p-ctl { grid-column: 1 / -1; margin: 18px 0 0; align-items: center; }
+.art-pulp .p-ctl .score { font: 400 15px/1 var(--mono); margin-left: 8px; white-space: pre; }
+.art-pulp .p-ctl .touch { display: none; }
+@media (max-width: 860px) { .art-pulp .p-cut { --stage: 560px; } }
+@media (pointer: coarse) { .art-pulp .p-ctl .touch { display: inline-flex; } }
+
+.art-pulp .p-arc canvas { width: 100%; aspect-ratio: 1440 / 660; }
+.art-pulp .p-arc figcaption { margin-inline: var(--edge); max-width: 40ch; }
+@media (max-width: 860px) { .art-pulp .p-arc canvas { aspect-ratio: 2 / 5; } }
+.art-pulp .p-fruit canvas { width: 100%; aspect-ratio: 1 / 1; }
+.art-pulp .p-physfig canvas { width: 100%; height: 100%; }
+.art-pulp .p-frame img { filter: grayscale(1) contrast(1.05); width: 100%; height: 100%; object-fit: cover; }
+.art-pulp .p-next { grid-column: 1 / 9; margin: 0 0 28px; font: 400 clamp(17px, 1.22vw, 20px)/1.58 var(--body); max-width: 62ch; }
+.art-pulp .big { color: var(--ink); }
+.art-pulp .p-dots .nt.in { margin-top: 32px; }
+
+@media (min-width: 861px) {
+  /* live cut: a wide stage, controls under it */
+  .p-cut .hd { grid-row: 1; grid-column: 1 / 6; } .p-cut .p-ctl { grid-row: 2; }
+  .p-cut .tx { grid-row: 3; grid-column: 1 / 7; margin-top: 36px; } .p-cut .nt { grid-row: 3; grid-column: 9 / -1; margin-top: 36px; }
+  /* rules: heading, the arc across all twelve columns, type under it in the first five */
+  .p-rules .tx { grid-column: 1 / 6; }
+  /* speed: a number as an object, the swipes beside a narrow column */
+  .p-speed .big { grid-row: 1; margin-bottom: clamp(40px, 8vh, 90px); }
+  .p-speed .tx { grid-row: 2; grid-column: 1 / 5; } .p-speed .p-trace { grid-row: 2; grid-column: 6 / -1; }
+  /* hand: the sketch large on the left, cropped by its wrist; the frame of play bleeds off the right edge */
+  .p-hand .p-skel { grid-row: 1; grid-column: 1 / 9; } .p-hand .p-col { grid-row: 1; grid-column: 9 / -1; }
+  .p-hand .p-col .nt { margin-top: 28px; } .p-hand .p-col .hd { grid-column: auto; font-size: clamp(26px, 2.5vw, 44px); } .p-hand .p-col .tx { max-width: none; }
+  .p-hand .p-frame { grid-row: 2; grid-column: 4 / -1; margin: -70px calc(var(--edge) * -1) 0 0; aspect-ratio: 16 / 8.5; }
+  .p-hand .p-frame img { clip-path: polygon(7% 0, 100% 0, 100% 100%, 3% 100%); }
+  .p-hand .p-frame figcaption { position: absolute; left: 9%; bottom: -34px; }
+  /* zone: the picture first, type under it */
+  .p-zone .p-zonefig { grid-row: 1; margin-bottom: clamp(36px, 6vh, 70px); }
+  .p-zone .hd { grid-row: 2; grid-column: 1 / 6; margin: 0; } .p-zone .tx { grid-row: 2; grid-column: 7 / -1; }
+  /* dots: the eye with its screen across the sheet, two columns of type below */
+  .p-dots .p-dotfig { margin-bottom: clamp(36px, 6vh, 70px); } .p-dots .tx { grid-column: 1 / 7; } .p-dots .tx.r { grid-column: 8 / -1; }
+  /* gaze: type left, one fruit right */
+  .p-gaze { min-height: 960px; grid-template-rows: auto 1fr; } .p-gaze .hd { grid-row: 1; grid-column: 1 / 8; } .p-gaze .tx { grid-row: 2; grid-column: 1 / 6; align-self: end; }
+  .art-pulp .p-gaze > .p-fruit canvas { height: 100%; aspect-ratio: auto; }
+  /* physics: the whole sheet is one screen */
+  .p-phys { min-height: max(92vh, 760px); grid-template-rows: auto 1fr; }
+  .art-pulp .p-phys > .p-physfig, .art-pulp .p-gaze > .p-fruit { position: absolute; inset: 0; z-index: 0; margin: 0; grid-area: auto !important; }
+  .p-phys .hd { grid-row: 1; grid-column: 1 / 5; font-size: clamp(30px, 3.1vw, 52px); margin-bottom: 0; }
+  .p-phys .tx { grid-row: 2; grid-column: 1 / 5; align-self: end; max-width: none; }
+  /* honesty */
+  .p-honest .hd { grid-row: 1; } .p-honest .tx { grid-row: 2; grid-column: 1 / 7; }
+}
+@media (max-width: 860px) {
+  .art-pulp .p-phys .p-physfig { position: relative; aspect-ratio: 4 / 5; margin: 0 calc(var(--edge) * -1) 28px; }
+  .p-phys .p-physfig { order: 3; } .p-phys .hd { order: 1; } .p-phys .tx { order: 4; }
+  .p-hand .p-frame { aspect-ratio: 4 / 3; margin: -40px calc(var(--edge) * -1) 0; } .p-hand .p-frame img { clip-path: polygon(10% 0, 100% 0, 100% 100%, 5% 100%); }
+  .p-speed .big { font-size: 36vw; }
+  .p-hand .p-col .nt { margin-top: 20px; }
+  .p-hand .p-skel { margin-top: 28px; } .p-hand .p-frame figcaption { margin-inline: var(--edge); }
+  .p-dots .tx { margin-top: 28px; } .p-gaze .p-fruit { margin-top: 28px; }
+}
+
+.art-pulp .fg svg text.halo { paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; }
+
+.art-pulp .p-zonefig > div { padding-inline: var(--edge); }
+
+@media (min-width: 1200px) {   /* the type sits in the empty space under the arc */
+  .art-pulp .p-arc canvas { aspect-ratio: 1440 / 800; }
+  .p-rules .p-arc, .p-rules .tx { grid-row: 2; }
+  .p-rules .tx { grid-column: 5 / 10; align-self: start; margin-top: 30.6vw; }
+}

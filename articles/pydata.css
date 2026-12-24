@@ -1,0 +1,139 @@
+/* pydata: only what the shared kit (article.css) does not do. Every drawing is inline SVG built by pydata.js; the data is in media/stories/pydata/ and is invented. */
+.art-pydata .sh { overflow: clip; }
+.art-pydata svg { display: block; overflow: visible; }
+.art-pydata .fg svg text { font: 400 13px var(--mono); fill: var(--ink); }
+.art-pydata .fg svg text.halo { paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; }
+.art-pydata .fg svg text.dim { fill: var(--ink-2); }
+.art-pydata .fg svg text.in { fill: var(--bg); font-weight: 600; }
+.art-pydata .fg svg text.big { font: 800 56px var(--display); letter-spacing: -.03em; }
+.art-pydata .fg svg text.lab { font: 400 17px var(--mono); }
+.art-pydata svg g[role="button"]:focus-visible { outline: 3px solid var(--spot); outline-offset: 3px; }
+.art-pydata svg g[role="button"] { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.art-pydata input[type="range"] { accent-color: var(--ink); height: 44px; min-width: 0; flex: 1 1 160px; max-width: 320px; touch-action: pan-y; }
+.art-pydata label { font: 400 14px/1 var(--mono); }
+.pd-say { margin: 0; font: 600 clamp(17px, 1.35vw, 21px)/1.35 var(--body); min-height: 4.1em; }
+.pd-nodata svg { display: none; }
+.art-pydata .ctl button[aria-disabled="true"] { opacity: .45; cursor: default; }
+.pd-nb { white-space: nowrap; }
+
+/* on stage: my own photo in grey, a flat dark shape and the purple bar of the poster passing in front of it and behind the type */
+.art-pydata .sh.pd-stage { position: relative; min-height: min(94vh, 960px); align-content: end; background: #1C1916; }
+.pd-photo { position: absolute; inset: 0; margin: 0; grid-area: auto; z-index: 0; }
+.pd-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% 28%; }
+.pd-stage::before { content: ""; position: absolute; z-index: 1; top: 0; bottom: 0; left: 0; width: 57%; background: rgba(28, 25, 22, .72); }
+.pd-bar { position: absolute; z-index: 2; top: 0; bottom: 0; left: 55%; width: clamp(26px, 3.4vw, 54px); background: var(--spot); }
+.pd-stage > .hd, .pd-stage > .tx { position: relative; z-index: 3; --ink: #F2F2EE; --ink-2: #E4E2DC; color: #F2F2EE; }
+.pd-stage > .hd { grid-column: 1 / 7; grid-row: 1; font-size: clamp(44px, 6.4vw, 118px); line-height: .86; margin-bottom: clamp(24px, 4vh, 44px); }
+.pd-stage > .tx { grid-column: 1 / 7; grid-row: 2; max-width: 56ch; }
+.pd-stage .tx a { text-decoration-color: var(--spot-light); }
+@media (min-width: 861px) {
+  .pd-photo img { left: auto; right: 0; width: 57%; object-position: 58% 28%; }      /* the bar stands left of his face and no longer cuts it */
+  .pd-stage::before { width: 43%; background: #1C1916; } .pd-bar { left: 43%; }
+  .pd-stage > .hd, .pd-stage > .tx { grid-column: 1 / 6; margin-right: 24px; } .pd-stage > .hd { font-size: clamp(44px, 5.6vw, 104px); }
+}
+
+/* one person, three jobs: words and buttons on the left, three badges on the right, all in one view */
+.pd-walk { grid-template-rows: auto auto auto 1fr; }
+.pd-walk > .hd { grid-column: 1 / 6; grid-row: 1; font-size: clamp(40px, 5vw, 88px); }
+.pd-walk > .tx { grid-column: 1 / 6; grid-row: 2; max-width: none; }
+.pd-walk > .ctl { grid-column: 1 / 6; grid-row: 3; margin: 24px 0 0; }
+.pd-walk > .pd-say { grid-column: 1 / 6; grid-row: 4; margin-top: 14px; align-self: start; }
+.pd-walkfig { grid-column: 6 / -1; grid-row: 1 / span 4; margin: 0 calc(var(--edge) * -1) 0 0; align-self: center; }
+.pd-walkfig svg { width: 100%; }
+
+/* fold, the climax: the paper bleeds off the left edge, the words stand in a narrow column on the right */
+.pd-fold { grid-template-rows: auto auto auto 1fr; padding-block: clamp(36px, 5vh, 56px); }
+.pd-fold > .hd { grid-column: 9 / -1; grid-row: 1; font-size: clamp(34px, 4.2vw, 74px); }
+.pd-fold > .tx { grid-column: 9 / -1; grid-row: 2; max-width: none; }
+.pd-foldctl { grid-column: 9 / -1; grid-row: 3; display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; margin: 28px 0 0; }
+.pd-fold > .pd-say { grid-column: 9 / -1; grid-row: 4; margin-top: 22px; align-self: start; min-height: 7em; font: 800 clamp(22px, 2vw, 31px)/1.12 var(--display); letter-spacing: -.02em; }
+.pd-foldfig.bleed { grid-column: 1 / 9; grid-row: 1 / span 5; margin: 0 0 0 calc(var(--edge) * -1); padding: 0; align-self: center; }
+.pd-foldfig svg { width: 100%; }
+
+/* closeness and the months: the words and the big number on the left, a printed target on the right */
+.art-pydata .sh.pd-close { grid-template-rows: auto auto auto auto 1fr; padding-block: clamp(32px, 6vh, 72px); }
+.pd-close > .hd { grid-column: 1 / 6; grid-row: 1; font-size: clamp(40px, 5vw, 88px); }
+.pd-close > .tx { grid-column: 1 / 6; grid-row: 2; max-width: none; }
+.pd-close > .pd-timectl { grid-column: 1 / 6; grid-row: 3; display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; margin: 22px 0 0; }
+.pd-hops { grid-column: 1 / 6; grid-row: 4; margin: 18px 0 0; display: flex; align-items: baseline; gap: .25em; }
+.pd-hops b { font: 800 clamp(84px, 10.5vw, 190px)/.8 var(--display); letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+.pd-hops span { font: 400 clamp(22px, 2.2vw, 34px)/1 var(--body); }
+.pd-close > .pd-say { grid-column: 1 / 6; grid-row: 5; margin-top: 12px; align-self: start; min-height: 4.4em; }
+.pd-closefig { grid-column: 6 / -1; grid-row: 1 / span 5; margin: 0; max-width: min(840px, calc(100vh - 90px)); width: 100%; justify-self: end; align-self: center; }
+.pd-closefig svg { width: 100%; }
+
+/* the bet happens on the screen of the poster's lecture hall: the poster art is cropped and enlarged, the screen is redrawn */
+.art-pydata .sh.pd-bet { position: relative; padding: clamp(64px, 10vh, 110px) var(--edge); min-height: min(100vh, 960px); align-content: center; background: #1C1916; grid-template-rows: auto auto auto auto auto; }
+.pd-hall { position: absolute; inset: 0; margin: 0; grid-area: auto; z-index: 0; --cx0: 44; --cy0: 345; --cw: 1270; --ch: 960; }
+.pd-crop { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+.pd-crop img { --k: max(calc(100cqw / var(--cw)), calc(100cqh / var(--ch))); position: absolute; display: block; max-width: none; height: auto; width: calc(var(--k) * 1400);
+  left: calc((100cqw - var(--k) * var(--cw)) / 2 - var(--k) * var(--cx0)); top: calc((100cqh - var(--k) * var(--ch)) / 2 - var(--k) * var(--cy0)); }
+.pd-bet::before { content: ""; position: absolute; z-index: 1; top: 0; bottom: 0; left: 0; width: 46%; background: rgba(28, 25, 22, .86); }
+.pd-screen { position: absolute; left: 0; top: 0; z-index: 2; transform-origin: 0 0; touch-action: manipulation; --sk: #1C1916; --sp: #5A3F7B; --sg: #7C7468; }
+:root:not([data-theme="light"]) .pd-screen { --scr: #C8C0B5; } :root[data-theme="light"] .pd-screen { --scr: #D6CEC3; }
+.pd-screen svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.art-pydata .fg .pd-screen svg text { font: 400 14px var(--mono); fill: var(--sk); } .art-pydata .fg .pd-screen svg text.in { fill: #F2F2EE; font-weight: 600; } .art-pydata .fg .pd-screen svg text.yr { font: 800 46px var(--display); letter-spacing: -.04em; } .art-pydata .fg .pd-screen svg text.sm { fill: var(--sk); font-weight: 600; }
+.art-pydata .fg .pd-screen svg text.halo { paint-order: stroke; stroke: var(--scr, #D6CEC3); stroke-width: 4px; stroke-linejoin: round; }
+.pd-bet > :not(.pd-hall) { position: relative; z-index: 3; --ink: #F2F2EE; --ink-2: #E4E2DC; --bg: #1C1916; color: #F2F2EE; }
+.pd-bet > .hd { grid-column: 1 / 6; grid-row: 1; font-size: clamp(38px, 4.8vw, 84px); }
+.pd-bet > .tx { grid-column: 1 / 6; grid-row: 2; max-width: none; }
+.pd-score { grid-column: 1 / 6; grid-row: 3; margin: 22px 0 0; display: flex; gap: clamp(28px, 4vw, 64px); }
+.pd-score span { display: grid; gap: 6px; font: 400 14px/1 var(--mono); }
+.pd-score b { font: 800 clamp(56px, 6vw, 104px)/.8 var(--display); letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
+.pd-bet > .pd-say { grid-column: 1 / 6; grid-row: 4; margin-top: 18px; min-height: 5.6em; }
+.pd-bet > .ctl { grid-column: 1 / 6; grid-row: 5; margin: 6px 0 0; }
+
+/* findings: the heading, one sentence saying twenty of what, three rows of twenty discs across the sheet, then the words */
+.art-pydata .sh.pd-find { padding-top: clamp(36px, 6vh, 64px); }
+.pd-find > .hd { grid-column: 1 / -1; font-size: clamp(56px, 11vw, 200px); line-height: .8; margin-bottom: clamp(20px, 3.5vh, 36px); }
+.pd-lead { grid-column: 1 / 9; margin: 0 0 clamp(22px, 4vh, 40px); font: 600 clamp(20px, 1.7vw, 27px)/1.3 var(--body); max-width: 44ch; }
+.pd-findfig { margin-bottom: clamp(32px, 6vh, 64px); }
+.pd-findfig > div { padding-inline: var(--edge); }
+.pd-findfig svg { width: 100%; }
+.pd-find .tx { max-width: none; }
+
+/* the other fourteen: six purple discs hang from the top edge, fourteen hollow ones run off the bottom, the answer stands between them */
+.art-pydata .sh.pd-last { padding: clamp(150px, 22vh, 250px) var(--edge) clamp(330px, 44vh, 460px); }
+.pd-six, .pd-fourteen { position: absolute; left: 0; right: 0; pointer-events: none; }
+.pd-six { top: 0; } .pd-fourteen { bottom: 0; }
+.pd-six svg, .pd-fourteen svg { width: 100%; }
+.pd-last > .hd { grid-column: 1 / 11; font-size: clamp(56px, 8.6vw, 156px); line-height: .84; }
+.pd-last > .tx { grid-column: 1 / 8; max-width: none; position: relative; z-index: 1; }
+.art-pydata .sh.end { padding-top: clamp(72px, 13vh, 150px) !important; }
+.pd-yt { grid-column: 1 / 9; margin: 0 0 18px; font: 400 clamp(17px, 1.3vw, 20px)/1.45 var(--body); max-width: 56ch; }
+
+@media (max-width: 1199px) and (min-width: 861px) {
+  .pd-fold > *:not(.pd-foldfig) { grid-column: 8 / -1; } .pd-foldfig.bleed { grid-column: 1 / 8; }
+  .pd-last > .tx { grid-column: 1 / 10; }
+  .art-pydata .sh.pd-bet { padding-block: 40px; } .pd-bet > .pd-say { min-height: 7em; }
+}
+@media (max-width: 860px) {
+  .art-pydata .sh.pd-stage { padding: 0 var(--edge) 48px; min-height: 0; align-content: start; background: none; }
+  .pd-stage::before { display: none; }
+  .pd-photo { position: relative; height: 70vw; margin: 0 calc(var(--edge) * -1); }
+  .pd-bar { bottom: auto; height: 70vw; left: 16%; width: 26px; }
+  .pd-stage > .hd, .pd-stage > .tx { --ink: inherit; --ink-2: inherit; color: var(--ink); grid-row: auto; }
+  .pd-stage > .hd { margin-top: 28px; }
+  .pd-fold, .pd-close, .pd-walk { display: flex; flex-direction: column; align-items: stretch; }
+  .pd-fold > *, .pd-close > *, .pd-walk > * { grid-row: auto !important; }
+  .pd-fold { min-height: 0; padding-block: 56px; }
+  .pd-fold > .pd-say { min-height: 5.6em; font-size: 22px; }
+  .pd-foldfig.bleed, .pd-closefig, .pd-walkfig { align-self: stretch; }
+  .pd-foldfig.bleed { margin: 16px calc(var(--edge) * -1) 0; order: 9; } .pd-closefig, .pd-walkfig { order: 9; margin: 24px 0 0; max-width: none; width: 100%; }
+  .pd-walkfig { margin-right: 0; }
+  .pd-foldctl label, .pd-close .pd-timectl label { position: absolute; clip-path: inset(50%); }
+  .pd-walk > .pd-say, .pd-close > .pd-say { min-height: 5.2em; }
+  .pd-hops b { font-size: 96px; }
+  .art-pydata .sh.pd-bet { display: flex; flex-direction: column; padding: 0 var(--edge) 56px; min-height: 0; background: none; align-content: start; align-items: stretch; }
+  .pd-bet::before { display: none; }
+  .pd-hall { position: relative; margin: 0 calc(var(--edge) * -1); aspect-ratio: 548 / 650; --cx0: 770; --cy0: 410; --cw: 548; --ch: 650; }
+  .pd-bet > :not(.pd-hall) { --ink: inherit; --ink-2: inherit; --bg: inherit; color: var(--ink); grid-row: auto; }
+  .pd-bet > .hd { margin-top: 28px; order: 1; } .pd-bet > .tx { order: 2; } .pd-hall { order: 3; margin-top: 24px; } .pd-score { order: 4; } .pd-bet > .pd-say { order: 5; } .pd-bet > .ctl { order: 6; }
+  .pd-bet > .pd-say { min-height: 8em; }
+  .art-pydata .sh.pd-last { padding: 120px var(--edge) 300px; }
+}
+
+/* review r2 */
+@media (min-width: 861px) and (max-width: 1199px) { .pd-close > .hd { margin-bottom: 18px; } .pd-hops { margin-top: 8px; } .pd-hops b { font-size: 84px; } .pd-close .pd-timectl label, .pd-fold .pd-foldctl label { position: absolute; clip-path: inset(50%); } }
+@media (max-width: 860px) { .pd-fold > .pd-say { min-height: 4.6em; } }
+.art-pydata svg g[role="button"]:focus:not(:focus-visible) { outline: none; }

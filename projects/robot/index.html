@@ -1,4 +1,230 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
-<meta http-equiv="refresh" content="0; url=../../showcase/robot/"><link rel="canonical" href="../../showcase/robot/"></head>
-<body><p><a href="../../showcase/robot/">Continue to the full story →</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Someone to play with · Valerio Ciotti</title>
+<meta name="description" content="A Connect 4 network, given eyes and an arm. A camera on the wrist reads the board and the network picks the column. For now I place the token for it.">
+<meta name="theme-color" content="#CBC1B1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
+<script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
+(function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/robot.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/robot/"><meta property="og:title" content="Someone to play with · Valerio Ciotti"><meta property="og:description" content="A Connect 4 network, given eyes and an arm. A camera on the wrist reads the board and the network picks the column. For now I place the token for it."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/robot/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Someone to play with · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<body class=" vc" data-variant="vc">
+<div class="grain" aria-hidden="true"></div>
+<svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<p class="margin-text" aria-hidden="true">VALERIO CIOTTI — DATA SCIENTIST · NETWORK SCIENTIST · TINKERER — PROJECTS — FIG.25</p><header class="top">
+<a class="brand" href="../../">Valerio<i aria-hidden="true"> / </i><span class="sr-gap"> </span>Ciotti</a>
+  <nav aria-label="Sections">
+<a href="../../">Orbit</a><a href="../" aria-current="page">Portfolio</a><a href="../../writing/">Writing</a><a href="../../research/">Research</a><a href="../../study-group/">Study group</a><a href="../../about/">About</a>  </nav>
+  <button class="mode" type="button" aria-label="Switch between paper and x-ray"><span data-m="light">Paper</span> / <span data-m="dark">X-ray</span></button>
+</header>
+<script>
+(function () {
+  var b = document.querySelector(".mode"), root = document.documentElement;
+  function mark() { b.querySelectorAll("span").forEach(function (s) { s.toggleAttribute("data-on", s.dataset.m === root.dataset.theme); }); b.setAttribute("aria-pressed", root.dataset.theme === "dark"); }
+  b.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mono-theme", root.dataset.theme); } catch (e) {}
+    mark(); document.dispatchEvent(new CustomEvent("themechange"));
+  });
+  mark();
+})();
+</script>
+<main>
+<style>.art { --spot-light: #2D6649; --spot-dark: #5DAD83; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-robot ink-green">
+<header class="cv">
+  <p class="cv-top"><b>SO-101 // Robot arm</b><span>in progress, last commit 11 November 2026</span></p>
+  <h1>Someone to play with</h1>
+  <figure class="cv-art" style="--ar: 0.974" data-lens-home="755 339 367 368"><img class="lt" src="../../media/art/robot.webp?v=6b2c1489" alt="A small robot arm reaching for a round token, with a green frame around its base" width="1400" height="1438"><img class="dk" src="../../media/art/robot-dark.webp?v=6b2c148f" alt="A small robot arm reaching for a round token, with a green frame around its base" width="1400" height="1438"></figure>
+
+  <div class="cv-foot"><p class="lead">A Connect 4 network, given eyes and an arm. A camera on the wrist reads the board and the network picks the column. For now I place the token for it.</p><dl><div><dt>Arm fitted</dt><dd class="n">2026.09.28</dd></div><div><dt>Miss on unseen touches</dt><dd>2.08 mm on average</dd></div><div><dt>Arm placing its own tokens</dt><dd>not yet</dd></div></dl></div>
+</header>
+
+<section class="sh rb-wife" id="wife">
+  <h2 class="hd s">Why I wanted a robot at the table</h2>
+  <p class="rb-q">I love my wife, and she loves me. I also love board games. <span>My wife does not love board games.</span></p>
+  <div class="tx">
+    <p>I could play against an app, but that is not the same thing. I wanted to sit at a table and play against something that looks at the board and moves the pieces itself.</p>
+    <p>I started in software, where failing is cheap, and taught a network to play Connect 4. That has its own page, <a href="../connect4/">Four in a row against five networks</a>. This page is about what came after: giving the network eyes and an arm.</p>
+    <p>The arm is an SO-101, an open-source arm with six servo motors that I drive from Python with Hugging Face's lerobot library. A small USB camera is fixed to its wrist. It is not finished yet.</p>
+  </div>
+  <figure class="fg rb-puck">
+    <i class="rb-frame back" aria-hidden="true"></i>
+    <canvas id="rb-puck" role="img" aria-label="Two Connect 4 tokens seen from the side and a little above, drawn in dots and hatching: a stippled one for the green tokens, which are mine, and a hatched one for the purple tokens, which are the robot's."></canvas>
+    <i class="rb-frame front" aria-hidden="true"></i>
+  </figure>
+</section>
+
+<section class="sh flip rb-eyes" id="eyes">
+  <h2 class="hd">From a photo of the board to 42 numbers</h2>
+  <figure class="fg rb-photo"><canvas id="rb-photo" width="1280" height="960" role="img" aria-label="A drawn stand-in for the camera picture: a bright Connect 4 board seen at an angle, with green and purple tokens in it."></canvas><figcaption>What the camera sees, 1280 by 960 pixels. This picture is drawn, it is not a photo of my board.</figcaption></figure>
+  <figure class="fg rb-warp"><canvas id="rb-warp" width="700" height="600" role="img" aria-label="The board stretched flat to 700 by 600 pixels, cut into 100 pixel cells."></canvas><figcaption>Stretched flat, 700 by 600</figcaption></figure>
+  <figure class="fg rb-grid"><canvas id="rb-grid" role="img" aria-label="The 7 by 6 grid the code reads from the flat picture."></canvas><figcaption id="rb-grid-cap" aria-live="polite">The grid the code hands to the network</figcaption></figure>
+  <div class="tx">
+    <p>My board lies flat on the table instead of standing up. A flat grid is also what checkers and chess look like, so the same setup can grow. The network wants a grid of 6 rows and 7 columns, and the camera gives a picture. The code takes the biggest bright shape in the picture and its four corners, stretches them flat, and looks for green and purple blobs. The centre of a blob says which cell it sits in.</p>
+    <p>The colour filters loved daylight and hated lamps. My commit messages from 22 January 2026 tell the rest: &ldquo;Finally a green and purple masking working&rdquo;, then &ldquo;made a functional visio_ai_bridge but not sure it is actually using the AI&rdquo;, then &ldquo;Tested a fully functional AI driven model&rdquo;.</p>
+    <p>It had the colours swapped. The network expects its own tokens first, and my code handed it mine. In 400 positions with a winning move it still took the win 266 times, well enough to hide the mistake. The right way round it takes 361.</p>
+    <p>So there is already a game to play. I drop a green token, the camera reads the board, the network picks a column, and then it asks me to put its purple token there.</p>
+  </div>
+  <div class="rb-ctl">
+    <div class="ctl" role="group" aria-label="The board"><button type="button" id="rb-new">Another position</button><button type="button" id="rb-glare" aria-pressed="false">Glare on the board</button><button type="button" id="rb-rule" aria-pressed="true">Tokens cannot float</button></div>
+    <p class="rb-say" id="rb-say" role="status" aria-live="polite"></p>
+  </div>
+  <aside class="nt"><p>The network is a single one, saved after 150,000 games. The team of five on the Connect 4 page has not moved to the robot. The colour limits are the ones in my code: green hue 35 to 90, purple 125 to 165.</p></aside>
+</section>
+
+<section class="sh solid rb-float" id="float">
+  <figure class="rb-colfig"><canvas id="rb-col" role="img" aria-label="One column of the board, seen from the front. Two tokens lie at the bottom, a stippled one under a hatched one. Above them one cell is empty, and above that a ghost token made of loose dots, crossed by a thick bar, stands for a glare the camera took for a token."></canvas></figure>
+  <h2 class="hd s">A token cannot float</h2>
+  <div class="tx">
+    <p>Connect 4 has one rule the camera can lean on: a token cannot sit above an empty cell. The glare of a lamp knows nothing about it and can pass for a token. So the code walks up each column from the bottom, and the first time it meets an empty cell it deletes every token above it.</p>
+    <p>To be safe, the game believes the grid only when it has stayed the same for eight more frames. It can still go wrong: if the camera misses the bottom token, everything above it goes too.</p>
+  </div>
+  <div class="rb-ctl2">
+    <div class="ctl" role="group" aria-label="The column"><button type="button" id="rb-drop" aria-pressed="false">Take away the bottom token</button></div>
+    <p class="rb-say" id="rb-col-say" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="sh flip rb-clip" id="clip">
+  <h2 class="hd s">It can pick up a token</h2>
+  <figure class="fg rb-clipfig">
+    <div class="rb-clipbox"><video id="rb-clip" muted loop playsinline preload="metadata" width="864" height="804" poster="../../media/stories/robot/clip.webp" aria-label="A short silent film of the white robot arm. It is bent over a single black token on a green mat, closes its two fingers around the token, and lifts away. The token is no longer on the mat."><source src="../../media/stories/robot/clip.mp4" type="video/mp4"></video></div>
+    <div class="ctl rb-clipctl"><button type="button" id="rb-clip-btn">Pause</button></div>
+    <figcaption>Six seconds from a longer film, without sound.</figcaption>
+  </figure>
+  <div class="tx">
+    <p>This is 10 November 2025. The arm bends over a token, closes its two fingers and lifts it off the mat. The black box on its wrist is the camera.</p>
+    <p>One token on an empty mat is not a game yet. Dropping it into the right column, in the middle of a match, is still to come.</p>
+  </div>
+</section>
+
+<section class="sh rb-cells" id="cells">
+  <figure class="fg rb-cellfig"><svg id="rb-cells" role="group" aria-label="The board as the vision code cuts it, 7 columns A to G and 6 rows. 33 cells carry a pose I taught by hand and show a hatched token. 9 do not and show an empty hole. Each taught cell is a button that shows its pose, and the gripper moves over it."></svg></figure>
+  <h2 class="hd s">Thirty-three of 42 cells, taught by hand</h2>
+  <div class="tx">
+    <p>My first approach was to teach it by hand. I moved the arm over a cell, saved the angles, and went on to the next one: 33 of the 42 cells, plus the point where it picks up a token. At first the software filled the holes by blending the eight nearest poses, and the blends drifted.</p>
+    <p>A move is: go to the supply, grab a token, carry it, drop it. Nine steps, 34 seconds. For a cell I never taught, the arm does not guess. It tells me, and I drop the token myself. Only columns A and D are complete, so it could not even start in column B or F.</p>
+    <p>Then I moved the board by 5 mm, and every pose was wrong.</p>
+  </div>
+  <aside class="nt"><p>The poses are stored in <code>config.yaml</code>. Choose a cell to read its pose.</p><p id="rb-cell-say" role="status" aria-live="polite">Cells without a token have no pose.</p></aside>
+</section>
+
+<section class="sh flip rb-mm" id="mm">
+  <h2 class="hd s">From pixels to millimetres</h2>
+  <figure class="fg rb-matfig"><canvas id="rb-mat" tabindex="0" role="application" aria-label="The camera picture, 1280 by 960 pixels, with the calibration mat lying in it in perspective. Move over it, or use the arrow keys, and the pixel and the matching point on the table, in millimetres, are written next to the cursor."></canvas></figure>
+  <div class="tx">
+    <p>To drop a token the arm needs millimetres, and the camera gives pixels. The camera sits on the wrist, so what it sees changes every time the arm moves. To read the table the arm first goes back to one fixed pose. From there it sees four printed squares on an A4 mat. I know where they are on the paper, so the code can work out where every other pixel lies on the table. On the corners of those squares the map is off by up to 5.6 mm.</p>
+    <p>The wide-angle lens bends straight lines, which that matrix cannot follow. I have written the script that measures the bend, but I have not run the calibration yet, so for now the map ignores it. The printer shrank my mat too: the bar that should measure 100 mm measures 97.5.</p>
+  </div>
+  <aside class="nt"><p>The mat is the real one, warped with the matrix from <code>camera_calibration.yaml</code>, fitted on 28 September 2026.</p><p id="rb-mm-say" role="status" aria-live="polite">Move over the picture.</p></aside>
+</section>
+
+<section class="sh rb-built" id="built">
+  <figure class="fg rb-armfig">
+    <i class="rb-aframe back" aria-hidden="true"></i>
+    <img class="rb-armshot" src="../../media/stories/robot/arm-photo.webp" width="523" height="1300" alt="A photograph of the white 3D-printed arm, cut out: a base, a long upper link, a forearm and a gripper tilted towards the top left, with servo cables looping along it." loading="lazy">
+    <i class="rb-aframe front" aria-hidden="true"></i>
+  </figure>
+  <h2 class="hd">This one is mine</h2>
+  <div class="tx">
+    <p>The arm in the drawings is a render. This is the real one, on 27 October 2025, before it had a camera on its wrist.</p>
+  </div>
+</section>
+
+<section class="sh rb-ik" id="ik">
+  <h2 class="hd s">Where the fingertip goes, and which angles get it there</h2>
+  <div class="tx">
+    <p>Think of reaching for a cup. You don&rsquo;t plan &ldquo;shoulder 30&deg;, elbow 70&deg;&rdquo;. You look at the cup and your arm works it out. The robot has to do that with a calculation.</p>
+    <p>Give me the angle of every joint and I can tell you where the fingertip is: go along one piece, turn, go along the next. That is forward kinematics, and it has one answer. The arm needs the reverse. The solver starts from a guess, checks how far the fingertip lands from the target, changes the angles a little and tries again, until it is within a millimetre. It likes to keep the gripper pointing straight down, and leans it only when a point is too far to reach that way.</p>
+  </div>
+  <aside class="nt"><p>Drag the ring, or use the arrow keys. The thin lines are the guesses the solver made on the way.</p></aside>
+  <figure class="fg bleed rb-side">
+    <svg id="rb-side" tabindex="0" role="application" aria-label="Side view of the arm reaching for a target on the table. Drag the ring, or use the arrow keys: left and right move the target along the table, up and down raise it."></svg>
+    <div class="rb-grab" id="rb-grab" aria-hidden="true"></div>
+    <figure class="rb-top"><svg id="rb-top" tabindex="0" role="application" aria-label="Top view of the table, 400 by 360 millimetres. Drag the ring, or use the arrow keys, to move the target across the table."></svg><figcaption>The table from above. Dot: the gripper stays vertical. Ring: it leans. Cross: out of reach.</figcaption></figure>
+    <figcaption>The arm is cut from the poster. The joints move with the SO-101&rsquo;s real link lengths and my calibration. A real SO-101 looks different, as the photograph on the sheet before this one shows.</figcaption>
+  </figure>
+  <div class="rb-ik-ctl">
+    <div class="ctl" role="group" aria-label="Solver"><button type="button" id="rb-replay">Solve again from a guess</button><button type="button" id="rb-t8">Crosshair T8</button><button type="button" id="rb-far">Far edge</button></div>
+    <p class="rb-read" id="rb-read" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="sh flip rb-fit" id="fit">
+  <p class="big">2.08 mm<small>average miss on a touch the fit had not seen. The worst was 3.97 mm, at crosshair T5.</small></p>
+  <figure class="fg bleed rb-matflat"><canvas id="rb-fitmat" role="img" aria-label="The calibration mat from above with its 15 crosshairs, T1 to T15. Around each crosshair two circles: a solid one for the miss after the fit, from 0.82 to 2.96 mm, and an open green one for the miss when that touch was left out of the fit, from 1.02 to 3.97 mm. Both are drawn five times larger than the miss."></canvas><figcaption>The mat from above. Around each crosshair, the miss after the fit (solid) and when that touch was left out (open), both drawn five times larger than they are.</figcaption></figure>
+  <div class="tx">
+    <h2 class="hd s">Fifteen touches, one left out at a time</h2>
+    <p>On paper I know the length of every piece of the arm. On my table the joints sit a few degrees off, and the base is not quite where I think it is. So I printed a mat with 15 crosshairs, taped it down, and moved the tip onto them with the keyboard. From those touches the code works out 10 numbers: how far off three of the joints are, where the base stands and which way it faces, and a small correction for the tip.</p>
+    <p>Then I let the arm go to each crosshair by itself and stop 5 mm above it. Where it was off, I moved it onto the cross and saved that touch too. Those are the 15 in the drawing. To test the numbers I left one touch out, fitted the other 14, and asked where the tip would land on the missing one.</p>
+    <p>The game does not use any of this yet. The code that will place the token still goes to the poses I taught by hand.</p>
+  </div>
+</section>
+
+<section class="sh rb-state" id="state">
+  <h2 class="hd s">Where it stands</h2>
+  <div class="rb-row">
+    <p class="rb-w">Works</p>
+    <ul class="tx">
+      <li>The network picks a column, and the camera reads the board and the colours, in daylight.</li>
+      <li>I click a point in the camera picture and the arm goes and hovers above it.</li>
+      <li>The arm finds the 15 crosshairs on the mat by itself, to within a few millimetres.</li>
+    </ul>
+  </div>
+  <div class="rb-row">
+    <p class="rb-w">Untried</p>
+    <ul class="tx">
+      <li>The arm placing its own token during a game. The code is written, and its own header says UNTESTED ON HARDWARE.</li>
+    </ul>
+  </div>
+  <div class="rb-row">
+    <p class="rb-w">Not done yet</p>
+    <ul class="tx">
+      <li>The lens calibration.</li>
+      <li>The board&rsquo;s corners in millimetres, so that every cell comes from the camera and the solver and not from my taught poses, 9 of which are missing.</li>
+      <li>A full game in which the arm moves its own tokens. Checkers or chess on the same arm come after that.</li>
+    </ul>
+  </div>
+  <p class="rb-last">For now I am the robot&rsquo;s hands.</p>
+  <img class="rb-token" src="../../media/stories/robot/token.webp" data-dark="../../media/stories/robot/token-dark.webp" width="299" height="148" alt="A single round token, the size of a Connect 4 piece, lying on its own." loading="lazy">
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="../">All projects</a></p>
+<ol class="refs"><li>SO-101 arm design: TheRobotStudio, <a href="https://github.com/TheRobotStudio/SO-ARM100" target="_blank" rel="noopener">SO-ARM100</a>. Control library: Hugging Face <a href="https://github.com/huggingface/lerobot" target="_blank" rel="noopener">lerobot</a>.</li><li>The solver in the arm drawing is the project&rsquo;s <code>kinematics.py</code> ported line by line to JavaScript. On the 15 crosshairs it agrees with the Python to 0.01 mm and 0.005 degrees.</li><li>The arm in dots is my photograph, cut out. The film is a cut from a longer one, cropped, silent, with its top and sides faded.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
+  <h2 class="sub">Comments</h2>
+  <p class="meta">Sign in with GitHub to leave a comment or react.</p>
+  <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
+    data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/robot"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
+    data-loading="lazy" crossorigin="anonymous" async></script>
+</section>
+</div>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
+</main>
+<footer class="foot">
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
+  <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
+  <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
+</footer>
+<link rel="stylesheet" href="../../assets/lenis.css">
+<script src="../../assets/lenis.min.js" defer></script>
+<script src="../../assets/smooth-scroll.js" defer></script>
+<script src="../../motion.js"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/robot.js?v=6b2cb139" data-art="../../media/stories/robot/" defer></script></body>
+</html>

@@ -1,0 +1,109 @@
+/* Eulerian: only what the shared kit (article.css) does not do. One big picture per sheet, the words sit beside or under it. */
+.art-eulerian .sh { overflow: clip; }
+.art-eulerian canvas { display: block; width: 100%; }
+.art-eulerian .cv-art img { position: relative; z-index: 1; }
+.art-eulerian .fg figcaption { max-width: 56ch; }
+.art-eulerian canvas:focus-visible { outline: 3px solid var(--spot); outline-offset: -4px; }
+.art-eulerian .ctl button:focus-visible, .art-eulerian input:focus-visible { outline: 3px solid var(--spot); outline-offset: 3px; }
+
+.ev-out, .ev-says { margin: 14px 0 0; font: 400 14px/1.5 var(--mono); color: var(--ink); min-height: 1.5em; }
+.ev-ctl { display: grid; gap: 4px; max-width: 460px; }
+.ev-ctl label { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; font: 400 14px/1.3 var(--mono); }
+.ev-ctl output { font: 800 clamp(34px, 3.4vw, 54px)/.9 var(--display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.ev-ctl input[type="range"] { width: 100%; min-height: 44px; margin: 0; accent-color: var(--ink); cursor: pointer; }
+.ev-wide canvas { margin: 0; }
+
+/* the bowl: the sheet's one object, held still while the words scroll past it */
+.ev-bowl .ev-stage { z-index: 0; }
+.ev-bowl .ev-stage canvas { aspect-ratio: 1 / 1; cursor: crosshair; touch-action: pan-y; }
+.ev-bowl .hd, .ev-bowl .tx, .ev-bowl .ev-ctl, .ev-bowl .ev-says, .ev-bowl .ev-probe, .ev-bowl .nt { position: relative; z-index: 1; }
+.ev-probe canvas { height: 150px; }
+.ev-probe figcaption { margin-top: 8px; }
+
+/* the grey trace: heading and the one control share a row, the line is as wide as the sheet */
+.ev-grey .ev-wide canvas { height: clamp(430px, 42vw, 620px); }
+
+
+/* the slices: three strips as wide as the sheet, a label for each on the left */
+.ev-strips { grid-column: 1 / -1; margin-right: calc(var(--edge) * -1); display: grid; gap: 10px; }
+.ev-strip { margin: 0; display: grid; grid-template-columns: 16% 1fr; align-items: stretch; }
+.ev-lab { margin: 0; padding-top: 8px; border-top: 1px solid var(--ink); font: 400 14px/1.4 var(--mono); align-self: start; margin-right: 18px; }
+.ev-strip img { display: block; width: 100%; height: auto; }
+.ev-sec { margin: 0; display: grid; grid-template-columns: 16% 1fr; }
+.ev-sec i { grid-column: 2; display: block; width: 8.33%; height: 12px; border: 3px solid var(--spot); border-top: 0; margin-top: 2px; }
+.ev-sec span { grid-column: 2; font: 400 13px/1.4 var(--mono); margin-top: 4px; }
+
+/* the heading stands in front of what is printed behind it, with a halo of paper */
+.ev-blobs .hd, .ev-grey .hd, .ev-lb:not(.ev-edge):not(.ev-recipe) .hd { paint-order: stroke fill; -webkit-text-stroke: .16em var(--bg); }
+/* head movement: two printed bands */
+.ev-bfig canvas { height: clamp(620px, 56vw, 780px); touch-action: pan-y; }
+.ev-blobs .hd { position: relative; z-index: 2; pointer-events: none; }
+.ev-blobs .ctl { position: relative; z-index: 2; }
+
+/* the teaching sheets: one drawing as wide as the sheet, the heading stands in front of its empty top */
+.ev-lb .ev-wide canvas { height: clamp(760px, 54vw, 800px); touch-action: pan-y; cursor: crosshair; }
+.ev-lb .hd { position: relative; z-index: 2; pointer-events: none; }
+.ev-edge .hd { -webkit-text-stroke: 0; }
+.ev-kit { display: grid; gap: 4px 28px; align-content: start; }
+.ev-kit .ev-ctl output { font-size: clamp(24px, 2vw, 30px); }
+.ev-kit .ev-out { grid-column: 1 / -1; margin: 10px 0 0; }
+.ev-build .ev-kit, .ev-match .ev-kit, .ev-limits .ev-kit { --n: 1; } .ev-edge .ev-kit { --n: 2; } .ev-band .ev-kit { --n: 3; }
+.ev-kit .ctl { align-items: center; margin: 0; } .ev-lbl { flex: 0 0 100%; font: 400 14px/1.3 var(--mono); }
+.ev-lb .ev-out { margin-top: 18px; }
+.ev-recipe .hd { -webkit-text-stroke: 0; }
+.ev-limits .ev-wide canvas { height: clamp(800px, 56vw, 820px); }
+.ev-recipe .ev-wide canvas { height: clamp(820px, 60vw, 980px); cursor: default; }
+.ev-steps { grid-column: 7 / -1; margin: 0; padding: 0; list-style: none; font: 400 clamp(17px, 1.22vw, 20px)/1.45 var(--body); counter-reset: st; }
+.ev-steps li { counter-increment: st; position: relative; padding: 14px 0 14px 2.6em; border-top: 1px solid var(--ink); }
+.ev-steps li::before { content: counter(st); position: absolute; left: 0; top: 10px; font: 800 30px/1 var(--display); letter-spacing: -.03em; }
+.ev-more { counter-reset: st 6; margin-top: 36px; }
+.ev-steps li span { display: block; margin-top: 4px; font: 400 14px/1.4 var(--mono); color: var(--ink-2); }
+
+/* the end: the poster again, much bigger than the sheet */
+.ev-led { min-height: min(100svh, 980px); }
+.ev-led > :not(.ev-art) { position: relative; z-index: 1; }
+.ev-art { position: absolute; margin: 0; z-index: 0; width: min(1500px, 108vw); right: -46vw; top: 4%; grid-area: auto !important; }
+.ev-art img { width: 100%; height: auto; }
+:root[data-theme="light"] .ev-art .lt, :root:not([data-theme="light"]) .ev-art .dk { display: none; }
+
+@media (min-width: 861px) {
+  .ev-bowl .ev-stage { grid-column: 6 / -1; grid-row: 1 / span 6; align-self: start; position: sticky; top: calc(50svh - min(30vw, 46svh) - 20px); margin-right: calc(var(--edge) * -1 - 7vw); margin-left: -1vw; width: auto; }
+  .ev-bowl .hd { grid-column: 1 / 7; grid-row: 1; } .ev-bowl .tx { grid-column: 1 / 6; grid-row: 2; max-width: none; }
+  .ev-bowl .ev-ctl { grid-column: 1 / 6; grid-row: 3; margin-top: 28px; } .ev-bowl .ev-says { grid-column: 1 / 6; grid-row: 4; }
+  .ev-bowl .ev-probe { grid-column: 1 / 6; grid-row: 5; margin-top: 28px; } .ev-bowl .nt { grid-column: 1 / 6; grid-row: 6; margin-top: 36px; }
+  .ev-grey .ev-wide { grid-row: 1; grid-column: 1 / -1; } .ev-grey .hd { grid-row: 1; grid-column: 1 / 9; align-self: start; margin: clamp(14px, 3vw, 40px) 0 0; position: relative; z-index: 2; pointer-events: none; }
+  .ev-grey .tx { grid-column: 1 / 6; grid-row: 2; max-width: none; margin-top: clamp(28px, 5vh, 56px); } .ev-grey .ev-ctl { grid-column: 6 / 10; grid-row: 2; margin-top: clamp(28px, 5vh, 56px); align-self: start; } .ev-grey .nt { grid-column: 10 / -1; grid-row: 2; margin-top: clamp(28px, 5vh, 56px); }
+  .ev-slice .hd { grid-row: 1; grid-column: 1 / 11; } .ev-slice .ev-strips { grid-row: 2; margin-bottom: clamp(28px, 5vh, 60px); }
+  .ev-slice .tx { grid-column: 4 / 9; grid-row: 3; max-width: none; } .ev-slice .nt { grid-column: 10 / -1; grid-row: 3; }
+  .ev-blobs .ev-bfig { grid-row: 1; grid-column: 1 / -1; } .ev-blobs .hd { grid-row: 1; grid-column: 1 / 9; align-self: start; margin: clamp(14px, 3vw, 40px) 0 0; }
+  .ev-blobs .ctl { grid-row: 2; grid-column: 1 / -1; margin: 22px 0 0; }
+  .ev-blobs > .tx:not(.r) { grid-row: 3; grid-column: 1 / 5; max-width: none; margin-top: clamp(28px, 5vh, 56px); } .ev-blobs .tx.r { grid-row: 3; grid-column: 5 / 9; max-width: none; margin-top: clamp(28px, 5vh, 56px); } .ev-blobs .nt { grid-row: 3; grid-column: 9 / -1; margin-top: clamp(28px, 5vh, 56px); }
+  .ev-lb .ev-wide { grid-row: 1; grid-column: 1 / -1; } .ev-lb .hd { grid-row: 1; grid-column: 1 / 8; align-self: start; margin: clamp(14px, 3vw, 40px) 0 0; font-size: clamp(38px, 4.4vw, 78px); }
+  .ev-lb .ev-kit { grid-row: 1; grid-column: 8 / -1; align-self: start; margin-top: clamp(20px, 3.4vw, 48px); grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); }
+  .ev-lb .tx { grid-row: 2; grid-column: 1 / 7; max-width: none; margin-top: clamp(20px, 3vh, 36px); } .ev-lb .nt { grid-row: 2; grid-column: 9 / -1; margin-top: clamp(20px, 3vh, 36px); }
+  .ev-recipe .hd { grid-row: 1; grid-column: 1 / -1; align-self: start; margin: 0 0 clamp(20px, 3vw, 36px); }
+  .ev-recipe .ev-steps.ev-more { grid-row: 3; } .ev-recipe .ev-wide { grid-row: 2 / span 3; grid-column: 1 / 7; margin-right: 0; } .ev-recipe .ev-steps { grid-row: 2; } .ev-recipe .nt { grid-row: 4; grid-column: 7 / -1; margin-top: 28px; }
+  .ev-led .hd { grid-row: 1; grid-column: 1 / 8; } .ev-led .tx { grid-row: 2; grid-column: 1 / 6; max-width: none; } .ev-led .nt { grid-row: 3; grid-column: 1 / 5; margin-top: 32px; }
+}
+@media (max-width: 860px) {
+  .ev-bowl .ev-stage { margin: 0 calc(var(--edge) * -1); order: 1; align-self: stretch; } .ev-bowl .ev-stage canvas { aspect-ratio: 1 / 1; }
+  .ev-bowl .hd { order: 0; } .ev-bowl .ev-ctl { order: 2; width: 100%; max-width: none; } .ev-bowl .ev-says { order: 3; } .ev-bowl .tx { order: 4; } .ev-bowl .ev-probe { order: 5; } .ev-bowl .nt { order: 6; }
+  .ev-bowl { display: flex; flex-direction: column; gap: 22px; } .ev-bowl > * { margin-top: 0 !important; }
+  .ev-grey .ev-wide canvas { height: 520px; } .ev-grey .ev-wide, .ev-grey .hd { grid-row: 1; } .ev-grey .hd { align-self: start; margin: 16px 0 0 !important; position: relative; z-index: 2; pointer-events: none; } .ev-grey .ev-ctl { margin-top: 24px; }
+  .ev-strip img { height: 110px; object-fit: cover; object-position: 0 50%; } .ev-sec i { width: 55px; }
+  .ev-strip { grid-template-columns: 1fr; } .ev-lab { margin: 0 var(--edge) 6px 0; width: max-content; padding-right: 20px; } .ev-sec { grid-template-columns: 0 1fr; }
+  .ev-strips { margin-left: 0; }
+  .ev-bfig canvas { height: 620px; }
+  .ev-blobs .ev-bfig, .ev-blobs .hd { grid-row: 1; } .ev-blobs .hd { align-self: start; margin: 16px 0 0 !important; } .ev-blobs .ctl { margin-top: 24px; }
+  .ev-lb .ev-wide canvas { height: 700px; } .ev-lb .hd { order: 1; margin: 16px 0 0 !important; } .ev-lb .ev-kit { order: 2; margin-top: 22px; } .ev-lb .ev-wide { order: 3; margin-top: 18px; } .ev-lb .tx { order: 4; } .ev-lb .nt { order: 5; } .ev-lb { display: flex; flex-direction: column; } .ev-lb > * { margin-top: 0; } .ev-lb .ev-wide { margin-top: 14px; } .ev-lb .tx, .ev-lb .nt { margin-top: 28px; }
+  .ev-recipe .ev-steps { order: 4; } .ev-recipe .hd { margin: 16px 0 0 !important; } .ev-recipe .ev-wide canvas { height: 880px; } .ev-steps { margin-top: 24px; }
+  .ev-art { width: 150vw; right: -62vw; top: auto; bottom: -70vw; } .ev-led { min-height: 0; padding-bottom: 96vw !important; }
+}
+@media (min-width: 861px) and (max-width: 1100px) { .art-eulerian .cv h1 { font-size: min(7vw, 13svh); } .art-eulerian .cv-art { margin-right: -30px; } .ev-art { right: -58vw; } }
+@media (max-width: 860px) {   /* the sliders, their line and the whole drawing in one phone view */
+  .ev-lb .ev-wide canvas { height: 560px; } .ev-lb.ev-recipe .ev-wide canvas { height: 820px; } .ev-lb.ev-build .ev-wide canvas { height: 600px; }
+  .ev-band .ev-kit { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 14px; } .ev-edge .ev-kit { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 20px; }
+  .ev-lb.ev-limits .ev-wide canvas { height: 500px; } .ev-limits .ev-lbl { flex: 0 0 84px; } .ev-limits .ev-kit .ctl { gap: 6px; }
+  .ev-kit .ev-ctl label { flex-wrap: wrap; gap: 0 8px; } .ev-lb .ev-out { margin-top: 6px; font-size: 13px; }
+}
+@media (min-width: 861px) and (max-width: 1100px) { .ev-lb:not(.ev-recipe):not(.ev-limits) .ev-wide canvas { height: 690px; } }

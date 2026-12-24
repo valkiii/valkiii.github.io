@@ -282,3 +282,26 @@
 :root[data-theme="light"] .pf-poster img { mix-blend-mode: multiply; }
 :root:not([data-theme="light"]) .pf-poster img { filter: brightness(.86) contrast(1.04); }
 .pf-tile:hover .pf-poster img, :root[data-theme="light"] .pf-tile:hover .pf-poster img { filter: brightness(1.04); }
+
+/* ======================================================================================================
+   Hover, site-wide: anything you can click turns red under the pointer (and under keyboard focus)
+   ====================================================================================================== */
+:root { --on-red: #1C1916; } :root[data-theme="light"] { --on-red: #F2F2EE; }
+:root[data-theme="light"] .flip { --red: #E0554A; --red-solid: #E0554A; --on-red: #1C1916; }
+:root:not([data-theme="light"]) .flip { --red: #A8291F; --red-solid: #A8291F; --on-red: #F2F2EE; }
+/* words */
+a:not(.btn):focus-visible, .xp-title:focus-visible, .mode:focus-visible { color: var(--red) !important; }
+@media (hover: hover) {
+  a:not(.btn):hover, summary:hover, .xp-title:hover, .mode:hover span:not([data-on]), .pf-legend button:hover,
+  a:hover :is(.q, .pt, .arrow, .vb-go, .vb-i, .pf-cap b), .pf-tile:hover .pf-cap b { color: var(--red) !important; }
+  a:not(.btn):hover { text-decoration-color: var(--red) !important; }
+  /* boxes */
+  .btn:hover, .art button:not(:disabled, .xd-beak):hover, .sg-toggle:hover, .sg-mapctl button:hover { background: var(--red) !important; border-color: var(--red) !important; color: var(--on-red) !important; }
+  .pf-tile:hover { outline: 3px solid var(--red); outline-offset: 0; }
+  .row:hover, .pub:hover, .sg-card:hover { border-color: var(--red) !important; }
+  .aboutpage .xp .dot:hover::after { border-color: var(--red); background: var(--red); }
+  /* on a sheet flooded with ink red could vanish: swap ink and ground instead */
+  .solid a:not(.btn):hover { color: var(--ink) !important; text-decoration-color: var(--ink) !important; text-decoration-thickness: 4px !important; }
+  .art .solid button:not(:disabled):hover, .solid .btn:hover { background: var(--ink) !important; border-color: var(--ink) !important; color: var(--spot) !important; }
+}
+.ab-portrait .ix-win { touch-action: pan-y; }  /* the window is as tall as the photo: it slides sideways, a finger can still scroll the page */

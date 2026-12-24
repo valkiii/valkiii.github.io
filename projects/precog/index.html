@@ -1,4 +1,193 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
-<meta http-equiv="refresh" content="0; url=../../showcase/precog/"><link rel="canonical" href="../../showcase/precog/"></head>
-<body><p><a href="../../showcase/precog/">Continue to the full story →</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conducting my desktop with bare hands · Valerio Ciotti</title>
+<meta name="description" content="Gesture control for macOS. Swipe between desktops in mid-air, pinch to click, throw windows to the other screen.">
+<meta name="theme-color" content="#CBC1B1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
+<script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
+(function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
+<link rel="stylesheet" href="../../style.css?v=6b2cb139">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
+<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/precog.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/precog/"><meta property="og:title" content="Conducting my desktop with bare hands · Valerio Ciotti"><meta property="og:description" content="Gesture control for macOS. Swipe between desktops in mid-air, pinch to click, throw windows to the other screen."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-precog.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/precog/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Conducting my desktop with bare hands · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-precog.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<body class=" vc" data-variant="vc">
+<div class="grain" aria-hidden="true"></div>
+<svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
+<p class="margin-text" aria-hidden="true">VALERIO CIOTTI — DATA SCIENTIST · NETWORK SCIENTIST · TINKERER — PROJECTS — FIG.26</p><header class="top">
+<a class="brand" href="../../">Valerio<i aria-hidden="true"> / </i><span class="sr-gap"> </span>Ciotti</a>
+  <nav aria-label="Sections">
+<a href="../../">Orbit</a><a href="../" aria-current="page">Portfolio</a><a href="../../writing/">Writing</a><a href="../../research/">Research</a><a href="../../study-group/">Study group</a><a href="../../about/">About</a>  </nav>
+  <button class="mode" type="button" aria-label="Switch between paper and x-ray"><span data-m="light">Paper</span> / <span data-m="dark">X-ray</span></button>
+</header>
+<script>
+(function () {
+  var b = document.querySelector(".mode"), root = document.documentElement;
+  function mark() { b.querySelectorAll("span").forEach(function (s) { s.toggleAttribute("data-on", s.dataset.m === root.dataset.theme); }); b.setAttribute("aria-pressed", root.dataset.theme === "dark"); }
+  b.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mono-theme", root.dataset.theme); } catch (e) {}
+    mark(); document.dispatchEvent(new CustomEvent("themechange"));
+  });
+  mark();
+})();
+</script>
+<main>
+<style>.art { --spot-light: #264C7C; --spot-dark: #5A92D6; --spot: var(--spot-dark); } :root[data-theme="light"] .art { --spot: var(--spot-light); }</style>
+<article class="art art-precog ink-blue">
+<header class="cv" data-takes="../../media/stories/precog/takes.json">
+  <p class="cv-top"><b>Precog // Bare-hand control</b><span>Prototype, 3 and 4 October 2026</span></p>
+  <h1>Conducting my desktop with bare hands</h1>
+  <figure class="cv-art" style="--ar: 0.815" data-lens-home="380 215 520 480"><img class="lt" src="../../media/art/precog.webp?v=6b2c1479" alt="A hand made of dots, its fingertips breaking up into scattered squares, with a blue frame passing in front of it" width="1400" height="1717"><img class="dk" src="../../media/art/precog-dark.webp?v=6b2c1482" alt="A hand made of dots, its fingertips breaking up into scattered squares, with a blue frame passing in front of it" width="1400" height="1717"></figure>
+
+  <div class="cv-foot"><p class="lead">Gesture control for macOS. Swipe between desktops in mid-air, pinch to click, throw windows to the other screen.</p><dl><div><dt>Recorded takes</dt><dd class="n">30</dd></div><div><dt>Status</dt><dd>prototype</dd></div></dl></div>
+</header>
+
+<section class="sh flip pc-takes">
+  <figure class="fg bleed pc-stage"><canvas id="pc-replay" role="img" aria-label="One of six recorded swipes to the left, replayed as a hand made of dots, drawn much larger than life and cut off by the left and bottom edges. The dotted lines are the palm paths of the other five takes, the blue line is the palm path of the take being shown. The takes last from 0.87 to 1.53 seconds."></canvas></figure>
+  <h2 class="hd">Waving at my laptop</h2>
+  <div class="tx pc-lead">
+    <p>I wanted to change desktops by waving at my laptop, the way the detectives do in Minority Report. So the camera watches my hand and the Mac does something. A swipe to the left brings in the next desktop. Two hands moving apart open a grid of window layouts. In pointer mode a pinch is a click, and ten spread fingers tell it to leave me alone.</p>
+  </div>
+  <div class="pc-bar" id="pc-bar">
+    <div class="ctl pc-ctl" id="pc-takes" role="group" aria-label="Take"><button type="button" aria-pressed="false">1</button><button type="button" aria-pressed="false">2</button><button type="button" aria-pressed="false">3</button><button type="button" aria-pressed="true">4</button><button type="button" aria-pressed="false">5</button><button type="button" aria-pressed="false">6</button><button type="button" id="pc-play">Pause</button><label class="pc-range"><span>Time</span><input type="range" id="pc-scrub" min="0" max="1000" value="0" aria-label="Time within the take"></label></div>
+    <p class="pc-out" id="pc-replay-out"></p>
+  </div>
+  <div class="tx">
+    <p>MediaPipe, an open hand-tracking model, gives Precog 21 points per hand, and the rest is arithmetic on those points. To teach it a gesture I record it: hold still, swipe, hold still, six times. Above are my six swipes to the left, replayed from the file. The shortest lasts 0.87 seconds and the longest 1.53.</p>
+  </div>
+  <aside class="nt"><p>The blue squares are the 21 recorded points. The dots are my drawing, scattered around them and drawn larger than life around the palm. The paths are true to scale: the palm travels between 3 and 4.2 hand sizes. The recordings hold one frame every 66 milliseconds.</p></aside>
+</section>
+
+<section class="sh pc-live">
+  <h2 class="hd s">Your pointer in front of the recogniser</h2>
+  <div class="tx">
+    <p>This is the part of Precog that recognises a gesture, without the camera. Your pointer carries one of my recorded hands. Sweep it from right to left in about a second and swipe left fires. Take four seconds over it, fidget, or go up and down, and nothing happens. Bring the hand back and that is a swipe to the right.</p>
+    <p>It fires before the swipe is over, 0.4 seconds into my own take 4. Then it forgets the movement and waits 0.8 seconds, so one long sweep can count twice. The hand shape stays the same here, so only the movement is tested.</p>
+  </div>
+  <aside class="nt"><p>Keys: Left, Right, Up and Down move the hand while held, Shift slows it, Space sends a swipe to the left. The buttons run a path by themselves.</p><p>The bars stay empty until there is enough movement. The hand is drawn 1.6 times larger than the one the recogniser sees.</p></aside>
+  <figure class="fg pc-livefig">
+    <canvas id="pc-bars" role="img" aria-label="Two bars, swipe left and swipe right. A bar fills as the movement gets closer to firing and reaches the line marked fires here at the moment the gesture fires."></canvas>
+    <canvas id="pc-live" tabindex="0" role="application" aria-label="Precog's recogniser, fed by your pointer. A hand made of dots follows the pointer. The bars above show how close the movement is to swipe left and to swipe right. Arrow keys move the hand, Space sends a swipe to the left." aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Space"></canvas>
+    <div class="ctl" id="pc-presets" role="group" aria-label="Paths"><button type="button" data-path="left">Swipe left</button><button type="button" data-path="right">Swipe right</button><button type="button" data-path="drift">Slow drift</button><button type="button" data-path="fidget">Fidget</button><button type="button" data-path="updown">Up and down</button><button type="button" data-path="sway">Wide sway</button></div>
+    <p class="pc-out" id="pc-log" role="status" aria-live="polite">Nothing has fired yet.</p>
+  </figure>
+</section>
+
+<section class="sh pc-pinch">
+  <h2 class="hd s">A pinch is the mouse button</h2>
+  <p class="big">0.32</p>
+  <p class="pc-unit">hand sizes between thumb and finger. Closer than that, it is a pinch.</p>
+  <div class="tx">
+    <p>In pointer mode a pinch is the mouse button. The cursor slows down while my fingers close and freezes when they touch. If I let go without moving, it is a click. If I move first, I am dragging.</p>
+    <p>Pull the thumb and finger together. The hand is one of my recordings, but I never recorded a pinch, so those two fingers are bent by the page.</p>
+    <p>My first app switcher held down Command for me, and it felt broken. Now Precog draws its own strip of apps, it opens where the hand settles, and I point and pinch.</p>
+  </div>
+  <figure class="fg pc-pinchfig">
+    <canvas id="pc-pinch" tabindex="0" role="application" aria-label="A recorded open hand drawn in large dots. Dragging across it, the slider, or the arrow keys, brings the thumb tip and the index tip together. A ruler along the line from the thumb tip to the index tip is marked at 0.32 and 0.48 hand sizes, and a square shows the current pinch ratio." aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Home End"></canvas>
+    <div class="pc-sliders"><label><span>Pinch</span><input type="range" id="pc-thumb" min="0" max="100" value="0" aria-label="Thumb and index tip closing in on each other"></label></div>
+    <p class="pc-out" id="pc-pinch-out" role="status" aria-live="polite"></p>
+  </figure>
+  <aside class="nt"><p>0.32 is the distance from thumb tip to index tip, in hand sizes: closer than that and the pinch is on. It lets go above 0.48. The ratio is the real function from the code, with depth counted at half weight. A drag starts once the hand has moved 45 pixels with the fingers together. The cursor slows between 0.32 and 0.6.</p></aside>
+</section>
+
+<section class="sh flip pc-ten">
+  <h2 class="hd">Ten fingers switch it off</h2>
+  <figure class="fg bleed pc-tenfig">
+    <canvas id="pc-ten" role="img" aria-label="Two copies of one of my open hands in dots, and two strips showing the finger gap and the thumb distance of all 443 open hands in my recordings, with the lines a hand must pass: finger gap 0.46, thumb 0.85. The widest finger gap among my ordinary hands is 0.459."></canvas>
+    <div class="pc-sliders"><label><span>Spread the fingers</span><input type="range" id="pc-spread" min="0" max="100" value="0" aria-label="How far the fingers are spread"></label></div>
+    <p class="pc-out" id="pc-ten-out" role="status" aria-live="polite"></p>
+  </figure>
+  <div class="tx">
+    <p>Both hands up, all ten fingers spread, held still for 0.8 seconds, and Precog stops listening until I do it again. It has to be wider than my ordinary open hand, otherwise a swipe could switch it off.</p>
+  </div>
+  <div class="tx r">
+    <p>There are 443 open hands in my recordings. In the widest, the average gap between fingertips is 0.459 hand sizes, and the line is at 0.46. The thumb has to be far out too: 28 of those hands pass that test, but none passes both. A calibrate command can measure my own spread and move the line.</p>
+  </div>
+  <aside class="nt"><p>The 443 hands come from 347 frames of the swipe and expand takes in which all four fingers are straight; the expand takes carry two hands per frame. The thumb line is 0.85 hand sizes from the base of the index finger. Both hands are one recorded hand and its mirror image. Fanning the fingers is my drawing: the numbers are the real function run on the fanned points.</p></aside>
+</section>
+
+<section class="sh solid pc-dock">
+  <h2 class="hd">Switching desktops the way a trackpad does</h2>
+  <figure class="fg bleed pc-dockfig">
+    <canvas id="pc-dock" role="img" aria-label="Two desktops drawn as one hatched picture across the page, with a large dotted hand holding the edge between them and dragging it to the left. Below, a thin progress line from 0 to a whole desktop with a mark at a third. My six swipes to the left each end between 0.67 and 0.96 of the way."></canvas>
+    <div class="ctl" id="pc-dock-takes" role="group" aria-label="Take"><button type="button" aria-pressed="false">1</button><button type="button" aria-pressed="false">2</button><button type="button" aria-pressed="false">3</button><button type="button" aria-pressed="true">4</button><button type="button" aria-pressed="false">5</button><button type="button" aria-pressed="false">6</button><button type="button" id="pc-early" aria-pressed="false">Let go early</button><button type="button" id="pc-dock-play">Pause</button></div>
+    <p class="pc-out" id="pc-dock-out"></p>
+  </figure>
+  <div class="tx">
+    <p>Changing desktops should have been one line: press Control and an arrow key in software. macOS 27 ignores it. A trackpad sends a private event instead, with how far the fingers have got, so Precog sends the same one and the desktop slides with my hand. I did not work that out: it comes from iss, by Joshua Li.</p>
+    <p>Let go past a third of the way and it switches, before that it springs back.</p>
+  </div>
+  <aside class="nt"><p>The picture is a drawing driven by my six recorded swipes to the left. I recorded them for the pattern matcher, so this is what the rule would have done with their palm paths. The first 0.35 hand sizes of movement count for nothing, and 4 hand sizes make a whole desktop.</p></aside>
+</section>
+
+<section class="sh pc-dtw">
+  <figure class="fg bleed pc-stage"><canvas id="pc-dtw" role="img" aria-label="Two of my swipes to the right, each squeezed to 16 steps and drawn as 16 hands: take 4 (2.00 seconds) in the top row, take 1 (1.20 seconds) in the bottom row, with the heading between them. Blue lines join each step to the step of the other swipe that dynamic time warping paired it with; most of them lean. The distance between them is 0.27."></canvas></figure>
+  <h2 class="hd">Lining up a slow swipe with a fast one</h2>
+  <div class="tx">
+    <p>I never swipe at the same speed twice. One of my swipes to the right takes 1.20 seconds, another 2.00. Precog cuts each into 16 steps and pairs them up so that the total difference is smallest, without changing the order. This is called dynamic time warping, and the blue lines are the pairs it chose. The two swipes come out 0.27 apart.</p>
+    <p>How far apart is too far depends on me: the more my own takes differ, the more it forgives. Two of my six expand takes were so different that it ignores them, and the app switch ones disagree so much that it flags the gesture.</p>
+  </div>
+  <aside class="nt"><p>A pair costs the shape distance plus 0.35 times the path distance, and no step may stray more than four places from its own. For each take Precog measures the distance to the nearest other take. The largest of those, times 1.4, plus 0.15, is the threshold: for swipe right 0.27, so 0.53.</p></aside>
+</section>
+
+<section class="sh pc-broke">
+  <div class="pc-cam">
+    <div class="pc-blk" aria-hidden="true"></div>
+    <canvas id="pc-cam" role="img" aria-label="A large black camera frame cut off by the right edge of the page. A hand made of dots comes out of its left side, almost invisible inside the black and clear on the paper."></canvas>
+    <h2 class="hd pc-h">Camera 0 was black</h2>
+    <div class="pc-hin" aria-hidden="true"><h2 class="hd pc-h">Camera 0 was black</h2></div>
+    <span class="pc-lb a" aria-hidden="true">[camera 0, black frames]</span><span class="pc-lb b" aria-hidden="true">[camera 1, my iPhone, a picture]</span>
+  </div>
+  <p class="pc-cap">The black frame is a drawing. The hand is one of my recordings.</p>
+  <div class="tx">
+    <p>On 4 October the first camera gave me black frames. The second one, my iPhone, worked. Now Precog tries each camera and keeps the first that shows a picture.</p>
+  </div>
+  <aside class="nt"><p>MediaPipe 1.x crashes on this Mac, so I stay on 0.10.21. The same trouble is why PULP runs in the browser.</p></aside>
+</section>
+
+<section class="sh flip pc-ledger">
+  <figure class="fg bleed pc-stage"><canvas id="pc-reach" role="img" aria-label="A very large hand made of dots comes up from the bottom edge and stops short of an empty hatched window outline."></canvas></figure>
+  <h2 class="hd">Throwing a real window</h2>
+  <div class="tx">
+    <p>Switching desktops works on my Mac, including the spring back. I tested the matcher by playing my recordings through the program, and then I stood in front of the camera and steered the desktop with my hands. It worked fine. What I do not have is a count of how often it fires when it should not.</p>
+    <p>The sequel to this is <a href="../pulp/">PULP</a>, the same hands as a game in the browser.</p>
+  </div>
+  <aside class="nt"><p>The hand is one of my recordings. The window is a drawing.</p></aside>
+</section>
+<section class="sh end">
+  <p class="links"><a class="btn" href="https://github.com/valkiii/precog_hand" target="_blank" rel="noopener">Code on GitHub</a><a class="btn" href="../">All projects</a></p>
+<ol class="refs"><li>The numbers come from my 30 recorded takes and from Precog's source code. The page runs a copy of the matcher written in JavaScript and shows it where your pointer is thirty times a second. The five gesture thresholds are computed from my recordings; the pinch and ten-finger limits are the defaults in the code.</li><li>iss by Joshua Li (0BSD), the source of the dock swipe events.</li></ol>
+</section>
+<div class="wrap"><section class="comments" aria-label="Comments">
+  <h2 class="sub">Comments</h2>
+  <p class="meta">Sign in with GitHub to leave a comment or react.</p>
+  <script src="https://giscus.app/client.js" data-repo="valkiii/valkiii.github.io" data-repo-id="R_kgDOI1xkyw"
+    data-category="Announcements" data-category-id="DIC_kwDOI1xky84DJokK" data-mapping="specific" data-term="projects/precog"
+    data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="noborder_light" data-lang="en"
+    data-loading="lazy" crossorigin="anonymous" async></script>
+</section>
+</div>
+<script>/* the comment box follows the paper: before giscus loads via its tag, afterwards by message */
+(function () {
+  var pick = function () { return document.documentElement.dataset.theme === "light" ? "noborder_light" : "transparent_dark"; }, tag = document.querySelector(".comments script");
+  if (tag) tag.dataset.theme = pick();
+  document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
+})();</script>
+</article>
+<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
+</main>
+<footer class="foot">
+  <p class="big-sign">Imagine, <i>try</i>, solve.</p>
+  <p class="foot-meta"><span>// VALERIO CIOTTI</span><span>// SECTION PROJECTS</span><span>// 2016 → 2026</span></p>
+  <p class="foot-links"><a href="../../privacy/">Privacy</a><a href="https://github.com/valkiii" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/valerio-ciotti-ph-d-668b191b/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.youtube.com/watch?v=tvSWHWG3iCY" target="_blank" rel="noopener">PyData talk ↗</a></p>
+</footer>
+<link rel="stylesheet" href="../../assets/lenis.css">
+<script src="../../assets/lenis.min.js" defer></script>
+<script src="../../assets/smooth-scroll.js" defer></script>
+<script src="../../motion.js"></script>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/precog.js?v=6b2cb139" defer></script></body>
+</html>

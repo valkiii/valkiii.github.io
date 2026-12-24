@@ -1,0 +1,14 @@
+{
+  "about": "Sizes, times and strings are read from the Swift code of Spindle (see plans/articles/spindle-facts.md). The four sleeves were drawn for this page, with titles, artists and lengths that are made up.",
+  "tile": {"sizes": [["Small", 200], ["Medium", 280], ["Large", 380]], "default": 380, "fade": 0.18, "gap": 26, "button": 34, "glyphs": [16, 24, 16]},
+  "notch": {"notch": 170, "height": 32, "ear": 46, "openWidth": 400, "extra": 128, "radiusClosed": 12, "radiusOpen": 26, "response": 0.38, "damping": 0.8, "grace": 0.25, "shrink": 0.45, "cover": [20, 92],
+    "bars": {"w": 2.5, "gap": 2.5, "h": 14, "speeds": [7.0, 5.5, 8.2, 6.3], "phases": [0, 1.7, 0.6, 2.4], "idle": 0.2, "fps": 24},
+    "texts": {"permission": "Allow Spindle to control your music app in\nSystem Settings › Privacy & Security › Automation", "none": "Nothing playing"}},
+  "poll": {"everySeconds": 1},
+  "tracks": [
+    {"title": "Slow Orchard", "artist": "Maren Vael", "seconds": 211, "sleeve": "sleeve-orchard"},
+    {"title": "Brass Weather", "artist": "Tin Hollow Trio", "seconds": 247, "sleeve": "sleeve-brass"},
+    {"title": "Night Ferry", "artist": "Okka and Pell", "seconds": 168, "sleeve": "sleeve-ferry"},
+    {"title": "Low Sun Garage", "artist": "Ines Rowe", "seconds": 192, "sleeve": "sleeve-garage"}
+  ]
+}
