@@ -1,9 +1,0 @@
-/* skyline (also embedded in heartbeat): white street → black. The canvas reads these variables, so it follows. */
-:root:root:root, :root:root[data-theme] { color-scheme: dark;
-  --bg: #050506; --ink: #F2F2EE; --ink-2: #C8C8C4; --ink-3: #8E8E93; --line: #2A2A2E;
-  --bldg: #2C2C30; --sel: #E01E1E; --seen: #8E8E93; --sight: rgba(224,30,30,.6);
-  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace; }
-.bar { font: 400 12px/1.5 var(--mono); }
-button { font: 400 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; border-color: rgba(242,242,238,.25); }
-button:hover { background: var(--ink); color: var(--bg); }
-.mg-tr { display: none; }

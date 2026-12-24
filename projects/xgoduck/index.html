@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b2cb139">
-<link rel="stylesheet" href="../../plex.css?v=6b2cb139">
-<link rel="stylesheet" href="../../vb.css?v=6b2cb139">
-<link rel="stylesheet" href="../../vc.css?v=6b2cb139">
-<link rel="stylesheet" href="../../article.css?v=6b2cb139"><link rel="stylesheet" href="../../articles/xgoduck.css?v=6b2cb139"><link rel="canonical" href="https://valkiii.github.io/projects/xgoduck/"><meta property="og:title" content="A robot duck, rebuilt around a Raspberry Pi · Valerio Ciotti"><meta property="og:description" content="A 3D-printed duck on two legs, rebuilt around a Pi Zero 2 W. All 15 servos answer, and the first walk is still ahead."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-xgoduck.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/xgoduck/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A robot duck, rebuilt around a Raspberry Pi · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-xgoduck.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cb4af">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb4af">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb4af">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb4af">
+<link rel="stylesheet" href="../../article.css?v=6b2cb4af"><link rel="stylesheet" href="../../articles/xgoduck.css?v=6b2cb4af"><link rel="canonical" href="https://valkiii.github.io/projects/xgoduck/"><meta property="og:title" content="A robot duck, rebuilt around a Raspberry Pi · Valerio Ciotti"><meta property="og:description" content="A 3D-printed duck on two legs, rebuilt around a Pi Zero 2 W. All 15 servos answer, and the first walk is still ahead."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-xgoduck.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/xgoduck/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A robot duck, rebuilt around a Raspberry Pi · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-xgoduck.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -41,17 +41,17 @@
 <header class="cv">
   <p class="cv-top"><b>XGO-Duck // Robot duck</b><span>Build log, October to November 2026</span></p>
   <h1>A robot duck, rebuilt around a Raspberry Pi</h1>
-  <figure class="cv-art" style="--ar: 0.824" data-lens-home="857 550 418 495"><img class="lt" src="../../media/art/xgoduck.webp?v=6b2c14b4" alt="An imagined robot duck of metal and circuit boards, standing on four legs in a tall green frame, its back half dissolving into dots, with a Raspberry Pi on its back" width="1400" height="1700"><img class="dk" src="../../media/art/xgoduck-dark.webp?v=6b2c14bc" alt="An imagined robot duck of metal and circuit boards, standing on four legs in a tall green frame, its back half dissolving into dots, with a Raspberry Pi on its back" width="1400" height="1700"></figure>
+  <figure class="cv-art" style="--ar: 0.824" data-lens-home="700 880 430 440"><img class="lt" src="../../media/art/xgoduck.webp?v=6b2cb4ab" alt="A photograph of the real robot duck printed in ink: a round head with one hole for an eye, an open beak and a body full of wires, woven through a tall green frame, its right side breaking into loose pixels" width="1400" height="1700"><img class="dk" src="../../media/art/xgoduck-dark.webp?v=6b2cb4ae" alt="A photograph of the real robot duck printed in ink: a round head with one hole for an eye, an open beak and a body full of wires, woven through a tall green frame, its right side breaking into loose pixels" width="1400" height="1700"></figure>
 
   <div class="cv-foot"><p class="lead">A 3D-printed duck on two legs, rebuilt around a Pi Zero 2 W. All 15 servos answer, and the first walk is still ahead.</p><dl><div><dt>Servos on one bus</dt><dd class="n">15</dd></div><div><dt>Status</dt><dd>building, it has not walked yet</dd></div></dl></div>
 </header>
 
 <section class="sh xd-why" id="why">
-  <figure class="fg xd-poster" aria-hidden="true"><img class="lt print" src="../../media/art/xgoduck.webp?v=6b2c14b4" alt="" width="1400" height="1700" loading="lazy"><img class="dk print" src="../../media/art/xgoduck-dark.webp?v=6b2c14bc" alt="" width="1400" height="1700" loading="lazy"></figure>
+  <figure class="fg xd-poster" aria-hidden="true"><img class="lt print" src="../../media/art/xgoduck.webp?v=6b2cb4ab" alt="" width="1400" height="1700" loading="lazy"><img class="dk print" src="../../media/art/xgoduck-dark.webp?v=6b2cb4ae" alt="" width="1400" height="1700" loading="lazy"></figure>
   <h2 class="hd">Their duck walks, mine does not yet</h2>
   <div class="tx">
     <p>I wanted to see if a duck could have a Raspberry Pi in its head. The Pi Zero 2 W is small enough to fit, and if it can keep up with the legs, the duck gets a camera and a gamepad almost for free.</p>
-    <p>The duck on the poster has four legs. The real one has two, fifteen servos and a printed body in orange and yellow, with soft feet and a soft beak.</p>
+    <p>It has two legs, fifteen servos and a printed body in orange and yellow, with soft feet and a soft beak.</p>
     <p>Pollen Robotics designed the first one, Microduck. Luwu Dynamics turned it into XGO-Duck and taught it to walk in a simulator, where 4,096 virtual ducks practise at once, with points for staying upright and points off for falling. Theirs walks and picks things up with its beak.</p>
   </div>
   <aside class="nt"><p>XGO-Duck by Luwu Dynamics, based on Microduck and microduck_rl by Pollen Robotics. The duck drawn in dots on this page is made from their model, simplified, and the head is Luwu's shell with my changes. The Pi port is mine, written with Claude.</p></aside>
@@ -103,7 +103,7 @@
 <section class="sh flip xd-head" id="head">
   <h2 class="hd">Where the Pi had to go</h2>
   <div class="tx">
-    <p>On the poster the Pi sits on the back. Mine is in the head. As a backpack it came out 78 mm wide, too wide to fit between the legs. Stacked on the back, it would have kept the duck from getting up off the floor. The head had the room, and there a camera can look out through the eye.</p>
+    <p>The Pi is in the head. As a backpack it came out 78 mm wide, too wide to fit between the legs. Stacked on the back, it would have kept the duck from getting up off the floor. The head had the room, and there a camera can look out through the eye.</p>
     <p>The first shell I printed, on 8 November, would not close over the Pi, because the plugs on the jumper wires stand up above the pin header. In this cut the first shell is dashed and the second solid, up to 15 mm higher. I estimate the head is now about 23 g heavier than the one the walk was trained on.</p>
   </div>
   <figure class="fg xd-pishot"><img src="../../media/stories/xgoduck/shell-pi.webp" width="1100" height="1116" alt="A photograph of the printed orange head shell, upside down, with the Pi Zero 2 W lying in it and jumper wires standing up from its pins." loading="lazy"><figcaption>The Pi in a printed shell. The plugs on the jumper wires stand up above the header.</figcaption></figure>
@@ -165,7 +165,7 @@
 </section>
 <section class="sh end">
   <p class="links"><a class="btn" href="../">All projects</a></p>
-<ol class="refs"><li>The duck in dots is drawn from Luwu's 3D model, and the cut head shows their shell with my changes. The four-legged duck on the poster is imagined.</li><li>The duck in orange and yellow and the Pi in its shell are my photographs, cut out. The open and the closed beak are two pictures from the same day.</li></ol>
+<ol class="refs"><li>The duck in dots is drawn from Luwu's 3D model, and the cut head shows their shell with my changes.</li><li>The duck in orange and yellow and the Pi in its shell are my photographs, cut out. The open and the closed beak are two pictures from the same day.</li></ol>
 </section>
 <div class="wrap"><section class="comments" aria-label="Comments">
   <h2 class="sub">Comments</h2>
@@ -183,7 +183,7 @@
   document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
 })();</script>
 </article>
-<script src="../../articles/cover-lens.js?v=6b2cb139" defer></script>
+<script src="../../articles/cover-lens.js?v=6b2cb4af" defer></script>
 </main>
 <footer class="foot">
   <p class="big-sign">Imagine, <i>try</i>, solve.</p>
@@ -194,5 +194,5 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/xgoduck.js?v=6b2cb139" defer></script></body>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/xgoduck.js?v=6b2cb4af" defer></script></body>
 </html>
