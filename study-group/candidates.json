@@ -1,76 +1,7 @@
 {
-  "generated": "2026-12-23T05:30:48Z",
+  "generated": "2026-12-24T05:30:48Z",
   "window_days": 42,
   "items": [
-    {
-      "id": "2612.00568",
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "authors": [
-        "Tianyi Chen",
-        "Sihan Chen",
-        "Xiaoyi Qu",
-        "Dan Zhao",
-        "Ruomei Yan",
-        "Can Goksen",
-        "Zhou Fang",
-        "Jean-Pascal Billaud",
-        "Maziar Sanjabi",
-        "Jason Li",
-        "Philippe Lacaille",
-        "Zejun Huang",
-        "Kunyu Cai",
-        "Christina Huang",
-        "Anil Ramakrishna",
-        "Daqi Sun",
-        "Mingfu Liang",
-        "Chongyang Bai",
-        "Henry Ma",
-        "Zaiwei Zhang",
-        "Yanhui Guo",
-        "Dian Yu",
-        "Feng Qi",
-        "Ankit Peshin",
-        "Yufei Li",
-        "Zhou Wang",
-        "Zhe Xu",
-        "Kevin Huang",
-        "Brooke Bian",
-        "Luming Liang",
-        "Yuzhen Huang",
-        "Shike Mei",
-        "Yavuz Yetim",
-        "Liyuan Li",
-        "Chao Li",
-        "Gaoxiang Liu",
-        "Sandeep Pandey",
-        "Xi Liu",
-        "Frank Shyu",
-        "Luke Simon"
-      ],
-      "abstract": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure of quantization while remaining stable and computationally efficient. We further provide rigorous theoretical guarantees for RFS, demonstrating well-conditioned gradients and favorable optimization properties. Moreover, RFS is plug-and-play and incurs negligible computational overhead with our optimized kernel. We extensively evaluate RFS across diverse quantization paradigms, spanning integer and floating-point quantization, weight and activation quantization, as well as quantization-aware training, quantization-aware distillation, and post-training quantization. Our experiments cover a broad spectrum of architectures, including large language models, diffusion language models, vision transformers, and convolutional neural networks, as well as diverse applications including generative recommendation, image classification, pre-training, and reasoning post-training. Across these diverse settings, RFS consistently improves upon strong state-of-the-art quantization baselines, demonstrating its broad applicability across quantization paradigms, model architectures, and applications.",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "tags": [
-        "genai-llm",
-        "ml-methods",
-        "recsys-nba"
-      ],
-      "score": 67.23,
-      "signals": {
-        "hn_points": 82,
-        "hn_comments": 9,
-        "hn_url": "https://news.ycombinator.com/item?id=50736518",
-        "hf_upvotes": 41
-      },
-      "why": null,
-      "difficulty": 4,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.00568",
-      "pdf": "https://arxiv.org/pdf/2612.00568"
-    },
     {
       "id": "2612.07426",
       "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
@@ -90,7 +21,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 62.6,
+      "score": 62.31,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -104,22 +35,14 @@
       "pdf": "https://arxiv.org/pdf/2612.07426"
     },
     {
-      "id": "2612.34300",
-      "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+      "id": "2612.35385",
+      "title": "Exploiting Complementary Item Information for Generative Recommendation",
       "authors": [
-        "Mingming Ha",
-        "Jianxi Feng",
-        "Linxun Chen",
-        "Lei Liang",
-        "Guanchen Wang",
-        "Zhaojie Liu",
-        "BaoLin Ye",
-        "Xiao Liang",
-        "Yanan Niu",
-        "Han Li",
-        "Wenwu Ou"
+        "Zhongjin Zhang",
+        "Cong Fu",
+        "Jiazhi Xia"
       ],
-      "abstract": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scaling of feature interaction and sequence modeling within a single module, and a UI-nUniMixer-Seq architecture to share the user-side computation. UniMixer-V2 achieves substantial improvements in both scaling efficiency and performance, where a Dual-Axis Heterogeneous Mixer (DAHM) module is developed to achieve global element-wise feature mixing. Compared with nUniMixer-Seq, UI-nUniMixer-Seq achieves 4-5x higher queries per second (QPS) per machine during online inference serving. Extensive offline and online experiments across diverse tasks and application scenarios demonstrate the superior scalability of UniMixer-V2. In the advertising delivery scenario on Kuaishou, nUniMixer achieves cumulative active days +4.775% without requiring additional GPUs for inference, and in the push notification scenario, nUniMixer-Seq achieves daily active users (DAU) +0.063% with inference resource consumption increasing by only 9%, respectively.",
+      "abstract": "Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantization obscures fine-grained item information. To address these limitations, we introduce multiple independently constructed SID views to capture different types of item relationships and dense representations to supplement information lost during quantization. Yet richer input information does not necessarily translate into better recommendation performance. We propose CVGR$^2$, a Complementary-View Generative Recommendation and Re-Ranking framework that jointly models multiple SID views through interleaved temporal-view interaction while retaining independent prediction spaces and incorporating dense refinement. Its reranker further exploits multi-view predictions by combining generation evidence with directly learned item-level relevance. In both generation and re-ranking, we observe that joint training may favor readily exploitable signals, limiting the utilization of other complementary pathways. To mitigate this issue, we introduce Learn-Before-Fuse (LBF), a training strategy that first establishes complementary predictive capabilities before introducing more readily exploitable signals for refinement. Extensive controlled experiments demonstrate the benefits of multi-view modeling, dense refinement, history-aware re-ranking, and LBF. Across ten public datasets, CVGR$^2$ improves mean Recall@10 by 23.06% over the strongest baseline.",
       "published": "2026-12-21",
       "categories": [
         "cs.IR"
@@ -127,18 +50,18 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 54.59,
+      "score": 56.61,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 6
+        "hf_upvotes": 15
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.34300",
-      "pdf": "https://arxiv.org/pdf/2612.34300"
+      "url": "https://arxiv.org/abs/2612.35385",
+      "pdf": "https://arxiv.org/pdf/2612.35385"
     },
     {
       "id": "2612.22396",
@@ -179,18 +102,87 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 54.04,
+      "score": 55.37,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 106
+        "hf_upvotes": 146
       },
       "why": null,
       "difficulty": 2,
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.22396",
       "pdf": "https://arxiv.org/pdf/2612.22396"
+    },
+    {
+      "id": "2612.34300",
+      "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+      "authors": [
+        "Mingming Ha",
+        "Jianxi Feng",
+        "Linxun Chen",
+        "Lei Liang",
+        "Guanchen Wang",
+        "Zhaojie Liu",
+        "BaoLin Ye",
+        "Xiao Liang",
+        "Yanan Niu",
+        "Han Li",
+        "Wenwu Ou"
+      ],
+      "abstract": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scaling of feature interaction and sequence modeling within a single module, and a UI-nUniMixer-Seq architecture to share the user-side computation. UniMixer-V2 achieves substantial improvements in both scaling efficiency and performance, where a Dual-Axis Heterogeneous Mixer (DAHM) module is developed to achieve global element-wise feature mixing. Compared with nUniMixer-Seq, UI-nUniMixer-Seq achieves 4-5x higher queries per second (QPS) per machine during online inference serving. Extensive offline and online experiments across diverse tasks and application scenarios demonstrate the superior scalability of UniMixer-V2. In the advertising delivery scenario on Kuaishou, nUniMixer achieves cumulative active days +4.775% without requiring additional GPUs for inference, and in the push notification scenario, nUniMixer-Seq achieves daily active users (DAU) +0.063% with inference resource consumption increasing by only 9%, respectively.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 53.94,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 6
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.34300",
+      "pdf": "https://arxiv.org/pdf/2612.34300"
+    },
+    {
+      "id": "2612.37602",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "authors": [
+        "Wangyu Feng",
+        "Ziyu Chen",
+        "Zheyuan Yang",
+        "Caiyu Qu",
+        "Justice Ou",
+        "Arman Cohan",
+        "Yilun Zhao"
+      ],
+      "abstract": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%. Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have. Test-time scaling shows that more reasoning effort helps every model we test. These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
+      "published": "2026-12-22",
+      "categories": [],
+      "tags": [
+        "causal-uplift",
+        "agents"
+      ],
+      "score": 52.63,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 29
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.37602",
+      "pdf": "https://arxiv.org/pdf/2612.37602"
     },
     {
       "id": "2612.29132",
@@ -224,12 +216,12 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 52.02,
+      "score": 52.22,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 56
+        "hf_upvotes": 64
       },
       "why": null,
       "difficulty": 2,
@@ -261,12 +253,12 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 50.8,
+      "score": 50.51,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 45
+        "hf_upvotes": 47
       },
       "why": null,
       "difficulty": 2,
@@ -290,12 +282,12 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 50.48,
+      "score": 50.39,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 47
+        "hf_upvotes": 52
       },
       "why": null,
       "difficulty": 2,
@@ -324,7 +316,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 50.25,
+      "score": 49.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -338,34 +330,32 @@
       "pdf": "https://arxiv.org/pdf/2612.28814"
     },
     {
-      "id": "2612.20313",
-      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "id": "2612.28209",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
       "authors": [
-        "Zhengqing Yuan",
-        "Jiahao Li",
-        "Qin Zhang"
+        "Yubo Li",
+        "Ramayya Krishnan",
+        "Rema Padman"
       ],
-      "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6$\\times$ the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4$\\times$ that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44$\\times$ the throughput of ROCm + Megatron, and 1.22--1.67$\\times$ its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3$\\times$ the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
-      "published": "2026-12-12",
-      "categories": [
-        "cs.CL",
-        "cs.DC"
-      ],
+      "abstract": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both cases, we could have mistaken a shift in preference for better judgement.",
+      "published": "2026-12-22",
+      "categories": [],
       "tags": [
-        "bandits-rl"
+        "genai-llm",
+        "recsys-nba"
       ],
-      "score": 47.29,
+      "score": 48.72,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 109
+        "hf_upvotes": 5
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.20313",
-      "pdf": "https://arxiv.org/pdf/2612.20313"
+      "url": "https://arxiv.org/abs/2612.28209",
+      "pdf": "https://arxiv.org/pdf/2612.28209"
     },
     {
       "id": "2611.40844",
@@ -450,7 +440,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 47.23,
+      "score": 47.0,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -462,6 +452,36 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2611.40844",
       "pdf": "https://arxiv.org/pdf/2611.40844"
+    },
+    {
+      "id": "2612.20313",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "authors": [
+        "Zhengqing Yuan",
+        "Jiahao Li",
+        "Qin Zhang"
+      ],
+      "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6$\\times$ the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4$\\times$ that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44$\\times$ the throughput of ROCm + Megatron, and 1.22--1.67$\\times$ its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3$\\times$ the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
+      "published": "2026-12-12",
+      "categories": [
+        "cs.CL",
+        "cs.DC"
+      ],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 46.87,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 109
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.20313",
+      "pdf": "https://arxiv.org/pdf/2612.20313"
     },
     {
       "id": "2612.28106",
@@ -484,18 +504,87 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 45.99,
+      "score": 46.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 3
+        "hf_upvotes": 4
       },
       "why": null,
       "difficulty": 1,
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.28106",
       "pdf": "https://arxiv.org/pdf/2612.28106"
+    },
+    {
+      "id": "2612.00568",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "authors": [
+        "Tianyi Chen",
+        "Sihan Chen",
+        "Xiaoyi Qu",
+        "Dan Zhao",
+        "Ruomei Yan",
+        "Can Goksen",
+        "Zhou Fang",
+        "Jean-Pascal Billaud",
+        "Maziar Sanjabi",
+        "Jason Li",
+        "Philippe Lacaille",
+        "Zejun Huang",
+        "Kunyu Cai",
+        "Christina Huang",
+        "Anil Ramakrishna",
+        "Daqi Sun",
+        "Mingfu Liang",
+        "Chongyang Bai",
+        "Henry Ma",
+        "Zaiwei Zhang",
+        "Yanhui Guo",
+        "Dian Yu",
+        "Feng Qi",
+        "Ankit Peshin",
+        "Yufei Li",
+        "Zhou Wang",
+        "Zhe Xu",
+        "Kevin Huang",
+        "Brooke Bian",
+        "Luming Liang",
+        "Yuzhen Huang",
+        "Shike Mei",
+        "Yavuz Yetim",
+        "Liyuan Li",
+        "Chao Li",
+        "Gaoxiang Liu",
+        "Sandeep Pandey",
+        "Xi Liu",
+        "Frank Shyu",
+        "Luke Simon"
+      ],
+      "abstract": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure of quantization while remaining stable and computationally efficient. We further provide rigorous theoretical guarantees for RFS, demonstrating well-conditioned gradients and favorable optimization properties. Moreover, RFS is plug-and-play and incurs negligible computational overhead with our optimized kernel. We extensively evaluate RFS across diverse quantization paradigms, spanning integer and floating-point quantization, weight and activation quantization, as well as quantization-aware training, quantization-aware distillation, and post-training quantization. Our experiments cover a broad spectrum of architectures, including large language models, diffusion language models, vision transformers, and convolutional neural networks, as well as diverse applications including generative recommendation, image classification, pre-training, and reasoning post-training. Across these diverse settings, RFS consistently improves upon strong state-of-the-art quantization baselines, demonstrating its broad applicability across quantization paradigms, model architectures, and applications.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm",
+        "ml-methods",
+        "recsys-nba"
+      ],
+      "score": 45.85,
+      "signals": {
+        "hn_points": 82,
+        "hn_comments": 9,
+        "hn_url": "https://news.ycombinator.com/item?id=50736518",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 4,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.00568",
+      "pdf": "https://arxiv.org/pdf/2612.00568"
     },
     {
       "id": "2612.26424",
@@ -520,7 +609,7 @@
       "tags": [
         "agents"
       ],
-      "score": 45.1,
+      "score": 44.59,
       "signals": {
         "hn_points": 213,
         "hn_comments": 67,
@@ -532,6 +621,100 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.26424",
       "pdf": "https://arxiv.org/pdf/2612.26424"
+    },
+    {
+      "id": "2612.38365",
+      "title": "Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark",
+      "authors": [
+        "Van Quoc Chuong Nguyen",
+        "Tong Chen",
+        "Hung Vinh Tran",
+        "Shazia Sadiq",
+        "Jie Wang"
+      ],
+      "abstract": "Recommender systems (RSs) are the algorithmic backbone for various personalization applications, and location-based services are no exception. Although a core task in such services is recommending points of interest like hotels and restaurants that users will visit, discussions are scarce on comparing recommendation quality between two user groups: users with accessibility needs and general users without them. Users with accessibility needs often have specialized demands when visiting a venue, yet their minority status severely challenges data-driven RSs to capture these needs. Current fairness studies in RSs typically define user groups by demographic attributes or statistics (e.g., age, gender, or interaction frequency), leaving a data gap for accessibility needs because this information is never recorded in existing datasets. To fill this gap and facilitate accessibility-oriented fairness research, we curate AccessRec from two platforms, Yelp and TripAdvisor, spanning 3 regions and comprising 130,161 users. Through the analysis of nearly one million reviews, three human annotators jointly identify 5,522 users who self-disclose accessibility needs based on textual evidence. Employing AccessRec, we evaluate 17 recommenders from various paradigms. Despite having more interactions on average, users with accessibility needs consistently receive lower accuracy than the general group. We investigate this disparity through interaction patterns and learned representations, evaluate 5 plug-in debiasing methods, and find a lack of consistent solutions for balancing intra-group utility and inter-group parity across all settings. These findings highlight the urgency of accessibility-aware RSs, positioning AccessRec as a foundational resource for advancing research on historically overlooked users with accessibility needs. AccessRec is available at https://anonymous.4open.science/r/AccessRec/.",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "eval-safety"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.38365",
+      "pdf": "https://arxiv.org/pdf/2612.38365"
+    },
+    {
+      "id": "2612.38501",
+      "title": "Adaptive Calibration for Reliable Recommendations",
+      "authors": [
+        "Nitin Bisht",
+        "Huan Huo",
+        "Xiuwen Gong",
+        "Guandong Xu"
+      ],
+      "abstract": "Modern recommender systems are typically trained offline and deployed with parameters held fixed between periodic refreshes, yet user behavior can evolve substantially during deployment. This can cause ranking utility to degrade over time and makes it difficult to provide formal guarantees about recommendation quality. We propose CARE, an adaptive calibration framework that wraps an arbitrary backbone recommender and outputs variable-size recommendation sets with finite-sample performance guarantees over interaction streams. CARE combines (i) a loss-based monitoring module that localizes behavioral changes and triggers threshold recalibration, and (ii) an online aggregation rule that promotes compact recommendation sets by dynamically reweighting candidate set predictors. We provide theoretical results establishing finite-sample guarantees for utility-based risk control and bounds on the expected set size relative to the best constituent predictor. Experiments across multiple datasets and backbone models demonstrate that CARE improves robustness and maintains compact recommendation sets while preserving the desired statistical guarantees.",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.38501",
+      "pdf": "https://arxiv.org/pdf/2612.38501"
+    },
+    {
+      "id": "2612.37739",
+      "title": "Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation",
+      "authors": [
+        "Chengkai Liu",
+        "Jianling Wang",
+        "Kai Yin",
+        "Lingfeng Shi",
+        "James Caverlee"
+      ],
+      "abstract": "Generative models have shown strong promise in sequential recommendation by casting next-item prediction as transporting a probability distribution toward the target item, offering richer expressiveness than discriminative recommenders. However, most existing generative recommenders share two limitations. First, they start generation from random noise, discarding the rich context in the user's history. Second, they model diverse user behaviors with a single generative flow, entangling two conflicting preference dynamics: stable long-term preferences and volatile short-term interests. We propose PMFlow, a Personalized Multi-Flow matching framework for sequential recommendation that addresses both issues. PMFlow initializes generation from a Personalized Prior derived from the user's history, which shortens the flow trajectory, and models these dual preference dynamics with a Multi-Flow Architecture: a Global Preference Flow for long-term taste and an Instant Interest Flow for immediate, context-driven transitions. Fusing the two flows at inference balances historical consistency with immediate context. Experiments on four benchmark datasets show that PMFlow consistently outperforms state-of-the-art discriminative, diffusion-based, and flow-based baselines.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.37739",
+      "pdf": "https://arxiv.org/pdf/2612.37739"
     },
     {
       "id": "2612.34628",
@@ -554,18 +737,49 @@
         "agents",
         "genai-llm"
       ],
-      "score": 43.24,
+      "score": 43.01,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 188
+        "hf_upvotes": 203
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.34628",
       "pdf": "https://arxiv.org/pdf/2612.34628"
+    },
+    {
+      "id": "2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "authors": [
+        "Bingyang Wang",
+        "Xinyan Velocity Yu",
+        "Yunjie Tian",
+        "Haozheng Luo",
+        "Di Fu",
+        "Nuno Vasconcelos",
+        "Yijiang Li"
+      ],
+      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
+      "published": "2026-12-08",
+      "categories": [],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 42.63,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 157
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.12272",
+      "pdf": "https://arxiv.org/pdf/2612.12272"
     },
     {
       "id": "2612.35234",
@@ -588,116 +802,18 @@
         "genai-llm",
         "agents"
       ],
-      "score": 42.73,
+      "score": 42.34,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 41
+        "hf_upvotes": 43
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.35234",
       "pdf": "https://arxiv.org/pdf/2612.35234"
-    },
-    {
-      "id": "2612.12272",
-      "title": "Demystifying Thinking With Images",
-      "authors": [
-        "Bingyang Wang",
-        "Xinyan Velocity Yu",
-        "Yunjie Tian",
-        "Haozheng Luo",
-        "Di Fu",
-        "Nuno Vasconcelos",
-        "Yijiang Li"
-      ],
-      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
-      "published": "2026-12-08",
-      "categories": [],
-      "tags": [
-        "bandits-rl"
-      ],
-      "score": 42.41,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 142
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.12272",
-      "pdf": "https://arxiv.org/pdf/2612.12272"
-    },
-    {
-      "id": "2612.31943",
-      "title": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives",
-      "authors": [
-        "Gezheng Wen",
-        "Michael Cancino",
-        "Raviteja Anantha",
-        "Melissa Cha",
-        "Layne C. Price"
-      ],
-      "abstract": "Sequential recommender systems use a user's interaction history, such as clicks, views or purchases, to predict what the user will interact with next. They are commonly trained with a softmax that scores the observed next item against every other item in the catalog. For large catalogs containing millions of items, computing this full softmax is very expensive, so these models are usually trained against a small sample of negative items, i.e., other catalog items that the model learns to rank below the true next item. However, negatives drawn from a fixed distribution are usually too easy: the model already ranks them far below the target item, while informative hard negatives, which the model ranks near the top, are rarely sampled. In this paper, we present pool-and-resample training, where at each step, the model scores a large candidate pool without backpropagating through it, then samples the training negatives from that pool using importance resampling. The resulting loss is an importance-weighted approximation to the full softmax. We also propose rank-band, a resampling proposal that combines broad coverage of the pool with a small number of hard negatives. On two public e-commerce datasets, OTTO (1.86M items) and MegaMarket (1.66M items), pool-and-resample improves test Recall@20 over tuned gBCE by 18% and 32%, respectively. When given the same matrix-multiplication cost per training step, it also outperforms top-k selection from the same pool. Compared with full softmax, it improves Recall@20 by 4--5% while using less than a quarter of its training time, with MRR@20 comparable on OTTO and up to 5.4% lower on MegaMarket. Rank-band matches the Recall@20 of the classical score-proportional proposal while remaining stable in performance across various learning rates.",
-      "published": "2026-12-19",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.31943",
-      "pdf": "https://arxiv.org/pdf/2612.31943"
-    },
-    {
-      "id": "2612.32030",
-      "title": "Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
-      "authors": [
-        "Xiaoyan Zhao",
-        "Xiang Li",
-        "Zipeng Zhan",
-        "Chunyuan Zheng",
-        "Yang Zhang",
-        "Weihao Liu",
-        "Haoxuan Li",
-        "Tat-Seng Chua"
-      ],
-      "abstract": "Medication recommendation aims to support accurate, safe, and personalized prescribing from electronic health records (EHRs). Existing retrieval-augmented methods retrieve external evidence based on semantic relevance rather than its utility for medication decisions. As a result, clinically relevant evidence is often insufficient to distinguish among competing medications or resolve patient-specific uncertainty, limiting personalized decision-making. We therefore reformulate the task as a proactive deep-research process and propose MedDR, which plans patient-specific research objectives, iteratively acquires decision-oriented evidence, and generates evidence-grounded recommendations under drug-drug interaction (DDI) constraints. To train effective evidence acquisition, we introduce a necessity- and sufficiency-guided step-wise reward that measures the counterfactual contribution of each research step to the final medication decision and optimizes the research process with GRPO. Experiments on MIMIC-III and MIMIC-IV across four representative base recommenders demonstrate that MedDR consistently improves recommendation quality, maintains competitive medication safety, and produces evidence-grounded recommendations for personalized medication decisions. Our code is available at https://github.com/lixiang-222/MedDR.",
-      "published": "2026-12-19",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba",
-        "agents",
-        "genai-llm"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.32030",
-      "pdf": "https://arxiv.org/pdf/2612.32030"
     },
     {
       "id": "2612.16318",
@@ -714,12 +830,12 @@
         "agents",
         "bandits-rl"
       ],
-      "score": 41.97,
+      "score": 41.54,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 115
+        "hf_upvotes": 114
       },
       "why": null,
       "difficulty": 2,
@@ -728,24 +844,28 @@
       "pdf": "https://arxiv.org/pdf/2612.16318"
     },
     {
-      "id": "2612.31572",
-      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "id": "2612.38114",
+      "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
       "authors": [
-        "Zhimei Chen",
-        "Mu Chen"
+        "Keerthi Gopalakrishnan",
+        "Yiming Che",
+        "Parisa Kaghazgaran",
+        "Yokila Arora",
+        "Sushant Kumar",
+        "Kannan Achan"
       ],
-      "abstract": "AutoResearch agents increasingly run the experimental loop of recommender-systems research: they implement a method, tune it on validation data and report its gain over baselines. Such a report is trustworthy only under a hidden premise, namely that the baselines received the same search effort as the method. The loop makes this premise fragile. It keeps editing and re-scoring the method while each baseline typically runs once at its defaults, and the report records the gain but not the number of trials behind each side. A gain obtained in this way can be leak-free, correctly measured and honestly reported, so existing audits of benchmark choice, leakage, metrics and post-hoc selection cannot tell how much of it was bought by search. The question is pressing because recommendation harnesses already feed such gains into papers and deployment decisions. To solve this problem, we present Tare, a budget-parity audit that reads the search budget of each side from the run's trace and re-scores the baseline at the method's budget with a reference curve estimated once per benchmark. It splits every claimed gain into an audited gain, a tuning deficit and a reporting gap. In a controlled study that replaces the agent with a scripted keep-if-better searcher, search asymmetry alone lets each of four recommenders on MovieLens-1M beat its own default by 2.48 to 3.20 NDCG@10 points after 20 trials. The audit brings these placebo gains to within 0.17 points of zero, and only 4 of 12 positive cross-family claims survive it. On Gowalla the inflation is smaller, and for one family the audit removes only 54% of a placebo gain, which marks the limit of a random-search reference. Our audit also provides insights into how automated research should account for effort, and its code and raw results will be made publicly available.",
-      "published": "2026-12-18",
+      "abstract": "E-commerce platforms allocate scarce impressions across member benefits and campaigns using short-term engagement signals, yet the business cares about long-term outcomes such as gross merchandise value (GMV) and retention. Optimizing the short-term proxy directly, or plugging correlational predictions of the long-term metric into an optimizer, systematically misallocates spend. We propose Robust Causal Predict-Then-Optimize (RC-PTO), a framework that (i) treats short-term usage as a continuous causal dose on a causal chain from impressions to usage to long-term value and estimates segment-level average dose-response functions with a cross-fitted doubly robust estimator; (ii) discretizes the dose space so that non-concave, saturating, and even harmful (fatiguing) responses enter a multiple-choice knapsack linear program whose relaxation is exact for randomized traffic-splitting policies; and (iii) propagates causal uncertainty through a hierarchical, correlation-preserving scenario generator into a mean-CVaR objective that remains a linear program and admits a distributionally robust interpretation. We prove a sparsity bound on fractional allocations, an estimation-to-regret bound that explains why local linearization fails, and a dual characterization that turns the allocation into a serving-time arbitration score. On a semi-synthetic benchmark with 8 benefits x 4 member segments, confounded logs, and structural deployment uncertainty, causal PTO raises realized long-term GMV uplift by 54% over engagement maximization and by 39% over correlational PTO. The robust layer keeps the expected uplift (83.6% vs. 83.5% of the oracle) while improving the lower tail (CVaR at 5%: +5%; shortfall probability: -64%), with larger gains under tight budgets (CVaR at 10%: +17% to +34%). Extensive ablations isolate the contribution of each component.",
+      "published": "2026-12-23",
       "categories": [
-        "cs.CL",
+        "cs.LG",
         "cs.IR"
       ],
       "tags": [
-        "recsys-nba",
-        "eval-safety",
-        "agents"
+        "causal-uplift",
+        "ml-methods",
+        "bandits-rl"
       ],
-      "score": 41.71,
+      "score": 41.28,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -753,74 +873,10 @@
         "hf_upvotes": null
       },
       "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2612.31572",
-      "pdf": "https://arxiv.org/pdf/2612.31572"
-    },
-    {
-      "id": "2612.29876",
-      "title": "Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead",
-      "authors": [
-        "Kairan Zhang",
-        "Haoran Wang",
-        "Xiongfeng Shan",
-        "Hanchong Chen",
-        "Xing Tang",
-        "Xiuqiang He"
-      ],
-      "abstract": "Generative recommenders decode items as semantic IDs (SIDs) from interaction history, yet users often express immediate preferences in natural language, including negations and mixed requests like \"something lighthearted, no politics.\" Fine-tuning the recommender on such requests causes request misreading: in diagnostic probes, polarity accuracy on held-out negation idioms falls from 67.6% to 40.0%, and single-polarity controllers cannot express mixed constraints. We propose ReqSteer, which keeps the recommender frozen and delegates parsing to a Compositional Request Reader scoring attributes and constraint count via textual entailment. Because SIDs form a finite catalog trie, Cumulative Descendant Look-Ahead aggregates over real descendant items so compliant candidates survive early beam pruning, while Co-Visitation History Support addresses user-agnostic tie-breaking. Under cross-annotation and dual-threshold evaluation on MIND, Beauty, and ML-25M, ReqSteer attains the highest positive satisfaction among frozen-backbone controllers in all three domains, outperforms a backbone-retrained controller sharing the same Reader on every ML-25M request metric and every Beauty ranking metric, improves joint satisfaction across all six MIND dual-condition groups, and transfers across five backbones and two domains without retraining.",
-      "published": "2026-12-18",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 41.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.29876",
-      "pdf": "https://arxiv.org/pdf/2612.29876"
-    },
-    {
-      "id": "2612.30575",
-      "title": "GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering",
-      "authors": [
-        "Zhongzheng Wang",
-        "Zhewei Li",
-        "Yuanhe Tian",
-        "Quanming Yao",
-        "Shuxin Zheng"
-      ],
-      "abstract": "Generative recommendation aims to create and recommend novel items beyond fixed catalogs, addressing users' evolving or unrepresented preferences that existing catalogs cannot adequately capture. It is important to generate content aligned with users' historical preferences while reliably extrapolating beyond observed history. We formulate this task as collaborative preference-field completion in continuous item space, with user-based and item-based collaborative filtering providing two completion mechanisms. We instantiate this formulation in GReCF, our proposed reference-free generative recommender in the image modality. GReCF represents users with adaptive multi-interest themes, anchors each generation to one theme, and injects user and theme conditions into a pretrained diffusion model through residual preference attention. Shared training transfers evidence across users, while masked-interest training learns relations among co-occurring themes to support extrapolation beyond observed history. To support generative recommendation research, we construct CIGR, a synthetic dataset with one million positive interactions. We also introduce an extrapolation-focused evaluation protocol specifically for the generative recommendation task. Across three datasets, GReCF achieves competitive ranking, strong personalization, favorable image quality, high coverage, and reliable CF extrapolation with few unsupported generations. We further investigate the cold-start generation capability of GReCF and show that it preserves initial interests while enabling CF extrapolation.",
-      "published": "2026-12-18",
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 41.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.30575",
-      "pdf": "https://arxiv.org/pdf/2612.30575"
+      "difficulty": 3,
+      "kind": "theory",
+      "url": "https://arxiv.org/abs/2612.38114",
+      "pdf": "https://arxiv.org/pdf/2612.38114"
     },
     {
       "id": "2612.22573",
@@ -849,12 +905,12 @@
         "cs.AI"
       ],
       "tags": [],
-      "score": 41.6,
+      "score": 41.18,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 285
+        "hf_upvotes": 287
       },
       "why": null,
       "difficulty": 2,
@@ -863,114 +919,60 @@
       "pdf": "https://arxiv.org/pdf/2612.22573"
     },
     {
-      "id": "2612.16507",
-      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+      "id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
       "authors": [
-        "Tao Han",
-        "Haiyan Yin",
-        "Jie-Jing Shao"
+        "Junwei He",
+        "Hongbo Ma",
+        "Qinfeng Xiao",
+        "Jiakui Hu",
+        "Heyuan Li",
+        "Xiangchen Yin",
+        "Meng Luo",
+        "Runyi Yang",
+        "Liaoyuan Fan",
+        "Yapeng Mi",
+        "Song Wang",
+        "Yanjun Zhao",
+        "Yuanhao Su",
+        "Xiao Cui",
+        "Jie Huang",
+        "Zhe Cao",
+        "Dubing Chen",
+        "Sibo Wang",
+        "Shuangkang Fang",
+        "Guanting Dong",
+        "Guanyu Jiang",
+        "Rui Huang",
+        "Yiwu Zhong",
+        "Xiaoguang Han",
+        "Chenfanfu Jiang",
+        "Houqiang Li",
+        "Ping Luo",
+        "Marc Pollefeys",
+        "Luc Van Gool"
       ],
-      "abstract": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared spatial sensitivities and aligned perturbation directions. We then propose alignment-based fusion rules on a bank of public models to improve transfer across scales. Across six held-out targets and three seeds, fusion raises the mean ASR over a single D3-9B source from 12.9\\% to 27.3\\% on Hateful Memes, 20.1\\% to 48.7\\% on FinMME, 13.6\\% to 39.6\\% on KIE, and 21.0\\% to 52.1\\% on DecisionRobust. We also evaluate the model-bank attack on two commercial APIs, including Jev. Adversarial training mitigates model-bank attacks within the training domain, whereas its effects on other domains are smaller and less consistent, underscoring the need for lineage-aware defenses for private decision models. Keywords: AI Safety, Jev, System One Models, Adversarial Attacks, Red Teaming",
+      "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
       "published": "2026-12-10",
       "categories": [
-        "cs.CR",
-        "cs.AI"
+        "cs.GR"
       ],
       "tags": [
-        "eval-safety",
-        "applied-finance"
-      ],
-      "score": 41.16,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 23
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.16507",
-      "pdf": "https://arxiv.org/pdf/2612.16507"
-    },
-    {
-      "id": "2612.21936",
-      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "authors": [
-        "Chaozhuo Li",
-        "Xin Yao",
-        "Yuhui Wang",
-        "Zihao Xiao",
-        "Zelong Yu",
-        "You Wu",
-        "Yuanbo Zhao",
-        "Chenxi Li",
-        "Litian Zhang",
-        "Yiming Hei",
-        "Lin Shi",
-        "Zhiwei Yu",
-        "Tian Tian",
-        "Huanran Wang",
-        "Zheng Liu",
-        "Qiwei Ye",
-        "Zhongyuan Wang"
-      ],
-      "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize \\textbf{machine-centric safety}, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward \\textbf{human-centric safety}, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose \\textbf{Embodied-SafeWorld}, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct \\textbf{ESW-Vista} for behavior generation and \\textbf{ESW-Arena} for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
-      "published": "2026-12-14",
-      "categories": [
-        "cs.RO",
-        "cs.HC"
-      ],
-      "tags": [
-        "eval-safety"
-      ],
-      "score": 41.15,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 263
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.21936",
-      "pdf": "https://arxiv.org/pdf/2612.21936"
-    },
-    {
-      "id": "2612.20551",
-      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-      "authors": [
-        "Yanfei Zhang",
-        "Xu Lin",
-        "Gengsheng Li",
-        "Guanting Dong",
-        "Size Wu",
-        "Chengpeng Li",
-        "Xiaohui Wu",
-        "Shuwei Sun",
-        "Jiayi Zhang"
-      ],
-      "abstract": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose capability gaps via token-level KL divergence, synthesizes targeted problems within a fixed pipeline, and iterates self-evolution via on-policy distillation (OPD) and reinforcement learning (RL). Starting from a base model forked into student and teacher copies, SENS performs one cold-start RL update on 1,024 external math problems and then operates entirely without external problem banks under a fixed finite-integer interpreter. Each round trains a synthesizer to amplify teacher-student conditional divergence, transfers preferences via OPD, re-selects RL problems by combining divergence with verifiable accuracy advantage, and runs GRPO from a student copy to form the next teacher. Over nine self-generated rounds on Qwen3-4B, SENS raises the six-benchmark math average by 24.28 percentage points above the cold-start teacher to 68.05% (AIME2024: 28.96% to 60.42%), transferring across mathematical structures to geometry and continuous math (45.33% of AIME net gain) and zero-shot to coding. Mechanistic analysis explains why this loop works: same-architecture teachers allow small-budget synthetic OPD to reliably absorb policy preferences, outcome-advantage re-selection isolates residual gaps even when average token distributions are close, and each RL round introduces new update directions rather than repeating prior extrapolation.",
-      "published": "2026-12-13",
-      "categories": [
-        "cs.LG"
-      ],
-      "tags": [
+        "agents",
         "bandits-rl"
       ],
-      "score": 40.57,
+      "score": 40.97,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 30
+        "hf_upvotes": 103
       },
       "why": null,
       "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.20551",
-      "pdf": "https://arxiv.org/pdf/2612.20551"
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.17181",
+      "pdf": "https://arxiv.org/pdf/2612.17181"
     }
   ]
 }
