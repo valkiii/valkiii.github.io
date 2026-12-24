@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#231F1C" media="(prefers-color-scheme: dark)">
 <script>/* paper or x-ray: the saved choice, else the system's, before first paint so there is no flash */
 (function () { var t = null; try { t = localStorage.getItem("mono-theme"); } catch (e) {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();</script>
-<link rel="stylesheet" href="../../style.css?v=6b2cb4af">
-<link rel="stylesheet" href="../../plex.css?v=6b2cb4af">
-<link rel="stylesheet" href="../../vb.css?v=6b2cb4af">
-<link rel="stylesheet" href="../../vc.css?v=6b2cb4af">
-<link rel="stylesheet" href="../../article.css?v=6b2cb4af"><link rel="stylesheet" href="../../articles/robot.css?v=6b2cb4af"><link rel="canonical" href="https://valkiii.github.io/projects/robot/"><meta property="og:title" content="Someone to play with · Valerio Ciotti"><meta property="og:description" content="A Connect 4 network, given eyes and an arm. A camera on the wrist reads the board and the network picks the column. For now I place the token for it."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/robot/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Someone to play with · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
+<link rel="stylesheet" href="../../style.css?v=6b2cb781">
+<link rel="stylesheet" href="../../plex.css?v=6b2cb781">
+<link rel="stylesheet" href="../../vb.css?v=6b2cb781">
+<link rel="stylesheet" href="../../vc.css?v=6b2cb781">
+<link rel="stylesheet" href="../../article.css?v=6b2cb781"><link rel="stylesheet" href="../../articles/robot.css?v=6b2cb781"><link rel="canonical" href="https://valkiii.github.io/projects/robot/"><meta property="og:title" content="Someone to play with · Valerio Ciotti"><meta property="og:description" content="A Connect 4 network, given eyes and an arm. A camera on the wrist reads the board and the network picks the column. For now I place the token for it."><meta property="og:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><meta property="og:url" content="https://valkiii.github.io/projects/robot/"><meta property="og:type" content="article"><meta property="og:site_name" content="Valerio Ciotti"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Someone to play with · Valerio Ciotti"><meta name="twitter:image" content="https://valkiii.github.io/media/covers/poster-robot.jpg"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"></head>
 <body class=" vc" data-variant="vc">
 <div class="grain" aria-hidden="true"></div>
 <svg class="arcs" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="1080" cy="-60" r="620"/><circle cx="1080" cy="-60" r="760"/><circle cx="-140" cy="1120" r="540"/><circle cx="500" cy="500" r="980"/></svg><div class="corners" aria-hidden="true"><i class="c-tl"></i><i class="c-tr"></i><i class="c-bl"></i><i class="c-br"></i></div>
@@ -41,7 +41,7 @@
 <header class="cv">
   <p class="cv-top"><b>SO-101 // Robot arm</b><span>in progress, last commit 11 November 2026</span></p>
   <h1>Someone to play with</h1>
-  <figure class="cv-art" style="--ar: 0.974" data-lens-home="755 339 367 368"><img class="lt" src="../../media/art/robot.webp?v=6b2c1489" alt="A small robot arm reaching for a round token, with a green frame around its base" width="1400" height="1438"><img class="dk" src="../../media/art/robot-dark.webp?v=6b2c148f" alt="A small robot arm reaching for a round token, with a green frame around its base" width="1400" height="1438"></figure>
+  <figure class="cv-art" style="--ar: 0.974" data-lens-home="850 90 400 420"><img class="lt" src="../../media/art/robot.webp?v=6b2cb7b3" alt="A photograph of the real SO-101 arm printed in ink: a white base, two long links and a gripper, a green frame around its base, its wrist breaking into loose pixels, and a round token on the table beside it" width="1400" height="1438"><img class="dk" src="../../media/art/robot-dark.webp?v=6b2cb7b5" alt="A photograph of the real SO-101 arm printed in ink: a white base, two long links and a gripper, a green frame around its base, its wrist breaking into loose pixels, and a round token on the table beside it" width="1400" height="1438"></figure>
 
   <div class="cv-foot"><p class="lead">A Connect 4 network, given eyes and an arm. A camera on the wrist reads the board and the network picks the column. For now I place the token for it.</p><dl><div><dt>Arm fitted</dt><dd class="n">2026.09.28</dd></div><div><dt>Miss on unseen touches</dt><dd>2.08 mm on average</dd></div><div><dt>Arm placing its own tokens</dt><dd>not yet</dd></div></dl></div>
 </header>
@@ -149,7 +149,7 @@
     <svg id="rb-side" tabindex="0" role="application" aria-label="Side view of the arm reaching for a target on the table. Drag the ring, or use the arrow keys: left and right move the target along the table, up and down raise it."></svg>
     <div class="rb-grab" id="rb-grab" aria-hidden="true"></div>
     <figure class="rb-top"><svg id="rb-top" tabindex="0" role="application" aria-label="Top view of the table, 400 by 360 millimetres. Drag the ring, or use the arrow keys, to move the target across the table."></svg><figcaption>The table from above. Dot: the gripper stays vertical. Ring: it leans. Cross: out of reach.</figcaption></figure>
-    <figcaption>The arm is cut from the poster. The joints move with the SO-101&rsquo;s real link lengths and my calibration. A real SO-101 looks different, as the photograph on the sheet before this one shows.</figcaption>
+    <figcaption>The joints move with the SO-101&rsquo;s real link lengths and my calibration. The arm in this drawing is a render, not mine.</figcaption>
   </figure>
   <div class="rb-ik-ctl">
     <div class="ctl" role="group" aria-label="Solver"><button type="button" id="rb-replay">Solve again from a guess</button><button type="button" id="rb-t8">Crosshair T8</button><button type="button" id="rb-far">Far edge</button></div>
@@ -215,7 +215,7 @@
   document.addEventListener("themechange", function () { var f = document.querySelector("iframe.giscus-frame"); if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: pick() } } }, "https://giscus.app"); });
 })();</script>
 </article>
-<script src="../../articles/cover-lens.js?v=6b2cb4af" defer></script>
+<script src="../../articles/cover-lens.js?v=6b2cb781" defer></script>
 </main>
 <footer class="foot">
   <p class="big-sign">Imagine, <i>try</i>, solve.</p>
@@ -226,5 +226,5 @@
 <script src="../../assets/lenis.min.js" defer></script>
 <script src="../../assets/smooth-scroll.js" defer></script>
 <script src="../../motion.js"></script>
-<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/robot.js?v=6b2cb4af" data-art="../../media/stories/robot/" defer></script></body>
+<script src="../../assets/beacon.js" data-endpoint="https://pihole1.tail448243.ts.net:10000/hit" defer></script><script src="../../articles/robot.js?v=6b2cb781" data-art="../../media/stories/robot/" defer></script></body>
 </html>
