@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T05:30:48Z",
+  "generated": "2026-12-25T05:30:48Z",
   "window_days": 42,
   "items": [
     {
@@ -21,7 +21,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 62.31,
+      "score": 62.04,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -50,7 +50,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 56.61,
+      "score": 55.99,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -102,7 +102,7 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 55.37,
+      "score": 54.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -139,7 +139,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 53.94,
+      "score": 53.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -171,7 +171,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 52.63,
+      "score": 51.97,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -216,7 +216,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 52.22,
+      "score": 51.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -228,6 +228,42 @@
       "kind": "case-study",
       "url": "https://arxiv.org/abs/2612.29132",
       "pdf": "https://arxiv.org/pdf/2612.29132"
+    },
+    {
+      "id": "2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "authors": [
+        "Heng You",
+        "Jinyi Liu",
+        "Haoran Li",
+        "Yuanliang Zhu",
+        "Hao Wei",
+        "Xiaoyong Chen",
+        "Qiyu Wu",
+        "Dong Li",
+        "Yan Zheng",
+        "Jianye Hao"
+      ],
+      "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+      "published": "2026-12-22",
+      "categories": [],
+      "tags": [
+        "genai-llm",
+        "bandits-rl",
+        "agents"
+      ],
+      "score": 50.24,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 204
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.37536",
+      "pdf": "https://arxiv.org/pdf/2612.37536"
     },
     {
       "id": "2612.28863",
@@ -253,7 +289,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 50.51,
+      "score": 49.99,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -282,7 +318,7 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 50.39,
+      "score": 49.76,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -316,7 +352,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 49.71,
+      "score": 49.2,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -344,7 +380,7 @@
         "genai-llm",
         "recsys-nba"
       ],
-      "score": 48.72,
+      "score": 48.07,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -440,7 +476,7 @@
         "recsys-nba",
         "agents"
       ],
-      "score": 47.0,
+      "score": 46.78,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -470,7 +506,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 46.87,
+      "score": 46.47,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -504,7 +540,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 46.71,
+      "score": 46.2,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -573,7 +609,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 45.85,
+      "score": 45.63,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -585,6 +621,62 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.00568",
       "pdf": "https://arxiv.org/pdf/2612.00568"
+    },
+    {
+      "id": "2612.39004",
+      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+      "authors": [
+        "Hicham El Kaissi"
+      ],
+      "abstract": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only one of eight configurations. In a separate synthetic payroll case, it withheld corroboration when two studies shared an identifying assumption. Two literature cases trace agreement on US markups to a common estimate and identify the evidence still needed to transfer supplier-credit findings to strategic interbank payment delays.",
+      "published": "2026-12-23",
+      "categories": [],
+      "tags": [
+        "applied-finance"
+      ],
+      "score": 44.51,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 1
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.39004",
+      "pdf": "https://arxiv.org/pdf/2612.39004"
+    },
+    {
+      "id": "2612.40880",
+      "title": "SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback",
+      "authors": [
+        "Zixuan Li",
+        "Yunshan Ma",
+        "Lizi Liao",
+        "Tat-Seng Chua"
+      ],
+      "abstract": "User behavior sequences, typically logged in chronological order, are fundamental to many e-commerce tasks such as sequential recommendation and purchase intention prediction. However, these sequences are often short, which poses challenges for sequence modeling methods that rely on longer input data to perform well. To address this, recent works have explored augmenting short sequences with pseudo interactions in reverse order. While these approaches show promise, they often overlook guidance from the final task signal, leaving the connection between augmented data and downstream performance ambiguous. In this paper, we propose SARAF: Sequence Augmentation with Reasoning and AI Feedback. SARAF is a novel and model-agnostic framework that leverages large language models (LLMs) to enhance short user sequences. It enriches the data by extracting user and item features from textual context and generates augmented sequences through reasoning. To ensure alignment with downstream tasks, SARAF introduces an AI-based labeler that ranks augmentation candidates for each raw sequence, creating a preference dataset. This dataset is then used to improve augmentation quality through Direct Preference Optimization (DPO). We validate SARAF on multiple public datasets through extensive experiments. Results demonstrate that SARAF effectively addresses the short sequence issue and significantly boosts the performance of state-of-the-art sequential recommendation models. It also consistently outperforms existing augmentation methods, highlighting its potential for data-centric improvements in sequence modeling.",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba",
+        "genai-llm"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "survey",
+      "url": "https://arxiv.org/abs/2612.40880",
+      "pdf": "https://arxiv.org/pdf/2612.40880"
     },
     {
       "id": "2612.26424",
@@ -609,7 +701,7 @@
       "tags": [
         "agents"
       ],
-      "score": 44.59,
+      "score": 44.1,
       "signals": {
         "hn_points": 213,
         "hn_comments": 67,
@@ -621,6 +713,116 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.26424",
       "pdf": "https://arxiv.org/pdf/2612.26424"
+    },
+    {
+      "id": "2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "authors": [
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang",
+        "Dingjie Song",
+        "Junwen Miao",
+        "Tianlin Qu",
+        "Xinyang Bai",
+        "Yuxuan Wu",
+        "Jiarong Liang",
+        "Songcheng Cai",
+        "Qiulin Shang",
+        "Qiqi Lin",
+        "Rui-Jie Zhu",
+        "Cong Wei",
+        "Ruoxi Ning",
+        "Ziyang Wu",
+        "Yubo Wang",
+        "Cheng Luo",
+        "Haowen Xue",
+        "Yanfu Chen",
+        "Yulin Qiu",
+        "Liya Zhu",
+        "Zonglin Wu",
+        "Yipeng Zhu",
+        "Xinrui Qin",
+        "Xiangchao Chen",
+        "Zelin Zhao",
+        "Zining Huang",
+        "Yueyang Wang",
+        "Zehao Jin",
+        "Wenlong Deng",
+        "Jingyuan Zhang",
+        "Mingyang Gao",
+        "Jingzhe Ding",
+        "Xingwei Qu",
+        "Jiajun Shi",
+        "Keming Wu",
+        "Ziyan Jiang",
+        "Weicheng Gu",
+        "Xian Wu",
+        "Xueguang Ma",
+        "Wentao Ma",
+        "Yi Lu",
+        "Yuyu Zhang",
+        "Jimmy Lin",
+        "Haodong Duan",
+        "Rui Meng",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Wenhu Chen",
+        "Ping Nie",
+        "Shen Yan",
+        "Kelsey R. Allen"
+      ],
+      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+      "published": "2026-12-23",
+      "categories": [],
+      "tags": [
+        "agents"
+      ],
+      "score": 43.7,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 204
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.39766",
+      "pdf": "https://arxiv.org/pdf/2612.39766"
+    },
+    {
+      "id": "2612.38501",
+      "title": "Adaptive Calibration for Reliable Recommendations",
+      "authors": [
+        "Nitin Bisht",
+        "Huan Huo",
+        "Xiuwen Gong",
+        "Guandong Xu"
+      ],
+      "abstract": "Modern recommender systems are typically trained offline and deployed with parameters held fixed between periodic refreshes, yet user behavior can evolve substantially during deployment. This can cause ranking utility to degrade over time and makes it difficult to provide formal guarantees about recommendation quality. We propose CARE, an adaptive calibration framework that wraps an arbitrary backbone recommender and outputs variable-size recommendation sets with finite-sample performance guarantees over interaction streams. CARE combines (i) a loss-based monitoring module that localizes behavioral changes and triggers threshold recalibration, and (ii) an online aggregation rule that promotes compact recommendation sets by dynamically reweighting candidate set predictors. We provide theoretical results establishing finite-sample guarantees for utility-based risk control and bounds on the expected set size relative to the best constituent predictor. Experiments across multiple datasets and backbone models demonstrate that CARE improves robustness and maintains compact recommendation sets while preserving the desired statistical guarantees.",
+      "published": "2026-12-23",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.38501",
+      "pdf": "https://arxiv.org/pdf/2612.38501"
     },
     {
       "id": "2612.38365",
@@ -641,7 +843,7 @@
         "recsys-nba",
         "eval-safety"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -653,68 +855,6 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.38365",
       "pdf": "https://arxiv.org/pdf/2612.38365"
-    },
-    {
-      "id": "2612.38501",
-      "title": "Adaptive Calibration for Reliable Recommendations",
-      "authors": [
-        "Nitin Bisht",
-        "Huan Huo",
-        "Xiuwen Gong",
-        "Guandong Xu"
-      ],
-      "abstract": "Modern recommender systems are typically trained offline and deployed with parameters held fixed between periodic refreshes, yet user behavior can evolve substantially during deployment. This can cause ranking utility to degrade over time and makes it difficult to provide formal guarantees about recommendation quality. We propose CARE, an adaptive calibration framework that wraps an arbitrary backbone recommender and outputs variable-size recommendation sets with finite-sample performance guarantees over interaction streams. CARE combines (i) a loss-based monitoring module that localizes behavioral changes and triggers threshold recalibration, and (ii) an online aggregation rule that promotes compact recommendation sets by dynamically reweighting candidate set predictors. We provide theoretical results establishing finite-sample guarantees for utility-based risk control and bounds on the expected set size relative to the best constituent predictor. Experiments across multiple datasets and backbone models demonstrate that CARE improves robustness and maintains compact recommendation sets while preserving the desired statistical guarantees.",
-      "published": "2026-12-23",
-      "categories": [
-        "cs.IR",
-        "cs.LG"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.38501",
-      "pdf": "https://arxiv.org/pdf/2612.38501"
-    },
-    {
-      "id": "2612.37739",
-      "title": "Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation",
-      "authors": [
-        "Chengkai Liu",
-        "Jianling Wang",
-        "Kai Yin",
-        "Lingfeng Shi",
-        "James Caverlee"
-      ],
-      "abstract": "Generative models have shown strong promise in sequential recommendation by casting next-item prediction as transporting a probability distribution toward the target item, offering richer expressiveness than discriminative recommenders. However, most existing generative recommenders share two limitations. First, they start generation from random noise, discarding the rich context in the user's history. Second, they model diverse user behaviors with a single generative flow, entangling two conflicting preference dynamics: stable long-term preferences and volatile short-term interests. We propose PMFlow, a Personalized Multi-Flow matching framework for sequential recommendation that addresses both issues. PMFlow initializes generation from a Personalized Prior derived from the user's history, which shortens the flow trajectory, and models these dual preference dynamics with a Multi-Flow Architecture: a Global Preference Flow for long-term taste and an Instant Interest Flow for immediate, context-driven transitions. Fusing the two flows at inference balances historical consistency with immediate context. Experiments on four benchmark datasets show that PMFlow consistently outperforms state-of-the-art discriminative, diffusion-based, and flow-based baselines.",
-      "published": "2026-12-22",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.37739",
-      "pdf": "https://arxiv.org/pdf/2612.37739"
     },
     {
       "id": "2612.34628",
@@ -737,7 +877,7 @@
         "agents",
         "genai-llm"
       ],
-      "score": 43.01,
+      "score": 42.39,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -768,7 +908,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 42.63,
+      "score": 42.3,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -802,7 +942,7 @@
         "genai-llm",
         "agents"
       ],
-      "score": 42.34,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -816,54 +956,24 @@
       "pdf": "https://arxiv.org/pdf/2612.35234"
     },
     {
-      "id": "2612.16318",
-      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "id": "2612.41200",
+      "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
       "authors": [
-        "LingSante Team"
+        "Liangbo Lyu",
+        "Tom Hongyi Liu",
+        "Fan Li",
+        "Bingkai Wang"
       ],
-      "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
-      "published": "2026-12-10",
+      "abstract": "Unstructured text is increasingly available in randomized trials but is rarely used in standard analyses, largely because it cannot be directly incorporated into conventional regression models. Motivated by the Brighten Study, which collected baseline text on study motivations, we develop a conformal causal inference framework that leverages text covariates to construct prediction intervals for individual treatment effects in randomized trials with missing outcomes. Text information is incorporated through embeddings or large-language-model-based predictions and is used to improve outcome and outcome missingness modeling. We propose two algorithms: one for individuals with observed treatment and outcome information, and one for individuals with baseline covariates only. Under missingness at random, we derive finite-sample marginal coverage bounds that account for estimation of inverse probability weights and, for the second algorithm, calibration using pseudo-outcomes. In addition, we extend our algorithms and their bounds to nonignorable missingness under conditional location shifts between observed and unobserved outcomes. Simulation studies demonstrate that incorporating text can improve coverage when it helps predict outcome missingness and shorten prediction sets when it provides additional prognostic information, particularly in larger trials. Applications to three randomized trials further illustrate our methods and the distinct roles of outcome and missingness prediction.",
+      "published": "2026-12-24",
       "categories": [
-        "cs.CL"
-      ],
-      "tags": [
-        "agents",
-        "bandits-rl"
-      ],
-      "score": 41.54,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 114
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.16318",
-      "pdf": "https://arxiv.org/pdf/2612.16318"
-    },
-    {
-      "id": "2612.38114",
-      "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
-      "authors": [
-        "Keerthi Gopalakrishnan",
-        "Yiming Che",
-        "Parisa Kaghazgaran",
-        "Yokila Arora",
-        "Sushant Kumar",
-        "Kannan Achan"
-      ],
-      "abstract": "E-commerce platforms allocate scarce impressions across member benefits and campaigns using short-term engagement signals, yet the business cares about long-term outcomes such as gross merchandise value (GMV) and retention. Optimizing the short-term proxy directly, or plugging correlational predictions of the long-term metric into an optimizer, systematically misallocates spend. We propose Robust Causal Predict-Then-Optimize (RC-PTO), a framework that (i) treats short-term usage as a continuous causal dose on a causal chain from impressions to usage to long-term value and estimates segment-level average dose-response functions with a cross-fitted doubly robust estimator; (ii) discretizes the dose space so that non-concave, saturating, and even harmful (fatiguing) responses enter a multiple-choice knapsack linear program whose relaxation is exact for randomized traffic-splitting policies; and (iii) propagates causal uncertainty through a hierarchical, correlation-preserving scenario generator into a mean-CVaR objective that remains a linear program and admits a distributionally robust interpretation. We prove a sparsity bound on fractional allocations, an estimation-to-regret bound that explains why local linearization fails, and a dual characterization that turns the allocation into a serving-time arbitration score. On a semi-synthetic benchmark with 8 benefits x 4 member segments, confounded logs, and structural deployment uncertainty, causal PTO raises realized long-term GMV uplift by 54% over engagement maximization and by 39% over correlational PTO. The robust layer keeps the expected uplift (83.6% vs. 83.5% of the oracle) while improving the lower tail (CVaR at 5%: +5%; shortfall probability: -64%), with larger gains under tight budgets (CVaR at 10%: +17% to +34%). Extensive ablations isolate the contribution of each component.",
-      "published": "2026-12-23",
-      "categories": [
+        "stat.ME",
         "cs.LG",
-        "cs.IR"
+        "stat.ML"
       ],
       "tags": [
         "causal-uplift",
-        "ml-methods",
-        "bandits-rl"
+        "ml-methods"
       ],
       "score": 41.28,
       "signals": {
@@ -874,105 +984,9 @@
       },
       "why": null,
       "difficulty": 3,
-      "kind": "theory",
-      "url": "https://arxiv.org/abs/2612.38114",
-      "pdf": "https://arxiv.org/pdf/2612.38114"
-    },
-    {
-      "id": "2612.22573",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "authors": [
-        "Yao Zhang",
-        "Shijie Lian",
-        "Bin Yu",
-        "Haishan Liu",
-        "Changti Wu",
-        "Hang Phung",
-        "Zheng Hu",
-        "Ruoqi Yang",
-        "Tao Luo",
-        "Kai Hu",
-        "Yichao Du",
-        "Zhirui Zhang",
-        "Zhaoyang Zeng",
-        "Yu Wu",
-        "Kai Chen"
-      ],
-      "abstract": "Can plain pretrained visual encoders master $360^\\circ$ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, $360^\\circ$-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
-      "published": "2026-12-14",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "tags": [],
-      "score": 41.18,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 287
-      },
-      "why": null,
-      "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.22573",
-      "pdf": "https://arxiv.org/pdf/2612.22573"
-    },
-    {
-      "id": "2612.17181",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "authors": [
-        "Junwei He",
-        "Hongbo Ma",
-        "Qinfeng Xiao",
-        "Jiakui Hu",
-        "Heyuan Li",
-        "Xiangchen Yin",
-        "Meng Luo",
-        "Runyi Yang",
-        "Liaoyuan Fan",
-        "Yapeng Mi",
-        "Song Wang",
-        "Yanjun Zhao",
-        "Yuanhao Su",
-        "Xiao Cui",
-        "Jie Huang",
-        "Zhe Cao",
-        "Dubing Chen",
-        "Sibo Wang",
-        "Shuangkang Fang",
-        "Guanting Dong",
-        "Guanyu Jiang",
-        "Rui Huang",
-        "Yiwu Zhong",
-        "Xiaoguang Han",
-        "Chenfanfu Jiang",
-        "Houqiang Li",
-        "Ping Luo",
-        "Marc Pollefeys",
-        "Luc Van Gool"
-      ],
-      "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
-      "published": "2026-12-10",
-      "categories": [
-        "cs.GR"
-      ],
-      "tags": [
-        "agents",
-        "bandits-rl"
-      ],
-      "score": 40.97,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 103
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.17181",
-      "pdf": "https://arxiv.org/pdf/2612.17181"
+      "url": "https://arxiv.org/abs/2612.41200",
+      "pdf": "https://arxiv.org/pdf/2612.41200"
     }
   ]
 }
