@@ -32,6 +32,28 @@
     const at = books.findIndex(b => btn(b) === document.activeElement);
     if (at >= 0 && (e.key === "ArrowRight" || e.key === "ArrowLeft")) { e.preventDefault(); btn(books[(at + (e.key === "ArrowRight" ? 1 : -1) + books.length) % books.length]).focus(); }
   });
+  // the preview: point at a spine and its cover floats beside the books of that shelf, over the edge of the board, with a slip of paper
+  const peek = $(".bks-peek"), pic = peek.querySelector("img");
+  const hide = () => peek.classList.remove("on");
+  function show(b) {
+    const img = b.querySelector(".bk-cover img");
+    if (view === "covers" || b === cur || !img) return hide();
+    const d = btn(b).dataset, page = $(".bks").getBoundingClientRect(), row = b.closest(".bks-row"), board = row.getBoundingClientRect(), me = b.getBoundingClientRect();
+    if (pic.src !== img.src) pic.src = img.src;
+    peek.querySelector("b").textContent = d.title; peek.querySelector("span").textContent = d.author; peek.querySelector("i").textContent = d.status;
+    peek.style.setProperty("--ratio", b.style.getPropertyValue("--ratio"));
+    const w = peek.offsetWidth, right = page.right - 24, end = row.lastElementChild.getBoundingClientRect().right + 34;
+    // beside the last book; with no room there, beside the book itself
+    const x = end + w <= right ? end : me.right + 24 + w <= right ? me.right + 24 : Math.max(page.left + 12, me.left - 24 - w);
+    peek.style.left = x - page.left + "px"; peek.style.top = board.bottom - page.top - peek.offsetHeight + (cur ? -20 : 26) + "px";
+    peek.classList.add("on");
+  }
+  books.forEach(b => {
+    b.addEventListener("pointerenter", e => { if (e.pointerType !== "touch") show(b); });
+    b.addEventListener("pointerleave", hide);
+    btn(b).addEventListener("focus", () => { if (btn(b).matches(":focus-visible")) show(b); });
+    btn(b).addEventListener("blur", hide); btn(b).addEventListener("click", hide);
+  });
   const press = (all, b) => all.forEach(x => x.setAttribute("aria-pressed", x === b));
   const views = $$(".bks-view button");
   views.forEach(v => v.onclick = () => { press(views, v); view = v.dataset.view; paint(); });

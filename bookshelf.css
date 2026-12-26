@@ -49,6 +49,13 @@
 .bks-acts { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; }
 .bks .bks-acts :is(button, a) { min-width: 44px; min-height: 44px; padding: 0 15px; display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid var(--ink); font: 600 15px/1 var(--cond); text-decoration: none; } .bks-acts a[hidden] { display: none; }
 .bks-back { margin: 50px var(--edge) 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 30px; font: 400 15px/1.4 var(--body); } .bks-back span { font: 400 13px/1.4 var(--mono); color: var(--ink-3); }
+.bks { position: relative; }
+.bks-peek { position: absolute; z-index: 5; margin: 0; width: calc(var(--H) * .84 * var(--ratio, .68)); height: calc(var(--H) * .84); pointer-events: none; opacity: 0; visibility: hidden; transform: translateY(14px) rotate(1.2deg); transition: opacity .18s, transform .28s var(--ease), left .28s var(--ease), visibility 0s .18s; }
+.bks-peek.on { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.bks-peek img { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(.86) contrast(.97) !important; mix-blend-mode: normal; box-shadow: 0 1px 2px rgba(20, 16, 12, .35), 0 18px 34px -10px rgba(20, 16, 12, .5); }
+.bks-peek figcaption { position: absolute; right: -30px; bottom: -12px; width: max-content; max-width: 88%; padding: 11px 14px 12px; display: grid; gap: 4px; background: #F2EDE2; color: #231F1C; border-top: 5px solid var(--red-solid); box-shadow: 0 6px 16px -6px rgba(20, 16, 12, .5); text-wrap: balance; }
+.bks-peek b { font: 700 16px/1.12 var(--display); letter-spacing: -.02em; } .bks-peek span { font: 400 14px/1.3 var(--body); } .bks-peek i { font: 400 12px/1.3 var(--mono); color: #5A524A; }
+.bks-peek span:empty { display: none; }
 .bks :focus-visible { outline: 3px solid var(--red-solid); outline-offset: 3px; }
 @media (hover: hover) {
   .bk:not(.open) > button:hover { transform: translateY(-16px); } .bk > button:hover .bk-spine, .bk > button:hover .bk-cover { box-shadow: inset 0 0 0 4px var(--red-solid); }

@@ -47,7 +47,6 @@ em { font-style: normal; color: var(--uc-tools); }
 .top nav a[aria-current="page"] { color: var(--bg); background: var(--ink); }
 .foot { position: relative; z-index: 2; padding: 80px max(24px, env(safe-area-inset-right, 0px)) calc(60px + env(safe-area-inset-bottom, 0px)) max(24px, env(safe-area-inset-left, 0px));
   display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 60px; }
-.big-sign { font: 500 clamp(32px, 6vw, 72px)/1 var(--display); letter-spacing: -.03em; color: var(--ink-3); }
 .foot a { text-decoration: none; color: var(--ink-2); margin-left: 18px; }
 
 /* the sky: the sphere floats behind everything */
@@ -693,7 +692,7 @@ main, .foot { position: relative; z-index: 2; }
 .top { background: linear-gradient(var(--bg) 50%, rgba(var(--bg-rgb), 0)); padding-top: calc(22px + env(safe-area-inset-top, 0px)); }
 .brand { font: 500 11px/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; color: var(--ink); text-decoration: none; }
 .brand::before { content: ""; display: inline-block; width: 5px; height: 5px; margin: 0 10px 1px 0; background: var(--red); }
-.brand i { font-style: normal; color: var(--red); } .brand .sr-gap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
 /* paper / x-ray switch: plain mono words, the active one marked with a 4px crimson square */
 .mode { order: 3; background: none; border: 0; padding: 8px 0 8px 18px; cursor: pointer; font: 500 11.5px/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); }
 .mode span { position: relative; transition: color .25s; } .mode span + span { margin-left: 6px; } .mode span[data-on] { color: var(--ink); }
@@ -706,10 +705,8 @@ main, .foot { position: relative; z-index: 2; }
 mark.hl { background: var(--red-solid); color: #F2F2EE; padding: 0 .05em; text-shadow: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .top nav a[aria-current="page"]::before { content: ""; position: absolute; left: 0; top: 50%; width: 4px; height: 4px; margin-top: -2px; background: var(--red-solid); }
 
-/* footer: motto, then a meta strip and links between hairlines */
+/* footer: a meta strip and links between hairlines */
 .foot { display: grid; grid-template-columns: 1fr; gap: 0; padding-top: 70px; border-top: 1px solid var(--line); }
-.big-sign { color: var(--ink); font-weight: 400; letter-spacing: -.035em; padding-bottom: 36px; }
-.big-sign i { font-style: normal; color: var(--red-solid); }
 .foot-meta, .foot-links { display: flex; flex-wrap: wrap; gap: 10px 34px; padding: 14px 0; border-top: 1px solid var(--line); font: 500 12.5px/1.4 var(--cond); letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); }
 .foot-links a { margin: 0; color: var(--ink-2); text-decoration: none; }
 .foot-links a:hover { color: var(--ink); }
@@ -726,8 +723,7 @@ input, select, textarea { background: var(--bg-2) !important; border: 1px solid 
 .va .sky { z-index: 1; pointer-events: none; }
 .va main > section { position: relative; z-index: 2; }
 #dots, #telemetry { position: absolute; inset: 0; width: 100%; height: 100%; background: transparent; }
-.tm-cross line, .tm-cross circle, .tm-tick { fill: none; stroke: var(--red); stroke-width: .75; }
-.tm-cross .ring { stroke-dasharray: 1.5 3; }
+.tm-tick { fill: none; stroke: var(--red); stroke-width: .75; }
 .tm { transition: opacity .8s; }
 .readout { position: absolute; left: 0; top: 0; margin: 0; padding-top: 7px; border-top: 1px solid var(--line); white-space: nowrap;
   font: 500 11.5px/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); will-change: transform; }
@@ -838,7 +834,6 @@ input, select, textarea { background: var(--bg-2) !important; border: 1px solid 
 .cl-body { margin: 0; font: 500 14px/1.5 var(--body); color: var(--ink-2); }
 .cl-list { display: flex; flex-wrap: wrap; gap: 2px 14px; list-style: none; margin: 10px 0 0; padding: 8px 0 0; border-top: 1px solid var(--line-2); font: 500 12.5px/1.5 var(--cond); letter-spacing: .05em; text-transform: uppercase; color: var(--ink); }
 .cl-list li::before { content: "// "; color: var(--red); }
-.cl-foot { margin: 8px 0 0; font: 400 11px/1.4 var(--mono); letter-spacing: .04em; color: var(--ink-3); }
 .va .hero .lede { margin-top: 22px; }
 
 /* dirty soot: the same mottling, lifted to kraft dust so the dark ground is never a clean screen black */
