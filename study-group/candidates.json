@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T05:30:48Z",
+  "generated": "2026-12-26T05:31:48Z",
   "window_days": 42,
   "items": [
     {
@@ -21,7 +21,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 62.04,
+      "score": 61.79,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -50,7 +50,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 55.99,
+      "score": 55.39,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -102,12 +102,12 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 54.93,
+      "score": 53.22,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 146
+        "hf_upvotes": 116
       },
       "why": null,
       "difficulty": 2,
@@ -139,7 +139,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 53.31,
+      "score": 52.72,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -166,12 +166,16 @@
       ],
       "abstract": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%. Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have. Test-time scaling shows that more reasoning effort helps every model we test. These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
       "published": "2026-12-22",
-      "categories": [],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
       "tags": [
         "causal-uplift",
         "agents"
       ],
-      "score": 51.97,
+      "score": 51.35,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -216,7 +220,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 51.71,
+      "score": 51.22,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -228,6 +232,83 @@
       "kind": "case-study",
       "url": "https://arxiv.org/abs/2612.29132",
       "pdf": "https://arxiv.org/pdf/2612.29132"
+    },
+    {
+      "id": "2612.35112",
+      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+      "authors": [
+        "Huihui Xu",
+        "Lei Chen",
+        "Pengcheng Chen",
+        "Yirong Chen",
+        "Zhongxing Chen",
+        "Ziyang Chen",
+        "Ye Du",
+        "Qi Duan",
+        "Huachen Gao",
+        "Shujian Gao",
+        "Yun Gu",
+        "Xiaolong Hu",
+        "Jinhai Huang",
+        "Changkai Ji",
+        "Yuanfeng Ji",
+        "Mingyang Jiang",
+        "Jialu Li",
+        "Kexin Li",
+        "Tianbin Li",
+        "Wei Li",
+        "Xiaomeng Li",
+        "Buwen Liang",
+        "Cheng Liang",
+        "Wenjian Lin",
+        "Xinyao Liu",
+        "Sisuo Lyv",
+        "Chenglong Ma",
+        "Yuanpeng Nie",
+        "Rui Ning",
+        "Yifan Qi",
+        "Xiaoxiao Qin",
+        "Zhiwei Shang",
+        "Jie Shi",
+        "Shanshan Song",
+        "Bowen Tan",
+        "Cheng Tang",
+        "Wenhao Tang",
+        "Hongqiu Wang",
+        "Shujun Wang",
+        "Siqi Wang",
+        "Zheng Wang",
+        "Jinxuan Xiahou",
+        "Xiaobin Xu",
+        "Jiangtao Yan",
+        "Qiujuan Yan",
+        "Mei Yang",
+        "Guoli Zhao",
+        "Ziyan Huang",
+        "Junjun He",
+        "Yizhou Yu"
+      ],
+      "abstract": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the plugin library, and hope to build an open ecosystem of action infrastructure for medical agents together with the community.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "agents",
+        "recsys-nba"
+      ],
+      "score": 50.15,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 62
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2612.35112",
+      "pdf": "https://arxiv.org/pdf/2612.35112"
     },
     {
       "id": "2612.37536",
@@ -246,61 +327,26 @@
       ],
       "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
       "published": "2026-12-22",
-      "categories": [],
+      "categories": [
+        "cs.AI"
+      ],
       "tags": [
         "genai-llm",
         "bandits-rl",
         "agents"
       ],
-      "score": 50.24,
+      "score": 49.83,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 204
+        "hf_upvotes": 212
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.37536",
       "pdf": "https://arxiv.org/pdf/2612.37536"
-    },
-    {
-      "id": "2612.28863",
-      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "authors": [
-        "Hengjie Zhu",
-        "Yongxin Wang",
-        "Dayan Wu",
-        "Jingxuan Yu",
-        "Sijia Yao",
-        "Siyuan Liu",
-        "Peng Fu",
-        "Zheng Lin",
-        "Weiping Wang",
-        "Ruqian Shi",
-        "Sicheng Zhou",
-        "Zhiyong Cao"
-      ],
-      "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
-      "published": "2026-12-17",
-      "categories": [],
-      "tags": [
-        "causal-uplift",
-        "agents"
-      ],
-      "score": 49.99,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 47
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.28863",
-      "pdf": "https://arxiv.org/pdf/2612.28863"
     },
     {
       "id": "2612.34550",
@@ -318,18 +364,95 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 49.76,
+      "score": 49.28,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 52
+        "hf_upvotes": 53
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.34550",
       "pdf": "https://arxiv.org/pdf/2612.34550"
+    },
+    {
+      "id": "2612.28863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "authors": [
+        "Hengjie Zhu",
+        "Yongxin Wang",
+        "Dayan Wu",
+        "Sijia Yao",
+        "Siyuan Liu",
+        "Peng Fu",
+        "Zheng Lin",
+        "Weiping Wang",
+        "Ruqian Shi",
+        "Sicheng Zhou",
+        "Zhiyong Cao"
+      ],
+      "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "tags": [
+        "causal-uplift",
+        "agents"
+      ],
+      "score": 49.26,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 45
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.28863",
+      "pdf": "https://arxiv.org/pdf/2612.28863"
+    },
+    {
+      "id": "2509.24372",
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "authors": [
+        "Xin Qiu",
+        "Yulu Gan",
+        "Conor F. Hayes",
+        "Qiyao Liang",
+        "Yinggan Xu",
+        "Roberto Dailey",
+        "Elliot Meyerson",
+        "Babak Hodjat",
+        "Risto Miikkulainen"
+      ],
+      "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
+      "published": "2025-09-29",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "tags": [
+        "genai-llm",
+        "bandits-rl"
+      ],
+      "score": 48.83,
+      "signals": {
+        "hn_points": 232,
+        "hn_comments": 43,
+        "hn_url": "https://news.ycombinator.com/item?id=50855968",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "pdf": "https://arxiv.org/pdf/2509.24372"
     },
     {
       "id": "2612.28814",
@@ -352,7 +475,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 49.2,
+      "score": 48.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -364,130 +487,6 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.28814",
       "pdf": "https://arxiv.org/pdf/2612.28814"
-    },
-    {
-      "id": "2612.28209",
-      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
-      "authors": [
-        "Yubo Li",
-        "Ramayya Krishnan",
-        "Rema Padman"
-      ],
-      "abstract": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both cases, we could have mistaken a shift in preference for better judgement.",
-      "published": "2026-12-22",
-      "categories": [],
-      "tags": [
-        "genai-llm",
-        "recsys-nba"
-      ],
-      "score": 48.07,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 5
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.28209",
-      "pdf": "https://arxiv.org/pdf/2612.28209"
-    },
-    {
-      "id": "2611.40844",
-      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
-      "authors": [
-        "Weizhi Zhang",
-        "Wei-Chieh Huang",
-        "Yueqing Liang",
-        "Liwei Jiang",
-        "Zhengxiang Wang",
-        "Liangwei Yang",
-        "Zechen Li",
-        "Yuchen Wu",
-        "Haozhen Zhang",
-        "Yu Wang",
-        "Yuanchen Bei",
-        "Yue Zhou",
-        "Siqi Zhu",
-        "Henry Peng Zou",
-        "Jiahong Liu",
-        "Xinni Zhang",
-        "Paul Martin",
-        "Joseph Marvin Imperial",
-        "Yuyang Luo",
-        "Xiongxiao Xu",
-        "Baixiang Huang",
-        "Shanglin Wu",
-        "Lucas Resck",
-        "Yibo Wang",
-        "Yuqing Liu",
-        "Langzhou He",
-        "Chengze Li",
-        "Yuxin Tian",
-        "Kening Zheng",
-        "Enze Ma",
-        "Boi Huynh",
-        "Zheng Hui",
-        "Rui Yang",
-        "Tao Feng",
-        "Jie Yang",
-        "Shanghao Li",
-        "Haoran Wang",
-        "Wooseong Yang",
-        "Hanrong Zhang",
-        "Huanhuan Ma",
-        "Daye Yoon",
-        "Yaozu Wu",
-        "Shikan Lian",
-        "Xiaoqian Ruan",
-        "Fangxin Wang",
-        "Hyeonjeong Park",
-        "Hins Hu",
-        "Wenzhe Fan",
-        "Chen Wang",
-        "Yifan Wang",
-        "Jintao Huang",
-        "Yijun Wang",
-        "Haixin Wang",
-        "Yating Wu",
-        "Cheng Qian",
-        "Yifan Gu",
-        "Dongyuan Li",
-        "Song Wang",
-        "Aylin Caliskan",
-        "Jindong Wang",
-        "Xiao Luo",
-        "Yankai Chen",
-        "Kai Shu",
-        "Xue Liu",
-        "Yuexing Hao",
-        "Xiaomin Li",
-        "Philip S. Yu"
-      ],
-      "abstract": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real user data spanning extended periods across various domains in real-world agentic settings, and typically reduce personalization to simplified tasks such as recommendation and fact retrieval. We introduce JARVIS-Bench, a new benchmark for evaluating personal intelligence agents, curated from real users' daily traces and augmented with synthetic trajectory expansions grounded in implicit-preference insights from surveys and structured personas. Specifically, JARVIS-Bench is built from participants who contributed 28 to 44 days of multimodal self-tracking logs, structured personas, and a 100-question implicit-preference survey spanning eight domains. JARVIS-Bench supports four downstream task surfaces: Implicit Preference Reasoning, Proactive Help Prediction, Emotion-Aware Modeling, and Cross-Domain Transfer, all consumed through a single uniform event iterator and evaluation pipeline with long-horizon user memory. We benchmark 54 LLMs from 11 model families (e.g., GPT, Claude, Gemini, Qwen, Grok) across a five-condition input ladder, ranging from no memory to lifelong memory. Results show that memory and model scaling improve personalization, yet current frontier models remain far from robust personal intelligence within the population covered by our dataset.",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "tags": [
-        "genai-llm",
-        "recsys-nba",
-        "agents"
-      ],
-      "score": 46.78,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 8
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2611.40844",
-      "pdf": "https://arxiv.org/pdf/2611.40844"
     },
     {
       "id": "2612.20313",
@@ -506,12 +505,12 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 46.47,
+      "score": 46.04,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 109
+        "hf_upvotes": 108
       },
       "why": null,
       "difficulty": 2,
@@ -540,7 +539,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 46.2,
+      "score": 45.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -609,7 +608,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 45.63,
+      "score": 45.42,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -630,11 +629,13 @@
       ],
       "abstract": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only one of eight configurations. In a separate synthetic payroll case, it withheld corroboration when two studies shared an identifying assumption. Two literature cases trace agreement on US markups to a common estimate and identify the evidence still needed to transfer supplier-credit findings to strategic interbank payment delays.",
       "published": "2026-12-23",
-      "categories": [],
+      "categories": [
+        "cs.AI"
+      ],
       "tags": [
         "applied-finance"
       ],
-      "score": 44.51,
+      "score": 43.85,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -646,37 +647,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.39004",
       "pdf": "https://arxiv.org/pdf/2612.39004"
-    },
-    {
-      "id": "2612.40880",
-      "title": "SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback",
-      "authors": [
-        "Zixuan Li",
-        "Yunshan Ma",
-        "Lizi Liao",
-        "Tat-Seng Chua"
-      ],
-      "abstract": "User behavior sequences, typically logged in chronological order, are fundamental to many e-commerce tasks such as sequential recommendation and purchase intention prediction. However, these sequences are often short, which poses challenges for sequence modeling methods that rely on longer input data to perform well. To address this, recent works have explored augmenting short sequences with pseudo interactions in reverse order. While these approaches show promise, they often overlook guidance from the final task signal, leaving the connection between augmented data and downstream performance ambiguous. In this paper, we propose SARAF: Sequence Augmentation with Reasoning and AI Feedback. SARAF is a novel and model-agnostic framework that leverages large language models (LLMs) to enhance short user sequences. It enriches the data by extracting user and item features from textual context and generates augmented sequences through reasoning. To ensure alignment with downstream tasks, SARAF introduces an AI-based labeler that ranks augmentation candidates for each raw sequence, creating a preference dataset. This dataset is then used to improve augmentation quality through Direct Preference Optimization (DPO). We validate SARAF on multiple public datasets through extensive experiments. Results demonstrate that SARAF effectively addresses the short sequence issue and significantly boosts the performance of state-of-the-art sequential recommendation models. It also consistently outperforms existing augmentation methods, highlighting its potential for data-centric improvements in sequence modeling.",
-      "published": "2026-12-24",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "genai-llm"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "survey",
-      "url": "https://arxiv.org/abs/2612.40880",
-      "pdf": "https://arxiv.org/pdf/2612.40880"
     },
     {
       "id": "2612.26424",
@@ -701,7 +671,7 @@
       "tags": [
         "agents"
       ],
-      "score": 44.1,
+      "score": 43.64,
       "signals": {
         "hn_points": 213,
         "hn_comments": 67,
@@ -713,6 +683,67 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.26424",
       "pdf": "https://arxiv.org/pdf/2612.26424"
+    },
+    {
+      "id": "2612.41137",
+      "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+      "authors": [
+        "Fengshi Zhang",
+        "Cong Xu",
+        "Xiyan Ding",
+        "Wei Zhang"
+      ],
+      "abstract": "Semantic IDs (SIDs) allow generative recommenders to share information across items. With only a few tokens per item, each token should capture information that the others miss. Residual quantization can assign multiple tokens to similar attributes, while separate codebooks at successive levels limit token reuse across positions. We propose LARS-NTB, a framework that separates token selection from token ordering. Our tokenizer, LARS, represents each item embedding as a sparse linear combination of vectors from a shared codebook. It jointly estimates their coefficients using the Lasso, which tends to select one of several highly correlated vectors. This can leave room for complementary attributes. Because all positions share one codebook, each token denotes the same vector wherever it appears. Reordering the selected vectors together with their coefficients preserves the reconstruction but changes which items share a prefix. We exploit this flexibility in Near-Tie Branch Balancing (NTB), which reorders tokens to reduce the concentration of frequent items under a few prefixes. Across three datasets, LARS-NTB improves NDCG@10 by 5.08% to 7.91% over the strongest external baselines in autoregressive recommendation and achieves the highest mean NDCG@10 on each dataset in parallel recommendation. On Beauty, later tokens capture additional attributes, and a category mapping learned at the first position transfers to later positions.",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.41137",
+      "pdf": "https://arxiv.org/pdf/2612.41137"
+    },
+    {
+      "id": "2612.40566",
+      "title": "Generalizable Generative Recommendation with Relationship-Aware Code Indices",
+      "authors": [
+        "Jujia Zhao",
+        "Xinyu Lin",
+        "Suzan Verberne",
+        "Zhaochun Ren"
+      ],
+      "abstract": "Generative recommendation casts item retrieval as sequence generation, often representing each item as a semantic identifier (SID) composed of discrete codes from learned codebooks. Within each codebook, proximity between code embeddings provides a basis for identifying related codes. However, standard supervision and decoding overlook these local relationships, limiting information sharing across related codes. In this paper, we propose GenGR, a framework that constructs relationship-aware code indices and incorporates their local neighborhoods into supervision and decoding for improved generalization. Specifically, geometry-guided reindexing constructs these indices by ordering codes within each codebook so that index differences serve as a local proxy for embedding proximity, enabling efficient neighborhood construction. Building on these indices, neighborhood supervision assigns distance-based target weights to related codes while retaining the exact code as the primary target. Adaptive neighborhood decoding uses the same indices to redistribute next-code probabilities before beam expansion, with stronger adjustments when predictions are uncertain. Experiments on three public benchmarks demonstrate improved ranking performance over the compared baselines. Further evaluation shows consistent gains over the evaluated generative baselines on unseen transitions between items observed during training.",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 43.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.40566",
+      "pdf": "https://arxiv.org/pdf/2612.40566"
     },
     {
       "id": "2612.39766",
@@ -776,16 +807,19 @@
       ],
       "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
       "published": "2026-12-23",
-      "categories": [],
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
       "tags": [
         "agents"
       ],
-      "score": 43.7,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 204
+        "hf_upvotes": 225
       },
       "why": null,
       "difficulty": 1,
@@ -794,54 +828,22 @@
       "pdf": "https://arxiv.org/pdf/2612.39766"
     },
     {
-      "id": "2612.38501",
-      "title": "Adaptive Calibration for Reliable Recommendations",
+      "id": "2612.40880",
+      "title": "SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback",
       "authors": [
-        "Nitin Bisht",
-        "Huan Huo",
-        "Xiuwen Gong",
-        "Guandong Xu"
+        "Zixuan Li",
+        "Yunshan Ma",
+        "Lizi Liao",
+        "Tat-Seng Chua"
       ],
-      "abstract": "Modern recommender systems are typically trained offline and deployed with parameters held fixed between periodic refreshes, yet user behavior can evolve substantially during deployment. This can cause ranking utility to degrade over time and makes it difficult to provide formal guarantees about recommendation quality. We propose CARE, an adaptive calibration framework that wraps an arbitrary backbone recommender and outputs variable-size recommendation sets with finite-sample performance guarantees over interaction streams. CARE combines (i) a loss-based monitoring module that localizes behavioral changes and triggers threshold recalibration, and (ii) an online aggregation rule that promotes compact recommendation sets by dynamically reweighting candidate set predictors. We provide theoretical results establishing finite-sample guarantees for utility-based risk control and bounds on the expected set size relative to the best constituent predictor. Experiments across multiple datasets and backbone models demonstrate that CARE improves robustness and maintains compact recommendation sets while preserving the desired statistical guarantees.",
-      "published": "2026-12-23",
-      "categories": [
-        "cs.IR",
-        "cs.LG"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.38501",
-      "pdf": "https://arxiv.org/pdf/2612.38501"
-    },
-    {
-      "id": "2612.38365",
-      "title": "Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark",
-      "authors": [
-        "Van Quoc Chuong Nguyen",
-        "Tong Chen",
-        "Hung Vinh Tran",
-        "Shazia Sadiq",
-        "Jie Wang"
-      ],
-      "abstract": "Recommender systems (RSs) are the algorithmic backbone for various personalization applications, and location-based services are no exception. Although a core task in such services is recommending points of interest like hotels and restaurants that users will visit, discussions are scarce on comparing recommendation quality between two user groups: users with accessibility needs and general users without them. Users with accessibility needs often have specialized demands when visiting a venue, yet their minority status severely challenges data-driven RSs to capture these needs. Current fairness studies in RSs typically define user groups by demographic attributes or statistics (e.g., age, gender, or interaction frequency), leaving a data gap for accessibility needs because this information is never recorded in existing datasets. To fill this gap and facilitate accessibility-oriented fairness research, we curate AccessRec from two platforms, Yelp and TripAdvisor, spanning 3 regions and comprising 130,161 users. Through the analysis of nearly one million reviews, three human annotators jointly identify 5,522 users who self-disclose accessibility needs based on textual evidence. Employing AccessRec, we evaluate 17 recommenders from various paradigms. Despite having more interactions on average, users with accessibility needs consistently receive lower accuracy than the general group. We investigate this disparity through interaction patterns and learned representations, evaluate 5 plug-in debiasing methods, and find a lack of consistent solutions for balancing intra-group utility and inter-group parity across all settings. These findings highlight the urgency of accessibility-aware RSs, positioning AccessRec as a foundational resource for advancing research on historically overlooked users with accessibility needs. AccessRec is available at https://anonymous.4open.science/r/AccessRec/.",
-      "published": "2026-12-23",
+      "abstract": "User behavior sequences, typically logged in chronological order, are fundamental to many e-commerce tasks such as sequential recommendation and purchase intention prediction. However, these sequences are often short, which poses challenges for sequence modeling methods that rely on longer input data to perform well. To address this, recent works have explored augmenting short sequences with pseudo interactions in reverse order. While these approaches show promise, they often overlook guidance from the final task signal, leaving the connection between augmented data and downstream performance ambiguous. In this paper, we propose SARAF: Sequence Augmentation with Reasoning and AI Feedback. SARAF is a novel and model-agnostic framework that leverages large language models (LLMs) to enhance short user sequences. It enriches the data by extracting user and item features from textual context and generates augmented sequences through reasoning. To ensure alignment with downstream tasks, SARAF introduces an AI-based labeler that ranks augmentation candidates for each raw sequence, creating a preference dataset. This dataset is then used to improve augmentation quality through Direct Preference Optimization (DPO). We validate SARAF on multiple public datasets through extensive experiments. Results demonstrate that SARAF effectively addresses the short sequence issue and significantly boosts the performance of state-of-the-art sequential recommendation models. It also consistently outperforms existing augmentation methods, highlighting its potential for data-centric improvements in sequence modeling.",
+      "published": "2026-12-24",
       "categories": [
         "cs.IR"
       ],
       "tags": [
         "recsys-nba",
-        "eval-safety"
+        "genai-llm"
       ],
       "score": 43.59,
       "signals": {
@@ -852,9 +854,71 @@
       },
       "why": null,
       "difficulty": 2,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.38365",
-      "pdf": "https://arxiv.org/pdf/2612.38365"
+      "kind": "survey",
+      "url": "https://arxiv.org/abs/2612.40880",
+      "pdf": "https://arxiv.org/pdf/2612.40880"
+    },
+    {
+      "id": "2612.28209",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "authors": [
+        "Yubo Li",
+        "Ramayya Krishnan",
+        "Rema Padman"
+      ],
+      "abstract": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both cases, we could have mistaken a shift in preference for better judgement.",
+      "published": "2026-11-01",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm",
+        "recsys-nba"
+      ],
+      "score": 43.51,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 6
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.28209",
+      "pdf": "https://arxiv.org/pdf/2612.28209"
+    },
+    {
+      "id": "2612.36232",
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "authors": [
+        "Lixin Wu",
+        "Yunfei Liu",
+        "Qiao Cheng",
+        "Yitao Duan"
+      ],
+      "abstract": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.CL"
+      ],
+      "tags": [
+        "genai-llm",
+        "bandits-rl"
+      ],
+      "score": 42.08,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 46
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.36232",
+      "pdf": "https://arxiv.org/pdf/2612.36232"
     },
     {
       "id": "2612.34628",
@@ -877,7 +941,7 @@
         "agents",
         "genai-llm"
       ],
-      "score": 42.39,
+      "score": 41.79,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -891,102 +955,124 @@
       "pdf": "https://arxiv.org/pdf/2612.34628"
     },
     {
-      "id": "2612.12272",
-      "title": "Demystifying Thinking With Images",
+      "id": "2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "authors": [
-        "Bingyang Wang",
-        "Xinyan Velocity Yu",
-        "Yunjie Tian",
-        "Haozheng Luo",
-        "Di Fu",
-        "Nuno Vasconcelos",
-        "Yijiang Li"
+        "Yuanhang Xiao",
+        "Weijia Zhang",
+        "Qiyi Wang",
+        "Dongming Zhang",
+        "Zetao Lian",
+        "Ruiqi Chen",
+        "Yuhang Tian",
+        "Haozhe Wang",
+        "Haotian Ren",
+        "Honglin Lin",
+        "Huanxuan Liao",
+        "Zichen Xu",
+        "Xiatao Sun",
+        "Shuo Lu",
+        "Yunyi Yang",
+        "Juanxi Tian",
+        "Runkun Chen",
+        "Liyang Li",
+        "Jianyong Xia",
+        "Guangyue Peng",
+        "Cheng Yang",
+        "Fanjunduo Wei",
+        "Shijie Guo",
+        "Ellis Xu",
+        "Qiuhe Hong",
+        "Yanjie Liang",
+        "Chenxin Li",
+        "Ming Xu",
+        "Shubo Li",
+        "Zequn Xie",
+        "Haoyang Zhang",
+        "Guanyu Jiang",
+        "Qiliang Liang",
+        "Shuwen Xu",
+        "Haodong Li",
+        "Zhenheng Tang",
+        "Yanjun Zhao",
+        "Hao Wang",
+        "Xianpan Zhou",
+        "Dubing Chen",
+        "Zihan Wang",
+        "Weijie Wang",
+        "Pyuyi Chufeng Huang",
+        "Yifan Zhou",
+        "Hongbo Wang",
+        "Tianfu Wang",
+        "Hongshan Lin",
+        "Junwei He",
+        "Jianye Pang",
+        "Junyi Zhu",
+        "Yunhao Zhuang",
+        "Zenghao Guan",
+        "Wei Feng",
+        "Chunji Lv",
+        "Songhan Zuo",
+        "Xinyi Huang",
+        "Yuchen Li",
+        "Xiuyuan Zhu",
+        "Zihao Ji",
+        "Muzhen Cai",
+        "Siyuan Liang",
+        "Yuan Liu",
+        "Hao Wang",
+        "Haoning Xu",
+        "Xuanyi Liu",
+        "Junlong Li",
+        "Wenkui Yang",
+        "Yuzhe Zhang",
+        "Liyang Gao",
+        "Quan He",
+        "Siyuan Qiu",
+        "Juntao Li",
+        "Yupu Wang",
+        "Meng Liu",
+        "Ziyi Guo",
+        "Dehan Li",
+        "Jun Feng",
+        "Xiao Cui",
+        "Chenyue Wang",
+        "Junhao Shi",
+        "Bizhe Bai",
+        "Dongyang Chen",
+        "Jialin Zhang",
+        "Yuzheng Xu",
+        "Yifan Jiang",
+        "Jiehang Zhong",
+        "Diandian Zhang",
+        "Donghao Zhou",
+        "Yanzhe Liang",
+        "Chen Huang",
+        "Yucong Sun",
+        "Haojie Hu",
+        "Youxin Jiang"
       ],
-      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
-      "published": "2026-12-08",
-      "categories": [],
-      "tags": [
-        "bandits-rl"
-      ],
-      "score": 42.3,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 157
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.12272",
-      "pdf": "https://arxiv.org/pdf/2612.12272"
-    },
-    {
-      "id": "2612.35234",
-      "title": "Keep Moving, Robot",
-      "authors": [
-        "Shihua Zhang",
-        "Zhenxiong Tan",
-        "Shizun Wang",
-        "Qiuhong Shen",
-        "Xinchao Wang"
-      ],
-      "abstract": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a draft for speculative decoding accelerates this correction. Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions. Together, these three components of AsyncRUA turn a native RUA's synchronous loop into an asynchronous one. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates. The project page is available at https://suhzhang.github.io/AsyncRUA/.",
-      "published": "2026-12-21",
+      "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+      "published": "2026-12-24",
       "categories": [
-        "cs.RO",
+        "cs.SE",
         "cs.AI"
       ],
       "tags": [
-        "tabular-timeseries",
-        "genai-llm",
         "agents"
       ],
-      "score": 41.71,
+      "score": 41.25,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 43
+        "hf_upvotes": 132
       },
       "why": null,
-      "difficulty": 2,
+      "difficulty": 1,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.35234",
-      "pdf": "https://arxiv.org/pdf/2612.35234"
-    },
-    {
-      "id": "2612.41200",
-      "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
-      "authors": [
-        "Liangbo Lyu",
-        "Tom Hongyi Liu",
-        "Fan Li",
-        "Bingkai Wang"
-      ],
-      "abstract": "Unstructured text is increasingly available in randomized trials but is rarely used in standard analyses, largely because it cannot be directly incorporated into conventional regression models. Motivated by the Brighten Study, which collected baseline text on study motivations, we develop a conformal causal inference framework that leverages text covariates to construct prediction intervals for individual treatment effects in randomized trials with missing outcomes. Text information is incorporated through embeddings or large-language-model-based predictions and is used to improve outcome and outcome missingness modeling. We propose two algorithms: one for individuals with observed treatment and outcome information, and one for individuals with baseline covariates only. Under missingness at random, we derive finite-sample marginal coverage bounds that account for estimation of inverse probability weights and, for the second algorithm, calibration using pseudo-outcomes. In addition, we extend our algorithms and their bounds to nonignorable missingness under conditional location shifts between observed and unobserved outcomes. Simulation studies demonstrate that incorporating text can improve coverage when it helps predict outcome missingness and shorten prediction sets when it provides additional prognostic information, particularly in larger trials. Applications to three randomized trials further illustrate our methods and the distinct roles of outcome and missingness prediction.",
-      "published": "2026-12-24",
-      "categories": [
-        "stat.ME",
-        "cs.LG",
-        "stat.ML"
-      ],
-      "tags": [
-        "causal-uplift",
-        "ml-methods"
-      ],
-      "score": 41.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 3,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.41200",
-      "pdf": "https://arxiv.org/pdf/2612.41200"
+      "url": "https://arxiv.org/abs/2612.41291",
+      "pdf": "https://arxiv.org/pdf/2612.41291"
     }
   ]
 }
