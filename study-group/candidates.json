@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T05:31:48Z",
+  "generated": "2026-12-27T05:30:48Z",
   "window_days": 42,
   "items": [
     {
@@ -21,7 +21,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 61.79,
+      "score": 61.54,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -50,7 +50,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 55.39,
+      "score": 54.83,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -102,7 +102,7 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 53.22,
+      "score": 52.82,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -125,13 +125,13 @@
         "Lei Liang",
         "Guanchen Wang",
         "Zhaojie Liu",
-        "BaoLin Ye",
+        "Baolin Ye",
         "Xiao Liang",
         "Yanan Niu",
         "Han Li",
         "Wenwu Ou"
       ],
-      "abstract": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scaling of feature interaction and sequence modeling within a single module, and a UI-nUniMixer-Seq architecture to share the user-side computation. UniMixer-V2 achieves substantial improvements in both scaling efficiency and performance, where a Dual-Axis Heterogeneous Mixer (DAHM) module is developed to achieve global element-wise feature mixing. Compared with nUniMixer-Seq, UI-nUniMixer-Seq achieves 4-5x higher queries per second (QPS) per machine during online inference serving. Extensive offline and online experiments across diverse tasks and application scenarios demonstrate the superior scalability of UniMixer-V2. In the advertising delivery scenario on Kuaishou, nUniMixer achieves cumulative active days +4.775% without requiring additional GPUs for inference, and in the push notification scenario, nUniMixer-Seq achieves daily active users (DAU) +0.063% with inference resource consumption increasing by only 9%, respectively.",
+      "abstract": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scaling of feature interaction and sequence modeling within a single module, and a UI-nUniMixer-Seq architecture to share the user-side computation. UniMixer-V2 achieves substantial improvements in both scaling efficiency and performance, where a Dual-Axis Heterogeneous Mixer (DAHM) module is developed to achieve global element-wise feature mixing. Compared with nUniMixer-Seq, UI-nUniMixer-Seq achieves 45% higher queries per second (QPS) per machine during online inference serving. Extensive offline and online experiments across diverse tasks and application scenarios demonstrate the superior scalability of UniMixer-V2. In the advertising delivery scenario on Kuaishou, nUniMixer achieves cumulative active days +4.775% without requiring additional GPUs for inference, and in the push notification scenario, nUniMixer-Seq achieves daily active users (DAU) +0.063% with inference resource consumption increasing by only 9%, respectively.",
       "published": "2026-12-21",
       "categories": [
         "cs.IR"
@@ -139,7 +139,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 52.72,
+      "score": 52.15,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -151,42 +151,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.34300",
       "pdf": "https://arxiv.org/pdf/2612.34300"
-    },
-    {
-      "id": "2612.37602",
-      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-      "authors": [
-        "Wangyu Feng",
-        "Ziyu Chen",
-        "Zheyuan Yang",
-        "Caiyu Qu",
-        "Justice Ou",
-        "Arman Cohan",
-        "Yilun Zhao"
-      ],
-      "abstract": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%. Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have. Test-time scaling shows that more reasoning effort helps every model we test. These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
-      "published": "2026-12-22",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "tags": [
-        "causal-uplift",
-        "agents"
-      ],
-      "score": 51.35,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 29
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.37602",
-      "pdf": "https://arxiv.org/pdf/2612.37602"
     },
     {
       "id": "2612.29132",
@@ -220,7 +184,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 51.22,
+      "score": 50.76,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -232,6 +196,42 @@
       "kind": "case-study",
       "url": "https://arxiv.org/abs/2612.29132",
       "pdf": "https://arxiv.org/pdf/2612.29132"
+    },
+    {
+      "id": "2612.37602",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "authors": [
+        "Wangyu Feng",
+        "Ziyu Chen",
+        "Zheyuan Yang",
+        "Caiyu Qu",
+        "Justice Ou",
+        "Arman Cohan",
+        "Yilun Zhao"
+      ],
+      "abstract": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%. Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have. Test-time scaling shows that more reasoning effort helps every model we test. These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "tags": [
+        "causal-uplift",
+        "agents"
+      ],
+      "score": 50.75,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 29
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.37602",
+      "pdf": "https://arxiv.org/pdf/2612.37602"
     },
     {
       "id": "2612.35112",
@@ -297,7 +297,7 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 50.15,
+      "score": 49.58,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -335,7 +335,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 49.83,
+      "score": 49.24,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -347,74 +347,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.37536",
       "pdf": "https://arxiv.org/pdf/2612.37536"
-    },
-    {
-      "id": "2612.34550",
-      "title": "Ichnia: From General to Medical Deep Research",
-      "authors": [
-        "The Ichnia Project Team"
-      ],
-      "abstract": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
-      "published": "2026-12-21",
-      "categories": [
-        "cs.AI"
-      ],
-      "tags": [
-        "bandits-rl",
-        "agents",
-        "recsys-nba"
-      ],
-      "score": 49.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 53
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.34550",
-      "pdf": "https://arxiv.org/pdf/2612.34550"
-    },
-    {
-      "id": "2612.28863",
-      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "authors": [
-        "Hengjie Zhu",
-        "Yongxin Wang",
-        "Dayan Wu",
-        "Sijia Yao",
-        "Siyuan Liu",
-        "Peng Fu",
-        "Zheng Lin",
-        "Weiping Wang",
-        "Ruqian Shi",
-        "Sicheng Zhou",
-        "Zhiyong Cao"
-      ],
-      "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
-      "published": "2026-12-17",
-      "categories": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "tags": [
-        "causal-uplift",
-        "agents"
-      ],
-      "score": 49.26,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 45
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.28863",
-      "pdf": "https://arxiv.org/pdf/2612.28863"
     },
     {
       "id": "2509.24372",
@@ -455,6 +387,74 @@
       "pdf": "https://arxiv.org/pdf/2509.24372"
     },
     {
+      "id": "2612.28863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "authors": [
+        "Hengjie Zhu",
+        "Yongxin Wang",
+        "Dayan Wu",
+        "Sijia Yao",
+        "Siyuan Liu",
+        "Peng Fu",
+        "Zheng Lin",
+        "Weiping Wang",
+        "Ruqian Shi",
+        "Sicheng Zhou",
+        "Zhiyong Cao"
+      ],
+      "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "tags": [
+        "causal-uplift",
+        "agents"
+      ],
+      "score": 48.8,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 45
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.28863",
+      "pdf": "https://arxiv.org/pdf/2612.28863"
+    },
+    {
+      "id": "2612.34550",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "authors": [
+        "The Ichnia Project Team"
+      ],
+      "abstract": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.AI"
+      ],
+      "tags": [
+        "bandits-rl",
+        "agents",
+        "recsys-nba"
+      ],
+      "score": 48.71,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 53
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.34550",
+      "pdf": "https://arxiv.org/pdf/2612.34550"
+    },
+    {
       "id": "2612.28814",
       "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
       "authors": [
@@ -475,7 +475,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 48.71,
+      "score": 48.25,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -505,7 +505,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 46.04,
+      "score": 45.68,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -539,7 +539,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 45.71,
+      "score": 45.25,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -608,7 +608,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 45.42,
+      "score": 45.22,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -620,6 +620,37 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.00568",
       "pdf": "https://arxiv.org/pdf/2612.00568"
+    },
+    {
+      "id": "2612.28209",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "authors": [
+        "Yubo Li",
+        "Ramayya Krishnan",
+        "Rema Padman"
+      ],
+      "abstract": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both cases, we could have mistaken a shift in preference for better judgement.",
+      "published": "2026-11-01",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm",
+        "recsys-nba"
+      ],
+      "score": 43.51,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 6
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.28209",
+      "pdf": "https://arxiv.org/pdf/2612.28209"
     },
     {
       "id": "2612.39004",
@@ -635,7 +666,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 43.85,
+      "score": 43.23,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -671,10 +702,10 @@
       "tags": [
         "agents"
       ],
-      "score": 43.64,
+      "score": 43.22,
       "signals": {
         "hn_points": 213,
-        "hn_comments": 67,
+        "hn_comments": 68,
         "hn_url": "https://news.ycombinator.com/item?id=50946331",
         "hf_upvotes": null
       },
@@ -683,67 +714,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.26424",
       "pdf": "https://arxiv.org/pdf/2612.26424"
-    },
-    {
-      "id": "2612.41137",
-      "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
-      "authors": [
-        "Fengshi Zhang",
-        "Cong Xu",
-        "Xiyan Ding",
-        "Wei Zhang"
-      ],
-      "abstract": "Semantic IDs (SIDs) allow generative recommenders to share information across items. With only a few tokens per item, each token should capture information that the others miss. Residual quantization can assign multiple tokens to similar attributes, while separate codebooks at successive levels limit token reuse across positions. We propose LARS-NTB, a framework that separates token selection from token ordering. Our tokenizer, LARS, represents each item embedding as a sparse linear combination of vectors from a shared codebook. It jointly estimates their coefficients using the Lasso, which tends to select one of several highly correlated vectors. This can leave room for complementary attributes. Because all positions share one codebook, each token denotes the same vector wherever it appears. Reordering the selected vectors together with their coefficients preserves the reconstruction but changes which items share a prefix. We exploit this flexibility in Near-Tie Branch Balancing (NTB), which reorders tokens to reduce the concentration of frequent items under a few prefixes. Across three datasets, LARS-NTB improves NDCG@10 by 5.08% to 7.91% over the strongest external baselines in autoregressive recommendation and achieves the highest mean NDCG@10 on each dataset in parallel recommendation. On Beauty, later tokens capture additional attributes, and a category mapping learned at the first position transfers to later positions.",
-      "published": "2026-12-24",
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.41137",
-      "pdf": "https://arxiv.org/pdf/2612.41137"
-    },
-    {
-      "id": "2612.40566",
-      "title": "Generalizable Generative Recommendation with Relationship-Aware Code Indices",
-      "authors": [
-        "Jujia Zhao",
-        "Xinyu Lin",
-        "Suzan Verberne",
-        "Zhaochun Ren"
-      ],
-      "abstract": "Generative recommendation casts item retrieval as sequence generation, often representing each item as a semantic identifier (SID) composed of discrete codes from learned codebooks. Within each codebook, proximity between code embeddings provides a basis for identifying related codes. However, standard supervision and decoding overlook these local relationships, limiting information sharing across related codes. In this paper, we propose GenGR, a framework that constructs relationship-aware code indices and incorporates their local neighborhoods into supervision and decoding for improved generalization. Specifically, geometry-guided reindexing constructs these indices by ordering codes within each codebook so that index differences serve as a local proxy for embedding proximity, enabling efficient neighborhood construction. Building on these indices, neighborhood supervision assigns distance-based target weights to related codes while retaining the exact code as the primary target. Adaptive neighborhood decoding uses the same indices to redistribute next-code probabilities before beam expansion, with stronger adjustments when predictions are uncertain. Experiments on three public benchmarks demonstrate improved ranking performance over the compared baselines. Further evaluation shows consistent gains over the evaluated generative baselines on unseen transitions between items observed during training.",
-      "published": "2026-12-24",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.40566",
-      "pdf": "https://arxiv.org/pdf/2612.40566"
     },
     {
       "id": "2612.39766",
@@ -814,7 +784,7 @@
       "tags": [
         "agents"
       ],
-      "score": 43.59,
+      "score": 42.97,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -826,6 +796,67 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.39766",
       "pdf": "https://arxiv.org/pdf/2612.39766"
+    },
+    {
+      "id": "2612.40566",
+      "title": "Generalizable Generative Recommendation with Relationship-Aware Code Indices",
+      "authors": [
+        "Jujia Zhao",
+        "Xinyu Lin",
+        "Suzan Verberne",
+        "Zhaochun Ren"
+      ],
+      "abstract": "Generative recommendation casts item retrieval as sequence generation, often representing each item as a semantic identifier (SID) composed of discrete codes from learned codebooks. Within each codebook, proximity between code embeddings provides a basis for identifying related codes. However, standard supervision and decoding overlook these local relationships, limiting information sharing across related codes. In this paper, we propose GenGR, a framework that constructs relationship-aware code indices and incorporates their local neighborhoods into supervision and decoding for improved generalization. Specifically, geometry-guided reindexing constructs these indices by ordering codes within each codebook so that index differences serve as a local proxy for embedding proximity, enabling efficient neighborhood construction. Building on these indices, neighborhood supervision assigns distance-based target weights to related codes while retaining the exact code as the primary target. Adaptive neighborhood decoding uses the same indices to redistribute next-code probabilities before beam expansion, with stronger adjustments when predictions are uncertain. Experiments on three public benchmarks demonstrate improved ranking performance over the compared baselines. Further evaluation shows consistent gains over the evaluated generative baselines on unseen transitions between items observed during training.",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.IR"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.40566",
+      "pdf": "https://arxiv.org/pdf/2612.40566"
+    },
+    {
+      "id": "2612.41137",
+      "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+      "authors": [
+        "Fengshi Zhang",
+        "Cong Xu",
+        "Xiyan Ding",
+        "Wei Zhang"
+      ],
+      "abstract": "Semantic IDs (SIDs) allow generative recommenders to share information across items. With only a few tokens per item, each token should capture information that the others miss. Residual quantization can assign multiple tokens to similar attributes, while separate codebooks at successive levels limit token reuse across positions. We propose LARS-NTB, a framework that separates token selection from token ordering. Our tokenizer, LARS, represents each item embedding as a sparse linear combination of vectors from a shared codebook. It jointly estimates their coefficients using the Lasso, which tends to select one of several highly correlated vectors. This can leave room for complementary attributes. Because all positions share one codebook, each token denotes the same vector wherever it appears. Reordering the selected vectors together with their coefficients preserves the reconstruction but changes which items share a prefix. We exploit this flexibility in Near-Tie Branch Balancing (NTB), which reorders tokens to reduce the concentration of frequent items under a few prefixes. Across three datasets, LARS-NTB improves NDCG@10 by 5.08% to 7.91% over the strongest external baselines in autoregressive recommendation and achieves the highest mean NDCG@10 on each dataset in parallel recommendation. On Beauty, later tokens capture additional attributes, and a category mapping learned at the first position transfers to later positions.",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "tags": [
+        "recsys-nba"
+      ],
+      "score": 42.93,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.41137",
+      "pdf": "https://arxiv.org/pdf/2612.41137"
     },
     {
       "id": "2612.40880",
@@ -845,7 +876,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 43.59,
+      "score": 42.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -857,37 +888,6 @@
       "kind": "survey",
       "url": "https://arxiv.org/abs/2612.40880",
       "pdf": "https://arxiv.org/pdf/2612.40880"
-    },
-    {
-      "id": "2612.28209",
-      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
-      "authors": [
-        "Yubo Li",
-        "Ramayya Krishnan",
-        "Rema Padman"
-      ],
-      "abstract": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both cases, we could have mistaken a shift in preference for better judgement.",
-      "published": "2026-11-01",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "tags": [
-        "genai-llm",
-        "recsys-nba"
-      ],
-      "score": 43.51,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 6
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.28209",
-      "pdf": "https://arxiv.org/pdf/2612.28209"
     },
     {
       "id": "2612.36232",
@@ -907,7 +907,7 @@
         "genai-llm",
         "bandits-rl"
       ],
-      "score": 42.08,
+      "score": 41.49,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -941,7 +941,7 @@
         "agents",
         "genai-llm"
       ],
-      "score": 41.79,
+      "score": 41.23,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1061,7 +1061,7 @@
       "tags": [
         "agents"
       ],
-      "score": 41.25,
+      "score": 40.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
