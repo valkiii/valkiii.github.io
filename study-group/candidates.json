@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T05:32:48Z",
+  "generated": "2026-12-29T05:31:48Z",
   "window_days": 42,
   "items": [
     {
@@ -21,7 +21,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 61.31,
+      "score": 61.09,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -50,7 +50,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 54.63,
+      "score": 54.12,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -102,7 +102,7 @@
         "causal-uplift",
         "bandits-rl"
       ],
-      "score": 52.44,
+      "score": 52.08,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -139,7 +139,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 51.61,
+      "score": 51.1,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -184,7 +184,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 50.4,
+      "score": 49.98,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -220,7 +220,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 50.37,
+      "score": 49.83,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -232,6 +232,44 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.37602",
       "pdf": "https://arxiv.org/pdf/2612.37602"
+    },
+    {
+      "id": "2509.24372",
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "authors": [
+        "Xin Qiu",
+        "Yulu Gan",
+        "Conor F. Hayes",
+        "Qiyao Liang",
+        "Yinggan Xu",
+        "Roberto Dailey",
+        "Elliot Meyerson",
+        "Babak Hodjat",
+        "Risto Miikkulainen"
+      ],
+      "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
+      "published": "2025-09-29",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "tags": [
+        "genai-llm",
+        "bandits-rl"
+      ],
+      "score": 48.83,
+      "signals": {
+        "hn_points": 232,
+        "hn_comments": 43,
+        "hn_url": "https://news.ycombinator.com/item?id=50855968",
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "system",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "pdf": "https://arxiv.org/pdf/2509.24372"
     },
     {
       "id": "2612.35112",
@@ -297,7 +335,7 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 49.31,
+      "score": 48.79,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -335,7 +373,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 48.86,
+      "score": 48.32,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -347,44 +385,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.37536",
       "pdf": "https://arxiv.org/pdf/2612.37536"
-    },
-    {
-      "id": "2509.24372",
-      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
-      "authors": [
-        "Xin Qiu",
-        "Yulu Gan",
-        "Conor F. Hayes",
-        "Qiyao Liang",
-        "Yinggan Xu",
-        "Roberto Dailey",
-        "Elliot Meyerson",
-        "Babak Hodjat",
-        "Risto Miikkulainen"
-      ],
-      "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
-      "published": "2025-09-29",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.NE"
-      ],
-      "tags": [
-        "genai-llm",
-        "bandits-rl"
-      ],
-      "score": 48.83,
-      "signals": {
-        "hn_points": 232,
-        "hn_comments": 43,
-        "hn_url": "https://news.ycombinator.com/item?id=50855968",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "pdf": "https://arxiv.org/pdf/2509.24372"
     },
     {
       "id": "2612.28863",
@@ -412,7 +412,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 48.36,
+      "score": 47.94,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -441,7 +441,7 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 48.17,
+      "score": 47.66,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -475,7 +475,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 47.81,
+      "score": 47.39,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -505,7 +505,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 45.33,
+      "score": 45.0,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -574,7 +574,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 45.03,
+      "score": 44.85,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -608,7 +608,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 44.81,
+      "score": 44.39,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -668,7 +668,7 @@
         "genai-llm",
         "recsys-nba"
       ],
-      "score": 43.37,
+      "score": 42.83,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -788,7 +788,7 @@
       "tags": [
         "agents"
       ],
-      "score": 43.19,
+      "score": 42.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -824,7 +824,7 @@
       "tags": [
         "agents"
       ],
-      "score": 42.8,
+      "score": 42.4,
       "signals": {
         "hn_points": 213,
         "hn_comments": 68,
@@ -906,7 +906,7 @@
       "tags": [
         "agents"
       ],
-      "score": 42.64,
+      "score": 42.08,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -933,7 +933,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 42.63,
+      "score": 42.07,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -945,37 +945,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.39004",
       "pdf": "https://arxiv.org/pdf/2612.39004"
-    },
-    {
-      "id": "2612.40880",
-      "title": "SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback",
-      "authors": [
-        "Zixuan Li",
-        "Yunshan Ma",
-        "Lizi Liao",
-        "Tat-Seng Chua"
-      ],
-      "abstract": "User behavior sequences, typically logged in chronological order, are fundamental to many e-commerce tasks such as sequential recommendation and purchase intention prediction. However, these sequences are often short, which poses challenges for sequence modeling methods that rely on longer input data to perform well. To address this, recent works have explored augmenting short sequences with pseudo interactions in reverse order. While these approaches show promise, they often overlook guidance from the final task signal, leaving the connection between augmented data and downstream performance ambiguous. In this paper, we propose SARAF: Sequence Augmentation with Reasoning and AI Feedback. SARAF is a novel and model-agnostic framework that leverages large language models (LLMs) to enhance short user sequences. It enriches the data by extracting user and item features from textual context and generates augmented sequences through reasoning. To ensure alignment with downstream tasks, SARAF introduces an AI-based labeler that ranks augmentation candidates for each raw sequence, creating a preference dataset. This dataset is then used to improve augmentation quality through Direct Preference Optimization (DPO). We validate SARAF on multiple public datasets through extensive experiments. Results demonstrate that SARAF effectively addresses the short sequence issue and significantly boosts the performance of state-of-the-art sequential recommendation models. It also consistently outperforms existing augmentation methods, highlighting its potential for data-centric improvements in sequence modeling.",
-      "published": "2026-12-24",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba",
-        "genai-llm"
-      ],
-      "score": 42.31,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "survey",
-      "url": "https://arxiv.org/abs/2612.40880",
-      "pdf": "https://arxiv.org/pdf/2612.40880"
     },
     {
       "id": "2612.40566",
@@ -994,7 +963,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1025,7 +994,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 42.31,
+      "score": 41.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1114,7 +1083,7 @@
         "genai-llm",
         "agents"
       ],
-      "score": 41.99,
+      "score": 41.39,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1126,6 +1095,37 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.41450",
       "pdf": "https://arxiv.org/pdf/2612.41450"
+    },
+    {
+      "id": "2612.36232",
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "authors": [
+        "Lixin Wu",
+        "Yunfei Liu",
+        "Qiao Cheng",
+        "Yitao Duan"
+      ],
+      "abstract": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.CL"
+      ],
+      "tags": [
+        "genai-llm",
+        "bandits-rl"
+      ],
+      "score": 41.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 54
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.36232",
+      "pdf": "https://arxiv.org/pdf/2612.36232"
     }
   ]
 }
