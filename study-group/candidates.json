@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T05:31:48Z",
+  "generated": "2026-12-30T05:32:48Z",
   "window_days": 42,
   "items": [
     {
@@ -21,7 +21,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 61.09,
+      "score": 60.88,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -50,7 +50,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 54.12,
+      "score": 53.63,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -62,58 +62,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.35385",
       "pdf": "https://arxiv.org/pdf/2612.35385"
-    },
-    {
-      "id": "2612.22396",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "authors": [
-        "Hao Ai",
-        "Qi Cai",
-        "Jingwen Chen",
-        "Yang Chen",
-        "Chengmin Gao",
-        "Zijian Gong",
-        "Dong Li",
-        "Yehao Li",
-        "Chang Liu",
-        "Tao Mei",
-        "Yingwei Pan",
-        "Yi Peng",
-        "Zhaofan Qiu",
-        "Zhen Shen",
-        "Leilei Shi",
-        "Liwu Xu",
-        "Jing Wang",
-        "Shipeng Wang",
-        "Yimeng Wang",
-        "Ting Yao",
-        "Kai Yu",
-        "Yiheng Zhang",
-        "Rui Zheng"
-      ],
-      "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely \\textbf{HiDream-O1-Video} and \\textbf{HiDream-A1}, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new \\textbf{API World Bench} to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
-      "published": "2026-12-14",
-      "categories": [
-        "cs.CV",
-        "cs.MM"
-      ],
-      "tags": [
-        "agents",
-        "causal-uplift",
-        "bandits-rl"
-      ],
-      "score": 52.08,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 116
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.22396",
-      "pdf": "https://arxiv.org/pdf/2612.22396"
     },
     {
       "id": "2612.34300",
@@ -139,7 +87,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 51.1,
+      "score": 50.61,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -184,12 +132,12 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 49.98,
+      "score": 49.75,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 65
+        "hf_upvotes": 67
       },
       "why": null,
       "difficulty": 2,
@@ -220,12 +168,12 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 49.83,
+      "score": 49.5,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 30
+        "hf_upvotes": 31
       },
       "why": null,
       "difficulty": 2,
@@ -335,12 +283,12 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 48.79,
+      "score": 48.48,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 65
+        "hf_upvotes": 67
       },
       "why": null,
       "difficulty": 2,
@@ -373,12 +321,12 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 48.32,
+      "score": 48.01,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 219
+        "hf_upvotes": 227
       },
       "why": null,
       "difficulty": 2,
@@ -412,7 +360,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 47.94,
+      "score": 47.54,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -441,12 +389,12 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 47.66,
+      "score": 47.38,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 53
+        "hf_upvotes": 55
       },
       "why": null,
       "difficulty": 2,
@@ -475,7 +423,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 47.39,
+      "score": 46.99,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -487,36 +435,6 @@
       "kind": "benchmark",
       "url": "https://arxiv.org/abs/2612.28814",
       "pdf": "https://arxiv.org/pdf/2612.28814"
-    },
-    {
-      "id": "2612.20313",
-      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-      "authors": [
-        "Zhengqing Yuan",
-        "Jiahao Li",
-        "Qin Zhang"
-      ],
-      "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6$\\times$ the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4$\\times$ that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44$\\times$ the throughput of ROCm + Megatron, and 1.22--1.67$\\times$ its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3$\\times$ the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
-      "published": "2026-12-12",
-      "categories": [
-        "cs.CL",
-        "cs.DC"
-      ],
-      "tags": [
-        "bandits-rl"
-      ],
-      "score": 45.0,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 108
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.20313",
-      "pdf": "https://arxiv.org/pdf/2612.20313"
     },
     {
       "id": "2612.00568",
@@ -574,7 +492,7 @@
         "ml-methods",
         "recsys-nba"
       ],
-      "score": 44.85,
+      "score": 44.68,
       "signals": {
         "hn_points": 82,
         "hn_comments": 9,
@@ -586,6 +504,107 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.00568",
       "pdf": "https://arxiv.org/pdf/2612.00568"
+    },
+    {
+      "id": "2612.46070",
+      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+      "authors": [
+        "Maojun Sun",
+        "Yancheng Yuan",
+        "Binyan Jiang",
+        "Ruijian Han",
+        "Jian Huang"
+      ],
+      "abstract": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM's predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter and substantially reduces offline preparation costs. Across eight search and recommendation benchmarks and seven context budgets, TFM-Rank ranks first among 28 configurations with a mean NDCG@10 of 0.7167, while TFM-Rank Lite reaches 0.7082 NDCG@10 at much higher efficiency, placing both variants on the accuracy-time Pareto frontier. With TabPFN-3.5, TFM-Rank and TFM-Rank Lite rank 160 queries 7.3x and 48.7x faster than per-query retrieval, respectively.",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "tags": [
+        "tabular-timeseries",
+        "recsys-nba",
+        "genai-llm"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.46070",
+      "pdf": "https://arxiv.org/pdf/2612.46070"
+    },
+    {
+      "id": "2612.46741",
+      "title": "A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity",
+      "authors": [
+        "Phuong-Giang Vu",
+        "Hieu T. Nguyen",
+        "Phuong Le-Hong"
+      ],
+      "abstract": "Data sparsity is a major challenge for e-commerce recommender systems, particularly for users with short interaction histories and for long-tail items. Its effects on different algorithm families in implicit-feedback Top-$K$ ranking are not fully understood. We benchmark seven methods, namely the Vector Space Model (VSM), item-based $k$-nearest neighbors (ItemKNN), Bayesian Personalized Ranking matrix factorization (BPR-MF), Neural Matrix Factorization (NeuMF), Light Graph Convolution Network (LightGCN), Self-Attentive Sequential Recommendation (SASRec), and a Two-Tower model, against Random and Most Popular (MostPop) baselines on the Amazon Reviews'23 and H\\&M Personalized Fashion Recommendations datasets. Controlled sparsification varies the average number of interactions per user (AIU) in the training data while the users, items, and test set stay fixed. We evaluate Recall and normalized discounted cumulative gain (nDCG) overall and by user activity, item popularity, and interaction imbalance. Most methods improve as data become denser, but by very different amounts. NeuMF, MostPop, and VSM perform relatively well on very sparse data yet improve slowly. At AIU 9 and above, SASRec and LightGCN are the most accurate; SASRec leads on dense data and remains above average on sparse data. NeuMF and SASRec do well for users with very short histories, whereas VSM and ItemKNN are more effective for long-tail items. Imbalanced item interactions can lower performance on less popular items. No algorithm is best in all conditions, so model selection should consider sparsity and the recommendation objective.",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "tags": [
+        "recsys-nba",
+        "ml-methods"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.46741",
+      "pdf": "https://arxiv.org/pdf/2612.46741"
+    },
+    {
+      "id": "2612.45749",
+      "title": "A Tutorial on Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications",
+      "authors": [
+        "Liuyuan Jiang",
+        "Zhen Qin",
+        "Peiyao Xiao",
+        "Zhiyao Zhang",
+        "Lisha Chen",
+        "Tianyi Chen",
+        "Chaosheng Dong",
+        "Kaiyi Ji",
+        "Jia Liu"
+      ],
+      "abstract": "Many machine learning systems must satisfy competing objectives. A recommender balances engagement against long-term satisfaction, while a language model may need to forget selected information without losing other capabilities. A weighted sum is a common starting point, but its weights can be costly to tune, and it can miss Pareto-optimal solutions on nonconvex fronts. This tutorial connects the geometry of Pareto optimality and stationarity to the design and analysis of multi-objective optimization algorithms for modern machine learning. We explain how scalarization, multiple-gradient methods, and preference-guided approaches select different trade-offs. We then examine how to reduce the cost of computing and combining objective gradients, how to coordinate updates when clients hold different data or objectives, and how to handle multiple objectives at either or both levels of a bilevel problem. Throughout, we relate algorithmic choices to their assumptions, computational costs, and convergence guarantees. Applications in ranking and recommendation, multilingual speech processing, wireless networking, language model unlearning, and reinforcement learning illustrate how problem structure shapes the choice of method.",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.LG"
+      ],
+      "tags": [
+        "recsys-nba",
+        "bandits-rl"
+      ],
+      "score": 44.28,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "tutorial",
+      "url": "https://arxiv.org/abs/2612.45749",
+      "pdf": "https://arxiv.org/pdf/2612.45749"
     },
     {
       "id": "2612.28106",
@@ -608,7 +627,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 44.39,
+      "score": 43.99,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -622,64 +641,34 @@
       "pdf": "https://arxiv.org/pdf/2612.28106"
     },
     {
-      "id": "2612.28209",
-      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "id": "2612.45122",
+      "title": "Guaranteed Adaptive-K in Recommendations",
       "authors": [
-        "Yubo Li",
-        "Ramayya Krishnan",
-        "Rema Padman"
+        "Nitin Bisht",
+        "Linjiang Guo",
+        "Guandong Xu"
       ],
-      "abstract": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both cases, we could have mistaken a shift in preference for better judgement.",
-      "published": "2026-11-01",
+      "abstract": "Recommender systems (RS) are crucial in offering personalized suggestions tailored to user preferences. While conventionally, Top-K recommendation approach is widely adopted to constitute a recommendation list, its reliance on fixed recommendation sizes overlooks the diverse needs of users, leading to some relevant items not being recommended or vice versa. While recent work has made progress, they determine K by searching over all possible recommendation sizes for each user during inference. In real-world scenarios, with large datasets and numerous users with diverse and extensive preferences, this process becomes computationally impractical. Moreover, there is no theoretical guarantee of improved performance with the personalized K. In this paper, we propose a novel framework, K-Adapt, which determines dynamic K-prediction set size for each user efficiently and effectively. Specifically, it reformulates per-user adaptive Top-K recommendation as a utility-based risk control problem, where a calibrated threshold based on current user utility metrics determines the prediction sets. A lightweight greedy optimization algorithm efficiently learns this threshold to generate dynamic recommendations. Theoretical analysis is provided by establishing upper bounds on expected risk as well as near-optimality and stability of learned threshold. Extensive experiments on multiple datasets demonstrate that K-Adapt framework outperforms baseline methods in both performance and time efficiency, offering a guaranteed solution to fixed Top-K challenges.",
+      "published": "2026-12-28",
       "categories": [
-        "cs.CL",
-        "cs.AI"
+        "cs.IR",
+        "cs.LG"
       ],
       "tags": [
-        "genai-llm",
         "recsys-nba"
       ],
-      "score": 43.51,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 6
+        "hf_upvotes": null
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.28209",
-      "pdf": "https://arxiv.org/pdf/2612.28209"
-    },
-    {
-      "id": "2612.36623",
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-      "authors": [
-        "Jonathan Kuzmanko"
-      ],
-      "abstract": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer. In a fully crossed experiment, three frontier LLMs (April 2026 versions) answered 20 expert-validated operational decision scenarios under three role framings, two levels of situational context and three prompting techniques. The 1,080 recommendations were coded for decision-process quality (PrOACT, 0-5), blind to model and technique, with 25% independently double-coded. Differences between scenarios accounted for more variance (28%) than all prompt and model choices combined (17%). About 95 added words of situational detail raised quality by 0.77 points, compared with 0.44 for a chain-of-thought instruction (difference 0.33, 95% CI [0.14, 0.52]), and improved the mean in 19 of 20 scenarios. A rich brief with a plain instruction outscored a basic brief with step-by-step reasoning (3.09 vs. 2.79). The context effect kept 92% of its size after adjustment for response length, whereas the difference between the two highest-scoring models became nonsignificant. Role framing and single-pass self-refinement produced no average gain. Selecting and communicating decision-specific information appears to be a central managerial contribution to LLM decision support.",
-      "published": "2026-12-22",
-      "categories": [
-        "cs.CY",
-        "cs.AI"
-      ],
-      "tags": [
-        "genai-llm",
-        "recsys-nba"
-      ],
-      "score": 42.83,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 20
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.36623",
-      "pdf": "https://arxiv.org/pdf/2612.36623"
+      "url": "https://arxiv.org/abs/2612.45122",
+      "pdf": "https://arxiv.org/pdf/2612.45122"
     },
     {
       "id": "2612.41291",
@@ -788,12 +777,12 @@
       "tags": [
         "agents"
       ],
-      "score": 42.59,
+      "score": 42.47,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 234
+        "hf_upvotes": 253
       },
       "why": null,
       "difficulty": 1,
@@ -824,7 +813,7 @@
       "tags": [
         "agents"
       ],
-      "score": 42.4,
+      "score": 42.02,
       "signals": {
         "hn_points": 213,
         "hn_comments": 68,
@@ -906,12 +895,12 @@
       "tags": [
         "agents"
       ],
-      "score": 42.08,
+      "score": 41.73,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 236
+        "hf_upvotes": 244
       },
       "why": null,
       "difficulty": 1,
@@ -933,7 +922,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 42.07,
+      "score": 41.53,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -945,67 +934,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.39004",
       "pdf": "https://arxiv.org/pdf/2612.39004"
-    },
-    {
-      "id": "2612.40566",
-      "title": "Generalizable Generative Recommendation with Relationship-Aware Code Indices",
-      "authors": [
-        "Jujia Zhao",
-        "Xinyu Lin",
-        "Suzan Verberne",
-        "Zhaochun Ren"
-      ],
-      "abstract": "Generative recommendation casts item retrieval as sequence generation, often representing each item as a semantic identifier (SID) composed of discrete codes from learned codebooks. Within each codebook, proximity between code embeddings provides a basis for identifying related codes. However, standard supervision and decoding overlook these local relationships, limiting information sharing across related codes. In this paper, we propose GenGR, a framework that constructs relationship-aware code indices and incorporates their local neighborhoods into supervision and decoding for improved generalization. Specifically, geometry-guided reindexing constructs these indices by ordering codes within each codebook so that index differences serve as a local proxy for embedding proximity, enabling efficient neighborhood construction. Building on these indices, neighborhood supervision assigns distance-based target weights to related codes while retaining the exact code as the primary target. Adaptive neighborhood decoding uses the same indices to redistribute next-code probabilities before beam expansion, with stronger adjustments when predictions are uncertain. Experiments on three public benchmarks demonstrate improved ranking performance over the compared baselines. Further evaluation shows consistent gains over the evaluated generative baselines on unseen transitions between items observed during training.",
-      "published": "2026-12-24",
-      "categories": [
-        "cs.IR"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 41.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.40566",
-      "pdf": "https://arxiv.org/pdf/2612.40566"
-    },
-    {
-      "id": "2612.41137",
-      "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
-      "authors": [
-        "Fengshi Zhang",
-        "Cong Xu",
-        "Xiyan Ding",
-        "Wei Zhang"
-      ],
-      "abstract": "Semantic IDs (SIDs) allow generative recommenders to share information across items. With only a few tokens per item, each token should capture information that the others miss. Residual quantization can assign multiple tokens to similar attributes, while separate codebooks at successive levels limit token reuse across positions. We propose LARS-NTB, a framework that separates token selection from token ordering. Our tokenizer, LARS, represents each item embedding as a sparse linear combination of vectors from a shared codebook. It jointly estimates their coefficients using the Lasso, which tends to select one of several highly correlated vectors. This can leave room for complementary attributes. Because all positions share one codebook, each token denotes the same vector wherever it appears. Reordering the selected vectors together with their coefficients preserves the reconstruction but changes which items share a prefix. We exploit this flexibility in Near-Tie Branch Balancing (NTB), which reorders tokens to reduce the concentration of frequent items under a few prefixes. Across three datasets, LARS-NTB improves NDCG@10 by 5.08% to 7.91% over the strongest external baselines in autoregressive recommendation and achieves the highest mean NDCG@10 on each dataset in parallel recommendation. On Beauty, later tokens capture additional attributes, and a category mapping learned at the first position transfers to later positions.",
-      "published": "2026-12-24",
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba"
-      ],
-      "score": 41.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.41137",
-      "pdf": "https://arxiv.org/pdf/2612.41137"
     },
     {
       "id": "2612.41450",
@@ -1083,12 +1011,12 @@
         "genai-llm",
         "agents"
       ],
-      "score": 41.39,
+      "score": 41.2,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 189
+        "hf_upvotes": 202
       },
       "why": null,
       "difficulty": 2,
@@ -1114,18 +1042,78 @@
         "genai-llm",
         "bandits-rl"
       ],
-      "score": 41.28,
+      "score": 40.87,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 54
+        "hf_upvotes": 55
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.36232",
       "pdf": "https://arxiv.org/pdf/2612.36232"
+    },
+    {
+      "id": "2612.45144",
+      "title": "Transporting Treatment Effects with Unobserved Effect Modifiers Using Aggregate Trial Data",
+      "authors": [
+        "Ying Zhou"
+      ],
+      "abstract": "We study how to transport treatment effects from multiple randomized trials to a target population when important effect modifiers are unobserved and only aggregate data are available. In such settings, observed baseline covariates may serve as imperfect proxies for the unobserved effect modifiers. We show that even when conditioning on these proxies fails to ensure transportability, their population means, together with trial-specific average treatment effects, may suffice for identification. We establish two complementary identification strategies, one exploiting a mixture relationship among the distributions of unobserved effect modifiers and the other exploiting an affine relationship between conditional average treatment effects and conditional proxy means. Under suitable rank conditions, both yield the same identification formula. A natural weighting estimator based on this formula coincides with the prediction from an unweighted linear meta-regression. Unlike conventional regression variance formulas, our asymptotic variance accounts for the joint sampling variability of the estimated treatment effects and proxy means. We therefore recommend that trial investigators report the joint covariance matrix of these estimates to facilitate accurate interval estimation of transported treatment effects. We illustrate the approach using randomized trials of secukinumab for plaque psoriasis.",
+      "published": "2026-12-28",
+      "categories": [
+        "stat.ME"
+      ],
+      "tags": [
+        "causal-uplift"
+      ],
+      "score": 40.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": null
+      },
+      "why": null,
+      "difficulty": 4,
+      "kind": "theory",
+      "url": "https://arxiv.org/abs/2612.45144",
+      "pdf": "https://arxiv.org/pdf/2612.45144"
+    },
+    {
+      "id": "2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "authors": [
+        "Bingyang Wang",
+        "Xinyan Velocity Yu",
+        "Yunjie Tian",
+        "Haozheng Luo",
+        "Di Fu",
+        "Nuno Vasconcelos",
+        "Yijiang Li"
+      ],
+      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.CV"
+      ],
+      "tags": [
+        "bandits-rl"
+      ],
+      "score": 39.95,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 133
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.12272",
+      "pdf": "https://arxiv.org/pdf/2612.12272"
     }
   ]
 }
