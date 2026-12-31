@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T05:32:48Z",
+  "generated": "2026-12-31T05:31:48Z",
   "window_days": 42,
   "items": [
     {
@@ -21,7 +21,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 60.88,
+      "score": 60.68,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -33,6 +33,80 @@
       "kind": "system",
       "url": "https://arxiv.org/abs/2612.07426",
       "pdf": "https://arxiv.org/pdf/2612.07426"
+    },
+    {
+      "id": "2612.43775",
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+      "authors": [
+        "Bin Xia",
+        "Jian Wang",
+        "Jiehui Huang",
+        "Wenhu Zhang",
+        "Chengyao Wang",
+        "Sitong Wu",
+        "Mingkang Zhu",
+        "Meng Chu",
+        "Zhao Wang",
+        "Yitong Wang",
+        "Changsheng Lu",
+        "Wenbo Li",
+        "Bei Yu",
+        "Jiaya Jia"
+      ],
+      "abstract": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templates according to user requirements. We also introduce a preference memory that makes recommendations more personalized with each interaction. Beyond raster-only generation, we introduce a raster image decomposition framework consisting of a vision-language model (VLM), an RGBA-based diffusion transformer (DiT), and a text-attribute predictor. Specifically, we design a structured decomposition protocol that enables the VLM to parse visual design into six editable elements with positions and descriptions while directly generating code for simple vector primitives. The RGBA-based DiT extracts individual layers from VLM descriptions and completes occluded regions, while the text-attribute predictor jointly predicts typography attributes through a multi-head Transformer architecture. Furthermore, we introduce synthetic collage data augmentation to improve model robustness. Finally, we establish a comprehensive visual design benchmark spanning diverse categories to facilitate future research.",
+      "published": "2026-12-27",
+      "categories": [],
+      "tags": [
+        "recsys-nba",
+        "genai-llm",
+        "eval-safety"
+      ],
+      "score": 60.15,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 27
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "theory",
+      "url": "https://arxiv.org/abs/2612.43775",
+      "pdf": "https://arxiv.org/pdf/2612.43775"
+    },
+    {
+      "id": "2612.46070",
+      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+      "authors": [
+        "Maojun Sun",
+        "Yancheng Yuan",
+        "Binyan Jiang",
+        "Ruijian Han",
+        "Jian Huang"
+      ],
+      "abstract": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM's predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter and substantially reduces offline preparation costs. Across eight search and recommendation benchmarks and seven context budgets, TFM-Rank ranks first among 28 configurations with a mean NDCG@10 of 0.7167, while TFM-Rank Lite reaches 0.7082 NDCG@10 at much higher efficiency, placing both variants on the accuracy-time Pareto frontier. With TabPFN-3.5, TFM-Rank and TFM-Rank Lite rank 160 queries 7.3x and 48.7x faster than per-query retrieval, respectively.",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "tags": [
+        "tabular-timeseries",
+        "recsys-nba",
+        "genai-llm"
+      ],
+      "score": 54.59,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 6
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.46070",
+      "pdf": "https://arxiv.org/pdf/2612.46070"
     },
     {
       "id": "2612.35385",
@@ -50,7 +124,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 53.63,
+      "score": 53.17,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -87,7 +161,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 50.61,
+      "score": 50.15,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -132,7 +206,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 49.75,
+      "score": 49.37,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -168,7 +242,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 49.5,
+      "score": 49.01,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -180,44 +254,6 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.37602",
       "pdf": "https://arxiv.org/pdf/2612.37602"
-    },
-    {
-      "id": "2509.24372",
-      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
-      "authors": [
-        "Xin Qiu",
-        "Yulu Gan",
-        "Conor F. Hayes",
-        "Qiyao Liang",
-        "Yinggan Xu",
-        "Roberto Dailey",
-        "Elliot Meyerson",
-        "Babak Hodjat",
-        "Risto Miikkulainen"
-      ],
-      "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
-      "published": "2025-09-29",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.NE"
-      ],
-      "tags": [
-        "genai-llm",
-        "bandits-rl"
-      ],
-      "score": 48.83,
-      "signals": {
-        "hn_points": 232,
-        "hn_comments": 43,
-        "hn_url": "https://news.ycombinator.com/item?id=50855968",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "system",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "pdf": "https://arxiv.org/pdf/2509.24372"
     },
     {
       "id": "2612.35112",
@@ -283,7 +319,7 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 48.48,
+      "score": 48.01,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -321,7 +357,7 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 48.01,
+      "score": 47.52,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -360,7 +396,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 47.54,
+      "score": 47.16,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -389,7 +425,7 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 47.38,
+      "score": 46.91,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -423,7 +459,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 46.99,
+      "score": 46.6,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -437,138 +473,38 @@
       "pdf": "https://arxiv.org/pdf/2612.28814"
     },
     {
-      "id": "2612.00568",
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "id": "2612.28106",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
       "authors": [
-        "Tianyi Chen",
-        "Sihan Chen",
-        "Xiaoyi Qu",
-        "Dan Zhao",
-        "Ruomei Yan",
-        "Can Goksen",
-        "Zhou Fang",
-        "Jean-Pascal Billaud",
-        "Maziar Sanjabi",
-        "Jason Li",
-        "Philippe Lacaille",
-        "Zejun Huang",
-        "Kunyu Cai",
-        "Christina Huang",
-        "Anil Ramakrishna",
-        "Daqi Sun",
-        "Mingfu Liang",
-        "Chongyang Bai",
-        "Henry Ma",
-        "Zaiwei Zhang",
-        "Yanhui Guo",
-        "Dian Yu",
-        "Feng Qi",
-        "Ankit Peshin",
-        "Yufei Li",
-        "Zhou Wang",
-        "Zhe Xu",
-        "Kevin Huang",
-        "Brooke Bian",
-        "Luming Liang",
-        "Yuzhen Huang",
-        "Shike Mei",
-        "Yavuz Yetim",
-        "Liyuan Li",
-        "Chao Li",
-        "Gaoxiang Liu",
-        "Sandeep Pandey",
-        "Xi Liu",
-        "Frank Shyu",
-        "Luke Simon"
+        "Harsh Pare",
+        "Naman Jain",
+        "Jayakrishna Sahit Patnala",
+        "Sachin Kumar Singh",
+        "Siddharth Batra"
       ],
-      "abstract": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure of quantization while remaining stable and computationally efficient. We further provide rigorous theoretical guarantees for RFS, demonstrating well-conditioned gradients and favorable optimization properties. Moreover, RFS is plug-and-play and incurs negligible computational overhead with our optimized kernel. We extensively evaluate RFS across diverse quantization paradigms, spanning integer and floating-point quantization, weight and activation quantization, as well as quantization-aware training, quantization-aware distillation, and post-training quantization. Our experiments cover a broad spectrum of architectures, including large language models, diffusion language models, vision transformers, and convolutional neural networks, as well as diverse applications including generative recommendation, image classification, pre-training, and reasoning post-training. Across these diverse settings, RFS consistently improves upon strong state-of-the-art quantization baselines, demonstrating its broad applicability across quantization paradigms, model architectures, and applications.",
-      "published": "2026-11-30",
+      "abstract": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
+      "published": "2026-12-17",
       "categories": [
+        "cs.AI",
+        "cs.CL",
         "cs.LG",
-        "cs.AI"
+        "cs.SD"
       ],
       "tags": [
-        "genai-llm",
-        "ml-methods",
-        "recsys-nba"
+        "applied-finance"
       ],
-      "score": 44.68,
-      "signals": {
-        "hn_points": 82,
-        "hn_comments": 9,
-        "hn_url": "https://news.ycombinator.com/item?id=50736518",
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 4,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.00568",
-      "pdf": "https://arxiv.org/pdf/2612.00568"
-    },
-    {
-      "id": "2612.46070",
-      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
-      "authors": [
-        "Maojun Sun",
-        "Yancheng Yuan",
-        "Binyan Jiang",
-        "Ruijian Han",
-        "Jian Huang"
-      ],
-      "abstract": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM's predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter and substantially reduces offline preparation costs. Across eight search and recommendation benchmarks and seven context budgets, TFM-Rank ranks first among 28 configurations with a mean NDCG@10 of 0.7167, while TFM-Rank Lite reaches 0.7082 NDCG@10 at much higher efficiency, placing both variants on the accuracy-time Pareto frontier. With TabPFN-3.5, TFM-Rank and TFM-Rank Lite rank 160 queries 7.3x and 48.7x faster than per-query retrieval, respectively.",
-      "published": "2026-12-29",
-      "categories": [
-        "cs.IR",
-        "cs.LG"
-      ],
-      "tags": [
-        "tabular-timeseries",
-        "recsys-nba",
-        "genai-llm"
-      ],
-      "score": 44.28,
+      "score": 43.6,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": null
+        "hf_upvotes": 4
       },
       "why": null,
       "difficulty": 1,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.46070",
-      "pdf": "https://arxiv.org/pdf/2612.46070"
-    },
-    {
-      "id": "2612.46741",
-      "title": "A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity",
-      "authors": [
-        "Phuong-Giang Vu",
-        "Hieu T. Nguyen",
-        "Phuong Le-Hong"
-      ],
-      "abstract": "Data sparsity is a major challenge for e-commerce recommender systems, particularly for users with short interaction histories and for long-tail items. Its effects on different algorithm families in implicit-feedback Top-$K$ ranking are not fully understood. We benchmark seven methods, namely the Vector Space Model (VSM), item-based $k$-nearest neighbors (ItemKNN), Bayesian Personalized Ranking matrix factorization (BPR-MF), Neural Matrix Factorization (NeuMF), Light Graph Convolution Network (LightGCN), Self-Attentive Sequential Recommendation (SASRec), and a Two-Tower model, against Random and Most Popular (MostPop) baselines on the Amazon Reviews'23 and H\\&M Personalized Fashion Recommendations datasets. Controlled sparsification varies the average number of interactions per user (AIU) in the training data while the users, items, and test set stay fixed. We evaluate Recall and normalized discounted cumulative gain (nDCG) overall and by user activity, item popularity, and interaction imbalance. Most methods improve as data become denser, but by very different amounts. NeuMF, MostPop, and VSM perform relatively well on very sparse data yet improve slowly. At AIU 9 and above, SASRec and LightGCN are the most accurate; SASRec leads on dense data and remains above average on sparse data. NeuMF and SASRec do well for users with very short histories, whereas VSM and ItemKNN are more effective for long-tail items. Imbalanced item interactions can lower performance on less popular items. No algorithm is best in all conditions, so model selection should consider sparsity and the recommendation objective.",
-      "published": "2026-12-29",
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba",
-        "ml-methods"
-      ],
-      "score": 44.28,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "method",
-      "url": "https://arxiv.org/abs/2612.46741",
-      "pdf": "https://arxiv.org/pdf/2612.46741"
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.28106",
+      "pdf": "https://arxiv.org/pdf/2612.28106"
     },
     {
       "id": "2612.45749",
@@ -593,7 +529,7 @@
         "recsys-nba",
         "bandits-rl"
       ],
-      "score": 44.28,
+      "score": 43.59,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -607,55 +543,22 @@
       "pdf": "https://arxiv.org/pdf/2612.45749"
     },
     {
-      "id": "2612.28106",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "id": "2612.46741",
+      "title": "A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity",
       "authors": [
-        "Harsh Pare",
-        "Naman Jain",
-        "Jayakrishna Sahit Patnala",
-        "Sachin Kumar Singh",
-        "Siddharth Batra"
+        "Phuong-Giang Vu",
+        "Hieu T. Nguyen",
+        "Phuong Le-Hong"
       ],
-      "abstract": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
-      "published": "2026-12-17",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG",
-        "cs.SD"
-      ],
-      "tags": [
-        "applied-finance"
-      ],
-      "score": 43.99,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 4
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.28106",
-      "pdf": "https://arxiv.org/pdf/2612.28106"
-    },
-    {
-      "id": "2612.45122",
-      "title": "Guaranteed Adaptive-K in Recommendations",
-      "authors": [
-        "Nitin Bisht",
-        "Linjiang Guo",
-        "Guandong Xu"
-      ],
-      "abstract": "Recommender systems (RS) are crucial in offering personalized suggestions tailored to user preferences. While conventionally, Top-K recommendation approach is widely adopted to constitute a recommendation list, its reliance on fixed recommendation sizes overlooks the diverse needs of users, leading to some relevant items not being recommended or vice versa. While recent work has made progress, they determine K by searching over all possible recommendation sizes for each user during inference. In real-world scenarios, with large datasets and numerous users with diverse and extensive preferences, this process becomes computationally impractical. Moreover, there is no theoretical guarantee of improved performance with the personalized K. In this paper, we propose a novel framework, K-Adapt, which determines dynamic K-prediction set size for each user efficiently and effectively. Specifically, it reformulates per-user adaptive Top-K recommendation as a utility-based risk control problem, where a calibrated threshold based on current user utility metrics determines the prediction sets. A lightweight greedy optimization algorithm efficiently learns this threshold to generate dynamic recommendations. Theoretical analysis is provided by establishing upper bounds on expected risk as well as near-optimality and stability of learned threshold. Extensive experiments on multiple datasets demonstrate that K-Adapt framework outperforms baseline methods in both performance and time efficiency, offering a guaranteed solution to fixed Top-K challenges.",
-      "published": "2026-12-28",
+      "abstract": "Data sparsity is a major challenge for e-commerce recommender systems, particularly for users with short interaction histories and for long-tail items. Its effects on different algorithm families in implicit-feedback Top-$K$ ranking are not fully understood. We benchmark seven methods, namely the Vector Space Model (VSM), item-based $k$-nearest neighbors (ItemKNN), Bayesian Personalized Ranking matrix factorization (BPR-MF), Neural Matrix Factorization (NeuMF), Light Graph Convolution Network (LightGCN), Self-Attentive Sequential Recommendation (SASRec), and a Two-Tower model, against Random and Most Popular (MostPop) baselines on the Amazon Reviews'23 and H\\&M Personalized Fashion Recommendations datasets. Controlled sparsification varies the average number of interactions per user (AIU) in the training data while the users, items, and test set stay fixed. We evaluate Recall and normalized discounted cumulative gain (nDCG) overall and by user activity, item popularity, and interaction imbalance. Most methods improve as data become denser, but by very different amounts. NeuMF, MostPop, and VSM perform relatively well on very sparse data yet improve slowly. At AIU 9 and above, SASRec and LightGCN are the most accurate; SASRec leads on dense data and remains above average on sparse data. NeuMF and SASRec do well for users with very short histories, whereas VSM and ItemKNN are more effective for long-tail items. Imbalanced item interactions can lower performance on less popular items. No algorithm is best in all conditions, so model selection should consider sparsity and the recommendation objective.",
+      "published": "2026-12-29",
       "categories": [
         "cs.IR",
-        "cs.LG"
+        "cs.AI"
       ],
       "tags": [
-        "recsys-nba"
+        "recsys-nba",
+        "ml-methods"
       ],
       "score": 43.59,
       "signals": {
@@ -667,8 +570,39 @@
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.45122",
-      "pdf": "https://arxiv.org/pdf/2612.45122"
+      "url": "https://arxiv.org/abs/2612.46741",
+      "pdf": "https://arxiv.org/pdf/2612.46741"
+    },
+    {
+      "id": "2612.28209",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "authors": [
+        "Yubo Li",
+        "Ramayya Krishnan",
+        "Rema Padman"
+      ],
+      "abstract": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both cases, we could have mistaken a shift in preference for better judgement.",
+      "published": "2026-11-01",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm",
+        "recsys-nba"
+      ],
+      "score": 43.51,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 6
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.28209",
+      "pdf": "https://arxiv.org/pdf/2612.28209"
     },
     {
       "id": "2612.41291",
@@ -777,7 +711,7 @@
       "tags": [
         "agents"
       ],
-      "score": 42.47,
+      "score": 41.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -813,7 +747,7 @@
       "tags": [
         "agents"
       ],
-      "score": 42.02,
+      "score": 41.66,
       "signals": {
         "hn_points": 213,
         "hn_comments": 68,
@@ -895,7 +829,7 @@
       "tags": [
         "agents"
       ],
-      "score": 41.73,
+      "score": 41.21,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -922,7 +856,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 41.53,
+      "score": 41.02,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1011,7 +945,7 @@
         "genai-llm",
         "agents"
       ],
-      "score": 41.2,
+      "score": 40.66,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1042,7 +976,7 @@
         "genai-llm",
         "bandits-rl"
       ],
-      "score": 40.87,
+      "score": 40.38,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1069,7 +1003,7 @@
       "tags": [
         "causal-uplift"
       ],
-      "score": 40.59,
+      "score": 39.93,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1102,7 +1036,7 @@
       "tags": [
         "bandits-rl"
       ],
-      "score": 39.95,
+      "score": 39.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -1114,6 +1048,40 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.12272",
       "pdf": "https://arxiv.org/pdf/2612.12272"
+    },
+    {
+      "id": "2612.34628",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "authors": [
+        "Xinglang Zhang",
+        "Hang Li",
+        "Donglin Bai",
+        "Yiqiu Guo",
+        "Xueting Han",
+        "Jing Bai"
+      ],
+      "abstract": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "tags": [
+        "agents",
+        "genai-llm"
+      ],
+      "score": 39.42,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 210
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.34628",
+      "pdf": "https://arxiv.org/pdf/2612.34628"
     }
   ]
 }
