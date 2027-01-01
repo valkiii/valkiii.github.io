@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T05:31:48Z",
+  "generated": "2027-01-01T05:31:48Z",
   "window_days": 42,
   "items": [
     {
@@ -21,7 +21,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 60.68,
+      "score": 60.49,
       "signals": {
         "hn_points": 195,
         "hn_comments": 123,
@@ -61,12 +61,12 @@
         "genai-llm",
         "eval-safety"
       ],
-      "score": 60.15,
+      "score": 60.49,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 27
+        "hf_upvotes": 32
       },
       "why": null,
       "difficulty": 2,
@@ -95,7 +95,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 54.59,
+      "score": 53.94,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -124,7 +124,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 53.17,
+      "score": 52.73,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -161,7 +161,7 @@
       "tags": [
         "recsys-nba"
       ],
-      "score": 50.15,
+      "score": 49.71,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -206,7 +206,7 @@
         "causal-uplift",
         "eval-safety"
       ],
-      "score": 49.37,
+      "score": 49.01,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -242,7 +242,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 49.01,
+      "score": 48.55,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -319,12 +319,12 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 48.01,
+      "score": 47.65,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 67
+        "hf_upvotes": 68
       },
       "why": null,
       "difficulty": 2,
@@ -357,12 +357,12 @@
         "bandits-rl",
         "agents"
       ],
-      "score": 47.52,
+      "score": 47.15,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 227
+        "hf_upvotes": 231
       },
       "why": null,
       "difficulty": 2,
@@ -396,7 +396,7 @@
         "causal-uplift",
         "agents"
       ],
-      "score": 47.16,
+      "score": 46.8,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -425,12 +425,12 @@
         "agents",
         "recsys-nba"
       ],
-      "score": 46.91,
+      "score": 46.57,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 55
+        "hf_upvotes": 56
       },
       "why": null,
       "difficulty": 2,
@@ -459,7 +459,7 @@
         "recsys-nba",
         "genai-llm"
       ],
-      "score": 46.6,
+      "score": 46.24,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -473,105 +473,57 @@
       "pdf": "https://arxiv.org/pdf/2612.28814"
     },
     {
-      "id": "2612.28106",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "id": "2612.45408",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
       "authors": [
-        "Harsh Pare",
-        "Naman Jain",
-        "Jayakrishna Sahit Patnala",
-        "Sachin Kumar Singh",
-        "Siddharth Batra"
+        "Dianyi Wang",
+        "Leheyi De",
+        "Shu Yao",
+        "Wenhan Wang",
+        "Wenhao Fan",
+        "Xiangzhao Hao",
+        "Xiaotian Yang",
+        "Zhiyue Zhao",
+        "Zhongyao Wang",
+        "Zongbao Zhang",
+        "Bo Peng",
+        "Chaofan Ma",
+        "Gengxiong Zhuang",
+        "Ji Zhao",
+        "Junshu Pan",
+        "Qian Yu",
+        "Xianghao Yu",
+        "Xuehai Bai",
+        "Yan Hu",
+        "Yuanyang Yin",
+        "Yuhan Zhang",
+        "Ziyang Chu",
+        "Zongyang Qiu",
+        "Huipeng Deng",
+        "Bin Fu",
+        "Qiaosheng Zhang",
+        "Kaipeng Zhang",
+        "Tong Wu",
+        "Yu Qiao"
       ],
-      "abstract": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
-      "published": "2026-12-17",
+      "abstract": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions, and integrate real-time serving and spatial rendering for geometrically consistent spatial streaming interactions. GWM-Elysium-v1 outperforms its bidirectional base model across all five benchmarks, surpasses specialist editors and renderers, and achieves the top ranking on RefVIE-Bench, WorldDraft, and the generalization split of SolarRenderer-Bench, ahead of leading commercial models. These results demonstrate the potential of agent-driven omni-streaming generation as a unified foundation for interactive world modeling, opening up new possibilities for live creation, conversational avatars, spatial exploration, embodied play, and immersive interactive experiences.",
+      "published": "2026-12-28",
       "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG",
-        "cs.SD"
+        "cs.CV"
       ],
-      "tags": [
-        "applied-finance"
-      ],
-      "score": 43.6,
+      "tags": [],
+      "score": 45.31,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 4
-      },
-      "why": null,
-      "difficulty": 1,
-      "kind": "benchmark",
-      "url": "https://arxiv.org/abs/2612.28106",
-      "pdf": "https://arxiv.org/pdf/2612.28106"
-    },
-    {
-      "id": "2612.45749",
-      "title": "A Tutorial on Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications",
-      "authors": [
-        "Liuyuan Jiang",
-        "Zhen Qin",
-        "Peiyao Xiao",
-        "Zhiyao Zhang",
-        "Lisha Chen",
-        "Tianyi Chen",
-        "Chaosheng Dong",
-        "Kaiyi Ji",
-        "Jia Liu"
-      ],
-      "abstract": "Many machine learning systems must satisfy competing objectives. A recommender balances engagement against long-term satisfaction, while a language model may need to forget selected information without losing other capabilities. A weighted sum is a common starting point, but its weights can be costly to tune, and it can miss Pareto-optimal solutions on nonconvex fronts. This tutorial connects the geometry of Pareto optimality and stationarity to the design and analysis of multi-objective optimization algorithms for modern machine learning. We explain how scalarization, multiple-gradient methods, and preference-guided approaches select different trade-offs. We then examine how to reduce the cost of computing and combining objective gradients, how to coordinate updates when clients hold different data or objectives, and how to handle multiple objectives at either or both levels of a bilevel problem. Throughout, we relate algorithmic choices to their assumptions, computational costs, and convergence guarantees. Applications in ranking and recommendation, multilingual speech processing, wireless networking, language model unlearning, and reinforcement learning illustrate how problem structure shapes the choice of method.",
-      "published": "2026-12-29",
-      "categories": [
-        "cs.LG"
-      ],
-      "tags": [
-        "recsys-nba",
-        "bandits-rl"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 2,
-      "kind": "tutorial",
-      "url": "https://arxiv.org/abs/2612.45749",
-      "pdf": "https://arxiv.org/pdf/2612.45749"
-    },
-    {
-      "id": "2612.46741",
-      "title": "A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity",
-      "authors": [
-        "Phuong-Giang Vu",
-        "Hieu T. Nguyen",
-        "Phuong Le-Hong"
-      ],
-      "abstract": "Data sparsity is a major challenge for e-commerce recommender systems, particularly for users with short interaction histories and for long-tail items. Its effects on different algorithm families in implicit-feedback Top-$K$ ranking are not fully understood. We benchmark seven methods, namely the Vector Space Model (VSM), item-based $k$-nearest neighbors (ItemKNN), Bayesian Personalized Ranking matrix factorization (BPR-MF), Neural Matrix Factorization (NeuMF), Light Graph Convolution Network (LightGCN), Self-Attentive Sequential Recommendation (SASRec), and a Two-Tower model, against Random and Most Popular (MostPop) baselines on the Amazon Reviews'23 and H\\&M Personalized Fashion Recommendations datasets. Controlled sparsification varies the average number of interactions per user (AIU) in the training data while the users, items, and test set stay fixed. We evaluate Recall and normalized discounted cumulative gain (nDCG) overall and by user activity, item popularity, and interaction imbalance. Most methods improve as data become denser, but by very different amounts. NeuMF, MostPop, and VSM perform relatively well on very sparse data yet improve slowly. At AIU 9 and above, SASRec and LightGCN are the most accurate; SASRec leads on dense data and remains above average on sparse data. NeuMF and SASRec do well for users with very short histories, whereas VSM and ItemKNN are more effective for long-tail items. Imbalanced item interactions can lower performance on less popular items. No algorithm is best in all conditions, so model selection should consider sparsity and the recommendation objective.",
-      "published": "2026-12-29",
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "tags": [
-        "recsys-nba",
-        "ml-methods"
-      ],
-      "score": 43.59,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": null
+        "hf_upvotes": 341
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.46741",
-      "pdf": "https://arxiv.org/pdf/2612.46741"
+      "url": "https://arxiv.org/abs/2612.45408",
+      "pdf": "https://arxiv.org/pdf/2612.45408"
     },
     {
       "id": "2612.28209",
@@ -603,6 +555,101 @@
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.28209",
       "pdf": "https://arxiv.org/pdf/2612.28209"
+    },
+    {
+      "id": "2612.28106",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "authors": [
+        "Harsh Pare",
+        "Naman Jain",
+        "Jayakrishna Sahit Patnala",
+        "Sachin Kumar Singh",
+        "Siddharth Batra"
+      ],
+      "abstract": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "tags": [
+        "applied-finance"
+      ],
+      "score": 43.24,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 4
+      },
+      "why": null,
+      "difficulty": 1,
+      "kind": "benchmark",
+      "url": "https://arxiv.org/abs/2612.28106",
+      "pdf": "https://arxiv.org/pdf/2612.28106"
+    },
+    {
+      "id": "2612.48633",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "authors": [
+        "Zhixiang Wei",
+        "Yongxiang Hua",
+        "Yunhang Shen",
+        "Zhangquan Chen",
+        "Mingkong Tang",
+        "Haodong Lin",
+        "Zewen Ding",
+        "Zhouyang Jiang",
+        "Kai Wang",
+        "Deqiang Jiang",
+        "Yinsong Liu",
+        "Xin Li",
+        "Haoyu Cao",
+        "Zhengye Zhang",
+        "Shizhuo Hou",
+        "Cankun Guo",
+        "Jinliang Zeng",
+        "Hongze Shen",
+        "Xinghua Jiang",
+        "Shuangyin Liu",
+        "Kun Yin",
+        "Ke Li",
+        "Di Yin",
+        "Qianyu Li",
+        "Zhongpeng Cai",
+        "Bing Liu",
+        "Yunfei Wu",
+        "Xiaotian Li",
+        "Yanqiu Qu",
+        "Peng Li",
+        "Yi Zhang",
+        "Zhaoxu Zhong",
+        "Shunxing Zhong",
+        "Kaijing Chen",
+        "Huijun Cheng"
+      ],
+      "abstract": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the agent on a shared screen that the user can watch, interrupt, and correct. Open models, however, still trail closed systems under GUI-only control, and their strongest published results often rely on shells or application APIs, which leaves open how far the screen alone can take an open model. We build tasks whose outcome a program can check, and apply supervised fine-tuning to selected turns of verified demonstrations, progressing from short to long contexts. We train on live desktops with reinforcement learning and use prefix trees to assign credit to individual turns. One harness drives data collection, training, and evaluation through the same interaction loop. Under GUI-only evaluation, Youtu-VL-GUI delivers competitive performance across all three desktop platforms while activating a small fraction of the parameters used by the strongest open-source agents. On macOS, it leads the open-source models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it records the strongest GUI-only score in that comparison on the long-horizon workflows of OSWorld2.1 (56.1%), and on Windows it reaches 67.5% on Windows Agent Arena, remaining competitive with open-source models an order of magnitude larger.",
+      "published": "2026-12-30",
+      "categories": [],
+      "tags": [
+        "genai-llm",
+        "agents",
+        "bandits-rl"
+      ],
+      "score": 42.19,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 43
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.48633",
+      "pdf": "https://arxiv.org/pdf/2612.48633"
     },
     {
       "id": "2612.41291",
@@ -711,18 +758,47 @@
       "tags": [
         "agents"
       ],
-      "score": 41.93,
+      "score": 41.55,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 253
+        "hf_upvotes": 259
       },
       "why": null,
       "difficulty": 1,
       "kind": "method",
       "url": "https://arxiv.org/abs/2612.41291",
       "pdf": "https://arxiv.org/pdf/2612.41291"
+    },
+    {
+      "id": "2612.36623",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "authors": [
+        "Jonathan Kuzmanko"
+      ],
+      "abstract": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer. In a fully crossed experiment, three frontier LLMs (April 2026 versions) answered 20 expert-validated operational decision scenarios under three role framings, two levels of situational context and three prompting techniques. The 1,080 recommendations were coded for decision-process quality (PrOACT, 0-5), blind to model and technique, with 25% independently double-coded. Differences between scenarios accounted for more variance (28%) than all prompt and model choices combined (17%). About 95 added words of situational detail raised quality by 0.77 points, compared with 0.44 for a chain-of-thought instruction (difference 0.33, 95% CI [0.14, 0.52]), and improved the mean in 19 of 20 scenarios. A rich brief with a plain instruction outscored a basic brief with step-by-step reasoning (3.09 vs. 2.79). The context effect kept 92% of its size after adjustment for response length, whereas the difference between the two highest-scoring models became nonsignificant. Role framing and single-pass self-refinement produced no average gain. Selecting and communicating decision-specific information appears to be a central managerial contribution to LLM decision support.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "tags": [
+        "genai-llm",
+        "recsys-nba"
+      ],
+      "score": 41.37,
+      "signals": {
+        "hn_points": null,
+        "hn_comments": null,
+        "hn_url": null,
+        "hf_upvotes": 20
+      },
+      "why": null,
+      "difficulty": 2,
+      "kind": "method",
+      "url": "https://arxiv.org/abs/2612.36623",
+      "pdf": "https://arxiv.org/pdf/2612.36623"
     },
     {
       "id": "2612.26424",
@@ -747,7 +823,7 @@
       "tags": [
         "agents"
       ],
-      "score": 41.66,
+      "score": 41.31,
       "signals": {
         "hn_points": 213,
         "hn_comments": 68,
@@ -829,12 +905,12 @@
       "tags": [
         "agents"
       ],
-      "score": 41.21,
+      "score": 40.77,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 244
+        "hf_upvotes": 246
       },
       "why": null,
       "difficulty": 1,
@@ -856,7 +932,7 @@
       "tags": [
         "applied-finance"
       ],
-      "score": 41.02,
+      "score": 40.53,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -945,12 +1021,12 @@
         "genai-llm",
         "agents"
       ],
-      "score": 40.66,
+      "score": 40.21,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 202
+        "hf_upvotes": 204
       },
       "why": null,
       "difficulty": 2,
@@ -976,7 +1052,7 @@
         "genai-llm",
         "bandits-rl"
       ],
-      "score": 40.38,
+      "score": 39.91,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
@@ -990,98 +1066,87 @@
       "pdf": "https://arxiv.org/pdf/2612.36232"
     },
     {
-      "id": "2612.45144",
-      "title": "Transporting Treatment Effects with Unobserved Effect Modifiers Using Aggregate Trial Data",
+      "id": "2612.47164",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
       "authors": [
-        "Ying Zhou"
+        "Suhwan Choi",
+        "Jaeyoon Jung",
+        "Seonghu Jeon",
+        "Woojin Cheong",
+        "MinSeo Kim",
+        "Tongmin Kim",
+        "Jin Hyeon Kim",
+        "Junsu Kim",
+        "Kyochul Jang",
+        "Junhyeok Choi",
+        "Hyunkoo Lee",
+        "Seungryong Kim",
+        "Youngjae Yu",
+        "Sunghwan Hong",
+        "Yunsung Lee"
       ],
-      "abstract": "We study how to transport treatment effects from multiple randomized trials to a target population when important effect modifiers are unobserved and only aggregate data are available. In such settings, observed baseline covariates may serve as imperfect proxies for the unobserved effect modifiers. We show that even when conditioning on these proxies fails to ensure transportability, their population means, together with trial-specific average treatment effects, may suffice for identification. We establish two complementary identification strategies, one exploiting a mixture relationship among the distributions of unobserved effect modifiers and the other exploiting an affine relationship between conditional average treatment effects and conditional proxy means. Under suitable rank conditions, both yield the same identification formula. A natural weighting estimator based on this formula coincides with the prediction from an unweighted linear meta-regression. Unlike conventional regression variance formulas, our asymptotic variance accounts for the joint sampling variability of the estimated treatment effects and proxy means. We therefore recommend that trial investigators report the joint covariance matrix of these estimates to facilitate accurate interval estimation of transported treatment effects. We illustrate the approach using randomized trials of secukinumab for plaque psoriasis.",
-      "published": "2026-12-28",
-      "categories": [
-        "stat.ME"
-      ],
+      "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0",
+      "published": "2026-12-29",
+      "categories": [],
       "tags": [
-        "causal-uplift"
+        "genai-llm"
       ],
-      "score": 39.93,
+      "score": 39.47,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": null
-      },
-      "why": null,
-      "difficulty": 4,
-      "kind": "theory",
-      "url": "https://arxiv.org/abs/2612.45144",
-      "pdf": "https://arxiv.org/pdf/2612.45144"
-    },
-    {
-      "id": "2612.12272",
-      "title": "Demystifying Thinking With Images",
-      "authors": [
-        "Bingyang Wang",
-        "Xinyan Velocity Yu",
-        "Yunjie Tian",
-        "Haozheng Luo",
-        "Di Fu",
-        "Nuno Vasconcelos",
-        "Yijiang Li"
-      ],
-      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
-      "published": "2026-12-08",
-      "categories": [
-        "cs.CV"
-      ],
-      "tags": [
-        "bandits-rl"
-      ],
-      "score": 39.71,
-      "signals": {
-        "hn_points": null,
-        "hn_comments": null,
-        "hn_url": null,
-        "hf_upvotes": 133
+        "hf_upvotes": 108
       },
       "why": null,
       "difficulty": 2,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.12272",
-      "pdf": "https://arxiv.org/pdf/2612.12272"
+      "url": "https://arxiv.org/abs/2612.47164",
+      "pdf": "https://arxiv.org/pdf/2612.47164"
     },
     {
-      "id": "2612.34628",
-      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "id": "2612.48994",
+      "title": "Omni Agents' Last Exam",
       "authors": [
-        "Xinglang Zhang",
-        "Hang Li",
-        "Donglin Bai",
-        "Yiqiu Guo",
-        "Xueting Han",
-        "Jing Bai"
+        "Jiahao Wang",
+        "Yize Zhang",
+        "Yukai Huang",
+        "Tong Wu",
+        "Qize Yang",
+        "Jiafu Tang",
+        "Zhongmou Ji",
+        "Jiaming Wang",
+        "An Ping",
+        "Junxian Zhang",
+        "Yinlong Zhou",
+        "Siyi Xie",
+        "Bofan Hua",
+        "Yiyan Ji",
+        "Jiangtao Wu",
+        "Yuxuan Wang",
+        "Jin Xu",
+        "Dayiheng Liu",
+        "Jiaheng Liu"
       ],
-      "abstract": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
-      "published": "2026-12-21",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
+      "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source.",
+      "published": "2026-12-30",
+      "categories": [],
       "tags": [
         "agents",
         "genai-llm"
       ],
-      "score": 39.42,
+      "score": 39.35,
       "signals": {
         "hn_points": null,
         "hn_comments": null,
         "hn_url": null,
-        "hf_upvotes": 210
+        "hf_upvotes": 94
       },
       "why": null,
-      "difficulty": 2,
+      "difficulty": 1,
       "kind": "method",
-      "url": "https://arxiv.org/abs/2612.34628",
-      "pdf": "https://arxiv.org/pdf/2612.34628"
+      "url": "https://arxiv.org/abs/2612.48994",
+      "pdf": "https://arxiv.org/pdf/2612.48994"
     }
   ]
 }
